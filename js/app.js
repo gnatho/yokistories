@@ -10,6 +10,7 @@
   var KEY_SETTINGS = 'fss:settings:v1';
   var KEY_SAVED = 'fss:saved:v1';
   var KEY_PROGRESS = 'fss:progress:v1';
+  var KEY_READ = 'fss:read:v1';
   var DEFAULT_SETTINGS = { fontSize: 19, leading: 1.82, theme: 'paper', highlight: true };
   var LEADINGS = [
     { v: 1.62, label: 'Compact' },
@@ -70,6 +71,7 @@
   var state = {
     settings: loadSettings(),
     saved: new Set(loadJSON(KEY_SAVED, [])),
+    read: loadReadSet(),
     story: null,
     lookup: null,
     activeSpan: null,
@@ -125,6 +127,34 @@
     var all = loadJSON(KEY_PROGRESS, {}) || {};
     all[id] = { pct: Math.round(pct * 1000) / 1000, y: Math.round(y), at: Date.now() };
     saveJSON(KEY_PROGRESS, all);
+  }
+
+  /* ---------- read / finished books ---------- */
+
+  function loadReadSet() {
+    var raw = null;
+    try { raw = localStorage.getItem(KEY_READ); } catch (e) { /* private mode */ }
+    if (raw == null) {
+      var set = new Set();
+      var all = loadJSON(KEY_PROGRESS, {}) || {};
+      Object.keys(all).forEach(function (id) {
+        if (all[id] && all[id].pct >= 0.98) set.add(id);
+      });
+      saveJSON(KEY_READ, Array.from(set));
+      return set;
+    }
+    return new Set(loadJSON(KEY_READ, []));
+  }
+  function isRead(id) { return state.read.has(id); }
+  function setRead(id, on) {
+    if (on) state.read.add(id); else state.read.delete(id);
+    saveJSON(KEY_READ, Array.from(state.read));
+  }
+  function readStats() {
+    var done = 0;
+    INDEX.forEach(function (s) { if (isRead(s.id)) done++; });
+    var total = INDEX.length;
+    return { total: total, done: done, left: Math.max(0, total - done), pct: total ? Math.round(done / total * 100) : 0 };
   }
 
   /* ---------- saved words ---------- */
@@ -184,6 +214,15 @@
     return best;
   }
 
+  function updateMeter() {
+    var st = readStats();
+    var t = $('#readMeterText'), p = $('#readMeterPct'), b = $('#readMeterBar'), l = $('#readMeterLeft');
+    if (t) t.textContent = st.done + ' / ' + st.total + ' read';
+    if (p) p.textContent = st.pct + '%';
+    if (b) b.style.width = st.pct + '%';
+    if (l) l.textContent = st.left === 1 ? '1 book left' : st.left + ' books left';
+  }
+
   function renderLibrary() {
     state.story = null;
     document.title = 'Short Stories · Read & Learn';
@@ -191,7 +230,8 @@
     var last = getLastRead();
     var featured = last ? last.story : INDEX[0];
     var featuredLabel = last ? ((last.progress && last.progress.pct > 1) ? 'Continue reading' : 'Last read') : 'Start here';
-    if (last && last.progress && last.progress.pct >= 0.98) featuredLabel = 'Last read · Finished';
+    if (last && ((last.progress && last.progress.pct >= 0.98) || isRead(last.story.id))) featuredLabel = 'Last read · Finished';
+    var st0 = readStats();
 
     app.innerHTML =
       '<div class="lib">' +
@@ -200,6 +240,11 @@
             '<div class="brand">' +
               '<span class="brand-mark">' + ICON.book + '</span>' +
               '<div><div class="brand-name">Short Stories</div><div class="brand-sub">Read slowly · Learn deeply</div></div>' +
+              '<div class="read-meter" role="group" aria-label="Books read">' +
+                '<div class="read-meter-top"><b id="readMeterText">' + st0.done + ' / ' + st0.total + ' read</b><span id="readMeterPct">' + st0.pct + '%</span></div>' +
+                '<div class="read-meter-track" aria-hidden="true"><i id="readMeterBar" style="width:' + st0.pct + '%"></i></div>' +
+                '<div class="read-meter-left" id="readMeterLeft">' + st0.left + (st0.left === 1 ? ' book left' : ' books left') + '</div>' +
+              '</div>' +
             '</div>' +
             '<p class="hero-zh">短篇小说 · 精读与词汇</p>' +
             '<h1 class="hero-title">Read the world’s great short stories, <em>word by word.</em></h1>' +
@@ -213,7 +258,12 @@
           '</header>' +
           (featured ? '<section class="lib-last" aria-labelledby="lastReadLabel">' +
             '<div class="section-head"><span class="kicker" id="lastReadLabel">' + featuredLabel + '</span>' +
-              (last ? '<span class="last-note">Your most recent story</span>' : '<span class="last-note">' + fmt(INDEX.length) + ' stories in the library</span>') +
+              '<span class="section-side">' +
+                '<span class="last-note">' + (last ? 'Your most recent story' : fmt(INDEX.length) + ' stories in the library') + '</span>' +
+                '<button class="read-toggle' + (isRead(featured.id) ? ' on' : '') + '" id="btnFeatureRead" aria-pressed="' + (isRead(featured.id) ? 'true' : 'false') + '" title="' + (isRead(featured.id) ? 'Mark as unread' : 'Mark as read') + '">' +
+                  ICON.check + '<span>' + (isRead(featured.id) ? 'Read' : 'Mark as read') + '</span>' +
+                '</button>' +
+              '</span>' +
             '</div>' +
             cardHTML(featured, true) +
           '</section>' : '') +
@@ -243,6 +293,7 @@
     var count = $('#libCount');
     var browse = $('#libBrowse');
     var browseBtn = $('#btnBrowse');
+    var featBtn = $('#btnFeatureRead');
 
     function paint(query) {
       var q = norm(query || '').trim();
@@ -250,9 +301,16 @@
         if (!q) return true;
         return norm(s.title + ' ' + s.author + ' ' + (s.blurb || '') + ' ' + (s.tags || []).join(' ')).indexOf(q) >= 0;
       });
+      items = items.slice().sort(function (a, b) {
+        var ra = isRead(a.id) ? 1 : 0;
+        var rb = isRead(b.id) ? 1 : 0;
+        if (ra !== rb) return ra - rb;
+        return (a.number || 0) - (b.number || 0);
+      });
+      var st = readStats();
       count.textContent = q
         ? items.length + (items.length === 1 ? ' match' : ' matches')
-        : fmt(INDEX.length) + ' stories · pick up where you left off';
+        : fmt(st.total) + ' stories · ' + st.done + ' read · ' + st.left + ' left';
       if (!items.length) {
         list.innerHTML = '<div class="no-results">No story matches “' + esc(query) + '”.</div>';
         return;
@@ -273,6 +331,40 @@
     }
 
     browseBtn.addEventListener('click', function () { toggleBrowse(); });
+    list.addEventListener('click', function (e) {
+      var btn = e.target.closest ? e.target.closest('.row-check') : null;
+      if (!btn) return;
+      e.preventDefault();
+      e.stopPropagation();
+      var row = btn.closest('.story-row');
+      if (!row) return;
+      var id = row.dataset.id;
+      setRead(id, !isRead(id));
+      updateMeter();
+      paint(input ? input.value : '');
+    });
+    if (featBtn) {
+      featBtn.addEventListener('click', function () {
+        var on = !isRead(featured.id);
+        setRead(featured.id, on);
+        featBtn.classList.toggle('on', on);
+        featBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        featBtn.title = on ? 'Mark as unread' : 'Mark as read';
+        var label = featBtn.querySelector('span');
+        if (label) label.textContent = on ? 'Read' : 'Mark as read';
+        var kicker = $('#lastReadLabel');
+        if (kicker) {
+          if (!last) kicker.textContent = on ? 'Read' : 'Start here';
+          else kicker.textContent = (on || (last.progress && last.progress.pct >= 0.98))
+            ? 'Last read · Finished'
+            : ((last.progress && last.progress.pct > 1) ? 'Continue reading' : 'Last read');
+        }
+        var cardEl = $('.card.featured');
+        if (cardEl) cardEl.outerHTML = cardHTML(featured, true);
+        updateMeter();
+        paint(input ? input.value : '');
+      });
+    }
     if (input) {
       input.addEventListener('input', function () { paint(input.value); });
     }
@@ -282,27 +374,30 @@
   function rowHTML(s) {
     var prog = getProgress(s.id);
     var pct = prog ? Math.round(prog.pct * 100) : 0;
-    var finished = pct >= 98;
-    var started = pct > 1 && !finished;
+    var read = isRead(s.id);
     var mins = readMinutes(s.wordCount || 0);
-    var status = finished
-      ? '<span class="row-status done">Finished</span>'
-      : (started ? '<span class="row-status pct">' + pct + '%</span>' : '');
+    var status = read
+      ? '<span class="row-status done">Read</span>'
+      : (pct > 1 ? '<span class="row-status pct">' + pct + '%</span>' : '');
     return '' +
-      '<a class="story-row" href="#/read/' + encodeURIComponent(s.id) + '" style="--row-accent:' + esc(s.accent || '#1f4b3f') + '" aria-label="Read ' + esc(s.title) + ' by ' + esc(s.author) + '">' +
-        '<span class="row-num">' + String(s.number || 1).padStart(2, '0') + '</span>' +
-        '<span class="row-main">' +
-          '<span class="row-title">' + esc(s.title) + '</span>' +
-          '<span class="row-sub">' + esc(s.author) + ' · ' + fmt(s.wordCount || 0) + ' words · ≈ ' + mins + ' min</span>' +
-        '</span>' +
-        '<span class="row-side">' + status + '<span class="row-arrow">' + ICON.arrow + '</span></span>' +
-      '</a>';
+      '<div class="story-row' + (read ? ' is-read' : '') + '" data-id="' + esc(s.id) + '" style="--row-accent:' + esc(s.accent || '#1f4b3f') + '">' +
+        '<a class="row-link" href="#/read/' + encodeURIComponent(s.id) + '" aria-label="Read ' + esc(s.title) + ' by ' + esc(s.author) + '">' +
+          '<span class="row-num">' + String(s.number || 1).padStart(2, '0') + '</span>' +
+          '<span class="row-main">' +
+            '<span class="row-title">' + esc(s.title) + '</span>' +
+            '<span class="row-sub">' + esc(s.author) + ' · ' + fmt(s.wordCount || 0) + ' words · ≈ ' + mins + ' min</span>' +
+          '</span>' +
+          '<span class="row-side">' + status + '<span class="row-arrow">' + ICON.arrow + '</span></span>' +
+        '</a>' +
+        '<button class="row-check" aria-pressed="' + (read ? 'true' : 'false') + '" aria-label="' + (read ? 'Mark ' + esc(s.title) + ' as unread' : 'Mark ' + esc(s.title) + ' as read') + '" title="' + (read ? 'Mark as unread' : 'Mark as read') + '">' + ICON.check + '</button>' +
+      '</div>';
   }
 
   function cardHTML(s, feature) {
     var prog = getProgress(s.id);
     var pct = prog ? Math.round(prog.pct * 100) : 0;
-    var finished = pct >= 98;
+    var read = isRead(s.id);
+    var finished = pct >= 98 || read;
     var started = pct > 1 && !finished;
     var mins = readMinutes(s.wordCount || 0);
     var metaRight = s.setting || (s.year ? String(s.year) : '');
@@ -317,7 +412,7 @@
           '<span class="card-meta"><span>Story ' + String(s.number || 1).padStart(2, '0') + '</span>' +
             (metaRight ? '<span>·</span><span>' + esc(metaRight) + '</span>' : '') +
             (started ? '<span class="progress-chip">· ' + pct + '% read</span>' : '') +
-            (finished ? '<span class="progress-chip">· Finished</span>' : '') +
+            (finished ? '<span class="progress-chip">· ' + (read ? 'Read' : 'Finished') + '</span>' : '') +
           '</span>' +
           '<span class="card-title">' + esc(s.title) + '</span>' +
           '<span class="card-author">' + esc(s.author) + (s.year ? ' · ' + esc(s.year) : '') + '</span>' +
@@ -595,6 +690,7 @@
           if (now - state.lastSave > 400) {
             state.lastSave = now;
             setProgress(id, pct, window.scrollY);
+            if (pct >= 0.98 && !isRead(id)) setRead(id, true);
           }
         });
       }

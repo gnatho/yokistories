@@ -405,15 +405,19 @@ try {
   results.featuredTitle = await evaluate(`document.querySelector('.card.featured .card-title').textContent`);
   results.browseHiddenByDefault = await evaluate(`document.querySelector('#libBrowse').hidden`);
   results.browseRowsBefore = await evaluate(`document.querySelectorAll('.story-row').length`);
+  results.meterInitial = await evaluate(`({ text: document.querySelector('#readMeterText').textContent, pct: document.querySelector('#readMeterPct').textContent, left: document.querySelector('#readMeterLeft').textContent })`);
+  results.autoReadStored = await evaluate(`localStorage.getItem('fss:read:v1')`);
+  results.featureReadOn = await evaluate(`document.querySelector('#btnFeatureRead').getAttribute('aria-pressed')`);
   files.push(await shot('lib-last-mobile', true));
 
-  // open browse list: compact rows for all 101 stories
+  // open browse list: compact rows for all 101 stories, read ones sorted to the end
   await evaluate(`document.querySelector('#btnBrowse').click()`);
   await sleep(350);
   results.browseHiddenAfter = await evaluate(`document.querySelector('#libBrowse').hidden`);
   results.browseRows = await evaluate(`document.querySelectorAll('.story-row').length`);
   results.browseCountText = await evaluate(`document.querySelector('#libCount').textContent`);
   results.browseLabel = await evaluate(`document.querySelector('#browseLabel').textContent`);
+  results.rowOrder = await evaluate(`(() => { const rows = [...document.querySelectorAll('.story-row')]; return { first: rows[0].querySelector('.row-title').textContent, last: rows[rows.length - 1].querySelector('.row-title').textContent, lastRead: rows[rows.length - 1].classList.contains('is-read'), lastChecked: rows[rows.length - 1].querySelector('.row-check').getAttribute('aria-pressed') }; })()`);
   files.push(await shot('lib-browse-mobile', true));
 
   // search filters the compact list
@@ -421,7 +425,7 @@ try {
   await sleep(200);
   results.searchRows = await evaluate(`[...document.querySelectorAll('.story-row')].map(x => x.querySelector('.row-title').textContent)`);
   results.searchCount = await evaluate(`document.querySelector('#libCount').textContent`);
-  await evaluate(`document.querySelector('.story-row').click()`);
+  await evaluate(`document.querySelector('.story-row .row-link').click()`);
   await waitFor('#storyBody .w');
   await sleep(500);
   results.newStory = {};
@@ -451,6 +455,27 @@ try {
   await sleep(350);
   results.lastReadFeatured = await evaluate(`document.querySelector('.card.featured .card-title').textContent`);
   results.lastReadNote = await evaluate(`document.querySelector('#lastReadLabel').textContent`);
+
+  // mark the featured story as read from the library
+  await evaluate(`document.querySelector('#btnFeatureRead').click()`);
+  await sleep(250);
+  results.markedRead = await evaluate(`({ pressed: document.querySelector('#btnFeatureRead').getAttribute('aria-pressed'), label: document.querySelector('#btnFeatureRead').textContent.trim(), kicker: document.querySelector('#lastReadLabel').textContent, cardMeta: document.querySelector('.card.featured .card-meta').textContent, cta: document.querySelector('.card.featured .card-cta').textContent, stored: localStorage.getItem('fss:read:v1'), meter: document.querySelector('#readMeterText').textContent, pct: document.querySelector('#readMeterPct').textContent, left: document.querySelector('#readMeterLeft').textContent })`);
+  files.push(await shot('lib-read-marked-mobile', true));
+
+  // persistence after reload: marked book stays read and sorted to end
+  await send('Page.navigate', { url: PAGE });
+  await waitFor('.card[href]');
+  await sleep(350);
+  results.afterReload = await evaluate(`({ meter: document.querySelector('#readMeterText').textContent, pct: document.querySelector('#readMeterPct').textContent, left: document.querySelector('#readMeterLeft').textContent })`);
+  await evaluate(`document.querySelector('#btnBrowse').click()`);
+  await sleep(250);
+  await evaluate(`document.querySelector('#libSearch').value = 'lottery'; document.querySelector('#libSearch').dispatchEvent(new Event('input', { bubbles: true }));`);
+  await sleep(200);
+  results.lotteryRowAfterReload = await evaluate(`(() => { const row = document.querySelector('.story-row'); return { read: row.classList.contains('is-read'), checked: row.querySelector('.row-check').getAttribute('aria-pressed'), status: (row.querySelector('.row-status') || {}).textContent || '' }; })()`);
+  // uncheck -> unread again and meter updates
+  await evaluate(`document.querySelector('.row-check').click()`);
+  await sleep(250);
+  results.unmarkedRead = await evaluate(`({ meter: document.querySelector('#readMeterText').textContent, pct: document.querySelector('#readMeterPct').textContent, stored: localStorage.getItem('fss:read:v1'), checked: document.querySelector('.row-check').getAttribute('aria-pressed') })`);
 
   // The Index (shortest story) loads too
   await evaluate(`location.hash = '#/read/the-index'`);
