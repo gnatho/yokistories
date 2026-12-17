@@ -216,31 +216,10 @@ try {
     ipa: document.querySelector('#sheetIpa').textContent,
     ipaShown: !document.querySelector('#sheetIpa').hidden && getComputedStyle(document.querySelector('#sheetIpa')).display !== 'none',
     zh: document.querySelector('#sheetZh').textContent,
-    ctx: document.querySelector('#sheetCtx').textContent,
-    ctxShown: !document.querySelector('#sheetCtxWrap').hidden,
-    mark: (document.querySelector('#sheetCtx mark.ctx-mark') || {}).textContent || '',
-    dims: document.querySelectorAll('#sheetCtx .ctx-dim').length,
+    ctxRemoved: document.querySelector('#sheetCtx') === null && document.querySelector('#sheetCtxWrap') === null,
     en: document.querySelector('#sheetEn').textContent
   })`);
   files.push(await shot('s2-sheet-swell-mobile'));
-  await evaluate(`document.querySelector('#sheetClose').click()`);
-  await sleep(300);
-
-  // short sentence in a multi-sentence paragraph: previous + current + next, neighbours dimmed
-  results.s2.soreSheet = await evaluate(`(() => {
-    const w = [...document.querySelectorAll('#storyBody .w')].find(x => x.dataset.k === 'sore');
-    if (!w) return null;
-    w.scrollIntoView({ block: 'center' });
-    w.click();
-    return {
-      word: document.querySelector('#sheetWord').textContent,
-      ctx: document.querySelector('#sheetCtx').textContent,
-      mark: (document.querySelector('#sheetCtx mark.ctx-mark') || {}).textContent || '',
-      dims: [...document.querySelectorAll('#sheetCtx .ctx-dim')].map(x => x.textContent)
-    };
-  })()`);
-  await sleep(500);
-  files.push(await shot('s2-sheet-sore-mobile'));
   await evaluate(`document.querySelector('#sheetClose').click()`);
   await sleep(300);
 
@@ -254,10 +233,7 @@ try {
     return {
       form: w.textContent,
       word: document.querySelector('#sheetWord').textContent,
-      ipa: document.querySelector('#sheetIpa').textContent,
-      ctx: document.querySelector('#sheetCtx').textContent,
-      mark: (document.querySelector('#sheetCtx mark.ctx-mark') || {}).textContent || '',
-      dims: document.querySelectorAll('#sheetCtx .ctx-dim').length
+      ipa: document.querySelector('#sheetIpa').textContent
     };
   })()`);
   await sleep(500);
@@ -265,7 +241,7 @@ try {
   await evaluate(`document.querySelector('#sheetClose').click()`);
   await sleep(300);
 
-  // phrase lookup with IPA + context
+  // phrase lookup with IPA
   results.s2.phrase = await evaluate(`(() => {
     const w = [...document.querySelectorAll('#storyBody .w')].find(x => x.dataset.k === 'three-day blow');
     if (!w) return null;
@@ -275,8 +251,6 @@ try {
       form: w.textContent,
       word: document.querySelector('#sheetWord').textContent,
       ipa: document.querySelector('#sheetIpa').textContent,
-      ctx: document.querySelector('#sheetCtx').textContent,
-      mark: (document.querySelector('#sheetCtx mark.ctx-mark') || {}).textContent || '',
       zh: document.querySelector('#sheetZh').textContent
     };
   })()`);
@@ -285,23 +259,7 @@ try {
   await evaluate(`document.querySelector('#sheetClose').click()`);
   await sleep(300);
 
-  // verse block: context comes from the multi-line verse paragraph
-  results.s2.verseSheet = await evaluate(`(() => {
-    const w = [...document.querySelectorAll('#storyBody .w')].find(x => x.dataset.k === 'sink');
-    if (!w) return null;
-    w.scrollIntoView({ block: 'center' });
-    w.click();
-    return {
-      form: w.textContent,
-      mark: (document.querySelector('#sheetCtx mark.ctx-mark') || {}).textContent || '',
-      ctx: document.querySelector('#sheetCtx').textContent
-    };
-  })()`);
-  await sleep(400);
-  await evaluate(`document.querySelector('#sheetClose').click()`);
-  await sleep(300);
-
-  // opened from vocabulary list: IPA shown, context hidden
+  // opened from vocabulary list: IPA shown, no context block
   await evaluate(`document.querySelector('#btnVocab').click()`);
   await sleep(400);
   results.s2.vocab = await evaluate(`(() => {
@@ -315,8 +273,7 @@ try {
     word: document.querySelector('#sheetWord').textContent,
     ipa: document.querySelector('#sheetIpa').textContent,
     ipaShown: !document.querySelector('#sheetIpa').hidden,
-    ctxShown: !document.querySelector('#sheetCtxWrap').hidden,
-    ctxEmpty: document.querySelector('#sheetCtx').textContent === '',
+    ctxRemoved: document.querySelector('#sheetCtxWrap') === null,
     zh: document.querySelector('#sheetZh').textContent
   })`);
   files.push(await shot('s2-vocab-sheet-mobile'));
@@ -328,6 +285,7 @@ try {
   await evaluate(`location.hash = '#/read/the-garden-party'`);
   await waitFor('#storyBody .w');
   await sleep(500);
+  results.hintRemoved = await evaluate(`({ hint: !!document.querySelector('.hint'), sample: !!document.querySelector('.sample-word') })`);
   results.s1Check = await evaluate(`(() => {
     const w = [...document.querySelectorAll('#storyBody .w')].find(x => x.dataset.k === 'marquee');
     if (!w) return null;
@@ -335,8 +293,7 @@ try {
     return {
       word: document.querySelector('#sheetWord').textContent,
       ipaShown: !document.querySelector('#sheetIpa').hidden,
-      ctx: document.querySelector('#sheetCtx').textContent,
-      mark: (document.querySelector('#sheetCtx mark.ctx-mark') || {}).textContent || ''
+      ctxRemoved: document.querySelector('#sheetCtxWrap') === null
     };
   })()`);
   await sleep(400);
@@ -364,9 +321,7 @@ try {
       ipa: document.querySelector('#sheetIpa').textContent,
       ipaShown: !document.querySelector('#sheetIpa').hidden,
       zh: document.querySelector('#sheetZh').textContent,
-      ctx: document.querySelector('#sheetCtx').textContent,
-      ctxShown: !document.querySelector('#sheetCtxWrap').hidden,
-      mark: (document.querySelector('#sheetCtx mark.ctx-mark') || {}).textContent || '',
+      ctxRemoved: document.querySelector('#sheetCtxWrap') === null,
       en: document.querySelector('#sheetEn').textContent
     };
   })()`);
@@ -383,10 +338,7 @@ try {
     return {
       form: w.textContent,
       word: document.querySelector('#sheetWord').textContent,
-      ipa: document.querySelector('#sheetIpa').textContent,
-      ctx: document.querySelector('#sheetCtx').textContent,
-      mark: (document.querySelector('#sheetCtx mark.ctx-mark') || {}).textContent || '',
-      dims: [...document.querySelectorAll('#sheetCtx .ctx-dim')].map(x => x.textContent)
+      ipa: document.querySelector('#sheetIpa').textContent
     };
   })()`);
   await sleep(500);
@@ -440,7 +392,6 @@ try {
       zh: document.querySelector('#sheetZh').textContent,
       en: document.querySelector('#sheetEn').textContent,
       ex: document.querySelector('#sheetEx').textContent,
-      ctx: document.querySelector('#sheetCtx').textContent,
       ipaShown: !document.querySelector('#sheetIpa').hidden
     };
   })()`);

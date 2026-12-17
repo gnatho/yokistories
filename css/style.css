@@ -406,17 +406,7 @@ a.card:hover .card-cta svg { transform: translateX(3px); }
 .byline .dot { color: var(--ink-3); }
 .by-item { white-space: nowrap; }
 .byline b { font-weight: 600; color: var(--ink); }
-.hint {
-  display: flex; gap: 10px; align-items: flex-start;
-  background: var(--surface); border: 1px solid var(--line);
-  border-radius: 16px; padding: 12px 15px; margin: 0;
-  font-size: 13.5px; color: var(--ink-2); line-height: 1.5;
-  box-shadow: var(--shadow-sm);
-}
-.hint svg { width: 18px; height: 18px; flex: none; color: var(--accent-2); margin-top: 1px; }
-.hint .zh { font-family: var(--font-zh); color: var(--ink); font-weight: 600; }
 .lib-foot .zh { font-family: var(--font-zh); }
-.sample-word { border-bottom: 1.5px dotted var(--dot); background: var(--mark); border-radius: 2px; padding: 0 1px; color: var(--ink); font-weight: 600; }
 
 .story-body { font-family: var(--font-serif); font-size: var(--reader-size); line-height: var(--reader-leading); color: var(--ink); letter-spacing: .002em; }
 .story-body p { margin: 0 0 1.15em; text-indent: 1.4em; hanging-punctuation: first; }
@@ -516,9 +506,6 @@ a.card:hover .card-cta svg { transform: translateX(3px); }
 .block .label .zh-label { font-family: var(--font-zh); letter-spacing: .1em; color: var(--ink-3); font-weight: 600; text-transform: none; font-size: 12px; }
 .block p { margin: 0; font-size: 16.5px; line-height: 1.55; color: var(--ink); }
 .block p.ex { font-family: var(--font-serif); font-style: italic; font-size: 17px; color: var(--ink-2); background: var(--surface-2); border-left: 3px solid var(--accent-2); border-radius: 0 10px 10px 0; padding: 10px 14px; line-height: 1.5; }
-.block p.ctx { font-family: var(--font-serif); font-size: 16.5px; color: var(--ink-2); background: var(--surface-2); border-left: 3px solid var(--accent-2); border-radius: 0 10px 10px 0; padding: 10px 14px; line-height: 1.55; }
-.block p.ctx .ctx-mark { background: var(--mark-strong); color: var(--ink); font-weight: 700; border-radius: 3px; padding: 0 2px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
-.block p.ctx .ctx-dim { opacity: .5; }
 .block.note p { font-size: 14.5px; color: var(--ink-2); background: var(--mark); padding: 10px 14px; border-radius: 10px; line-height: 1.55; }
 
 /* ---------- modal (settings / vocabulary) ---------- */
@@ -627,7 +614,7 @@ a.card:hover .card-cta svg { transform: translateX(3px); }
 }
 
 @media print {
-  .topbar, .sheet, .modal, .scrim, .hint, .end-actions { display: none !important; }
+  .topbar, .sheet, .modal, .scrim, .end-actions { display: none !important; }
   body { background: #fff; }
   .story { max-width: none; }
   .w { background: none; border: 0; }

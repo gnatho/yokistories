@@ -61,7 +61,6 @@
     starFill: '<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3.6l2.6 5.3 5.9.9-4.3 4.2 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.8l5.9-.9z"/></svg>',
     speaker: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/><path d="M15.5 9a4.5 4.5 0 010 6M18 6.5a8 8 0 010 11"/></svg>',
     vocab: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 016.5 3H20v15.5H6.5A2.5 2.5 0 004 21z"/><path d="M4 18.5A2.5 2.5 0 016.5 16H20"/><path d="M8.5 7.5h7M8.5 11h5"/></svg>',
-    tip: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 00-3.6 10.8c.6.5 1.1 1.3 1.1 2.2h5c0-.9.5-1.7 1.1-2.2A6 6 0 0012 3z"/></svg>',
     check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg>',
     sprig: '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M50 94V24"/><path d="M50 80c-17-1-28-11-31-27 15 1 26 10 31 23"/><path d="M50 65c15-1 25-10 28-25-14 1-24 9-28 21"/><path d="M50 49c-12-1-20-9-22-22 11 1 19 8 22 18"/><path d="M50 35c10-1 17-8 19-19-10 1-16 7-19 15"/><circle cx="50" cy="15" r="5.5"/></svg>'
   };
@@ -85,7 +84,7 @@
   };
 
   var app, overlay, scrim, sheet, sheetWord, sheetPos, sheetIpa, sheetForm, sheetZh, sheetEn, sheetEx,
-      sheetCtxWrap, sheetCtx, sheetNoteWrap, sheetNote, saveBtn, speakBtn, modal, modalCard, modalHead, modalBody;
+      sheetNoteWrap, sheetNote, saveBtn, speakBtn, modal, modalCard, modalHead, modalBody;
 
   /* ---------- settings ---------- */
 
@@ -497,7 +496,7 @@
       var to = words[endIdx - 1].end;
       var original = line.slice(from, to);
       html += esc(line.slice(last, from));
-      html += '<span class="w" role="button" tabindex="0" data-k="' + esc(key) + '" data-form="' + esc(original) + '" data-o="' + (base + from) + '" data-l="' + (to - from) + '">' + esc(original) + '</span>';
+      html += '<span class="w" role="button" tabindex="0" data-k="' + esc(key) + '" data-form="' + esc(original) + '">' + esc(original) + '</span>';
       last = to;
       i = endIdx;
     }
@@ -511,98 +510,14 @@
       var lines = block.split('\n');
       if (lines.length > 1) {
         var offset = 0;
-        return '<p class="verse" data-b="' + idx + '">' + lines.map(function (l) {
+        return '<p class="verse">' + lines.map(function (l) {
           var h = renderLine(l, state.lookup, offset);
           offset += l.length + 1;
           return h;
         }).join('\n') + '</p>';
       }
-      return '<p' + (idx === 0 ? ' class="no-indent"' : '') + ' data-b="' + idx + '">' + renderLine(block, state.lookup, 0) + '</p>';
+      return '<p' + (idx === 0 ? ' class="no-indent"' : '') + '>' + renderLine(block, state.lookup, 0) + '</p>';
     }).join('');
-  }
-
-  /* ---------- context sentence (runtime, derived from the paragraph) ---------- */
-
-  var SENT_ABBR = {
-    mr: 1, mrs: 1, ms: 1, dr: 1, st: 1, rev: 1, prof: 1, sr: 1, jr: 1, gen: 1, col: 1,
-    capt: 1, lt: 1, sgt: 1, vs: 1, etc: 1, no: 1, vol: 1, fig: 1, mt: 1
-  };
-
-  function splitSentences(text) {
-    var out = [];
-    var start = 0;
-    var i = 0;
-    var n = text.length;
-    while (i < n) {
-      var ch = text.charAt(i);
-      if (ch === '.' || ch === '!' || ch === '?') {
-        var j = i;
-        while (j + 1 < n && /[.!?]/.test(text.charAt(j + 1))) j++;
-        var k = j + 1;
-        while (k < n && /["'\u201d\u2019)\]]/.test(text.charAt(k))) k++;
-        var boundary = false;
-        if (k >= n) boundary = true;
-        else if (/\s/.test(text.charAt(k))) {
-          var m = k;
-          while (m < n && /\s/.test(text.charAt(m))) m++;
-          if (m >= n) boundary = true;
-          else {
-            var next = text.charAt(m);
-            var prevWord = (text.slice(start, i).match(/([A-Za-z]+)$/) || [])[1] || '';
-            var low = prevWord.toLowerCase();
-            var isAbbr = ch === '.' && !!SENT_ABBR[low];
-            var isInitial = false;
-            if (ch === '.' && /^[A-Z]$/.test(prevWord)) {
-              var bch = i - prevWord.length - 1;
-              isInitial = bch < 0 || !/[A-Za-z0-9]/.test(text.charAt(bch));
-            }
-            var isDecimal = ch === '.' && /\d/.test(text.charAt(i - 1)) && /\d/.test(text.charAt(i + 1));
-            var isLower = ch === '.' && k === j + 1 && /[a-z]/.test(next);
-            boundary = !(isAbbr || isInitial || isDecimal || isLower);
-          }
-        }
-        if (boundary) {
-          out.push({ start: start, end: k });
-          start = k;
-          while (start < n && /\s/.test(text.charAt(start))) start++;
-          i = start;
-          continue;
-        }
-        i = k;
-        continue;
-      }
-      i++;
-    }
-    if (start < n) out.push({ start: start, end: n });
-    return out;
-  }
-
-  function buildContext(block, start, len) {
-    var sentences = splitSentences(block);
-    var ci = -1;
-    for (var i = 0; i < sentences.length; i++) {
-      if (start >= sentences[i].start && start < sentences[i].end) { ci = i; break; }
-    }
-    if (ci < 0) return '';
-    var cur = sentences[ci];
-    var showNeighbors = (cur.end - cur.start) < 110;
-    var from = showNeighbors ? Math.max(0, ci - 1) : ci;
-    var to = showNeighbors ? Math.min(sentences.length - 1, ci + 1) : ci;
-    var parts = [];
-    for (var j = from; j <= to; j++) {
-      var s = sentences[j];
-      var raw = block.slice(s.start, s.end);
-      var lead = raw.length - raw.replace(/^\s+/, '').length;
-      var trimmed = raw.replace(/\s+/g, ' ').trim();
-      if (j === ci) {
-        var a = Math.max(0, Math.min(trimmed.length, start - s.start - lead));
-        var b = Math.max(a, Math.min(trimmed.length, a + len));
-        parts.push(esc(trimmed.slice(0, a)) + '<mark class="ctx-mark">' + esc(trimmed.slice(a, b)) + '</mark>' + esc(trimmed.slice(b)));
-      } else {
-        parts.push('<span class="ctx-dim">' + esc(trimmed) + '</span>');
-      }
-    }
-    return parts.join(' ');
   }
 
   /* ---------- reader view ---------- */
@@ -636,7 +551,6 @@
                 '<div class="kicker">Story ' + String(story.number || 1).padStart(2, '0') + ' · ' + mins + ' min read</div>' +
                 '<h1>' + esc(story.title) + '</h1>' +
                 '<p class="byline"><b>' + esc(story.author) + '</b>' + (story.year ? '<span class="dot">·</span><span class="by-item">' + esc(story.year) + '</span>' : '') + (story.setting ? '<span class="by-item"><span class="dot">·</span> ' + esc(story.setting) + '</span>' : '') + '</p>' +
-                '<p class="hint">' + ICON.tip + '<span><span class="zh">点按带下划线的单词</span> — tap any <span class="sample-word">underlined word</span> to see its Chinese meaning, a simple English explanation and an example sentence.</span></p>' +
               '</header>' +
               '<div class="story-body" id="storyBody">' + renderStoryBody(story) + '</div>' +
               '<footer class="story-end">' +
@@ -732,7 +646,6 @@
         '</header>' +
         '<div class="sheet-body">' +
           '<div class="zh" id="sheetZh"></div>' +
-          '<div class="block ctx-block" id="sheetCtxWrap" hidden><div class="label">In this story <span class="zh-label">原文语境</span></div><p class="ctx" id="sheetCtx"></p></div>' +
           '<div class="block"><div class="label">Simple English <span class="zh-label">简单英文</span></div><p id="sheetEn"></p></div>' +
           '<div class="block"><div class="label">Example <span class="zh-label">例句</span></div><p class="ex" id="sheetEx"></p></div>' +
           '<div class="block note" id="sheetNoteWrap"><div class="label">Usage note <span class="zh-label">用法提示</span></div><p id="sheetNote"></p></div>' +
@@ -756,8 +669,6 @@
     sheetZh = $('#sheetZh');
     sheetEn = $('#sheetEn');
     sheetEx = $('#sheetEx');
-    sheetCtxWrap = $('#sheetCtxWrap');
-    sheetCtx = $('#sheetCtx');
     sheetNoteWrap = $('#sheetNoteWrap');
     sheetNote = $('#sheetNote');
     saveBtn = $('#saveBtn');
@@ -828,16 +739,6 @@
     sheetZh.textContent = entry.zh || '';
     sheetEn.textContent = entry.en || '';
     sheetEx.textContent = entry.ex || '';
-    var ctxHtml = '';
-    var para = span ? (span.closest ? span.closest('[data-b]') : span.parentElement) : null;
-    if (para && para.dataset.b != null && span.dataset.o != null && span.dataset.l != null) {
-      var block = state.story.paragraphs[Number(para.dataset.b)];
-      var o = Number(span.dataset.o);
-      var l = Number(span.dataset.l);
-      if (typeof block === 'string' && l > 0) ctxHtml = buildContext(block, o, l);
-    }
-    if (ctxHtml) { sheetCtx.innerHTML = ctxHtml; sheetCtxWrap.hidden = false; }
-    else { sheetCtx.innerHTML = ''; sheetCtxWrap.hidden = true; }
     var showForm = form && norm(form) !== norm(display);
     sheetForm.textContent = showForm ? 'in the text: “' + form + '”' : '';
     if (entry.note) { sheetNote.textContent = entry.note; sheetNoteWrap.hidden = false; }
