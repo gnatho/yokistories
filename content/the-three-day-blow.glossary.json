@@ -1,1567 +1,1483 @@
 {
-  "orchard": {
-    "pos": "n.",
-    "ipa": "/ˈɔːtʃəd/",
-    "zh": "果园",
-    "en": "a piece of land where fruit trees are grown",
-    "ex": "The orchard was full of apple trees in autumn."
-  },
-  "wagner apple": {
-    "pos": "n.",
-    "display": "Wagner apple",
-    "ipa": "/ˈwæɡnə ˈæpəl/",
-    "zh": "瓦格纳苹果（一种红皮苹果）",
-    "en": "a kind of red apple; \"Wagner\" is the name of the variety",
-    "ex": "He picked a Wagner apple from the wet grass.",
-    "note": "\"Wagner\" here is the name of an apple variety, not a person."
-  },
-  "mackinaw coat": {
-    "pos": "n.",
-    "display": "Mackinaw coat",
-    "ipa": "/ˈmækɪnɔː ˈkəʊt/",
-    "zh": "麦基诺厚呢外套（方格纹厚羊毛短大衣）",
-    "en": "a heavy woollen coat, often in a plaid pattern, worn outdoors in cold weather",
-    "ex": "He put on his Mackinaw coat before going out into the storm.",
-    "note": "Named after Mackinac Island in Michigan; a common cold-weather coat in the American North in the early 1900s."
-  },
-  "shiny": {
-    "pos": "adj.",
-    "ipa": "/ˈʃaɪni/",
-    "zh": "发亮的；亮闪闪的",
-    "en": "bright because it is wet or polished",
-    "ex": "The apple was shiny after the rain."
-  },
-  "bare": {
-    "pos": "adj.",
-    "ipa": "/beə/",
-    "zh": "光秃秃的；（门廊）空的",
-    "en": "without leaves; (of a porch) empty, with nothing on it",
-    "ex": "The trees stood bare after the first frost.",
-    "note": "Here it describes both the leafless trees and the empty porch."
-  },
-  "fall": {
-    "pos": "n.",
-    "ipa": "/fɔːl/",
-    "zh": "秋天（美式英语）",
-    "en": "autumn (the usual American word)",
-    "ex": "The fall wind blew through the bare trees.",
-    "note": "American English uses \"fall\"; British English uses \"autumn\". Not the verb \"fall\" here."
-  },
-  "autumn": {
-    "pos": "n.",
-    "ipa": "/ˈɔːtəm/",
-    "zh": "秋天；秋季",
-    "en": "the season between summer and winter (British English; American English usually says \"fall\")",
-    "ex": "It was the first of the autumn storms."
-  },
-  "second-growth": {
-    "pos": "adj.",
-    "ipa": "/ˌsekənd ˈɡrəʊθ/",
-    "zh": "次生的；重新长出来的（林木）",
-    "en": "(of trees) grown back on land after the original forest was cut down",
-    "ex": "Behind the house stood a patch of second-growth timber."
-  },
-  "timber": {
-    "pos": "n.",
-    "ipa": "/ˈtɪmbə/",
-    "zh": "树木；林木；木材",
-    "en": "trees growing in a forest; also, wood used for building",
-    "ex": "The house was built of local timber.",
-    "note": "In \"second-growth timber\" it means the trees themselves, not cut wood."
-  },
-  "hedge": {
-    "pos": "n.",
-    "ipa": "/hedʒ/",
-    "zh": "树篱；绿篱",
-    "en": "a line of bushes or small trees planted close together, forming a barrier",
-    "ex": "A tall hedge kept the wind off the garden."
-  },
-  "sway": {
-    "pos": "v.",
-    "ipa": "/sweɪ/",
-    "zh": "摇摆；摇晃",
-    "en": "to move slowly from side to side",
-    "ex": "The big trees swayed in the wind.",
-    "forms": ["swayed"]
-  },
-  "cottage": {
-    "pos": "n.",
-    "ipa": "/ˈkɒtɪdʒ/",
-    "zh": "（乡间）小屋；小别墅",
-    "en": "a small house, especially in the countryside",
-    "ex": "They stayed in a cottage by the lake."
-  },
-  "porch": {
-    "pos": "n.",
-    "ipa": "/pɔːtʃ/",
-    "zh": "门廊；走廊",
-    "en": "a covered area at the entrance of a house",
-    "ex": "He waited on the porch until the rain stopped."
-  },
-  "chimney": {
-    "pos": "n.",
-    "ipa": "/ˈtʃɪmni/",
-    "zh": "烟囱",
-    "en": "a tall pipe or stone structure that carries smoke out of a house",
-    "ex": "Smoke rose from the chimney."
-  },
-  "chicken coop": {
-    "pos": "n.",
-    "ipa": "/ˈtʃɪkɪn kuːp/",
-    "zh": "鸡窝；鸡舍",
-    "en": "a small wooden house or cage for keeping chickens",
-    "ex": "She went out to the chicken coop to collect the eggs."
-  },
-  "steps": {
-    "pos": "n. pl.",
-    "ipa": "/steps/",
-    "zh": "（门前的）台阶",
-    "en": "the short stairs in front of the door of a house",
-    "ex": "He ran up the steps to the front door.",
-    "note": "Here \"coming up the steps\" means climbing the porch stairs."
-  },
-  "wemedge": {
-    "pos": "n.",
-    "display": "Wemedge",
-    "ipa": "/ˈwemɪdʒ/",
-    "zh": "韦米奇（比尔给尼克起的绰号）",
-    "en": "Bill's nickname for Nick, a private joke between the two friends",
-    "ex": "\"How are you, Wemedge?\" Bill said with a grin.",
-    "note": "A made-up nickname; Hemingway never explains what it means."
-  },
-  "surf": {
-    "pos": "n.",
-    "ipa": "/sɜːf/",
-    "zh": "拍岸浪；浪花",
-    "en": "the waves of the sea breaking on the shore",
-    "ex": "We could hear the surf along the shore."
-  },
-  "ten mile point": {
-    "pos": "n.",
-    "display": "Ten Mile point",
-    "ipa": "/ten maɪl pɔɪnt/",
-    "zh": "十里角（湖边的地名）",
-    "en": "\"Ten Mile Point\", a local place name on the lake shore",
-    "ex": "They could see the surf along Ten Mile point.",
-    "note": "Here \"point\" means a piece of land sticking out into the water."
-  },
-  "blow": {
-    "pos": "v.",
-    "ipa": "/bləʊ/",
-    "zh": "（风）刮；吹",
-    "en": "(of the wind) to move strongly",
-    "ex": "The wind blew hard all night.",
-    "forms": ["blows", "blew", "blowing"],
-    "note": "\"She's blowing\" = the wind is blowing hard. The noun \"blow\" (a strong wind) appears in \"three-day blow\"."
-  },
-  "three-day blow": {
-    "pos": "n.",
-    "display": "three-day blow",
-    "ipa": "/ˌθriː deɪ ˈbləʊ/",
-    "zh": "连刮三天的暴风；三日大风",
-    "en": "a strong windstorm that lasts about three days",
-    "ex": "The three-day blow ripped the leaves off the trees.",
-    "forms": ["three-day blows"],
-    "note": "Bill says such wind \"blows like that for three days\". The story's title comes from this phrase."
-  },
-  "dad": {
-    "pos": "n.",
-    "ipa": "/dæd/",
-    "zh": "爸爸；老爹（口语）",
-    "en": "father (informal, used by children or about one's own father)",
-    "ex": "His dad was out hunting.",
-    "note": "\"Dad\" (without \"my\") is used here as a name: \"dad only likes me to drink what's open\"."
-  },
-  "old man": {
-    "pos": "n.",
-    "display": "old man",
-    "ipa": "/ˌəʊld ˈmæn/",
-    "zh": "老爸；老头（口语，这里指父亲）",
-    "en": "(informal) someone's father",
-    "ex": "My old man taught me how to fish.",
-    "forms": ["old man's"],
-    "note": "In this story both Nick and Bill call their fathers \"my old man\"."
-  },
-  "pitcher": {
-    "pos": "n.",
-    "ipa": "/ˈpɪtʃə/",
-    "zh": "水罐；壶",
-    "en": "a large container for pouring water or other liquids",
-    "ex": "She filled the pitcher with cold water.",
-    "note": "Not the baseball player \"pitcher\" — this one holds water."
-  },
-  "whisky": {
-    "pos": "n.",
-    "ipa": "/ˈwɪski/",
-    "zh": "威士忌酒",
-    "en": "a strong alcoholic drink made from grain",
-    "ex": "He poured a little whisky into the glass.",
-    "note": "British spelling; American English usually writes \"whiskey\" (Irish whiskey, but Scotch whisky)."
-  },
-  "taste": {
-    "pos": "n.",
-    "ipa": "/teɪst/",
-    "zh": "味道；滋味",
-    "en": "the flavour of food or drink in your mouth",
-    "ex": "The whisky had a smoky taste."
-  },
-  "peat": {
-    "pos": "n.",
-    "ipa": "/piːt/",
-    "zh": "泥炭；泥煤",
-    "en": "dead plant material that burns slowly; used to dry malt in making smoky whisky",
-    "ex": "The smoky taste of the whisky comes from peat."
-  },
-  "liquor": {
-    "pos": "n.",
-    "ipa": "/ˈlɪkə/",
-    "zh": "烈酒；酒",
-    "en": "(especially American English) strong alcoholic drink such as whisky",
-    "ex": "Bill poured the liquor into their glasses.",
-    "note": "In American English \"liquor\" means spirits; in British English it is a more formal word."
-  },
-  "smoky": {
-    "pos": "adj.",
-    "ipa": "/ˈsməʊki/",
-    "zh": "带烟熏味的；有烟味的",
-    "en": "having a smoky taste or smell",
-    "ex": "The whisky had a smoky taste from the peat."
-  },
-  "swell": {
-    "pos": "adj.",
-    "ipa": "/swel/",
-    "zh": "极好的；很棒的（1920年代俚语）",
-    "en": "excellent; great (old-fashioned informal, especially 1920s slang)",
-    "ex": "\"It's swell,\" Nick said, looking at the fire.",
-    "note": "Bill and Nick use it constantly: \"a swell book\", \"a swell guy\", \"a swell log\", \"It's swell\"."
-  },
-  "hearth": {
-    "pos": "n.",
-    "ipa": "/hɑːθ/",
-    "zh": "壁炉前的地面；炉边",
-    "en": "the floor in front of a fireplace",
-    "ex": "His wet shoes steamed on the hearth."
-  },
-  "loft": {
-    "pos": "n.",
-    "ipa": "/lɒft/",
-    "zh": "阁楼；顶楼",
-    "en": "an open space under the roof of a house",
-    "ex": "He slept in the loft above the barn.",
-    "note": "Here \"upstairs into the loft\" = the open attic where Nick sometimes slept."
-  },
-  "overhead": {
-    "pos": "adv.",
-    "ipa": "/ˌəʊvəˈhed/",
-    "zh": "在头顶上；头顶上方",
-    "en": "above your head",
-    "ex": "He heard footsteps overhead."
-  },
-  "cot": {
-    "pos": "n.",
-    "ipa": "/kɒt/",
-    "zh": "简易单人床；折叠床",
-    "en": "a small light bed, often one that folds",
-    "ex": "They moved the cots away from the rain.",
-    "forms": ["cots"]
-  },
-  "rubber blankets": {
-    "pos": "phr.",
-    "display": "rubber blankets",
-    "ipa": "/ˌrʌbə ˈblæŋkɪts/",
-    "zh": "橡胶防水布；防潮胶布",
-    "en": "waterproof sheets made of rubberised cloth, used to keep bedding dry",
-    "ex": "They covered the beds with rubber blankets before the storm."
-  },
-  "dressing room": {
-    "pos": "n.",
-    "ipa": "/ˈdresɪŋ ruːm/",
-    "zh": "更衣室；梳妆间",
-    "en": "a small room where people dress and undress",
-    "ex": "The dressing room was at the back of the loft."
-  },
-  "wool": {
-    "pos": "n.",
-    "ipa": "/wʊl/",
-    "zh": "羊毛；（这里指）羊毛制的",
-    "en": "the soft thick hair of sheep; \"wool socks\" are warm socks made of wool",
-    "ex": "He put on a pair of heavy wool socks."
-  },
-  "slump": {
-    "pos": "v.",
-    "ipa": "/slʌmp/",
-    "zh": "瘫坐；重重地坐下",
-    "en": "to sit down heavily and loosely, without energy",
-    "ex": "He slumped back in the chair and stretched his legs.",
-    "forms": ["slumped"]
-  },
-  "dent": {
-    "pos": "v.",
-    "ipa": "/dent/",
-    "zh": "使凹陷；压出凹痕",
-    "en": "to make a hollow place in something hard",
-    "ex": "Don't put your feet up there — you'll dent the screen.",
-    "note": "\"You'll dent in the screen\" = your feet will push the fire-screen inward."
-  },
-  "screen": {
-    "pos": "n.",
-    "ipa": "/skriːn/",
-    "zh": "（壁炉前的）挡火屏；防火隔板",
-    "en": "a fire screen: a metal or wire guard placed in front of a fireplace to keep sparks in",
-    "ex": "He put his feet up on the screen in front of the fire.",
-    "note": "Here \"the screen in front of the fire\" = the fireplace guard, not a TV or cinema screen."
-  },
-  "fireplace": {
-    "pos": "n.",
-    "ipa": "/ˈfaɪəpleɪs/",
-    "zh": "壁炉",
-    "en": "the open place for a fire in a room",
-    "ex": "A big fire burned in the fireplace."
-  },
-  "paper": {
-    "pos": "n.",
-    "ipa": "/ˈpeɪpə/",
-    "zh": "报纸",
-    "en": "newspaper",
-    "ex": "He read the paper to see the baseball scores.",
-    "note": "\"Only the paper\" = there was only the newspaper to read."
-  },
-  "cards": {
-    "pos": "n.",
-    "display": "the Cards",
-    "ipa": "/kɑːdz/",
-    "zh": "红雀队（圣路易斯红雀棒球队的昵称）",
-    "en": "\"the Cards\" = short for the St. Louis Cardinals, a professional baseball team",
-    "ex": "The Cards lost both games of the double header.",
-    "note": "They are one of the oldest teams in American baseball; Bill and Nick are following them in the pennant race."
-  },
-  "drop": {
-    "pos": "v.",
-    "ipa": "/drɒp/",
-    "zh": "输掉（比赛）；丢掉",
-    "en": "to lose (a game); \"dropped a double header\" = lost both games of a double header",
-    "ex": "The team dropped three games in a row.",
-    "forms": ["dropped"]
-  },
-  "double header": {
-    "pos": "n.",
-    "ipa": "/ˌdʌbəl ˈhedə/",
-    "zh": "棒球双赛（同一对球队一天连打两场）",
-    "en": "two back-to-back baseball games between the same two teams on the same day",
-    "ex": "The team dropped a double header to the Giants.",
-    "note": "Baseball term. \"To drop a double header to the Giants\" = to lose both games against the Giants."
-  },
-  "giants": {
-    "pos": "n.",
-    "display": "the Giants",
-    "ipa": "/ˈdʒaɪənts/",
-    "zh": "巨人队（纽约巨人棒球队）",
-    "en": "the New York Giants, a professional baseball team",
-    "ex": "The Giants won both games that afternoon.",
-    "note": "One of the leading teams of the 1920s."
-  },
-  "cinch": {
-    "pos": "v.",
-    "ipa": "/sɪntʃ/",
-    "zh": "确保（获胜）；稳拿",
-    "en": "to make something certain (informal)",
-    "ex": "One more win will cinch the title for them.",
-    "note": "\"That ought to cinch it for them\" = that should make it certain (that the Giants win the pennant)."
-  },
-  "gift": {
-    "pos": "n.",
-    "ipa": "/ɡɪft/",
-    "zh": "白送的礼物；拱手相送的机会",
-    "en": "something given away for free; here, a win handed to the Giants by the Cardinals' bad play",
-    "ex": "Winning that game was a gift for the Giants.",
-    "note": "\"It's a gift\" = the Cardinals are handing the pennant to the Giants; the Giants did not have to earn it."
-  },
-  "mcgraw": {
-    "pos": "n.",
-    "display": "McGraw",
-    "ipa": "/məˈɡrɔː/",
-    "zh": "麦格劳（纽约巨人队主教练约翰·麦格劳）",
-    "en": "John McGraw, manager of the New York Giants baseball team",
-    "ex": "McGraw wanted the young player on his team.",
-    "note": "The real John McGraw led the Giants for about thirty years and was famous for building winning teams."
-  },
-  "ball player": {
-    "pos": "n.",
-    "ipa": "/ˈbɔːl ˌpleɪə/",
-    "zh": "棒球运动员；球员",
-    "en": "a baseball player",
-    "ex": "He was the best ball player in the league."
-  },
-  "league": {
-    "pos": "n.",
-    "ipa": "/liːɡ/",
-    "zh": "联赛；联盟（这里指美国职业棒球国家联盟）",
-    "en": "a group of sports teams that play against each other; here, the National League",
-    "ex": "The Giants were the strongest team in the league."
-  },
-  "discontented": {
-    "pos": "adj.",
-    "ipa": "/ˌdɪskənˈtentɪd/",
-    "zh": "不满的；闹情绪的",
-    "en": "unhappy and dissatisfied, so that you want to leave",
-    "ex": "Discontented players often ask to be traded.",
-    "note": "\"He makes them discontented so they have to trade them to him\" = McGraw makes players unhappy on other teams, so those teams trade them to him."
-  },
-  "trade": {
-    "pos": "v.",
-    "ipa": "/treɪd/",
-    "zh": "交换；交易；（棒球）把球员交换到别的队",
-    "en": "to exchange; in baseball, to move a player from one team to another",
-    "ex": "The manager traded the unhappy player to another team."
-  },
-  "heinie zim": {
-    "pos": "n.",
-    "display": "Heinie Zim",
-    "ipa": "/ˌhaɪni ˈzɪm/",
-    "zh": "海尼·齐姆（棒球运动员海涅·齐默尔曼的绰号）",
-    "en": "nickname of Heinie Zimmerman, a real baseball player of the time known for famous mistakes",
-    "ex": "\"Like Heinie Zim,\" Nick agreed.",
-    "note": "Bill and Nick mean McGraw picks up players like Zim — talented but unreliable."
-  },
-  "bonehead": {
-    "pos": "n.",
-    "ipa": "/ˈbəʊnhed/",
-    "zh": "笨蛋；傻瓜（俚语）",
-    "en": "a stupid person (informal)",
-    "ex": "That bonehead cost his team the game.",
-    "note": "Also used as an adjective: a \"bonehead play\" is a very stupid mistake on the field."
-  },
-  "hit": {
-    "pos": "v.",
-    "ipa": "/hɪt/",
-    "zh": "（棒球）击球；打得好",
-    "en": "(in baseball) to hit the ball successfully; \"He can hit\" = he is a good batter",
-    "ex": "He can hit, but he is not good at catching the ball.",
-    "note": "Nick defends the player: he may be a \"bonehead\", but he can hit."
-  },
-  "bake": {
-    "pos": "v.",
-    "ipa": "/beɪk/",
-    "zh": "烘烤；（这里指）烤得发烫",
-    "en": "to cook with dry heat; here, to make something very hot",
-    "ex": "The heat from the fire was baking his legs.",
-    "forms": ["baking"]
-  },
-  "sweet": {
-    "pos": "adj.",
-    "ipa": "/swiːt/",
-    "zh": "极好的；出色的（旧式俚语）",
-    "en": "(old-fashioned informal) very good; excellent",
-    "ex": "He's a sweet player — fast and clever.",
-    "note": "\"A sweet fielder\" = a fine, skillful fielder. It does not mean sweet-tasting here."
-  },
-  "fielder": {
-    "pos": "n.",
-    "ipa": "/ˈfiːldə/",
-    "zh": "（棒球的）守备员；野手",
-    "en": "(in baseball) a player who catches or stops the ball in the field",
-    "ex": "He is a fine fielder and rarely misses the ball."
-  },
-  "dope": {
-    "pos": "n.",
-    "ipa": "/dəʊp/",
-    "zh": "内幕消息；情报（旧式俚语）",
-    "en": "(old-fashioned slang) information, especially inside information",
-    "ex": "Bill had good dope on the horse races.",
-    "note": "Important 1920s slang: \"pretty good dope\", \"a lot of dope on it\" (= a lot of information about it), \"the right dope\" (= the right idea). It does NOT mean drugs here."
-  },
-  "pick": {
-    "pos": "v.",
-    "ipa": "/pɪk/",
-    "zh": "挑选；（这里指）猜中、挑中（赛马的马匹）",
-    "en": "to choose; here, to choose the winning horses in a race",
-    "ex": "It is easier to pick the winners if you can see the horses.",
-    "note": "\"How much better you can pick them if you don't see the horses\" = how much better you are at choosing winners when you cannot see the horses (a joke about racing tips)."
-  },
-  "gee": {
-    "pos": "interj.",
-    "display": "Gee",
-    "ipa": "/dʒiː/",
-    "zh": "哎呀；天哪（表示惊讶或兴奋）",
-    "en": "(old-fashioned American informal) used to show surprise or strong feeling",
-    "ex": "\"Gee, that was a great game!\" said the boy.",
-    "note": "A mild exclamation, like \"wow\"."
-  },
-  "go crazy": {
-    "pos": "v.",
-    "display": "go crazy",
-    "ipa": "/ˌɡəʊ ˈkreɪzi/",
-    "zh": "兴奋得发狂；欣喜若狂",
-    "en": "to become wildly excited or enthusiastic",
-    "ex": "The fans would go crazy if the Cardinals won the pennant.",
-    "note": "\"Gee, they'd go crazy\" = the fans would go wild with joy."
-  },
-  "get going": {
-    "pos": "v.",
-    "display": "get going",
-    "ipa": "/ɡet ˈɡəʊɪŋ/",
-    "zh": "（这里指）开始赢球；势头起来；进入状态",
-    "en": "to get started; here, to start playing well and winning games",
-    "ex": "The team got going late in the season and almost won the pennant.",
-    "forms": ["got going"]
-  },
-  "train wreck": {
-    "pos": "n.",
-    "ipa": "/ˈtreɪn rek/",
-    "zh": "火车失事；火车事故",
-    "en": "a railway accident in which a train crashes",
-    "ex": "The train wreck delayed them for hours.",
-    "note": "Bill remembers an earlier season when the Cardinals started playing well — and then came a train wreck."
-  },
-  "world series": {
-    "pos": "n.",
-    "display": "World Series",
-    "ipa": "/ˌwɜːld ˈsɪəriːz/",
-    "zh": "世界大赛（美国职业棒球年度总冠军赛）",
-    "en": "the annual championship series of American professional baseball",
-    "ex": "They listened to the World Series on the radio.",
-    "note": "Nick would like to see the games in person, but they are always played in big cities far away."
-  },
-  "pennant": {
-    "pos": "n.",
-    "ipa": "/ˈpenənt/",
-    "zh": "锦旗；（棒球）联赛冠军",
-    "en": "a long narrow flag; in baseball, winning the pennant means winning the league championship",
-    "ex": "The team was fighting for the pennant that season.",
-    "note": "\"Win a pennant\" = finish first in the league."
-  },
-  "richard feverel": {
-    "pos": "n.",
-    "display": "Richard Feverel",
-    "ipa": "/ˌrɪtʃəd ˈfevərəl/",
-    "zh": "《理查德·弗维莱尔》（乔治·梅瑞狄斯的小说）",
-    "en": "a novel by George Meredith (1859); full title The Ordeal of Richard Feverel",
-    "ex": "Bill was reading Richard Feverel, but Nick could not get into it.",
-    "note": "The book Bill is reading when Nick arrives. \"I couldn't get into it\" = I couldn't get interested in it."
-  },
-  "get into": {
-    "pos": "v.",
-    "display": "get into",
-    "ipa": "/ɡet ˈɪntuː/",
-    "zh": "对…产生兴趣；读进去；进入状态",
-    "en": "to become interested in or absorbed by something (a book, a hobby, etc.)",
-    "ex": "I couldn't get into the book — I stopped after ten pages.",
-    "note": "\"I couldn't get into it\" = I couldn't get interested in reading it."
-  },
-  "ain't": {
-    "pos": "v.",
-    "ipa": "/eɪnt/",
-    "zh": "不是（非正式、非标准的说法 = isn't / aren't / am not）",
-    "en": "(informal, nonstandard) is not / are not / am not",
-    "ex": "\"It ain't a bad book,\" Bill said.",
-    "note": "Here \"ain't\" = isn't. Common in casual and literary dialogue, not in formal writing."
-  },
-  "the forest lovers": {
-    "pos": "n.",
-    "display": "The Forest Lovers",
-    "ipa": "/ðə ˈfɒrɪst ˈlʌvəz/",
-    "zh": "《森林恋人》（莫里斯·休利特的小说）",
-    "en": "a romance novel by Maurice Hewlett (1898)",
-    "ex": "They read The Forest Lovers and joked about the sword in the bed.",
-    "note": "The novel tells of a couple who sleep with a naked sword between them to stay chaste."
-  },
-  "yup": {
-    "pos": "interj.",
-    "display": "Yup",
-    "ipa": "/jʌp/",
-    "zh": "是啊；对（美式口语的“是的”）",
-    "en": "(informal, American) yes",
-    "ex": "\"Yup, that's the one,\" he said."
-  },
-  "sword": {
-    "pos": "n.",
-    "ipa": "/sɔːd/",
-    "zh": "剑；刀",
-    "en": "a weapon with a long sharp metal blade and a handle",
-    "ex": "They slept with a sword between them."
-  },
-  "naked": {
-    "pos": "adj.",
-    "ipa": "/ˈneɪkɪd/",
-    "zh": "赤裸的；（这里指）出鞘的、没有剑鞘的",
-    "en": "without clothes or covering; here, an uncovered sword (not in its sheath)",
-    "ex": "The knight lay with a naked sword between them.",
-    "note": "\"A naked sword\" = a bare blade without its sheath, lying between the two sleepers."
-  },
-  "symbol": {
-    "pos": "n.",
-    "ipa": "/ˈsɪmbəl/",
-    "zh": "象征；符号",
-    "en": "a person, object or idea that stands for something else",
-    "ex": "In the story, the sword is a symbol of purity."
-  },
-  "practical": {
-    "pos": "adj.",
-    "ipa": "/ˈpræktɪkəl/",
-    "zh": "实际的；实用的；（这里指）行得通的、现实的",
-    "en": "sensible and useful in real life; \"it isn't practical\" = it is silly and would never work",
-    "ex": "\"The sword is a symbol,\" Bill said, \"but it isn't practical.\"",
-    "note": "Later, \"he could hold his liquor and be practical\" = sensible, acting like a responsible adult."
-  },
-  "fortitude": {
-    "pos": "n.",
-    "display": "Fortitude",
-    "ipa": "/ˈfɔːtɪtjuːd/",
-    "zh": "《坚忍》（休·沃波尔的小说）",
-    "en": "a novel by Hugh Walpole (1913)",
-    "ex": "\"Did you ever read Fortitude?\" Bill asked.",
-    "note": "A book title here (= courage, patience). \"That's where his old man is after him all the time\" = in the novel the hero's father keeps chasing and pressuring him."
-  },
-  "the dark forest": {
-    "pos": "n.",
-    "display": "The Dark Forest",
-    "ipa": "/ðə dɑːk ˈfɒrɪst/",
-    "zh": "《黑森林》（休·沃波尔以俄国为背景的小说）",
-    "en": "a novel by Hugh Walpole (1916) set in Russia",
-    "ex": "\"The Dark Forest\" is about Russia, Bill said."
-  },
-  "walpole": {
-    "pos": "n.",
-    "display": "Walpole",
-    "ipa": "/ˈwɔːlpəʊl/",
-    "zh": "休·沃波尔（英国小说家）",
-    "en": "Hugh Walpole (1884–1941), a popular English novelist",
-    "ex": "Bill thought Walpole was a better writer than Chesterton."
-  },
-  "chesterton": {
-    "pos": "n.",
-    "display": "Chesterton",
-    "ipa": "/ˈtʃestətən/",
-    "zh": "切斯特顿（G. K. 切斯特顿，英国作家）",
-    "en": "G. K. Chesterton (1874–1936), an English writer, poet and essayist",
-    "ex": "Nick wanted to meet Chesterton and take him fishing.",
-    "note": "The four lines that follow come from a song in Chesterton's novel The Flying Inn."
-  },
-  "the flying inn": {
-    "pos": "n.",
-    "display": "The Flying Inn",
-    "ipa": "/ðə ˈflaɪɪŋ ɪn/",
-    "zh": "《飞翔的客栈》（切斯特顿的滑稽小说，书中有许多饮酒歌）",
-    "en": "a comic novel by G. K. Chesterton (1914) that contains drinking songs",
-    "ex": "\"Do you remember the Flying Inn?\" Nick asked.",
-    "note": "Nick quotes from memory a song from this novel — with interruptions."
-  },
-  "guy": {
-    "pos": "n.",
-    "ipa": "/ɡaɪ/",
-    "zh": "家伙；人（口语）",
-    "en": "(informal) a man; a person",
-    "ex": "Those guys really know a lot about books.",
-    "forms": ["guys"],
-    "note": "1920s American slang; here \"the best guy there is\", \"a swell guy\", \"that guy she married\"."
-  },
-  "classic": {
-    "pos": "n.",
-    "ipa": "/ˈklæsɪk/",
-    "zh": "经典作家；经典作品",
-    "en": "a writer or book of lasting high quality that people keep admiring",
-    "ex": "Dickens is a classic of English literature.",
-    "note": "\"Chesterton's a classic\" / \"Walpole's a classic, too\" = they are lasting, great writers. Both speakers use \"classic\" as a noun."
-  },
-  "voix": {
-    "pos": "n.",
-    "display": "'Voix",
-    "ipa": "/vwɑː/",
-    "zh": "夏勒瓦（密歇根州 Charlevoix 的简称）",
-    "en": "short for Charlevoix, a lakeside town in northern Michigan where people went fishing",
-    "ex": "They planned to take Chesterton fishing to the 'Voix tomorrow.",
-    "note": "Local speech shortens \"Charlevoix\" to \"'Voix\" (/vwɑː/)."
-  },
-  "insist": {
-    "pos": "v.",
-    "ipa": "/ɪnˈsɪst/",
-    "zh": "坚持说；坚称",
-    "en": "to say firmly that something is true, even when others disagree",
-    "ex": "\"Walpole's a classic, too,\" Bill insisted.",
-    "forms": ["insisted"]
-  },
-  "drunk": {
-    "pos": "adj.",
-    "ipa": "/drʌŋk/",
-    "zh": "醉的；喝醉的",
-    "en": "having drunk too much alcohol; not able to think or act normally",
-    "ex": "He was too drunk to walk home."
-  },
-  "drink": {
-    "pos": "v./n.",
-    "ipa": "/drɪŋk/",
-    "zh": "喝；饮酒；（名词）一杯酒；一口酒",
-    "en": "to take liquid into your mouth; as a noun, an amount of alcohol that you drink",
-    "ex": "They drank Irish whisky in front of the fire.",
-    "forms": ["drank", "drinking", "drinks"],
-    "note": "\"Have a drink?\" = 喝一杯吗？ \"another drink\" / \"a drink in his life\" = 一杯酒."
-  },
-  "drink to": {
-    "pos": "v.",
-    "display": "drink to",
-    "ipa": "/ˈdrɪŋk tuː/",
-    "zh": "为…干杯；向…祝酒",
-    "en": "to raise your glass in honour of someone or something",
-    "ex": "Let's drink to fishing and old friends.",
-    "note": "\"What'll we drink to?\" = 我们为什么干杯？ \"That's what we drink to\" = 我们就是为这个干杯."
-  },
-  "shot": {
-    "pos": "n.",
-    "ipa": "/ʃɒt/",
-    "zh": "一小杯烈酒；一口酒",
-    "en": "a small amount of strong alcohol drunk in one go",
-    "ex": "He poured the last shot of whisky into the glass.",
-    "note": "Not \"shot\" as in firing a gun: \"one more shot\" / \"an awfully big shot\" = one more drink / a very large drink."
-  },
-  "awfully": {
-    "pos": "adv.",
-    "ipa": "/ˈɔːfəli/",
-    "zh": "非常；极其（旧式口语）",
-    "en": "very; extremely (old-fashioned informal)",
-    "ex": "That's an awfully big shot for one drink.",
-    "note": "\"That's an awfully big shot\" = that is a very large drink to pour at once."
-  },
-  "drunkard": {
-    "pos": "n.",
-    "ipa": "/ˈdrʌŋkəd/",
-    "zh": "酒鬼；酗酒的人",
-    "en": "a person who drinks too much alcohol and cannot stop",
-    "ex": "He says opening bottles is what makes drunkards.",
-    "forms": ["drunkards"]
-  },
-  "solitary": {
-    "pos": "adj.",
-    "ipa": "/ˈsɒlɪtəri/",
-    "zh": "独自的；孤独的；（这里指）一个人独饮的",
-    "en": "done alone; by oneself",
-    "ex": "He thought solitary drinking was what made men into drunkards.",
-    "note": "\"Solitary drinking\" = drinking alone. Nick used to think that was the real cause of drunkenness."
-  },
-  "respectfully": {
-    "pos": "adv.",
-    "ipa": "/rɪˈspektfəli/",
-    "zh": "恭敬地；尊敬地",
-    "en": "in a way that shows respect",
-    "ex": "\"How is your dad?\" he asked respectfully."
-  },
-  "wild": {
-    "pos": "adj.",
-    "ipa": "/waɪld/",
-    "zh": "放纵的；难以管束的；狂野的",
-    "en": "out of control; living a wild life of drinking and having fun",
-    "ex": "He gets a little wild sometimes, but he is a good man.",
-    "note": "\"He gets a little wild sometimes\" = he goes out and lives it up / behaves recklessly sometimes (not \"angry\")."
-  },
-  "claim": {
-    "pos": "v.",
-    "ipa": "/kleɪm/",
-    "zh": "声称；自称",
-    "en": "to say that something is true, without proof",
-    "ex": "He claims he has never touched alcohol.",
-    "forms": ["claims"],
-    "note": "\"He claims he's never taken a drink in his life\" = he says he has never drunk alcohol."
-  },
-  "painter": {
-    "pos": "n.",
-    "ipa": "/ˈpeɪntə/",
-    "zh": "画家；（也可指）油漆工",
-    "en": "an artist who paints pictures; also, a person whose job is painting houses",
-    "ex": "My old man is a painter, Bill said.",
-    "note": "Here Bill means his father is an artist."
-  },
-  "miss": {
-    "pos": "v.",
-    "ipa": "/mɪs/",
-    "zh": "错过；缺少（某种人生体验）",
-    "en": "to fail to have or experience something",
-    "ex": "He has never had a drink, so he has missed a lot.",
-    "forms": ["missed"],
-    "note": "\"He's missed a lot\" = he has missed out on many of life's experiences because he never drinks."
-  },
-  "compensation": {
-    "pos": "n.",
-    "ipa": "/ˌkɒmpenˈseɪʃn/",
-    "zh": "补偿；弥补；（这里指）好处、慰藉",
-    "en": "something good that makes up for a loss or for something you give up",
-    "ex": "Everything has its compensations, even not drinking.",
-    "forms": ["compensations"],
-    "note": "\"Everything's got its compensations\" = everything has something good to make up for what it costs."
-  },
-  "confess": {
-    "pos": "v.",
-    "ipa": "/kənˈfes/",
-    "zh": "坦白；承认",
-    "en": "to admit something private that you find it hard or embarrassing to say",
-    "ex": "He confessed that he had never learned to swim.",
-    "forms": ["confessed"]
-  },
-  "tough": {
-    "pos": "adj.",
-    "ipa": "/tʌf/",
-    "zh": "艰难的；困苦的",
-    "en": "difficult and hard to bear; full of problems",
-    "ex": "He has had a tough time since his wife died.",
-    "note": "\"Dad's had a tough time\" = he has had a hard life."
-  },
-  "even up": {
-    "pos": "v.",
-    "display": "even up",
-    "ipa": "/ˈiːvn ʌp/",
-    "zh": "扯平；拉平；平衡",
-    "en": "to become equal or balanced again",
-    "ex": "He lost one job but found a better one — it all evens up.",
-    "forms": ["evens up"],
-    "note": "\"It all evens up\" = in the end things balance out: everyone gains something and loses something."
-  },
-  "profound": {
-    "pos": "adj.",
-    "ipa": "/prəˈfaʊnd/",
-    "zh": "深刻的；深奥的",
-    "en": "showing deep thought or knowledge; very serious",
-    "ex": "They sat in silence, thinking about this profound truth.",
-    "note": "The narrator is gently mocking the two half-drunk friends, who feel they have discovered a deep truth."
-  },
-  "chunk": {
-    "pos": "n.",
-    "ipa": "/tʃʌŋk/",
-    "zh": "大块；厚块（木头）",
-    "en": "a thick, roughly cut piece of something, especially wood",
-    "ex": "He brought a big beech chunk from the back porch.",
-    "forms": ["chunks"],
-    "note": "\"One of the big beech chunks\" = one of the big pieces of beech firewood."
-  },
-  "die down": {
-    "pos": "v.",
-    "display": "die down",
-    "ipa": "/ˌdaɪ ˈdaʊn/",
-    "zh": "（火势、风势等）渐弱；渐渐变小",
-    "en": "(of a fire, wind, noise, etc.) to become weaker, smaller or quieter",
-    "ex": "He noticed that the fire was dying down.",
-    "forms": ["dying down", "died down"]
-  },
-  "hold his liquor": {
-    "pos": "phr.",
-    "display": "hold one's liquor",
-    "ipa": "/ˌhəʊld wʌnz ˈlɪkə/",
-    "zh": "酒量大；喝多了也不失态",
-    "en": "to be able to drink a lot of alcohol without getting drunk or losing control",
-    "ex": "He wanted to show that he could hold his liquor.",
-    "note": "\"Hold his liquor and be practical\" = drink without getting drunk and still act sensibly."
-  },
-  "touch a drop": {
-    "pos": "phr.",
-    "display": "touch a drop",
-    "ipa": "/ˌtʌtʃ ə ˈdrɒp/",
-    "zh": "沾酒；喝一点点酒",
-    "en": "to drink even a small amount of alcohol",
-    "ex": "His father had never touched a drop in his life.",
-    "forms": ["touched a drop"],
-    "note": "\"Never touched a drop\" = never drank any alcohol at all."
-  },
-  "beech": {
-    "pos": "n.",
-    "ipa": "/biːtʃ/",
-    "zh": "山毛榉（一种大树，木材质地好，适合做柴火）",
-    "en": "a large forest tree with smooth grey bark and small nuts; its wood makes good firewood",
-    "ex": "He brought in a big chunk of beech for the fire."
-  },
-  "consciously": {
-    "pos": "adv.",
-    "ipa": "/ˈkɒnʃəsli/",
-    "zh": "有意识地；刻意地",
-    "en": "deliberately; in a way that you are aware of",
-    "ex": "He was consciously trying to sound practical.",
-    "note": "\"He was also being consciously practical\" = he was deliberately acting like a sensible, responsible man."
-  },
-  "in passing": {
-    "pos": "phr.",
-    "display": "in passing",
-    "ipa": "/ɪn ˈpɑːsɪŋ/",
-    "zh": "经过的时候；顺路；顺手",
-    "en": "while going past; without stopping",
-    "ex": "In passing, he knocked a pan off the kitchen table."
-  },
-  "apricot": {
-    "pos": "n.",
-    "ipa": "/ˈeɪprɪkɒt/",
-    "zh": "杏子；（dried apricots）杏干",
-    "en": "a small soft orange fruit; dried apricots are apricots preserved by drying",
-    "ex": "He picked up the dried apricots from the floor and put them back in the pan.",
-    "forms": ["apricots"]
-  },
-  "soak": {
-    "pos": "v.",
-    "ipa": "/səʊk/",
-    "zh": "浸泡；泡",
-    "en": "to leave something in water or other liquid for a time",
-    "ex": "The dried apricots were soaking in water.",
-    "forms": ["soaking"]
-  },
-  "stove": {
-    "pos": "n.",
-    "ipa": "/stəʊv/",
-    "zh": "炉子；灶",
-    "en": "a piece of kitchen equipment for cooking, or a metal heater for a room",
-    "ex": "Some of the apricots had rolled under the stove."
-  },
-  "pail": {
-    "pos": "n.",
-    "ipa": "/peɪl/",
-    "zh": "桶；提桶",
-    "en": "a bucket: a container with a handle for carrying water",
-    "ex": "He dipped water from the pail by the table."
-  },
-  "dipper": {
-    "pos": "n.",
-    "ipa": "/ˈdɪpə/",
-    "zh": "长柄勺；水瓢",
-    "en": "a long-handled cup or ladle used to take water from a bucket",
-    "ex": "He filled the pitcher with the dipper."
-  },
-  "dip": {
-    "pos": "v.",
-    "ipa": "/dɪp/",
-    "zh": "舀（水）；蘸；浸",
-    "en": "to put something into liquid and take it out again; to take up water with a dipper",
-    "ex": "He dipped some water from the pail by the table.",
-    "forms": ["dipped", "dipping"]
-  },
-  "proud": {
-    "pos": "adj.",
-    "ipa": "/praʊd/",
-    "zh": "自豪的；得意的；骄傲的",
-    "en": "pleased about something good you have done",
-    "ex": "He felt quite proud of himself.",
-    "note": "\"He felt quite proud of himself\" = he was pleased with how practical and sensible he had been."
-  },
-  "thoroughly": {
-    "pos": "adv.",
-    "ipa": "/ˈθʌrəli/",
-    "zh": "完全地；彻底地；十足地",
-    "en": "completely and carefully",
-    "ex": "He had been thoroughly practical.",
-    "note": "\"He had been thoroughly practical\" = he had behaved in a completely sensible, capable way — or so he believed."
-  },
-  "coal": {
-    "pos": "n.",
-    "ipa": "/kəʊl/",
-    "zh": "炭；（这里指）烧剩的炭火、余烬",
-    "en": "pieces of charred wood or coal that are still hot; glowing embers",
-    "ex": "There'll be coals left to start the fire in the morning.",
-    "forms": ["coals"]
-  },
-  "conduct": {
-    "pos": "v.",
-    "ipa": "/kənˈdʌkt/",
-    "zh": "进行；主持；引导",
-    "en": "to carry on or manage an activity such as a conversation",
-    "ex": "They were conducting a serious conversation.",
-    "forms": ["conducting"],
-    "note": "\"They were conducting the conversation on a high plane\" = they were carrying on their talk at a high, serious level (the narrator is making fun of them)."
-  },
-  "on a high plane": {
-    "pos": "phr.",
-    "display": "on a high plane",
-    "ipa": "/ɒn ə haɪ ˈpleɪn/",
-    "zh": "在高深的层面上；一本正经地（带讽意）",
-    "en": "at a high, serious, intellectual level — here said ironically",
-    "ex": "They were drunk but felt they were talking on a high plane.",
-    "note": "\"Plane\" here = level. They feel they are discussing noble, serious things, though they are only chatting about firewood."
-  },
-  "locker": {
-    "pos": "n.",
-    "ipa": "/ˈlɒkə/",
-    "zh": "（带锁的）储物柜；小橱柜",
-    "en": "a small cupboard or storage space, often with a lock",
-    "ex": "There was another bottle of Scotch in the locker."
-  },
-  "square-faced": {
-    "pos": "adj.",
-    "ipa": "/ˈskweə feɪst/",
-    "zh": "（瓶子）方形正面的；方肩的",
-    "en": "having a square front; here, describing a square-shouldered bottle",
-    "ex": "He brought out a square-faced bottle of Scotch.",
-    "note": "Normally used of a person's face; here it describes the flat, square shape of the bottle."
-  },
-  "scotch": {
-    "pos": "n.",
-    "display": "Scotch",
-    "ipa": "/skɒtʃ/",
-    "zh": "苏格兰威士忌",
-    "en": "Scotch whisky; whisky made in Scotland (often simply called \"Scotch\")",
-    "ex": "He poured himself a glass of Scotch.",
-    "note": "The usual American name for Scotch whisky."
-  },
-  "sink": {
-    "pos": "n.",
-    "ipa": "/sɪŋk/",
-    "zh": "洗碗槽；水槽",
-    "en": "a basin with taps where you wash dishes, fixed to a wall or in a counter",
-    "ex": "He poured the rest of the drink down the sink.",
-    "note": "From the song: \"Go and pour them down the sink\" = 把酒倒进水槽里."
-  },
-  "kind intentions": {
-    "pos": "phr.",
-    "display": "kind intentions",
-    "ipa": "/ˌkaɪnd ɪnˈtenʃənz/",
-    "zh": "好意；善意",
-    "en": "kind wishes or friendly intentions",
-    "ex": "Thank him for his kind intentions when he offers you a drink.",
-    "note": "From the song: \"Thank him for his kind intentions; / Go and pour them down the sink.\" = 谢谢他的好意，然后把酒倒掉."
-  },
-  "grin": {
-    "pos": "v.",
-    "ipa": "/ɡrɪn/",
-    "zh": "咧嘴笑；露齿而笑",
-    "en": "to smile broadly, showing your teeth",
-    "ex": "He smiled at the face in the mirror and it grinned back at him.",
-    "forms": ["grinned", "grinning"]
-  },
-  "wink": {
-    "pos": "v.",
-    "ipa": "/wɪŋk/",
-    "zh": "眨眼（示意）；使眼色",
-    "en": "to close one eye quickly, usually as a friendly or playful signal",
-    "ex": "He winked at his reflection and walked on.",
-    "forms": ["winked"]
-  },
-  "interpose": {
-    "pos": "v.",
-    "ipa": "/ˌɪntəˈpəʊz/",
-    "zh": "插话；插入说",
-    "en": "to say something in the middle of another person's speech",
-    "ex": "\"And Walpole,\" Nick interposed.",
-    "forms": ["interposed"]
-  },
-  "gentlemen": {
-    "pos": "n. pl.",
-    "ipa": "/ˈdʒentəlmən/",
-    "zh": "先生们（这里用作诙谐的正式称呼）",
-    "en": "a polite word for men; here used jokingly, as if making a formal toast",
-    "ex": "\"Gentlemen,\" Bill said, \"I give you Chesterton and Walpole.\"",
-    "note": "Bill and Nick are drunk, so they play at being elegant and formal: \"Gentlemen, I give you...\" = 先生们，我提议为…干杯."
-  },
-  "lout": {
-    "pos": "n.",
-    "ipa": "/laʊt/",
-    "zh": "粗人；笨拙无礼的人（贬义）",
-    "en": "a rude, rough and stupid person",
-    "ex": "Baseball is a game for louts, Bill said.",
-    "forms": ["louts"],
-    "note": "\"Baseball is a game for louts\" = 棒球是粗人玩的运动 — Bill says this now that they have decided fishing is superior."
-  },
-  "wise": {
-    "pos": "adj.",
-    "ipa": "/waɪz/",
-    "zh": "明智的；聪明的",
-    "en": "having or showing good judgement; sensible",
-    "ex": "It was wise of you to end it now.",
-    "note": "\"You were very wise, Wemedge\" = 你那样做很明智 — Bill praises Nick for breaking up with Marge."
-  },
-  "bust off": {
-    "pos": "v.",
-    "display": "bust off",
-    "ipa": "/ˌbʌst ˈɒf/",
-    "zh": "（俚语）断掉；分手；结束（关系）",
-    "en": "(slang) to break off; to end a relationship",
-    "ex": "Bill thought Nick had done the right thing to bust off the Marge business.",
-    "forms": ["busting it off", "busting off"],
-    "note": "\"To bust off that Marge business\" / \"bad busting it off\" = 跟玛奇分手、断掉这段感情. \"Bust\" = break."
-  },
-  "business": {
-    "pos": "n.",
-    "ipa": "/ˈbɪznəs/",
-    "zh": "事情；事务；（这里指）感情纠葛、恋爱关系",
-    "en": "an affair or matter; here, Nick's romantic relationship with Marge",
-    "ex": "He did not want to talk about the Marge business.",
-    "note": "\"That Marge business\" / \"the Marge business\" = 他和玛奇之间的那段感情/那档子事."
-  },
-  "bitched": {
-    "pos": "v.",
-    "ipa": "/bɪtʃt/",
-    "zh": "被套牢了；彻底完蛋了（粗俗俚语）",
-    "en": "(vulgar slang) ruined; trapped with no freedom",
-    "ex": "\"He's absolutely bitched,\" Bill said about married men.",
-    "note": "A crude 1920s slang expression. Bill means a married man loses all his freedom and has no fun left."
-  },
-  "done for": {
-    "pos": "phr.",
-    "display": "done for",
-    "ipa": "/ˌdʌn ˈfɔː/",
-    "zh": "完蛋了；没戏了；彻底没救了",
-    "en": "ruined or finished; having no future or hope",
-    "ex": "\"He's done for,\" Bill said about a married man."
-  },
-  "damn thing": {
-    "pos": "phr.",
-    "display": "damn thing",
-    "ipa": "/ˈdæm θɪŋ/",
-    "zh": "（加强语气）任何东西；一点东西；什么也…",
-    "en": "anything at all (used for emphasis with a mild swear word)",
-    "ex": "He hasn't got a damn thing to complain about.",
-    "note": "\"He hasn't got anything more. Nothing. Not a damn thing.\" = 他什么也没有了，什么都没有，一点东西都没有."
-  },
-  "damn": {
-    "pos": "adv.",
-    "ipa": "/dæm/",
-    "zh": "（加强语气）非常；极其；彻底",
-    "en": "(informal) used to emphasize what follows: \"damn right\" = absolutely right; \"damned well\" = very well",
-    "ex": "\"You're damn right he is,\" said Bill.",
-    "forms": ["damned"],
-    "note": "\"You came out of it damned well\" = 你脱身脱得真漂亮. In \"damn right\" and \"damned well\" it is an intensifier, not an insult."
-  },
-  "sort": {
-    "pos": "n.",
-    "ipa": "/sɔːt/",
-    "zh": "种类；类型；（one's own sort）门当户对的人、同类人",
-    "en": "a type or kind; \"her own sort\" = people of her own class or kind",
-    "ex": "Now she can marry somebody of her own sort.",
-    "note": "\"That sort of fat married look\" = 那种婚后发福的样子; \"anybody of her own sort\" = 门当户对的人."
-  },
-  "settle down": {
-    "pos": "v.",
-    "display": "settle down",
-    "ipa": "/ˌsetl ˈdaʊn/",
-    "zh": "安定下来；成家过安稳日子",
-    "en": "to start living a quiet, regular life, especially after getting married",
-    "ex": "After they married, they settled down in a small town."
-  },
-  "mix": {
-    "pos": "v.",
-    "ipa": "/mɪks/",
-    "zh": "混合；调和；掺和",
-    "en": "to put different things together; \"you can't mix oil and water\" = some things will never combine",
-    "ex": "You can't mix oil and water, and you can't mix those two families."
-  },
-  "strattons": {
-    "pos": "n.",
-    "display": "the Strattons",
-    "ipa": "/ˈstrætənz/",
-    "zh": "斯特拉顿家（当地一户人家）",
-    "en": "the Stratton family, for whom Ida works",
-    "ex": "Ida works for the Strattons as a servant.",
-    "note": "A local family; Ida works for them. Bill says he would never marry a girl who works for another family."
-  },
-  "ida": {
-    "pos": "n.",
-    "display": "Ida",
-    "ipa": "/ˈaɪdə/",
-    "zh": "艾达（给斯特拉顿家做帮工的姑娘）",
-    "en": "a girl who works for the Stratton family",
-    "ex": "Bill said he would never marry Ida, who works for the Strattons."
-  },
-  "fall for": {
-    "pos": "v.",
-    "display": "fall for",
-    "ipa": "/ˈfɔːl fə/",
-    "zh": "爱上；被…迷住",
-    "en": "to fall in love with someone; to be strongly attracted to someone",
-    "ex": "You'll fall for somebody else and then everything will be all right.",
-    "forms": ["falling for", "fell for"]
-  },
-  "ruin": {
-    "pos": "v.",
-    "ipa": "/ˈruːɪn/",
-    "zh": "毁掉；毁了一生",
-    "en": "to spoil or destroy someone's life or chances",
-    "ex": "Fall for them, but don't let them ruin you.",
-    "note": "\"Fall for them but don't let them ruin you\" = 可以爱上她们，但别让她们毁了你."
-  },
-  "nod": {
-    "pos": "v.",
-    "ipa": "/nɒd/",
-    "zh": "点头（表示同意或理解）",
-    "en": "to move your head up and down to show you agree or understand",
-    "ex": "Nick nodded and said nothing.",
-    "forms": ["nodded", "nodding", "nods"]
-  },
-  "come out of": {
-    "pos": "v.",
-    "display": "come out of",
-    "ipa": "/ˌkʌm ˈaʊt əv/",
-    "zh": "从…中出来；（这里指）从（一段感情）中脱身",
-    "en": "to come out of a situation; here, to escape from an affair in good condition",
-    "ex": "You came out of it damned well, Bill said.",
-    "forms": ["came out of"],
-    "note": "\"You came out of it damned well\" = 你从这段感情里脱身，脱得真漂亮."
-  },
-  "die out": {
-    "pos": "v.",
-    "display": "die out",
-    "ipa": "/ˌdaɪ ˈaʊt/",
-    "zh": "逐渐消失；渐渐平息；（酒意）散去",
-    "en": "to gradually disappear or fade away",
-    "ex": "The warm feeling from the whisky died out of him.",
-    "forms": ["died out"],
-    "note": "\"The liquor had all died out of him\" = 酒意全消，他一下子清醒、空落下来."
-  },
-  "splash": {
-    "pos": "v.",
-    "ipa": "/splæʃ/",
-    "zh": "哗啦地倒（一点液体）；溅",
-    "en": "to pour a small amount of liquid quickly and noisily",
-    "ex": "Nick splashed a little water into his glass.",
-    "forms": ["splashed"]
-  },
-  "charlevoix": {
-    "pos": "n.",
-    "display": "Charlevoix",
-    "ipa": "/ˈʃɑːləvwɑː/",
-    "zh": "夏勒瓦（美国密歇根州北部湖畔小镇）",
-    "en": "a town in northern Michigan, popular as a summer resort and for fishing",
-    "ex": "He planned to stay in Charlevoix all winter to be near Marge.",
-    "note": "In Michigan it is pronounced roughly \"SHAR-luh-voy\". Nick calls it \"the 'Voix\"."
-  },
-  "work out": {
-    "pos": "v.",
-    "display": "work out",
-    "ipa": "/ˌwɜːk ˈaʊt/",
-    "zh": "发展；结果是；事情就是这样",
-    "en": "to develop or end in a particular way",
-    "ex": "\"That's the way it works out,\" Bill said.",
-    "forms": ["works out", "worked out"],
-    "note": "\"That's the way it works out\" = 事情就是这样（发展的、注定的）."
-  },
-  "rip": {
-    "pos": "v.",
-    "ipa": "/rɪp/",
-    "zh": "撕扯；扯掉",
-    "en": "to pull or tear something away roughly and violently",
-    "ex": "The storm ripped all the leaves off the trees.",
-    "note": "\"When the three-day blows come now and rip all the leaves off the trees\" = 就像现在刮起三日大风，把树上的叶子全扯下来."
-  },
-  "matter": {
-    "pos": "v.",
-    "ipa": "/ˈmætə/",
-    "zh": "要紧；重要",
-    "en": "to be important",
-    "ex": "It's over now — that's all that matters.",
-    "forms": ["matters", "mattered"],
-    "note": "\"That's all that matters\" = 这才是最重要的; \"That was all that mattered\" = 所剩下的就只有这一点了."
-  },
-  "judicially": {
-    "pos": "adv.",
-    "ipa": "/dʒuːˈdɪʃəli/",
-    "zh": "像法官一样地；一本正经地审断",
-    "en": "as if you were a judge; in a solemn, fair-sounding way",
-    "ex": "\"What's the difference?\" Bill asked judicially.",
-    "note": "The narrator says Bill sounds like a judge delivering a verdict — a comic touch, since Bill is drunk."
-  },
-  "fault": {
-    "pos": "n.",
-    "ipa": "/fɔːlt/",
-    "zh": "过错；责任",
-    "en": "responsibility for something bad that has happened",
-    "ex": "It was my fault, not yours."
-  },
-  "suppose": {
-    "pos": "v.",
-    "ipa": "/səˈpəʊz/",
-    "zh": "认为；料想；（I suppose not）我想不是吧",
-    "en": "to think or believe something is likely",
-    "ex": "\"No, I suppose not,\" Nick said."
-  },
-  "drink off": {
-    "pos": "v.",
-    "display": "drink off",
-    "ipa": "/ˌdrɪŋk ˈɒf/",
-    "zh": "一饮而尽；一口气喝完",
-    "en": "to drink everything in a glass at once",
-    "ex": "He drank off his glass and asked for another.",
-    "forms": ["drank off"]
-  },
-  "oughtn't": {
-    "pos": "v.",
-    "ipa": "/ˈɔːtnt/",
-    "zh": "不应该（= ought not）",
-    "en": "ought not; should not",
-    "ex": "I oughtn't to talk about it.",
-    "note": "\"I oughtn't to talk about it\" = 我不应该再提这件事了."
-  },
-  "i'm through": {
-    "pos": "phr.",
-    "display": "be through",
-    "ipa": "/biː ˈθruː/",
-    "zh": "已经了结；讲完了；到此为止",
-    "en": "finished; done with something; not wanting to discuss it any more",
-    "ex": "I've talked about it and now I'm through.",
-    "note": "\"I talked about it and now I'm through\" = 我已经说过了，现在这事就算完了."
-  },
-  "absolute": {
-    "pos": "adj.",
-    "ipa": "/ˈæbsəluːt/",
-    "zh": "绝对的；完全的；确定无疑的",
-    "en": "complete and certain; final, with no doubt",
-    "ex": "At first the break-up had seemed so absolute.",
-    "note": "\"It had seemed so absolute\" = 这件事在他心里本来是铁板钉钉、毫无回旋余地的."
-  },
-  "irrevocable": {
-    "pos": "adj.",
-    "ipa": "/ɪˈrevəkəbəl/",
-    "zh": "不可挽回的；无法改变的；不能取消的",
-    "en": "impossible to change or take back",
-    "ex": "Nothing was irrevocable; there was always a way out.",
-    "note": "A key word in the story: Nick realises the break-up is not necessarily final — tomorrow he might go to town and win her back."
-  },
-  "lighter": {
-    "pos": "adj.",
-    "ipa": "/ˈlaɪtə/",
-    "zh": "更轻的；更轻松的；如释重负的",
-    "en": "feeling less heavy or worried; more cheerful",
-    "ex": "He felt lighter after talking to Bill.",
-    "note": "\"He felt lighter\" = 他觉得心里轻松了许多."
-  },
-  "in reserve": {
-    "pos": "phr.",
-    "display": "in reserve",
-    "ipa": "/ɪn rɪˈzɜːv/",
-    "zh": "留作后备；备用；留作退路",
-    "en": "kept back for later use; as a backup plan",
-    "ex": "He kept the trip to town in reserve.",
-    "note": "\"It was a good thing to have in reserve\" = 把这件事留在心里当退路，总是好的."
-  },
-  "watch yourself": {
-    "pos": "phr.",
-    "display": "watch yourself",
-    "ipa": "/ˈwɒtʃ jəˈself/",
-    "zh": "当心；检点自己的言行；管住自己",
-    "en": "to be careful about what you do or say; to control yourself",
-    "ex": "You'll have to watch yourself if you go to town.",
-    "forms": ["watch myself"],
-    "note": "\"You'll have to watch yourself\" = 你得管住自己; \"I'll watch myself\" = 我会注意的、我会管住自己的."
-  },
-  "way out": {
-    "pos": "n.",
-    "display": "way out",
-    "ipa": "/ˌweɪ ˈaʊt/",
-    "zh": "出路；解决之道；脱身之计",
-    "en": "a way to escape from a difficult situation; a solution",
-    "ex": "There was always a way out.",
-    "note": "\"There was always a way out\" = 总归是有出路的."
-  },
-  "all around": {
-    "pos": "phr.",
-    "display": "all around",
-    "ipa": "/ɔːl əˈraʊnd/",
-    "zh": "到处；四处；（这里指）大家都在传、人人都在说",
-    "en": "everywhere; here, everyone was saying (that you were engaged)",
-    "ex": "It was all around that they were getting married.",
-    "note": "\"It was all around that you were\" = 到处都在传你们俩已经订婚了."
-  },
-  "comparison": {
-    "pos": "n.",
-    "ipa": "/kəmˈpærɪsən/",
-    "zh": "比较；相提并论",
-    "en": "the act of comparing two or more things; \"there isn't any comparison\" = one is far better than the other",
-    "ex": "Fishing is much better than baseball — there isn't any comparison."
-  },
-  "make any difference": {
-    "pos": "phr.",
-    "display": "make any difference",
-    "ipa": "/ˌmeɪk eni ˈdɪfrəns/",
-    "zh": "有任何影响；起任何作用；有什么区别",
-    "en": "to matter at all; to change anything",
-    "ex": "It doesn't make any difference whose fault it was.",
-    "note": "Used three times in the story: \"That doesn't make any difference\", \"It doesn't make any difference whose fault it was\", \"it didn't make any difference\"."
-  },
-  "difference": {
-    "pos": "n.",
-    "ipa": "/ˈdɪfrəns/",
-    "zh": "区别；差别",
-    "en": "the way in which two things are not the same",
-    "ex": "What's the difference between being engaged and planning to marry?",
-    "note": "\"What's the difference?\" = 这有什么区别？ Nick insists there is a difference between planning to marry and being formally engaged."
-  },
-  "hold out": {
-    "pos": "v.",
-    "display": "hold out",
-    "ipa": "/ˌhəʊld ˈaʊt/",
-    "zh": "伸出（手、杯子等）；递出",
-    "en": "to stretch out your hand or hold an object out toward someone",
-    "ex": "He held out his glass for more whisky.",
-    "forms": ["held out"]
-  },
-  "marge": {
-    "pos": "n.",
-    "display": "Marge",
-    "ipa": "/mɑːdʒ/",
-    "zh": "玛奇（玛乔丽的昵称，尼克的前女友）",
-    "en": "short for Marjorie, Nick's former girlfriend",
-    "ex": "Bill said Nick was better off without Marge.",
-    "note": "\"The Marge business\" = 玛奇这档子事（他和玛奇的感情）."
-  },
-  "marjorie": {
-    "pos": "n.",
-    "display": "Marjorie",
-    "ipa": "/ˈmɑːdʒəri/",
-    "zh": "玛乔丽（尼克的前女友）",
-    "en": "the girl Nick has just broken up with; Bill calls her \"Marge\"",
-    "ex": "He had once had Marjorie and now he had lost her.",
-    "note": "The full name is used only in the most serious, painful moments."
-  },
-  "engaged": {
-    "pos": "adj.",
-    "ipa": "/ɪnˈɡeɪdʒd/",
-    "zh": "已订婚的",
-    "en": "having formally agreed to marry someone",
-    "ex": "They were not engaged, Nick said.",
-    "note": "\"We weren't engaged\" = 我们没有订婚; \"Weren't you going to get married?\" = 你们不是打算结婚吗？"
-  },
-  "hell": {
-    "pos": "n.",
-    "ipa": "/hel/",
-    "zh": "地狱；（口语，加强语气）非常；要命",
-    "en": "hell; used as a swear word for emphasis: \"as hell\" = extremely; \"be hell\" = be very unpleasant",
-    "ex": "\"I'm sorry as hell about her,\" he said.",
-    "note": "\"Wouldn't it be hell to be in town?\" = 待在城里岂不是难受死了？ \"sore as hell\" = 气得要命; \"sorry as hell\" = 难过极了."
-  },
-  "sore": {
-    "pos": "adj.",
-    "ipa": "/sɔː/",
-    "zh": "恼火的；生气的；心里不痛快的（美式口语）",
-    "en": "(American, informal) angry or upset",
-    "ex": "Her mother was sore as hell about the break-up.",
-    "note": "\"Her mother is sore as hell\" = 她妈妈气得要命 (sore here = 生气，不是“疼痛”)."
-  },
-  "roar": {
-    "pos": "v.",
-    "ipa": "/rɔː/",
-    "zh": "咆哮；呼啸；轰鸣",
-    "en": "to make a loud, deep sound; here, the wind made the fire burn with a loud rushing noise",
-    "ex": "The wind made the fire roar in the fireplace."
-  },
-  "all of a sudden": {
-    "pos": "phr.",
-    "display": "all of a sudden",
-    "ipa": "/ɔːl əv ə ˈsʌdən/",
-    "zh": "突然；冷不丁",
-    "en": "suddenly; without warning",
-    "ex": "All of a sudden everything was over.",
-    "note": "Used twice: \"All of a sudden everything was over\" / \"All of a sudden it was over\" = 一切都是突如其来地结束了."
-  },
-  "outdoors": {
-    "pos": "adv.",
-    "ipa": "/ˌaʊtˈdɔːz/",
-    "zh": "在户外；到外面去",
-    "en": "outside, in the open air",
-    "ex": "They decided to get outdoors and walk down toward the orchard."
-  },
-  "strike": {
-    "pos": "v.",
-    "display": "strike",
-    "ipa": "/straɪk/",
-    "zh": "（这里指）朝…走去；动身（struck down toward = 朝…走去）",
-    "en": "(old use) to set off in a direction; walked down toward",
-    "ex": "They struck down toward the orchard.",
-    "forms": ["struck"],
-    "note": "\"They struck down toward the orchard\" = 他们朝果园方向走去 — not \"hit\"."
-  },
-  "woodcock": {
-    "pos": "n.",
-    "ipa": "/ˈwʊdkɒk/",
-    "zh": "丘鹬（一种猎鸟）",
-    "en": "a small brown game bird with a long bill, hunted in autumn",
-    "ex": "Bill saw a woodcock this morning."
-  },
-  "jump": {
-    "pos": "v.",
-    "ipa": "/dʒʌmp/",
-    "zh": "（打猎用语）惊起（猎物）；把鸟惊飞",
-    "en": "(hunting) to startle a bird or animal so that it flies up or runs out",
-    "ex": "The dogs jumped a woodcock in the wet grass.",
-    "note": "\"Maybe we'll jump him\" / \"if we jump anything\" = 也许我们能把它（鸟）惊飞起来 — not \"jump\" = leap."
-  },
-  "gale": {
-    "pos": "n.",
-    "ipa": "/ɡeɪl/",
-    "zh": "大风；狂风",
-    "en": "a very strong wind",
-    "ex": "The wind was blowing a gale."
-  },
-  "tragic": {
-    "pos": "adj.",
-    "ipa": "/ˈtrædʒɪk/",
-    "zh": "悲惨的；悲剧般的；天塌下来似的",
-    "en": "very sad, like a tragedy",
-    "ex": "Outside, the Marge business was no longer so tragic.",
-    "note": "\"No longer so tragic\" = 不再那么要死要活了 — in the fresh wind, the heartbreak shrinks."
-  },
-  "thud": {
-    "pos": "n.",
-    "ipa": "/θʌd/",
-    "zh": "砰的一声；沉闷的响声",
-    "en": "a dull, heavy sound, like something falling or a distant gunshot",
-    "ex": "They heard the thud of a shotgun against the wind."
-  },
-  "swamp": {
-    "pos": "n.",
-    "ipa": "/swɒmp/",
-    "zh": "沼泽；湿地",
-    "en": "an area of soft wet land",
-    "ex": "He's down in the swamp with the gun."
-  },
-  "cut across": {
-    "pos": "v.",
-    "display": "cut across",
-    "ipa": "/ˌkʌt əˈkrɒs/",
-    "zh": "横穿；穿过；抄近路经过",
-    "en": "to go straight across an area instead of going around it",
-    "ex": "Let's cut across the lower meadow and see if we jump anything."
-  },
-  "meadow": {
-    "pos": "n.",
-    "ipa": "/ˈmedəʊ/",
-    "zh": "草地；牧场",
-    "en": "a field of grass",
-    "ex": "They walked across the lower meadow."
-  },
-  "stiff": {
-    "pos": "adj.",
-    "ipa": "/stɪf/",
-    "zh": "僵硬的；发硬的（这里指湿鞋干了以后变硬）",
-    "en": "hard and difficult to bend; here, stiff because the wet leather had dried in front of the fire",
-    "ex": "His shoes were stiff from the drying."
-  },
-  "shell": {
-    "pos": "n.",
-    "ipa": "/ʃel/",
-    "zh": "（猎枪的）子弹；弹壳",
-    "en": "a cartridge for a shotgun, containing gunpowder and small metal balls",
-    "ex": "He opened a box of shells.",
-    "forms": ["shells"]
-  },
-  "shotgun": {
-    "pos": "n.",
-    "ipa": "/ˈʃɒtɡʌn/",
-    "zh": "猎枪；霰弹枪",
-    "en": "a long gun that fires small metal balls (shot), used for hunting birds and small animals",
-    "ex": "Bill took down the two shotguns from the rack.",
-    "forms": ["shotguns"]
-  },
-  "rack": {
-    "pos": "n.",
-    "ipa": "/ræk/",
-    "zh": "架子；（这里指）枪架",
-    "en": "a frame or shelf for holding things; here, a gun rack on the wall",
-    "ex": "Bill took the shotguns down from the rack on the wall."
-  },
-  "button up": {
-    "pos": "v.",
-    "display": "button up",
-    "ipa": "/ˌbʌtn ˈʌp/",
-    "zh": "扣上（纽扣）；扣好衣服",
-    "en": "to fasten the buttons on a piece of clothing",
-    "ex": "Bill was buttoning up his sweater.",
-    "forms": ["buttoning up", "buttoned up"]
-  },
-  "edge on": {
-    "pos": "phr.",
-    "display": "have an edge on",
-    "ipa": "/ˌhæv ən ˈedʒ ɒn/",
-    "zh": "（口语）微微有点醉意；刚喝出点酒意",
-    "en": "to be slightly drunk; to have a pleasant little buzz from alcohol",
-    "ex": "\"I've just got a good edge on,\" Bill said.",
-    "forms": ["got a good edge on"],
-    "note": "\"I've just got a good edge on\" = 我刚好喝到微醺、正舒服."
-  }
+ "absolute": {
+  "pos": "adj.",
+  "ipa": "/ˈæbsəluːt/",
+  "zh": "绝对的；完全确定的；毫无回旋余地的",
+  "en": "complete and certain; final, with no doubt",
+  "ex": "She had an absolute belief that honesty always wins.",
+  "note": "It had seemed so absolute means the break-up had felt completely final and unchangeable."
+ },
+ "ain't": {
+  "pos": "v.",
+  "ipa": "/eɪnt/",
+  "zh": "不是（口语非标准说法）",
+  "en": "a nonstandard informal form meaning is not, are not or am not",
+  "ex": "It ain't easy to learn a new language at his age.",
+  "note": "Common in casual speech and literary dialogue, but not in formal writing."
+ },
+ "all around": {
+  "pos": "phr.",
+  "display": "all around",
+  "ipa": "/ɔːl əˈraʊnd/",
+  "zh": "到处；四处；（这里指）大家都在传、四处都在说",
+  "en": "everywhere; here, everyone was saying that you were engaged",
+  "ex": "The news was all around the village before noon.",
+  "note": "It was all around that you were means word had spread everywhere that they were engaged."
+ },
+ "all of a sudden": {
+  "pos": "phr.",
+  "display": "all of a sudden",
+  "ipa": "/ɔːl əv ə ˈsʌdən/",
+  "zh": "突然；冷不丁",
+  "en": "suddenly; without warning",
+  "ex": "All of a sudden the whole street went dark."
+ },
+ "as hell": {
+  "pos": "phr.",
+  "display": "as hell",
+  "ipa": "/əz ˈhel/",
+  "zh": "（口语）极其；要命地",
+  "en": "used informally for emphasis after an adjective, meaning extremely",
+  "ex": "It was cold as hell in the unheated garage.",
+  "note": "Here it strengthens feelings: sore as hell means extremely angry, and sorry as hell means very sorry."
+ },
+ "awfully": {
+  "pos": "adv.",
+  "ipa": "/ˈɔːfəli/",
+  "zh": "非常；极其（旧式口语）",
+  "en": "very or extremely, used in old-fashioned informal speech",
+  "ex": "It is awfully kind of you to drive me all the way home.",
+  "note": "Here it simply strengthens the adjective: an awfully big shot means a very large drink."
+ },
+ "bake": {
+  "pos": "v.",
+  "ipa": "/beɪk/",
+  "zh": "烤得发烫；烘烤",
+  "en": "to cook with dry heat; here, to make something very hot",
+  "ex": "The summer sun baked the sidewalks until they were too hot to touch.",
+  "forms": [
+   "baking"
+  ],
+  "note": "The heat from the fire was baking his legs means the fire was making his legs very hot."
+ },
+ "ball player": {
+  "pos": "n.",
+  "ipa": "/ˈbɔːl ˌpleɪə/",
+  "zh": "棒球运动员",
+  "en": "a baseball player",
+  "ex": "He dreamed of becoming a professional ball player."
+ },
+ "be after": {
+  "pos": "phr.",
+  "display": "be after",
+  "ipa": "/biː ˈɑːftə/",
+  "zh": "紧追不放；不断催促、纠缠",
+  "en": "to keep chasing or pressuring someone, often to make them do something",
+  "ex": "The reporters were after her for a comment all afternoon.",
+  "forms": [
+   "is after"
+  ],
+  "note": "Here the novel's hero is constantly pursued and pressured by his father."
+ },
+ "be through": {
+  "pos": "phr.",
+  "display": "be through",
+  "ipa": "/biː ˈθruː/",
+  "zh": "已经了结；讲完了；到此为止",
+  "en": "finished; done with something; not wanting to discuss it any more",
+  "ex": "I have said what I wanted to say, and now I am through.",
+  "forms": [
+   "i'm through"
+  ],
+  "note": "In the dialogue the phrase appears as I'm through: finished talking about it and not wanting to discuss it any more."
+ },
+ "beech": {
+  "pos": "n.",
+  "ipa": "/biːtʃ/",
+  "zh": "山毛榉（一种大树，木材适合作柴火）",
+  "en": "a large forest tree with smooth grey bark; its wood makes good firewood",
+  "ex": "A tall beech shaded the corner of the garden."
+ },
+ "bitched": {
+  "pos": "v.",
+  "ipa": "/bɪtʃt/",
+  "zh": "被套牢了；彻底完蛋了（粗俗俚语）",
+  "en": "ruined or trapped with no freedom, used in crude slang",
+  "ex": "He felt bitched by the endless rules of the small office.",
+  "note": "A crude expression used here of married men, who Bill says lose all their freedom."
+ },
+ "blow": {
+  "pos": "v.",
+  "ipa": "/bləʊ/",
+  "zh": "（风）刮；吹",
+  "en": "(of wind) to move strongly",
+  "ex": "A cold wind blew across the empty beach all afternoon.",
+  "forms": [
+   "blows",
+   "blew",
+   "blowing"
+  ],
+  "note": "She's blowing means the wind is blowing hard. The noun blow, meaning a strong wind, appears in the story's title phrase."
+ },
+ "bonehead": {
+  "pos": "n.",
+  "ipa": "/ˈbəʊnhed/",
+  "zh": "笨蛋；傻瓜（俚语）",
+  "en": "a stupid person, used informally",
+  "ex": "Only a bonehead would forget to bring the tickets.",
+  "note": "Also used as an adjective, as in a bonehead mistake."
+ },
+ "business": {
+  "pos": "n.",
+  "ipa": "/ˈbɪznəs/",
+  "zh": "事情；（这里指）感情纠葛、恋爱关系",
+  "en": "an affair or matter; here, Nick's romantic relationship with Marge",
+  "ex": "She refused to discuss the business with her former partner.",
+  "note": "That Marge business means the whole affair with Marge."
+ },
+ "bust off": {
+  "pos": "v.",
+  "display": "bust off",
+  "ipa": "/ˌbʌst ˈɒf/",
+  "zh": "断掉；分手；结束（关系）",
+  "en": "to break off or end a relationship, used in slang",
+  "ex": "He decided to bust off the engagement before it went any further.",
+  "forms": [
+   "busting it off"
+  ],
+  "note": "Bust here means break. The Marge business refers to Nick's relationship with Marge."
+ },
+ "button up": {
+  "pos": "v.",
+  "display": "button up",
+  "ipa": "/ˌbʌtn ˈʌp/",
+  "zh": "扣上（纽扣）；扣好衣服",
+  "en": "to fasten the buttons on a piece of clothing",
+  "ex": "He buttoned up his jacket before facing the cold wind outside.",
+  "forms": [
+   "buttoning up"
+  ]
+ },
+ "cards": {
+  "pos": "n.",
+  "display": "the Cards",
+  "ipa": "/kɑːdz/",
+  "zh": "红雀队（圣路易斯红雀棒球队的简称）",
+  "en": "short for the St. Louis Cardinals, an American professional baseball team",
+  "ex": "The Cards won their division after a long, close season.",
+  "note": "The two friends follow this team closely in the pennant race."
+ },
+ "charlevoix": {
+  "pos": "n.",
+  "display": "Charlevoix",
+  "ipa": "/ˈʃɑːləvwɑː/",
+  "zh": "夏勒瓦（美国密歇根州北部湖畔小镇）",
+  "en": "a town in northern Michigan, known as a lakeside resort and fishing place",
+  "ex": "They spent two summers in Charlevoix near the lake.",
+  "note": "Nick shortens Charlevoix to the 'Voix."
+ },
+ "chesterton": {
+  "pos": "n.",
+  "display": "Chesterton",
+  "ipa": "/ˈtʃestətən/",
+  "zh": "切斯特顿（G. K. 切斯特顿，英国作家）",
+  "en": "G. K. Chesterton (1874-1936), an English writer, poet and essayist",
+  "ex": "Chesterton is remembered for his essays, detective stories and poems.",
+  "note": "The four lines that follow in the story come from a song in his novel The Flying Inn."
+ },
+ "chunk": {
+  "pos": "n.",
+  "ipa": "/tʃʌŋk/",
+  "zh": "大块；厚块（木柴）",
+  "en": "a thick, roughly cut piece of something, especially wood",
+  "ex": "He threw another chunk of wood onto the campfire.",
+  "forms": [
+   "chunks"
+  ],
+  "note": "Beech chunks are pieces of beech firewood."
+ },
+ "cinch": {
+  "pos": "v.",
+  "ipa": "/sɪntʃ/",
+  "zh": "确保；稳拿",
+  "en": "to make something certain to happen",
+  "ex": "One more goal should cinch the match for our side.",
+  "note": "That ought to cinch it for them means that should make it certain they win the league."
+ },
+ "claim": {
+  "pos": "v.",
+  "ipa": "/kleɪm/",
+  "zh": "声称；自称",
+  "en": "to say that something is true, without proof",
+  "ex": "The salesman claims the machine can wash dishes in one minute.",
+  "forms": [
+   "claims"
+  ],
+  "note": "He claims he has never taken a drink means he says he has never drunk alcohol."
+ },
+ "classic": {
+  "pos": "n.",
+  "ipa": "/ˈklæsɪk/",
+  "zh": "经典作家；经典作品",
+  "en": "a writer or work of lasting quality that people keep admiring",
+  "ex": "Tolstoy is a classic of world literature.",
+  "note": "Both speakers use classic as a noun about the two writers."
+ },
+ "coal": {
+  "pos": "n.",
+  "ipa": "/kəʊl/",
+  "zh": "炭；（这里指）余火、炭块",
+  "en": "pieces of charred wood or coal that are still hot; glowing embers",
+  "ex": "By morning, only a few red coals remained in the stove.",
+  "forms": [
+   "coals"
+  ],
+  "note": "Here coals means hot embers left in the fireplace to start the next fire."
+ },
+ "come out of": {
+  "pos": "v.",
+  "display": "come out of",
+  "ipa": "/ˌkʌm ˈaʊt əv/",
+  "zh": "从…中脱身；从（困境）中出来",
+  "en": "to come through a difficult situation; here, to escape from a relationship in good shape",
+  "ex": "She recovered from the long illness stronger and more confident than before.",
+  "forms": [
+   "came out of"
+  ],
+  "note": "Here Bill tells Nick he came out of the relationship very well."
+ },
+ "compensation": {
+  "pos": "n.",
+  "ipa": "/ˌkɒmpenˈseɪʃn/",
+  "zh": "补偿；弥补；慰藉",
+  "en": "something good that makes up for a loss or for something you give up",
+  "ex": "Living far from the city has its compensations, such as quiet nights and clean air.",
+  "forms": [
+   "compensations"
+  ],
+  "note": "Everything's got its compensations means everything has something good to make up for what it costs."
+ },
+ "conduct": {
+  "pos": "v.",
+  "ipa": "/kənˈdʌkt/",
+  "zh": "进行；开展（谈话）",
+  "en": "to carry on or manage an activity such as a conversation",
+  "ex": "The two leaders conducted their talks in a calm, friendly manner.",
+  "forms": [
+   "conducting"
+  ],
+  "note": "They were conducting the conversation on a high plane is gently ironic: they think they are talking seriously, but they are only discussing firewood."
+ },
+ "confess": {
+  "pos": "v.",
+  "ipa": "/kənˈfes/",
+  "zh": "承认；坦白",
+  "en": "to admit something private that is hard or embarrassing to say",
+  "ex": "She confessed that she had never learned to ride a bicycle.",
+  "forms": [
+   "confessed"
+  ]
+ },
+ "consciously": {
+  "pos": "adv.",
+  "ipa": "/ˈkɒnʃəsli/",
+  "zh": "有意识地；刻意地",
+  "en": "deliberately; with full awareness of what you are doing",
+  "ex": "She consciously slowed her breathing and tried to relax.",
+  "note": "He was being consciously practical means he was deliberately acting like a sensible, responsible man."
+ },
+ "cot": {
+  "pos": "n.",
+  "ipa": "/kɒt/",
+  "zh": "简易单人床；折叠床",
+  "en": "a small light bed, often one that folds",
+  "ex": "We set up a cot in the spare room for our guest.",
+  "forms": [
+   "cots"
+  ]
+ },
+ "cut across": {
+  "pos": "v.",
+  "display": "cut across",
+  "ipa": "/ˌkʌt əˈkrɒs/",
+  "zh": "横穿；穿过；抄近路经过",
+  "en": "to go straight across an area instead of going around it",
+  "ex": "We cut across the park to reach the station in time."
+ },
+ "damn": {
+  "pos": "adv.",
+  "ipa": "/dæm/",
+  "zh": "（加强语气）非常；极其",
+  "en": "used to emphasize what follows, as in damn right or damned well",
+  "ex": "You are damn right about the train being late.",
+  "forms": [
+   "damned"
+  ],
+  "note": "An intensifier here, not an insult: damned well means very well."
+ },
+ "damn thing": {
+  "pos": "phr.",
+  "display": "damn thing",
+  "ipa": "/ˈdæm θɪŋ/",
+  "zh": "（加强语气）任何东西；一点东西",
+  "en": "anything at all, used for emphasis with a mild swear word",
+  "ex": "He left the room without saying a damn thing to anyone."
+ },
+ "dent": {
+  "pos": "v.",
+  "ipa": "/dent/",
+  "zh": "使凹陷；压出凹痕",
+  "en": "to press a hollow place into something",
+  "ex": "Careful, the heavy box will dent the thin metal lid.",
+  "note": "Here it means the feet would push the fireplace guard inward."
+ },
+ "die down": {
+  "pos": "v.",
+  "display": "die down",
+  "ipa": "/ˌdaɪ ˈdaʊn/",
+  "zh": "（火势、风势等）渐弱；变小",
+  "en": "to become weaker, smaller or quieter",
+  "ex": "The storm died down by midnight and the sky cleared.",
+  "forms": [
+   "dying down"
+  ]
+ },
+ "die out": {
+  "pos": "v.",
+  "display": "die out",
+  "ipa": "/ˌdaɪ ˈaʊt/",
+  "zh": "逐渐消失；渐渐平息；散去",
+  "en": "to gradually disappear or fade away",
+  "ex": "The music died out as the train moved farther away from the station.",
+  "forms": [
+   "died out"
+  ],
+  "note": "The liquor had all died out of him means the warm feeling of drunkenness left him completely."
+ },
+ "dip": {
+  "pos": "v.",
+  "ipa": "/dɪp/",
+  "zh": "舀（水）；浸",
+  "en": "to put something into liquid and take it out, or to take water out with a dipper",
+  "ex": "He dipped the ladle into the bucket and drank.",
+  "forms": [
+   "dipped",
+   "dipping"
+  ]
+ },
+ "dipper": {
+  "pos": "n.",
+  "ipa": "/ˈdɪpə/",
+  "zh": "长柄勺；水瓢",
+  "en": "a long-handled cup or ladle used to take water from a bucket",
+  "ex": "She used a wooden dipper to pour water over the plants."
+ },
+ "discontented": {
+  "pos": "adj.",
+  "ipa": "/ˌdɪskənˈtentɪd/",
+  "zh": "不满的；闹情绪的",
+  "en": "unhappy and dissatisfied, so that you want to change things",
+  "ex": "The discontented workers asked for a meeting with the manager.",
+  "note": "Here McGraw makes players unhappy so their teams will trade them to him."
+ },
+ "done for": {
+  "pos": "phr.",
+  "display": "done for",
+  "ipa": "/ˌdʌn ˈfɔː/",
+  "zh": "完蛋了；彻底没救了",
+  "en": "ruined or finished, with no future or hope",
+  "ex": "When the engine failed in the desert, the travellers knew they were done for."
+ },
+ "dope": {
+  "pos": "n.",
+  "ipa": "/dəʊp/",
+  "zh": "内幕消息；情报（旧式俚语）",
+  "en": "information, especially inside or expert knowledge, used in old-fashioned slang",
+  "ex": "The veteran coach had reliable dope on every rival club.",
+  "note": "Here it means information or the right idea; it does not mean drugs."
+ },
+ "double header": {
+  "pos": "n.",
+  "ipa": "/ˌdʌbəl ˈhedə/",
+  "zh": "棒球双赛（同一天连打两场）",
+  "en": "two baseball games played back to back on the same day",
+  "ex": "Fans stayed all afternoon to watch the double header.",
+  "note": "A baseball term; dropping one means losing both games."
+ },
+ "drink off": {
+  "pos": "v.",
+  "display": "drink off",
+  "ipa": "/ˌdrɪŋk ˈɒf/",
+  "zh": "一饮而尽；一口气喝完",
+  "en": "to drink everything in a glass at once",
+  "ex": "He drank off the whole glass of water after the long run.",
+  "forms": [
+   "drank off"
+  ]
+ },
+ "drink to": {
+  "pos": "v.",
+  "display": "drink to",
+  "ipa": "/ˈdrɪŋk tuː/",
+  "zh": "为…干杯；向…祝酒",
+  "en": "to raise your glass in honour of someone or something",
+  "ex": "The guests drank to the health of the young couple.",
+  "note": "What'll we drink to? means what should we honour with this glass?"
+ },
+ "drop": {
+  "pos": "v.",
+  "ipa": "/drɒp/",
+  "zh": "输掉（比赛）",
+  "en": "to lose a game",
+  "ex": "The home team dropped three matches in a single week.",
+  "forms": [
+   "dropped"
+  ],
+  "note": "Dropped a double header means lost both games played that day."
+ },
+ "drunkard": {
+  "pos": "n.",
+  "ipa": "/ˈdrʌŋkəd/",
+  "zh": "酒鬼；酗酒者",
+  "en": "a person who drinks too much alcohol and cannot stop",
+  "ex": "The old novel describes a lonely drunkard who wastes his fortune.",
+  "forms": [
+   "drunkards"
+  ]
+ },
+ "edge on": {
+  "pos": "phr.",
+  "display": "have an edge on",
+  "ipa": "/ˌhæv ən ˈedʒ ɒn/",
+  "zh": "（口语）微微有点醉意；刚喝出点酒意",
+  "en": "to be slightly drunk; to feel a pleasant little buzz from alcohol",
+  "ex": "After two glasses of wine he had a pleasant edge on.",
+  "forms": [
+   "got a good edge on"
+  ],
+  "note": "Here Bill says he is only slightly drunk and feels fine."
+ },
+ "edge up": {
+  "pos": "adv.",
+  "display": "edge up",
+  "ipa": "/ˌedʒ ˈʌp/",
+  "zh": "刃口朝上地；刀刃朝上",
+  "en": "with the sharp edge pointing upward",
+  "ex": "The knife lay edge up on the cutting board.",
+  "note": "Nick jokes that the sword would have to stay edge up all night to keep the couple apart."
+ },
+ "engaged": {
+  "pos": "adj.",
+  "ipa": "/ɪnˈɡeɪdʒd/",
+  "zh": "已订婚的",
+  "en": "having formally agreed to marry someone",
+  "ex": "They got engaged last spring and plan to marry next year."
+ },
+ "even up": {
+  "pos": "v.",
+  "display": "even up",
+  "ipa": "/ˈiːvn ʌp/",
+  "zh": "扯平；平衡；得失相抵",
+  "en": "to become equal or balanced again",
+  "ex": "One team won easily, then lost the next match, so things evened up.",
+  "forms": [
+   "evens up"
+  ],
+  "note": "It all evens up means in the end everyone gains something and loses something."
+ },
+ "face down": {
+  "pos": "adv.",
+  "display": "face down",
+  "ipa": "/ˌfeɪs ˈdaʊn/",
+  "zh": "正面朝下地",
+  "en": "with the front side lying downward",
+  "ex": "He laid the photograph face down on the desk.",
+  "note": "Here the book is lying open with its pages downward, marking the place where Bill stopped reading."
+ },
+ "fall": {
+  "pos": "n.",
+  "ipa": "/fɔːl/",
+  "zh": "秋天（美式英语）",
+  "en": "autumn, the season between summer and winter",
+  "ex": "In fall, the leaves turn gold and the evenings grow cold.",
+  "note": "American English uses fall where British English uses autumn. Here it is a noun, not the verb fall."
+ },
+ "fall for": {
+  "pos": "v.",
+  "display": "fall for",
+  "ipa": "/ˈfɔːl fə/",
+  "zh": "爱上；被…迷住",
+  "en": "to fall in love with someone; to be strongly attracted to someone",
+  "ex": "He fell for a girl he met at his cousin's wedding.",
+  "forms": []
+ },
+ "fault": {
+  "pos": "n.",
+  "ipa": "/fɔːlt/",
+  "zh": "过错；责任",
+  "en": "responsibility for something bad that has happened",
+  "ex": "The accident was entirely the fault of the careless driver."
+ },
+ "fortitude": {
+  "pos": "n.",
+  "display": "Fortitude",
+  "ipa": "/ˈfɔːtɪtjuːd/",
+  "zh": "《坚忍》（休·沃波尔的小说）",
+  "en": "a novel by Hugh Walpole (1913)",
+  "ex": "Fortitude was one of Hugh Walpole's early successful novels.",
+  "note": "The word also means courage and patience. The remark about the old man after him refers to the hero's father in the novel."
+ },
+ "gale": {
+  "pos": "n.",
+  "ipa": "/ɡeɪl/",
+  "zh": "大风；狂风",
+  "en": "a very strong wind",
+  "ex": "A gale tore the roof off the old barn during the night."
+ },
+ "gee": {
+  "pos": "interj.",
+  "display": "Gee",
+  "ipa": "/dʒiː/",
+  "zh": "哎呀；天哪（表示惊喜）",
+  "en": "an old-fashioned exclamation showing surprise or excitement",
+  "ex": "Gee, I did not expect to see you here today!",
+  "note": "A mild exclamation similar to wow."
+ },
+ "gentlemen": {
+  "pos": "n.",
+  "ipa": "/ˈdʒentəlmən/",
+  "zh": "先生们（这里用作诙谐的正式称呼）",
+  "en": "a polite word for men, used here jokingly as in a formal toast",
+  "ex": "Gentlemen, please take your seats; the performance will begin shortly.",
+  "note": "The two friends play at being elegant and formal as they raise their glasses."
+ },
+ "get going": {
+  "pos": "v.",
+  "display": "get going",
+  "ipa": "/ɡet ˈɡəʊɪŋ/",
+  "zh": "（球队）开始赢球；势头起来",
+  "en": "to start playing well and winning after a slow start",
+  "ex": "The team got going after the break and won five games in a row.",
+  "forms": [
+   "got going"
+  ]
+ },
+ "get into": {
+  "pos": "v.",
+  "display": "get into",
+  "ipa": "/ɡet ˈɪntuː/",
+  "zh": "读进去；对…产生兴趣",
+  "en": "to become interested in or absorbed by something such as a book",
+  "ex": "I tried to read the novel, but I simply could not get into it."
+ },
+ "giants": {
+  "pos": "n.",
+  "display": "the Giants",
+  "ipa": "/ˈdʒaɪənts/",
+  "zh": "巨人队（纽约巨人棒球队）",
+  "en": "the New York Giants, an American professional baseball team",
+  "ex": "The Giants were one of the strongest clubs of that era."
+ },
+ "gift": {
+  "pos": "n.",
+  "ipa": "/ɡɪft/",
+  "zh": "白送的机会；拱手相让的好事",
+  "en": "an easy win or advantage handed to someone for free",
+  "ex": "The careless mistake was a gift to the other side.",
+  "note": "Here Bill means the Cardinals are practically handing the pennant to the Giants."
+ },
+ "go crazy": {
+  "pos": "v.",
+  "display": "go crazy",
+  "ipa": "/ˌɡəʊ ˈkreɪzi/",
+  "zh": "欣喜若狂；兴奋得发疯",
+  "en": "to become wildly excited with joy",
+  "ex": "The crowd would go crazy if their team won the final.",
+  "note": "Here it describes how supporters would react to a long-awaited championship."
+ },
+ "grin": {
+  "pos": "v.",
+  "ipa": "/ɡrɪn/",
+  "zh": "咧嘴笑；露齿而笑",
+  "en": "to smile broadly, showing your teeth",
+  "ex": "The boy grinned when he saw his birthday cake.",
+  "forms": [
+   "grinned"
+  ]
+ },
+ "hearth": {
+  "pos": "n.",
+  "ipa": "/hɑːθ/",
+  "zh": "壁炉前的地面；炉边",
+  "en": "the floor area in front of a fireplace",
+  "ex": "The cat lay asleep on the warm hearth.",
+  "note": "Here the wet shoes rest on the hearth in front of the fire."
+ },
+ "hedge": {
+  "pos": "n.",
+  "ipa": "/hedʒ/",
+  "zh": "树篱；绿篱",
+  "en": "a line of bushes or small trees forming a barrier",
+  "ex": "A low hedge divided the garden from the lane."
+ },
+ "heinie zim": {
+  "pos": "n.",
+  "display": "Heinie Zim",
+  "ipa": "/ˌhaɪni ˈzɪm/",
+  "zh": "海尼·齐姆（棒球运动员海涅·齐默尔曼的绰号）",
+  "en": "the nickname of Heinie Zimmerman, a real baseball player known for famous mistakes",
+  "ex": "Heinie Zim was remembered more for his blunders than for his skill.",
+  "note": "The two friends mention him as a talented but unreliable player."
+ },
+ "hell": {
+  "pos": "n.",
+  "ipa": "/hel/",
+  "zh": "地狱；（口语，加强语气）要命；非常",
+  "en": "hell; used as a swear word for emphasis, as in be hell or as hell",
+  "ex": "Camping in that freezing rain was hell.",
+  "note": "Wouldn't it be hell to be in town? means would it not be awful to be stuck in town? Sore as hell means extremely angry."
+ },
+ "hold his liquor": {
+  "pos": "phr.",
+  "display": "hold one's liquor",
+  "ipa": "/ˌhəʊld wʌnz ˈlɪkə/",
+  "zh": "酒量大；喝多也不失态",
+  "en": "to be able to drink a lot of alcohol without getting drunk or losing control",
+  "ex": "Uncle Tom can hold his liquor without becoming loud or foolish.",
+  "note": "Here Nick wants to seem able to drink without getting drunk and still act sensibly."
+ },
+ "hold out": {
+  "pos": "v.",
+  "display": "hold out",
+  "ipa": "/ˌhəʊld ˈaʊt/",
+  "zh": "伸出（手、杯子等）；递出",
+  "en": "to stretch out your hand or an object toward someone",
+  "ex": "She held out her cup and asked for a little more tea.",
+  "forms": [
+   "held out"
+  ]
+ },
+ "ida": {
+  "pos": "n.",
+  "display": "Ida",
+  "ipa": "/ˈaɪdə/",
+  "zh": "艾达（给斯特拉顿家帮工的姑娘）",
+  "en": "a girl who works for the Stratton family",
+  "ex": "Ida worked for a wealthy family in the next village."
+ },
+ "in passing": {
+  "pos": "phr.",
+  "display": "in passing",
+  "ipa": "/ɪn ˈpɑːsɪŋ/",
+  "zh": "经过时；顺路；顺手",
+  "en": "while going past; without stopping",
+  "ex": "She mentioned in passing that the shop would close early.",
+  "note": "Here he knocks a pan off the table while carrying the log through the kitchen."
+ },
+ "in reserve": {
+  "pos": "phr.",
+  "display": "in reserve",
+  "ipa": "/ɪn rɪˈzɜːv/",
+  "zh": "留作后备；作为退路",
+  "en": "kept back for later use; kept as a backup plan",
+  "ex": "She kept a little money in reserve for emergencies.",
+  "note": "The thought of going into town on Saturday is something he keeps in reserve, like a hidden backup plan."
+ },
+ "insist": {
+  "pos": "v.",
+  "ipa": "/ɪnˈsɪst/",
+  "zh": "坚持说；坚称",
+  "en": "to say firmly that something is true, even when others disagree",
+  "ex": "\"I locked the door,\" she insisted, although we had seen it open.",
+  "forms": [
+   "insisted"
+  ]
+ },
+ "interpose": {
+  "pos": "v.",
+  "ipa": "/ˌɪntəˈpəʊz/",
+  "zh": "插话；插进来说",
+  "en": "to say something in the middle of another person's speech",
+  "ex": "\"And don't forget the maps,\" she interposed as we packed the car.",
+  "forms": [
+   "interposed"
+  ]
+ },
+ "irrevocable": {
+  "pos": "adj.",
+  "ipa": "/ɪˈrevəkəbəl/",
+  "zh": "不可挽回的；无法改变的",
+  "en": "impossible to change or take back",
+  "ex": "Signing the contract made the decision irrevocable.",
+  "note": "A key word here: Nick realises the break-up may not be final after all."
+ },
+ "judicially": {
+  "pos": "adv.",
+  "ipa": "/dʒuːˈdɪʃəli/",
+  "zh": "像法官一样地；一本正经地审断",
+  "en": "as if you were a judge; in a solemn, fair-sounding way",
+  "ex": "He examined the two offers judicially before choosing the cheaper one.",
+  "note": "The narrator makes Bill sound like a judge giving a verdict, which is comic because Bill is drunk."
+ },
+ "jump": {
+  "pos": "v.",
+  "ipa": "/dʒʌmp/",
+  "zh": "（打猎用语）惊起（猎物）；把鸟惊飞",
+  "en": "to startle a bird or animal so that it flies up or runs out",
+  "ex": "The dog jumped a pheasant in the tall grass near the fence.",
+  "note": "Here jump means to flush game from cover, not to leap."
+ },
+ "kind intentions": {
+  "pos": "n.",
+  "display": "kind intentions",
+  "ipa": "/ˌkaɪnd ɪnˈtenʃənz/",
+  "zh": "好意；善意",
+  "en": "kind wishes or friendly intentions",
+  "ex": "Thanking someone for their kind intentions is polite even if you refuse the offer.",
+  "note": "From the drinking song quoted in the story, which jokes about thanking a host and then pouring the drink away."
+ },
+ "lighter": {
+  "pos": "adj.",
+  "ipa": "/ˈlaɪtə/",
+  "zh": "更轻松的；如释重负的",
+  "en": "feeling less worried or sad; more cheerful",
+  "ex": "After telling the truth, he felt much lighter.",
+  "note": "Here it describes how Nick's mood lifts: he feels as if a weight has been removed."
+ },
+ "liquor": {
+  "pos": "n.",
+  "ipa": "/ˈlɪkə/",
+  "zh": "烈酒；酒",
+  "en": "strong alcoholic drink such as whisky or gin",
+  "ex": "The shop on the corner sells wine, beer and stronger liquor.",
+  "note": "In American English liquor means spirits, while in British English it is a more formal word."
+ },
+ "locker": {
+  "pos": "n.",
+  "ipa": "/ˈlɒkə/",
+  "zh": "（带锁的）小橱柜；储物柜",
+  "en": "a small cupboard or storage space, often with a lock",
+  "ex": "He kept the spare keys in a small locker by the back door."
+ },
+ "loft": {
+  "pos": "n.",
+  "ipa": "/lɒft/",
+  "zh": "阁楼；顶楼",
+  "en": "an open room under the roof of a house",
+  "ex": "The children turned the dusty loft into a quiet reading room.",
+  "note": "Here it is the open upper floor where the boys sometimes sleep."
+ },
+ "lout": {
+  "pos": "n.",
+  "ipa": "/laʊt/",
+  "zh": "粗人；粗鲁无礼的人",
+  "en": "a rude, rough and stupid person",
+  "ex": "The quiet librarian disliked the loud louts who shouted in the reading room.",
+  "forms": [
+   "louts"
+  ],
+  "note": "Here Bill calls baseball a game for louts to show that fishing is superior."
+ },
+ "mackinaw coat": {
+  "pos": "n.",
+  "display": "Mackinaw coat",
+  "ipa": "/ˈmækɪnɔː ˈkəʊt/",
+  "zh": "麦基诺厚呢外套（方格厚羊毛短大衣）",
+  "en": "a heavy wool coat, often plaid, worn in cold weather",
+  "ex": "A heavy plaid Mackinaw coat hung on a hook beside the cabin entrance.",
+  "note": "Named after Mackinac Island in Michigan. Such coats were common outdoor wear in the northern United States in the early 1900s."
+ },
+ "make any difference": {
+  "pos": "phr.",
+  "display": "make any difference",
+  "ipa": "/ˌmeɪk eni ˈdɪfrəns/",
+  "zh": "有任何影响；起任何作用",
+  "en": "to matter at all; to change anything",
+  "ex": "It makes no difference to me whether we eat at home or at a restaurant."
+ },
+ "marge": {
+  "pos": "n.",
+  "display": "Marge",
+  "ipa": "/mɑːdʒ/",
+  "zh": "玛奇（玛乔丽的昵称，尼克的前女友）",
+  "en": "short for Marjorie, the young woman Nick has just broken up with",
+  "ex": "Everyone in the village knew Marge as a cheerful, hard-working girl.",
+  "note": "Bill uses the nickname; Nick himself later says the full name Marjorie at the most painful moment."
+ },
+ "marjorie": {
+  "pos": "n.",
+  "display": "Marjorie",
+  "ipa": "/ˈmɑːdʒəri/",
+  "zh": "玛乔丽（尼克的前女友）",
+  "en": "the girl Nick has just broken up with; her friends call her Marge",
+  "ex": "Marjorie wrote long letters from the coast every summer.",
+  "note": "The full name appears only in the story's most serious and painful moment."
+ },
+ "matter": {
+  "pos": "v.",
+  "ipa": "/ˈmætə/",
+  "zh": "要紧；重要",
+  "en": "to be important",
+  "ex": "It does not matter which route we take as long as we arrive before dark.",
+  "forms": [
+   "matters",
+   "mattered"
+  ],
+  "note": "That's all that matters means that is the only important thing."
+ },
+ "mcgraw": {
+  "pos": "n.",
+  "display": "McGraw",
+  "ipa": "/məˈɡrɔː/",
+  "zh": "麦格劳（纽约巨人队主教练约翰·麦格劳）",
+  "en": "John McGraw, the real-life manager of the New York Giants baseball team",
+  "ex": "McGraw was known for building strong teams and winning championships.",
+  "note": "The two friends discuss his habit of buying or trading for the best players."
+ },
+ "meadow": {
+  "pos": "n.",
+  "ipa": "/ˈmedəʊ/",
+  "zh": "草地；牧场",
+  "en": "a field of grass",
+  "ex": "Wild flowers covered the meadow in early summer."
+ },
+ "mix": {
+  "pos": "v.",
+  "ipa": "/mɪks/",
+  "zh": "混合；掺和；调和",
+  "en": "to put different things together; you can't mix oil and water means some things will never combine",
+  "ex": "Oil and water will not mix, no matter how hard you stir them."
+ },
+ "mix oil and water": {
+  "pos": "phr.",
+  "display": "mix oil and water",
+  "ipa": "/ˌmɪks ɔɪl ənd ˈwɔːtə/",
+  "zh": "（比喻）让互不相容的人或事物结合；强扭在一起",
+  "en": "to try to combine two things that can never truly unite, used as a metaphor for incompatible people or things",
+  "ex": "Their tastes are so different that pairing them on the project is like pouring oil into water and expecting them to blend."
+ },
+ "naked": {
+  "pos": "adj.",
+  "ipa": "/ˈneɪkɪd/",
+  "zh": "出鞘的；没有鞘的",
+  "en": "uncovered; here, a sword without its sheath",
+  "ex": "The museum displays a naked blade that once belonged to a soldier.",
+  "note": "A naked sword means a bare blade without its sheath, placed between the sleepers."
+ },
+ "old man": {
+  "pos": "n.",
+  "display": "old man",
+  "ipa": "/ˌəʊld ˈmæn/",
+  "zh": "老爸（口语）",
+  "en": "a person's father, used informally",
+  "ex": "My old man still works in the same workshop he opened forty years ago.",
+  "forms": [
+   "old man's"
+  ],
+  "note": "Both young men refer to their fathers as my old man."
+ },
+ "on a high plane": {
+  "pos": "phr.",
+  "display": "on a high plane",
+  "ipa": "/ɒn ə haɪ ˈpleɪn/",
+  "zh": "在高深的层面上；一本正经地（带讽意）",
+  "en": "at a high, serious, intellectual level, said here with irony",
+  "ex": "The debate moved on to a high plane once the experts took over.",
+  "note": "Plane here means level. The friends imagine their talk is noble and deep."
+ },
+ "orchard": {
+  "pos": "n.",
+  "ipa": "/ˈɔːtʃəd/",
+  "zh": "果园",
+  "en": "a piece of land where fruit trees are grown",
+  "ex": "Every autumn, the family picks apples in the orchard behind their farmhouse."
+ },
+ "oughtn't": {
+  "pos": "v.",
+  "ipa": "/ˈɔːtnt/",
+  "zh": "不应该（= ought not）",
+  "en": "ought not; should not",
+  "ex": "You oughtn't to smoke so close to the children.",
+  "note": "A contraction of ought not, common in speech."
+ },
+ "outdoors": {
+  "pos": "adv.",
+  "ipa": "/ˌaʊtˈdɔːz/",
+  "zh": "在户外；到外面去",
+  "en": "outside, in the open air",
+  "ex": "The children played outdoors until it got dark."
+ },
+ "pail": {
+  "pos": "n.",
+  "ipa": "/peɪl/",
+  "zh": "桶；提桶",
+  "en": "a bucket: a round container with a handle for carrying water",
+  "ex": "He filled the metal pail from the well behind the house."
+ },
+ "paper": {
+  "pos": "n.",
+  "ipa": "/ˈpeɪpə/",
+  "zh": "报纸",
+  "en": "a newspaper",
+  "ex": "He bought the morning paper to read the sports results.",
+  "note": "Only the paper means there was only the newspaper available to read."
+ },
+ "peat": {
+  "pos": "n.",
+  "ipa": "/piːt/",
+  "zh": "泥炭；泥煤",
+  "en": "dead plant material burned as fuel or used to dry malt for smoky whisky",
+  "ex": "The fire burned slowly because it was built from dried peat."
+ },
+ "pennant": {
+  "pos": "n.",
+  "ipa": "/ˈpenənt/",
+  "zh": "锦旗；（棒球）联赛冠军",
+  "en": "a long narrow flag; in baseball, the league championship",
+  "ex": "The players celebrated after finally winning the pennant.",
+  "note": "Win a pennant means finish first in the league."
+ },
+ "pick": {
+  "pos": "v.",
+  "ipa": "/pɪk/",
+  "zh": "挑选；猜中（获胜者）",
+  "en": "to choose; here, to choose the winning horses in a race",
+  "ex": "It is easier to pick winners when you can see the horses run.",
+  "note": "The remark is a joke about betting tips from people who never watch the races."
+ },
+ "pitcher": {
+  "pos": "n.",
+  "ipa": "/ˈpɪtʃə/",
+  "zh": "水罐；壶",
+  "en": "a large container with a handle for pouring water or another liquid",
+  "ex": "She filled the glass pitcher with iced tea and set it on the table.",
+  "note": "Here it holds water, not a baseball player."
+ },
+ "practical": {
+  "pos": "adj.",
+  "ipa": "/ˈpræktɪkəl/",
+  "zh": "实际的；实用的；行得通的",
+  "en": "sensible and useful in real life",
+  "ex": "Keeping the old bicycle was practical because he rode it to work.",
+  "note": "First it means workable in real life; later it means sensible and responsible."
+ },
+ "profound": {
+  "pos": "adj.",
+  "ipa": "/prəˈfaʊnd/",
+  "zh": "深刻的；深奥的",
+  "en": "showing deep thought or knowledge; very serious",
+  "ex": "The old fisherman made a profound remark about patience and the sea.",
+  "note": "The narrator is gently mocking the two half-drunk friends, who feel they have discovered a deep truth."
+ },
+ "rack": {
+  "pos": "n.",
+  "ipa": "/ræk/",
+  "zh": "架子；（这里指）枪架",
+  "en": "a frame or shelf for holding things; here, a gun rack on the wall",
+  "ex": "He hung his coat on the wooden rack beside the door."
+ },
+ "respectfully": {
+  "pos": "adv.",
+  "ipa": "/rɪˈspektfəli/",
+  "zh": "恭敬地；尊敬地",
+  "en": "in a way that shows respect",
+  "ex": "The students listened respectfully as the old teacher told his story."
+ },
+ "richard feverel": {
+  "pos": "n.",
+  "display": "Richard Feverel",
+  "ipa": "/ˌrɪtʃəd ˈfevərəl/",
+  "zh": "《理查德·弗维莱尔》（梅瑞狄斯的小说）",
+  "en": "a novel by George Meredith (1859), full title The Ordeal of Richard Feverel",
+  "ex": "Richard Feverel was published in 1859 and is still studied today.",
+  "note": "It is the book Bill is reading when his friend arrives."
+ },
+ "rip": {
+  "pos": "v.",
+  "ipa": "/rɪp/",
+  "zh": "撕扯；扯掉",
+  "en": "to pull or tear something away roughly and violently",
+  "ex": "The strong wind ripped the sail right off the little boat.",
+  "note": "Here the autumn wind tears the leaves from the trees, a simile for the sudden end of the relationship."
+ },
+ "roar": {
+  "pos": "v.",
+  "ipa": "/rɔː/",
+  "zh": "呼啸；轰鸣；咆哮",
+  "en": "to make a loud, deep sound",
+  "ex": "The wind roared through the chimney all night.",
+  "note": "Here the wind makes the fire burn with a loud rushing sound."
+ },
+ "rubber blankets": {
+  "pos": "n.",
+  "display": "rubber blankets",
+  "ipa": "/ˌrʌbə ˈblæŋkɪts/",
+  "zh": "橡胶防水布；防潮胶布",
+  "en": "waterproof sheets of rubberised cloth used to keep bedding dry",
+  "ex": "The campers spread rubber blankets over their beds before the storm arrived."
+ },
+ "ruin": {
+  "pos": "v.",
+  "ipa": "/ˈruːɪn/",
+  "zh": "毁掉；毁了一生",
+  "en": "to spoil or destroy someone's life or chances",
+  "ex": "Bad debts ruined the small business within a year."
+ },
+ "scotch": {
+  "pos": "n.",
+  "display": "Scotch",
+  "ipa": "/skɒtʃ/",
+  "zh": "苏格兰威士忌",
+  "en": "whisky made in Scotland, often simply called Scotch",
+  "ex": "He offered his guest a glass of Scotch after dinner.",
+  "note": "The usual American name for whisky from Scotland."
+ },
+ "screen": {
+  "pos": "n.",
+  "ipa": "/skriːn/",
+  "zh": "（壁炉前的）挡火屏",
+  "en": "a metal or wire guard placed in front of a fireplace to keep sparks in",
+  "ex": "A brass fire screen stood before the hearth to keep sparks off the carpet.",
+  "note": "Here it is a fire screen, not a cinema or computer screen."
+ },
+ "second-growth": {
+  "pos": "adj.",
+  "ipa": "/ˌsekənd ˈɡrəʊθ/",
+  "zh": "次生的；重新长出的（林木）",
+  "en": "grown again after the original trees were cut down",
+  "ex": "A strip of second-growth forest now covers the hillside that was logged decades ago."
+ },
+ "settle down": {
+  "pos": "v.",
+  "display": "settle down",
+  "ipa": "/ˌsetl ˈdaʊn/",
+  "zh": "安定下来；成家过安稳日子",
+  "en": "to start living a quiet, regular life, especially after getting married",
+  "ex": "After years of travel, they decided to settle down near the coast."
+ },
+ "shell": {
+  "pos": "n.",
+  "ipa": "/ʃel/",
+  "zh": "（猎枪的）子弹；弹壳",
+  "en": "a cartridge for a shotgun, containing gunpowder and small metal balls",
+  "ex": "He loaded the gun with fresh shells before going into the woods.",
+  "forms": [
+   "shells"
+  ]
+ },
+ "shot": {
+  "pos": "n.",
+  "ipa": "/ʃɒt/",
+  "zh": "一小杯烈酒；一口酒",
+  "en": "a small amount of strong alcohol drunk in one go",
+  "ex": "He swallowed the last shot of brandy and put down the glass.",
+  "note": "Here it means a drink, not a gunshot: one more shot, an awfully big shot."
+ },
+ "shotgun": {
+  "pos": "n.",
+  "ipa": "/ˈʃɒtɡʌn/",
+  "zh": "猎枪；霰弹枪",
+  "en": "a long gun that fires small metal balls, used for hunting birds and small animals",
+  "ex": "The farmer kept an old shotgun above the kitchen door.",
+  "forms": [
+   "shotguns"
+  ]
+ },
+ "sink": {
+  "pos": "n.",
+  "ipa": "/sɪŋk/",
+  "zh": "洗碗槽；水槽",
+  "en": "a basin with taps where dishes are washed",
+  "ex": "She poured the cold tea down the kitchen sink.",
+  "note": "In the quoted song, pouring a drink down the sink means throwing it away."
+ },
+ "slump": {
+  "pos": "v.",
+  "ipa": "/slʌmp/",
+  "zh": "瘫坐；重重地靠坐",
+  "en": "to sit or fall back heavily with no energy",
+  "ex": "After the long walk, he slumped into the nearest armchair.",
+  "forms": [
+   "slumped"
+  ]
+ },
+ "smoky": {
+  "pos": "adj.",
+  "ipa": "/ˈsməʊki/",
+  "zh": "带烟熏味的",
+  "en": "having a taste or smell like smoke",
+  "ex": "The roasted tea had a pleasant smoky flavour."
+ },
+ "soak": {
+  "pos": "v.",
+  "ipa": "/səʊk/",
+  "zh": "浸泡",
+  "en": "to leave something in liquid for a time",
+  "ex": "She left the beans soaking in a bowl of cold water overnight.",
+  "forms": [
+   "soaking"
+  ]
+ },
+ "solitary": {
+  "pos": "adj.",
+  "ipa": "/ˈsɒlɪtəri/",
+  "zh": "独自的；独饮的",
+  "en": "done alone, without other people",
+  "ex": "He enjoyed solitary walks along the river in the early morning.",
+  "note": "Solitary drinking means drinking alone."
+ },
+ "sore": {
+  "pos": "adj.",
+  "ipa": "/sɔː/",
+  "zh": "恼火的；生气的（美式口语）",
+  "en": "angry or upset, used in informal American English",
+  "ex": "She was sore about losing the match to a younger player.",
+  "note": "Sore as hell means extremely angry; here it does not mean painful."
+ },
+ "sort": {
+  "pos": "n.",
+  "ipa": "/sɔːt/",
+  "zh": "种类；同类人",
+  "en": "a type or kind; somebody of her own sort means a person of her own class or kind",
+  "ex": "He tends to spend time with his own sort of people.",
+  "note": "The phrase of her own sort suggests a suitable match from a similar background."
+ },
+ "splash": {
+  "pos": "v.",
+  "ipa": "/splæʃ/",
+  "zh": "哗啦地倒入（少量液体）；溅",
+  "en": "to pour a small amount of liquid quickly and noisily",
+  "ex": "He splashed a little milk into his coffee and stirred it.",
+  "forms": [
+   "splashed"
+  ]
+ },
+ "square-faced": {
+  "pos": "adj.",
+  "ipa": "/ˈskweə feɪst/",
+  "zh": "（瓶身）方形正面的；方肩的",
+  "en": "having a flat, square front; here describing the shape of a bottle",
+  "ex": "A square-faced bottle of amber liquid stood on the top shelf.",
+  "note": "Usually used of a person's face; here it describes the flat, square shape of the bottle."
+ },
+ "stiff": {
+  "pos": "adj.",
+  "ipa": "/stɪf/",
+  "zh": "僵硬的；发硬的",
+  "en": "hard and difficult to bend",
+  "ex": "The wet cloth froze and became stiff on the line.",
+  "note": "Here the leather shoes have become hard because they dried in front of the hot fire."
+ },
+ "strattons": {
+  "pos": "n.",
+  "display": "the Strattons",
+  "ipa": "/ˈstrætənz/",
+  "zh": "斯特拉顿家（当地一户人家）",
+  "en": "the Stratton family, for whom Ida works",
+  "ex": "The Strattons employed a young woman to help with the housework.",
+  "note": "A local family; Bill says he would never marry a girl who works for them."
+ },
+ "strike": {
+  "pos": "v.",
+  "display": "strike",
+  "ipa": "/straɪk/",
+  "zh": "（这里指）朝…走去；动身",
+  "en": "to set off in a direction; to walk toward",
+  "ex": "They struck east across the fields toward the river.",
+  "forms": [
+   "struck"
+  ],
+  "note": "Struck down toward means walked down toward; it does not mean hit."
+ },
+ "suppose": {
+  "pos": "v.",
+  "ipa": "/səˈpəʊz/",
+  "zh": "认为；料想；（I suppose not）我想不是吧",
+  "en": "to think or believe something is likely",
+  "ex": "I suppose we should leave before the traffic gets heavy.",
+  "note": "I suppose not is a quiet, hesitant way of agreeing that something is probably untrue."
+ },
+ "surf": {
+  "pos": "n.",
+  "ipa": "/sɜːf/",
+  "zh": "拍岸浪；浪花",
+  "en": "waves breaking on the shore",
+  "ex": "We sat on the rocks and listened to the surf below."
+ },
+ "swamp": {
+  "pos": "n.",
+  "ipa": "/swɒmp/",
+  "zh": "沼泽；湿地",
+  "en": "an area of soft wet land",
+  "ex": "Frogs called from the swamp behind the farmhouse."
+ },
+ "sway": {
+  "pos": "v.",
+  "ipa": "/sweɪ/",
+  "zh": "摇摆；摇晃",
+  "en": "to move slowly from side to side",
+  "ex": "The tall pines swayed gently in the evening breeze.",
+  "forms": [
+   "swayed"
+  ]
+ },
+ "sweet": {
+  "pos": "adj.",
+  "ipa": "/swiːt/",
+  "zh": "出色的；技艺高超的（旧式俚语）",
+  "en": "excellent or skilful, used in old-fashioned informal speech",
+  "ex": "The young violinist is a sweet player with a natural sense of rhythm.",
+  "note": "Here a sweet fielder means a fine, skilful fielder; it does not mean sweet-tasting."
+ },
+ "swell": {
+  "pos": "adj.",
+  "ipa": "/swel/",
+  "zh": "极好的；很棒的（旧式俚语）",
+  "en": "excellent or very good, used in old-fashioned informal speech",
+  "ex": "That was a swell evening, and everyone went home smiling.",
+  "note": "A popular slang word in the 1920s; the two friends use it repeatedly."
+ },
+ "symbol": {
+  "pos": "n.",
+  "ipa": "/ˈsɪmbəl/",
+  "zh": "象征",
+  "en": "an object or idea that stands for something else",
+  "ex": "In many cultures, the dove is a symbol of peace."
+ },
+ "ten mile point": {
+  "pos": "n.",
+  "display": "Ten Mile Point",
+  "ipa": "/ten maɪl pɔɪnt/",
+  "zh": "十里角（湖边的地名）",
+  "en": "a local place name for a piece of land extending into the lake",
+  "ex": "From the hilltop we could see the lighthouse at Ten Mile Point.",
+  "note": "Point here means a narrow piece of land jutting out into water."
+ },
+ "the dark forest": {
+  "pos": "n.",
+  "display": "The Dark Forest",
+  "ipa": "/ðə dɑːk ˈfɒrɪst/",
+  "zh": "《黑森林》（休·沃波尔的小说）",
+  "en": "a novel by Hugh Walpole (1916) set in Russia",
+  "ex": "The Dark Forest is a novel set in Russia before the revolution."
+ },
+ "the flying inn": {
+  "pos": "n.",
+  "display": "The Flying Inn",
+  "ipa": "/ðə ˈflaɪɪŋ ɪn/",
+  "zh": "《飞翔的客栈》（切斯特顿的小说）",
+  "en": "a comic novel by G. K. Chesterton (1914) that contains drinking songs",
+  "ex": "The Flying Inn includes several songs that readers still quote."
+ },
+ "the forest lovers": {
+  "pos": "n.",
+  "display": "The Forest Lovers",
+  "ipa": "/ðə ˈfɒrɪst ˈlʌvəz/",
+  "zh": "《森林恋人》（休利特的小说）",
+  "en": "a romance novel by Maurice Hewlett (1898)",
+  "ex": "The Forest Lovers is an old romance that the two friends both remember.",
+  "note": "A couple in the novel sleep with a naked sword between them to stay chaste."
+ },
+ "thoroughly": {
+  "pos": "adv.",
+  "ipa": "/ˈθʌrəli/",
+  "zh": "完全地；彻底地；十足地",
+  "en": "completely and carefully",
+  "ex": "Before the trip, she thoroughly cleaned the whole kitchen.",
+  "note": "He had been thoroughly practical means he believed he had behaved in a completely sensible, capable way."
+ },
+ "three-day blow": {
+  "pos": "n.",
+  "display": "three-day blow",
+  "ipa": "/ˌθriː deɪ ˈbləʊ/",
+  "zh": "连刮三天的暴风；三日大风",
+  "en": "a strong windstorm that lasts about three days",
+  "ex": "After the three-day blow, broken branches covered the garden.",
+  "forms": [
+   "three-day blows"
+  ],
+  "note": "The title comes from this phrase; Bill says the wind will blow like that for three days."
+ },
+ "thud": {
+  "pos": "n.",
+  "ipa": "/θʌd/",
+  "zh": "砰的一声；沉闷的响声",
+  "en": "a dull, heavy sound, like something falling or a distant gunshot",
+  "ex": "The falling box landed with a heavy thud on the floorboards."
+ },
+ "timber": {
+  "pos": "n.",
+  "ipa": "/ˈtɪmbə/",
+  "zh": "树木；林木",
+  "en": "trees growing in a forest",
+  "ex": "Tall timber surrounded the cabin on every side.",
+  "note": "In second-growth timber it means standing trees, not cut wood for building."
+ },
+ "touch a drop": {
+  "pos": "phr.",
+  "display": "touch a drop",
+  "ipa": "/ˌtʌtʃ ə ˈdrɒp/",
+  "zh": "沾酒；喝一点酒",
+  "en": "to drink even a small amount of alcohol",
+  "ex": "He has not touched a drop since he left the navy.",
+  "forms": [
+   "touched a drop"
+  ],
+  "note": "Never touched a drop means never drank any alcohol at all."
+ },
+ "tough": {
+  "pos": "adj.",
+  "ipa": "/tʌf/",
+  "zh": "艰难的；困苦的",
+  "en": "difficult and full of problems",
+  "ex": "After losing his job, he went through a tough year.",
+  "note": "Dad's had a tough time means his father has had a hard life."
+ },
+ "trade": {
+  "pos": "v.",
+  "ipa": "/treɪd/",
+  "zh": "（棒球）交换球员；交易",
+  "en": "to exchange; in baseball, to move a player from one team to another",
+  "ex": "The club traded its best pitcher for two young players."
+ },
+ "tragic": {
+  "pos": "adj.",
+  "ipa": "/ˈtrædʒɪk/",
+  "zh": "悲惨的；悲剧般的；天塌下来似的",
+  "en": "very sad, like a tragedy",
+  "ex": "The loss of the old theatre was a tragic event for the town.",
+  "note": "Outside, no longer so tragic means the heartbreak feels smaller in the fresh wind."
+ },
+ "train wreck": {
+  "pos": "n.",
+  "ipa": "/ˈtreɪn rek/",
+  "zh": "火车失事；火车事故",
+  "en": "a serious railway accident in which a train crashes",
+  "ex": "The storm caused a train wreck that closed the line for days.",
+  "note": "Here it refers to a real accident that interrupted a good season long ago."
+ },
+ "voix": {
+  "pos": "n.",
+  "display": "'Voix",
+  "ipa": "/vwɑː/",
+  "zh": "夏勒瓦（夏勒瓦镇的简称，密歇根州）",
+  "en": "short for Charlevoix, a lakeside town in northern Michigan",
+  "ex": "The boys often went fishing at the 'Voix in summer.",
+  "note": "Local speech shortens Charlevoix to 'Voix."
+ },
+ "wagner apple": {
+  "pos": "n.",
+  "display": "Wagner apple",
+  "ipa": "/ˈwæɡnə ˈæpəl/",
+  "zh": "瓦格纳苹果（一种红皮苹果）",
+  "en": "a red-skinned variety of apple",
+  "ex": "The market stall sold crisp Wagner apples alongside pears and plums.",
+  "note": "Wagner is the name of the apple variety, not a person in the story."
+ },
+ "walpole": {
+  "pos": "n.",
+  "display": "Walpole",
+  "ipa": "/ˈwɔːlpəʊl/",
+  "zh": "休·沃波尔（英国小说家）",
+  "en": "Hugh Walpole (1884-1941), a popular English novelist",
+  "ex": "Walpole wrote several well-known novels in the early twentieth century."
+ },
+ "watch yourself": {
+  "pos": "phr.",
+  "display": "watch yourself",
+  "ipa": "/ˈwɒtʃ jəˈself/",
+  "zh": "当心；管住自己；检点言行",
+  "en": "to be careful about what you do or say; to control yourself",
+  "ex": "Watch yourself when you speak to the manager about the mistake.",
+  "forms": [
+   "watch myself"
+  ],
+  "note": "Bill warns Nick to be careful in town; Nick answers that he will keep himself under control."
+ },
+ "way out": {
+  "pos": "n.",
+  "display": "way out",
+  "ipa": "/ˌweɪ ˈaʊt/",
+  "zh": "出路；脱身之计；解决之道",
+  "en": "a way to escape from a difficult situation; a solution",
+  "ex": "Even when the situation looked hopeless, she believed there was a way out."
+ },
+ "wemedge": {
+  "pos": "n.",
+  "display": "Wemedge",
+  "ipa": "/ˈwemɪdʒ/",
+  "zh": "韦米奇（比尔对尼克的绰号）",
+  "en": "a private nickname that Bill uses for his friend Nick",
+  "ex": "\"Ready for the trip, Wemedge?\" his friend called from the doorway.",
+  "note": "A made-up nickname; the author never explains its meaning."
+ },
+ "whisky": {
+  "pos": "n.",
+  "ipa": "/ˈwɪski/",
+  "zh": "威士忌",
+  "en": "a strong alcoholic drink made from grain",
+  "ex": "He poured a little whisky into a glass and added hot water.",
+  "note": "British spelling; American English often writes whiskey."
+ },
+ "wild": {
+  "pos": "adj.",
+  "ipa": "/waɪld/",
+  "zh": "放纵的；行为出格的",
+  "en": "living freely and recklessly, going out and having too much fun",
+  "ex": "He was a little wild in his youth, but he settled down later.",
+  "note": "Here it means living it up or behaving recklessly sometimes, not being angry."
+ },
+ "wink": {
+  "pos": "v.",
+  "ipa": "/wɪŋk/",
+  "zh": "眨眼（示意）；使眼色",
+  "en": "to close one eye quickly, usually as a friendly or playful signal",
+  "ex": "The old man winked at me as he handed over the parcel.",
+  "forms": [
+   "winked"
+  ]
+ },
+ "wise": {
+  "pos": "adj.",
+  "ipa": "/waɪz/",
+  "zh": "明智的；聪明的",
+  "en": "having or showing good judgement; sensible",
+  "ex": "It was wise of her to save some money before moving to the city.",
+  "note": "Bill praises Nick for ending the relationship."
+ },
+ "woodcock": {
+  "pos": "n.",
+  "ipa": "/ˈwʊdkɒk/",
+  "zh": "丘鹬（一种猎鸟）",
+  "en": "a small brown game bird with a long bill, hunted in autumn",
+  "ex": "A woodcock rose suddenly from the wet grass beside the stream."
+ },
+ "work out": {
+  "pos": "v.",
+  "display": "work out",
+  "ipa": "/ˌwɜːk ˈaʊt/",
+  "zh": "发展；结果是；事情就是这样",
+  "en": "to develop or end in a particular way",
+  "ex": "Nobody knew how the plan would work out in the end.",
+  "forms": [
+   "works out"
+  ],
+  "note": "That's the way it works out means that is simply how things turn out."
+ },
+ "world series": {
+  "pos": "n.",
+  "display": "World Series",
+  "ipa": "/ˌwɜːld ˈsɪəriːz/",
+  "zh": "世界大赛（美国职业棒球年度总冠军赛）",
+  "en": "the annual championship series of American professional baseball",
+  "ex": "Whole families gathered around the radio to listen to the World Series."
+ },
+ "yup": {
+  "pos": "interj.",
+  "display": "Yup",
+  "ipa": "/jʌp/",
+  "zh": "是啊；对（美式口语）",
+  "en": "an informal American way of saying yes",
+  "ex": "\"Coming with us?\" \"Yup,\" she said, pulling on her boots."
+ }
 }
