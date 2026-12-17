@@ -32,5 +32,22 @@ window.LIBRARY_INDEX = [
   ],
   "wordCount": 3131,
   "glossaryCount": 192
+ },
+ {
+  "id": "the-book-of-jonah",
+  "number": 3,
+  "title": "The Book of Jonah",
+  "author": "Anon.",
+  "year": "c. 400 BCE",
+  "setting": "Ancient Near East",
+  "blurb": "A reluctant prophet is told to warn a wicked city, sails the other way, is swallowed by a great fish, and then sulks when the city repents and is spared.",
+  "accent": "#1f3a5f",
+  "tags": [
+   "Parable",
+   "Mercy",
+   "Repentance"
+  ],
+  "wordCount": 1320,
+  "glossaryCount": 135
  }
 ];

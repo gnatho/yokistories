@@ -341,6 +341,67 @@ try {
   })()`);
   await sleep(400);
 
+  // ---- Story 3: The Book of Jonah
+  await viewport(390, 844, true);
+  await send('Page.navigate', { url: PAGE + '#/read/the-book-of-jonah' });
+  await waitFor('#storyBody .w');
+  await sleep(500);
+  results.s3 = {};
+  results.s3.title = await evaluate(`document.querySelector('.story-head h1').textContent`);
+  results.s3.byline = await evaluate(`document.querySelector('.byline').textContent`);
+  results.s3.highlighted = await evaluate(`document.querySelectorAll('#storyBody .w').length`);
+  results.s3.blocks = await evaluate(`document.querySelectorAll('#storyBody p').length`);
+  results.s3.firstParagraph = await evaluate(`document.querySelector('#storyBody p').textContent.slice(0,90)`);
+  files.push(await shot('s3-reader-mobile-top'));
+
+  results.s3.gourd = await evaluate(`(() => {
+    const w = [...document.querySelectorAll('#storyBody .w')].find(x => x.dataset.k === 'gourd');
+    if (!w) return null;
+    w.scrollIntoView({ block: 'center' });
+    w.click();
+    return {
+      word: document.querySelector('#sheetWord').textContent,
+      ipa: document.querySelector('#sheetIpa').textContent,
+      ipaShown: !document.querySelector('#sheetIpa').hidden,
+      zh: document.querySelector('#sheetZh').textContent,
+      ctx: document.querySelector('#sheetCtx').textContent,
+      ctxShown: !document.querySelector('#sheetCtxWrap').hidden,
+      mark: (document.querySelector('#sheetCtx mark.ctx-mark') || {}).textContent || '',
+      en: document.querySelector('#sheetEn').textContent
+    };
+  })()`);
+  await sleep(500);
+  files.push(await shot('s3-sheet-gourd-mobile'));
+  await evaluate(`document.querySelector('#sheetClose').click()`);
+  await sleep(300);
+
+  results.s3.phrase = await evaluate(`(() => {
+    const w = [...document.querySelectorAll('#storyBody .w')].find(x => x.dataset.k === 'cast lots');
+    if (!w) return null;
+    w.scrollIntoView({ block: 'center' });
+    w.click();
+    return {
+      form: w.textContent,
+      word: document.querySelector('#sheetWord').textContent,
+      ipa: document.querySelector('#sheetIpa').textContent,
+      ctx: document.querySelector('#sheetCtx').textContent,
+      mark: (document.querySelector('#sheetCtx mark.ctx-mark') || {}).textContent || '',
+      dims: [...document.querySelectorAll('#sheetCtx .ctx-dim')].map(x => x.textContent)
+    };
+  })()`);
+  await sleep(500);
+  files.push(await shot('s3-sheet-phrase-mobile'));
+  await evaluate(`document.querySelector('#sheetClose').click()`);
+  await sleep(300);
+
+  // library shows three stories
+  await evaluate(`document.querySelector('#btnBack').click()`);
+  await waitFor('.card[href]');
+  await sleep(400);
+  results.libraryCards = await evaluate(`document.querySelectorAll('.card[href]').length`);
+  results.libraryLabels = await evaluate(`[...document.querySelectorAll('.card[href]')].map(x => x.getAttribute('aria-label'))`);
+  files.push(await shot('lib-three-mobile', true));
+
   results.errors = consoleErrors;
   results.files = files;
   console.log(JSON.stringify(results, null, 1));

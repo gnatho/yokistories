@@ -20,5 +20,16 @@
     "blurb": "A cold autumn storm traps two friends in a cabin with a bottle of whisky. As they talk about baseball, books and fishing, Nick tries to talk himself into believing he is over the girl he just lost.",
     "accent": "#8a3f2a",
     "tags": ["Friendship", "Heartbreak", "Coming of age"]
+  },
+  {
+    "id": "the-book-of-jonah",
+    "number": 3,
+    "title": "The Book of Jonah",
+    "author": "Anon.",
+    "year": "c. 400 BCE",
+    "setting": "Ancient Near East",
+    "blurb": "A reluctant prophet is told to warn a wicked city, sails the other way, is swallowed by a great fish, and then sulks when the city repents and is spared.",
+    "accent": "#1f3a5f",
+    "tags": ["Parable", "Mercy", "Repentance"]
   }
 ]
