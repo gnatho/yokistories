@@ -1,370 +1,462 @@
 {
- "accord": {
-  "pos": "n./v.",
-  "ipa": "/əˈkɒːd/",
-  "zh": "一致, 调和, 协定；给与, 使一致",
-  "en": "concurrence of opinion; sympathetic compatibility",
-  "ex": "We are in accord with your proposal.",
-  "forms": [
-   "according"
-  ]
- },
- "anxious": {
+ "mysterious": {
   "pos": "adj.",
-  "ipa": "/ˈæŋʃəs/",
-  "zh": "忧虑的, 发愁的, 渴望的",
-  "en": "eagerly desirous; causing or fraught with or showing anxiety",
-  "ex": "Cast anxious glances behind her."
+  "ipa": "/mɪˈstɪəriəs/",
+  "zh": "神秘的，离奇的",
+  "en": "difficult to explain or understand, strange and puzzling",
+  "ex": "A mysterious light flickered far out across the frozen lake."
  },
- "bitter": {
-  "pos": "adj./adv.",
-  "ipa": "/ˈbitə/",
-  "zh": "苦的, 痛苦的, 怀恨的；刺骨",
-  "en": "very difficult to accept or bear; English term for a dry sharp-tasting ale with strong flavor of hops (usually on draft)",
-  "ex": "Bitter about the divorce."
- },
- "blind": {
-  "pos": "n./adj.",
-  "ipa": "/blaind/",
-  "zh": "蒙蔽物, 窗帘；盲目的, 瞎的, 不加思考的",
-  "en": "people who have severe visual impairments, considered as a group; a hiding place sometimes used by hunters (especially duck hunters)",
-  "ex": "He waited impatiently in the blind."
- },
- "cave": {
-  "pos": "n./v.",
-  "ipa": "/keiv/",
-  "zh": "洞, 穴；凹陷, 塌落",
-  "en": "a geological formation consisting of an underground enclosure with access from the surface of the ground or from the sea; hollow out as if making a cave or opening",
-  "ex": "This cave is still shown."
- },
- "cloth": {
+ "Pied Piper": {
   "pos": "n.",
-  "ipa": "/klɒːθ. klɒθ/",
-  "zh": "布料, 织品, 布",
-  "en": "artifact made by weaving or felting or knitting or crocheting natural or synthetic fibers",
-  "ex": "Woven cloth originated in Mesopotamia around 5000 BC."
+  "ipa": "/ˌpaɪd ˈpaɪpə/",
+  "zh": "彩衣吹笛人",
+  "en": "a mysterious musician of legend who lures people away by playing a pipe",
+  "ex": "In many old tales, a Pied Piper appears to lead people away with enchanted music."
  },
- "clothe": {
+ "piper": {
+  "pos": "n.",
+  "ipa": "/ˈpaɪpə/",
+  "zh": "吹笛人，吹奏者",
+  "en": "a person who plays the pipe",
+  "ex": "The village piper played a lively tune as the dancers circled."
+ },
+ "ratcatcher": {
+  "pos": "n.",
+  "ipa": "/ˈrætˌkætʃə/",
+  "zh": "捕鼠人",
+  "en": "a person whose job is catching rats",
+  "ex": "In medieval towns, a ratcatcher was sometimes paid for every tail he collected."
+ },
+ "rid": {
   "pos": "v.",
-  "ipa": "/kləuð/",
-  "zh": "给...穿衣, 盖上, 赋予",
-  "en": "cover as if with clothing",
-  "ex": "He always bought his clothes at the same store.",
+  "ipa": "/rɪd/",
+  "zh": "使摆脱，清除",
+  "en": "to free someone or a place from something unwanted",
+  "ex": "A thorough cleaning finally rid the kitchen of ants."
+ },
+ "strike a deal": {
+  "pos": "phr.",
+  "ipa": "/ˌstraɪk ə ˈdiːl/",
+  "zh": "达成协议，成交",
+  "en": "to reach a firm agreement, especially in business",
+  "ex": "After a long argument, the neighbours struck a deal over the shared fence.",
   "forms": [
-   "clothes"
+   "struck a deal"
   ]
  },
- "coin": {
-  "pos": "n./v.",
-  "ipa": "/kɒin/",
-  "zh": "硬币, 金钱, 货币；铸币, 创造, 杜撰",
-  "en": "a flat metal piece (usually a disc) used as money; make up",
-  "ex": "Coin phrases or words."
- },
- "costume": {
+ "sum": {
   "pos": "n.",
-  "ipa": "/ˈkɒstjuːm/",
-  "zh": "装束, 服装",
-  "en": "the attire worn in a play or at a fancy dress ball; unusual or period attire not characteristic of or appropriate to the time and place",
-  "ex": "He wore his national costume."
+  "ipa": "/sʌm/",
+  "zh": "金额，款项",
+  "en": "an amount of money",
+  "ex": "The dealer refused to lower the sum he was asking for the car."
  },
- "dreadful": {
-  "pos": "adj.",
-  "ipa": "/ˈdredful/",
-  "zh": "可怕的",
-  "en": "very unpleasant",
-  "ex": "…others say it was at noon), now dressed in a hunter's costume, with a dreadful look on his face and wearing a strange red hat."
+ "fife": {
+  "pos": "n.",
+  "ipa": "/faɪf/",
+  "zh": "横笛（小笛）",
+  "en": "a small, high-pitched flute used in marching bands",
+  "ex": "The band's small fife rang out above the drums."
  },
  "drown": {
   "pos": "v.",
-  "ipa": "/draun/",
-  "zh": "淹死；把...淹死, 淹没",
-  "en": "get rid of as if by submerging; die from being submerged in water, getting water into the lungs, and asphyxiating",
-  "ex": "I was drowned in work.",
+  "ipa": "/draʊn/",
+  "zh": "淹死，溺水",
+  "en": "to die or be killed by being underwater too long",
+  "ex": "Two hikers almost drowned when the river rose suddenly.",
   "forms": [
    "drowned"
   ]
  },
- "eighteenth": {
-  "pos": "num.",
-  "ipa": "/eiˈtiːnθ/",
-  "zh": "第十八, 十八分之一",
-  "en": "position 18 in a countable series of things; coming next after the seventeenth in position",
-  "ex": "Until the middle of the eighteenth century, and probably still today, the street through which the child…"
- },
- "erect": {
-  "pos": "adj./v.",
-  "ipa": "/iˈrekt/",
-  "zh": "直立的, 竖立的, 笔直的；使竖立, 使直立, 树立",
-  "en": "upright in position or posture",
-  "ex": "For a dog, an erect tail indicates aggression.",
+ "pull up": {
+  "pos": "phr.",
+  "ipa": "/ˌpʊl ˈʌp/",
+  "zh": "拉起，提起（衣服）",
+  "en": "to lift and hold up clothing, here to keep it out of the water",
+  "ex": "She pulled up her sleeves and began washing the dishes.",
   "forms": [
-   "erected"
+   "pulled up"
   ]
  },
+ "plague": {
+  "pos": "n.",
+  "ipa": "/pleɪɡ/",
+  "zh": "瘟疫；（此指）鼠患",
+  "en": "a widespread disaster or pestilence, here the rat and mouse infestation",
+  "ex": "A plague of locusts stripped the fields bare in a single afternoon."
+ },
+ "regret": {
+  "pos": "v.",
+  "ipa": "/rɪˈɡret/",
+  "zh": "后悔，懊悔",
+  "en": "to feel sorry about something one has done",
+  "ex": "He deeply regretted sending the angry email.",
+  "forms": [
+   "regreted"
+  ],
+  "note": "Spelled 'regreted' in the source text."
+ },
  "excuse": {
-  "pos": "v./n.",
-  "ipa": "/ikˈskjuːz/",
-  "zh": "原谅, 申辩, 做为...的托辞；致歉, 理由, 饶恕",
-  "en": "a defense of some offensive behavior or some failure to keep a promise etc.; a note explaining an absence",
-  "ex": "Please excuse my dirty hands.",
+  "pos": "n.",
+  "ipa": "/ɪkˈskjuːs/",
+  "zh": "借口，托辞",
+  "en": "a reason given to justify a fault or avoid blame",
+  "ex": "She gave a flimsy excuse for missing the meeting.",
   "forms": [
    "excuses"
   ]
  },
- "fetch": {
-  "pos": "n./v.",
-  "ipa": "/fetʃ/",
-  "zh": "取得, 拿, 诡计；接来, 取来, 售得",
-  "en": "the action of fetching; be sold for a certain price",
-  "ex": "The devil will fetch you!"
- },
- "fife": {
-  "pos": "n./v.",
-  "ipa": "/faif/",
-  "zh": "横笛, 吹横笛",
-  "en": "a small high-pitched flute similar to a piccolo; has a shrill tone and is used chiefly to accompany drums in a marching band",
-  "ex": "The ratcatcher then took a small fife from his pocket and began to blow on it."
- },
- "hunter": {
-  "pos": "n.",
-  "ipa": "/ˈhʌntə/",
-  "zh": "猎人, 猎犬, 追求者",
-  "en": "someone who hunts game; a person who searches for something",
-  "ex": "…orning at seven o'clock (others say it was at noon), now dressed in a hunter's costume, with a dreadful look on his face and wearing a strange red h…",
-  "forms": [
-   "hunter's"
-  ]
- },
- "inquire": {
-  "pos": "v.",
-  "ipa": "/inˈkwaiə/",
-  "zh": "询问, 问明, 查究",
-  "en": "inquire about; have a wish or desire to know something",
-  "ex": "Inquire into the disappearance of the rich old lady.",
-  "forms": [
-   "inquiring"
-  ]
- },
- "inscribe": {
-  "pos": "v.",
-  "ipa": "/inˈskraib/",
-  "zh": "登记, 铭记于, 题写",
-  "en": "draw within a figure so as to touch in as many places as possible; write, engrave, or print as a lasting record",
-  "ex": "The following lines were inscribed on the town hall:",
-  "forms": [
-   "inscribed"
-  ]
- },
- "inscription": {
-  "pos": "n.",
-  "ipa": "/inˈskripʃən/",
-  "zh": "题字, 碑铭",
-  "en": "letters inscribed (especially words engraved or carved) on something; the activity of inscribing (especially carving or engraving) letters or words",
-  "ex": "The accompanying inscription has become largely illegible."
- },
- "lag": {
-  "pos": "n./adj.",
-  "ipa": "/læg/",
-  "zh": "落后, 囚犯, 迟延；最后的",
-  "en": "hang (back) or fall (behind) in movement, progress, development, etc.; throw or pitch at a mark, as with coins",
-  "ex": "Two, as some say, had lagged behind and came back.",
-  "forms": [
-   "lagged"
-  ]
- },
- "magician": {
-  "pos": "n.",
-  "ipa": "/məˈdʒiʃən/",
-  "zh": "魔术家, 幻术家, 术士",
-  "en": "someone who performs magic tricks to amuse an audience",
-  "ex": "[This gate was built 272 years after the magician led the 130 children from the city."
- },
- "mayor": {
-  "pos": "n.",
-  "ipa": "/ˈmeə/",
-  "zh": "市长",
-  "en": "the head of a city government",
-  "ex": "Among them was the mayor's grown daughter.",
-  "forms": [
-   "mayor's"
-  ]
- },
- "messenger": {
-  "pos": "n.",
-  "ipa": "/ˈmesindʒə/",
-  "zh": "报信者, 使者",
-  "en": "a person who carries a message",
-  "ex": "Within the hour messengers were sent everywhere by water and by land inquiring if the children – or any of them – had been seen, but it was all for naught.",
-  "forms": [
-   "messengers"
-  ]
- },
- "mint": {
-  "pos": "n./v.",
-  "ipa": "/mint/",
-  "zh": "薄荷, 造币厂, 巨额；铸造, 铸币, 制造",
-  "en": "any north temperate plant of the genus Mentha with aromatic leaves and small mauve flowers; any member of the mint family of plants",
-  "ex": "He made a mint on the stock market.",
-  "forms": [
-   "minted"
-  ]
- },
- "monument": {
-  "pos": "n.",
-  "ipa": "/ˈmɒnjumənt/",
-  "zh": "纪念碑, 纪念物, 石碑",
-  "en": "an important site that is marked and preserved as public property",
-  "ex": "Two stone monuments in the form of crosses have been erected there, one on the left side and one on the right.",
-  "forms": [
-   "monuments"
-  ]
- },
- "mouse": {
-  "pos": "n./v.",
-  "ipa": "/maus/",
-  "zh": "老鼠, 胆小羞怯的人, 鼠标；捕鼠, 窥探",
-  "en": "any of numerous small rodents typically resembling diminutive rats having pointed snouts and small ears on elongated bodies with slender usually hairless tails; person…",
-  "ex": "A mouse takes much more room than a trackball.",
-  "forms": [
-   "mice"
-  ]
- },
- "musician": {
-  "pos": "n.",
-  "ipa": "/mjuːˈziʃən/",
-  "zh": "音乐家, 乐师, 作曲家",
-  "en": "someone who plays a musical instrument (as a profession); artist who composes or conducts music as a profession",
-  "ex": "Indeed, when a bridal procession on its way to church crossed this street, the musicians would have to stop playing.",
-  "forms": [
-   "musicians"
-  ]
- },
- "mute": {
-  "pos": "n./adj.",
-  "ipa": "/mjuːt/",
-  "zh": "哑子, 哑音字母, 弱音器；哑的, 无声的, 沉默的",
-  "en": "a deaf person who is unable to speak; a device used to soften the tone of a musical instrument",
-  "ex": "One of them was blind and the other mute."
- },
- "mysterious": {
+ "bitter": {
   "pos": "adj.",
-  "ipa": "/misˈtiəriəs/",
-  "zh": "神秘的, 难解的, 不可思议的",
-  "en": "having an import not apparent to the senses nor obvious to the intelligence; beyond ordinary understanding",
-  "ex": "In its mysterious past it encompasses all the dim origins of life."
+  "ipa": "/ˈbɪtə/",
+  "zh": "愤懑的，怨恨的",
+  "en": "feeling angry and resentful about unfair treatment",
+  "ex": "He grew bitter after years of being passed over for promotion."
  },
- "noon": {
+ "costume": {
   "pos": "n.",
-  "ipa": "/nuːn/",
-  "zh": "正午, 中午, 全盛期",
-  "en": "the middle of the day",
-  "ex": "…ul's Day, early in the morning at seven o'clock (others say it was at noon), now dressed in a hunter's costume, with a dreadful look on his face…"
+  "ipa": "/ˈkɒstjuːm/",
+  "zh": "装束，服装",
+  "en": "clothes worn to look like someone or something else",
+  "ex": "The actors wore period costumes made of heavy velvet."
  },
- "numb": {
-  "pos": "adj./v.",
-  "ipa": "/nʌm/",
-  "zh": "麻木的, 失去知觉的；使麻木, 使昏迷, 使失去知觉",
-  "en": "make numb or insensitive; so frightened as to be unable to move; stunned or paralyzed with terror; petrified",
-  "ex": "Too numb with fear to move.",
-  "forms": [
-   "number"
-  ]
+ "dreadful": {
+  "pos": "adj.",
+  "ipa": "/ˈdredfl/",
+  "zh": "可怕的，骇人的",
+  "en": "extremely unpleasant, frightening, or alarming",
+  "ex": "A dreadful silence followed the loud crash from the cellar."
  },
- "o'clock": {
-  "pos": "n.",
-  "ipa": "/əˈklɔk/",
-  "zh": "...点钟, 钟头",
-  "en": "according to the clock",
-  "ex": "It's three o'clock in Tokyo now."
- },
- "piper": {
-  "pos": "n.",
-  "ipa": "/ˈpaipə/",
-  "zh": "吹笛者, 风笛手, 管乐器吹奏者",
-  "en": "someone who plays the bagpipe; type genus of the Piperaceae: large genus of chiefly climbing tropical shrubs",
-  "ex": "He was wearing a coat of many colored, bright cloth, for which reason he was called the Pied Piper."
- },
- "plague": {
-  "pos": "n./v.",
-  "ipa": "/pleig/",
-  "zh": "瘟疫, 天罚, 麻烦；折磨, 使苦恼, 使得灾祸",
-  "en": "a serious (sometimes fatal) infection of rodents caused by Yersinia pestis and accidentally transmitted to humans by the bite of a flea that has bitten an infected…",
-  "ex": "A plague of grasshoppers."
- },
- "portray": {
+ "sound": {
   "pos": "v.",
-  "ipa": "/pɒːˈtrei/",
-  "zh": "描绘, 描写, 描绘...的肖像",
-  "en": "portray in words; make a portrait of",
-  "ex": "Goya wanted to portray his mistress, the Duchess of Alba.",
+  "ipa": "/saʊnd/",
+  "zh": "吹响（乐器）",
+  "en": "to make a musical instrument produce a sound",
+  "ex": "The bugler sounded the call at dawn.",
   "forms": [
-   "portrayed"
+   "sounded"
   ]
  },
- "procession": {
+ "swarm": {
   "pos": "n.",
-  "ipa": "/prəˈseʃən/",
-  "zh": "队伍, 连续, 列队行进",
-  "en": "the group action of a collection of people or animals or vehicles moving ahead in more or less regular formation",
-  "ex": "The doctrine of the procession of the Holy Spirit from the Father and the Son."
+  "ipa": "/swɔːm/",
+  "zh": "一大群，蜂拥的人群",
+  "en": "a large, dense group of people or creatures moving together",
+  "ex": "A swarm of tourists poured off the ferry."
  },
- "rat": {
-  "pos": "n./v.",
-  "ipa": "/ræt/",
-  "zh": "鼠, 卑鄙的人, 破坏者；捕鼠, 变节",
-  "en": "any of various long-tailed rodents similar to but larger than a mouse; a pad (usually made of hair) worn as part of a woman's coiffure",
-  "ex": "He claimed to be a ratcatcher, and he promised that for a certain sum that he would rid the city of all mice and rats.",
-  "forms": [
-   "rats"
-  ]
+ "grown": {
+  "pos": "adj.",
+  "ipa": "/ɡrəʊn/",
+  "zh": "成年的，长大的",
+  "en": "having reached adult size or age",
+  "ex": "Their grown son still lives in the flat upstairs."
  },
- "register": {
-  "pos": "n./v.",
-  "ipa": "/ˈredʒistə/",
-  "zh": "寄存器, 记录, 登记簿；注册, 提示, 表达",
-  "en": "an official written record of names or events or transactions; the timbre that is characteristic of a certain range and manner of production of the human voice or of…",
-  "ex": "The citizens of Hameln recorded this event in their town register, and they came to date all their proclamations according to the years and days since the loss of their children."
- },
- "regret": {
-  "pos": "n./v.",
-  "ipa": "/riˈgret/",
-  "zh": "遗憾, 后悔, 悔恨；为...感到遗憾, 惋惜, 懊悔",
-  "en": "feel sad about the loss or absence of; decline formally or politely",
-  "ex": "I regret I can't come to the party.",
-  "forms": [
-   "regreted"
-  ]
- },
- "rid": {
-  "pos": "v.",
-  "ipa": "/rid/",
-  "zh": "免除, 以...清除, 使获自由",
-  "en": "relieve from",
-  "ex": "Rid the house of pests."
+ "in droves": {
+  "pos": "phr.",
+  "ipa": "/ɪn ˈdrəʊvz/",
+  "zh": "成群结队地，大批地",
+  "en": "in large numbers at the same time",
+  "ex": "Bargain hunters arrived in droves when the store announced its final sale."
  },
  "sob": {
   "pos": "v.",
   "ipa": "/sɒb/",
-  "zh": "啜泣, 呜咽；哭诉, 哭得使",
-  "en": "weep convulsively; convulsive gasp made while weeping",
-  "ex": "The mothers cried out and sobbed pitifully.",
+  "zh": "啜泣，抽噎",
+  "en": "to cry with short, uneven breaths",
+  "ex": "The child sobbed when his balloon floated away.",
   "forms": [
    "sobbed"
   ]
  },
- "swarm": {
-  "pos": "n./v.",
-  "ipa": "/swɒːm/",
-  "zh": "群, 大群, 蜂群；分群, 群集, 聚集一块",
-  "en": "a group of many things in the air or on the ground",
-  "ex": "A swarm of insects obscured the light."
+ "pitifully": {
+  "pos": "adv.",
+  "ipa": "/ˈpɪtɪfəli/",
+  "zh": "可怜地，凄惨地",
+  "en": "in a way that arouses pity",
+  "ex": "The stray puppy whined pitifully beside the road."
+ },
+ "inquire": {
+  "pos": "v.",
+  "ipa": "/ɪnˈkwaɪə/",
+  "zh": "询问，打听",
+  "en": "to ask for information",
+  "ex": "A clerk inquired whether we had brought the right forms.",
+  "forms": [
+   "inquiring"
+  ]
+ },
+ "messenger": {
+  "pos": "n.",
+  "ipa": "/ˈmesɪndʒə/",
+  "zh": "信使，报信者",
+  "en": "a person carrying a message",
+  "ex": "A palace messenger rode all night with the urgent letter.",
+  "forms": [
+   "messengers"
+  ]
+ },
+ "all for naught": {
+  "pos": "phr.",
+  "ipa": "/ˌɔːl fə ˈnɔːt/",
+  "zh": "徒劳无功，白费",
+  "en": "in vain, with no success at all",
+  "ex": "Their months of preparation were all for naught."
+ },
+ "lag behind": {
+  "pos": "phr.",
+  "ipa": "/ˌlæɡ bɪˈhaɪnd/",
+  "zh": "落在后面，掉队",
+  "en": "to fall behind others in movement",
+  "ex": "One tired walker lagged behind and soon lost sight of the group.",
+  "forms": [
+   "lagged behind"
+  ]
+ },
+ "mute": {
+  "pos": "adj.",
+  "ipa": "/mjuːt/",
+  "zh": "哑的，不能说话的",
+  "en": "unable to speak",
+  "ex": "A childhood illness left the poet mute for a year."
+ },
+ "point out": {
+  "pos": "phr.",
+  "ipa": "/ˌpɔɪnt ˈaʊt/",
+  "zh": "指出，指点",
+  "en": "to show or indicate something",
+  "ex": "The guide pointed out the oldest oak tree in the park."
+ },
+ "in shirtsleeves": {
+  "pos": "phr.",
+  "ipa": "/ɪn ˈʃɜːtsliːvz/",
+  "zh": "只穿衬衫（未穿外套）",
+  "en": "wearing only a shirt, without a jacket",
+  "ex": "He stood in shirtsleeves on the doorstep, braving the winter wind."
+ },
+ "fetch": {
+  "pos": "v.",
+  "ipa": "/fetʃ/",
+  "zh": "（去）取来，拿来",
+  "en": "to go somewhere and bring something back",
+  "ex": "Could you fetch me a glass of water from the kitchen?"
+ },
+ "turn back": {
+  "pos": "phr.",
+  "ipa": "/ˌtɜːn ˈbæk/",
+  "zh": "折返，往回走",
+  "en": "to reverse direction and go back",
+  "ex": "The climbers turned back when thick fog covered the ridge.",
+  "forms": [
+   "turned back"
+  ]
  },
  "tragedy": {
   "pos": "n.",
-  "ipa": "/ˈtrædʒidi/",
-  "zh": "悲剧, 惨案, 悲剧作品",
-  "en": "drama in which the protagonist is overcome by some superior force or circumstance; excites terror or pity",
-  "ex": "…others, but had turned back to fetch his jacket and thus escaped the tragedy, for when he returned, the others had already disappeared into a cave…"
+  "ipa": "/ˈtrædʒədi/",
+  "zh": "悲剧，惨剧",
+  "en": "a very sad event causing great loss or suffering",
+  "ex": "The collapse of the mine shaft was a terrible tragedy."
+ },
+ "thus": {
+  "pos": "adv.",
+  "ipa": "/ðʌs/",
+  "zh": "因此，从而",
+  "en": "as a result, in this way",
+  "ex": "The path was blocked, and thus we had to walk the long way round."
+ },
+ "bridal": {
+  "pos": "adj.",
+  "ipa": "/ˈbraɪdl/",
+  "zh": "新娘的，婚礼的",
+  "en": "relating to a bride or a wedding",
+  "ex": "The bridal party posed for photographs outside the church."
+ },
+ "procession": {
+  "pos": "n.",
+  "ipa": "/prəˈseʃn/",
+  "zh": "行列，队伍",
+  "en": "an orderly line of people moving as part of a ceremony",
+  "ex": "A slow procession wound through the streets behind the brass band."
+ },
+ "monument": {
+  "pos": "n.",
+  "ipa": "/ˈmɒnjumənt/",
+  "zh": "纪念碑，纪念物",
+  "en": "a stone structure built to remember a person or event",
+  "ex": "A stone monument marks the spot where the battle took place.",
+  "forms": [
+   "monuments"
+  ]
+ },
+ "erect": {
+  "pos": "v.",
+  "ipa": "/ɪˈrekt/",
+  "zh": "竖立，建立",
+  "en": "to build or set something upright",
+  "ex": "The villagers erected a wooden shelter beside the lake.",
+  "forms": [
+   "erected"
+  ]
+ },
+ "Transylvania": {
+  "pos": "n.",
+  "ipa": "/ˌtrænsɪlˈveɪniə/",
+  "zh": "特兰西瓦尼亚（罗马尼亚历史地区）",
+  "en": "a historical region in central Romania, here said to be where the children emerged",
+  "ex": "Many folk tales place mysterious castles in the mountains of Transylvania."
+ },
+ "record": {
+  "pos": "v.",
+  "ipa": "/rɪˈkɔːd/",
+  "zh": "记录，记载",
+  "en": "to write down information officially for future reference",
+  "ex": "The clerk recorded every decision in the meeting minutes.",
+  "forms": [
+   "recorded"
+  ]
+ },
+ "town register": {
+  "pos": "n.",
+  "ipa": "/ˌtaʊn ˈredʒɪstə/",
+  "zh": "市镇记事簿，官方登记簿",
+  "en": "an official book in which a town records events",
+  "ex": "An official noted each birth in the town register."
+ },
+ "proclamation": {
+  "pos": "n.",
+  "ipa": "/ˌprɒkləˈmeɪʃn/",
+  "zh": "公告，布告",
+  "en": "an official public announcement",
+  "ex": "The king issued a proclamation banning the sale of weapons.",
+  "forms": [
+   "proclamations"
+  ]
+ },
+ "date": {
+  "pos": "v.",
+  "ipa": "/deɪt/",
+  "zh": "给……标注日期；按……纪年",
+  "en": "to give a particular date to something, or count years from an event",
+  "ex": "The historian dated the letter to the spring of 1742."
+ },
+ "inscribe": {
+  "pos": "v.",
+  "ipa": "/ɪnˈskraɪb/",
+  "zh": "题写，铭刻",
+  "en": "to write or cut words onto a surface such as stone",
+  "ex": "The winner's name was inscribed on the silver cup.",
+  "forms": [
+   "inscribed"
+  ]
+ },
+ "birth of Christ": {
+  "pos": "n.",
+  "ipa": "/ˌbɜːθ əv ˈkraɪst/",
+  "zh": "基督降生（公元纪年起算点）",
+  "en": "the birth of Jesus, used as the starting point of the Western calendar",
+  "ex": "Early Christian writers counted years from Christ's birth."
+ },
+ "lead away": {
+  "pos": "phr.",
+  "ipa": "/ˌliːd əˈweɪ/",
+  "zh": "带走，领走",
+  "en": "to take someone away by guiding them",
+  "ex": "The guards led away the prisoner before dawn.",
+  "forms": [
+   "led away"
+  ]
+ },
+ "magician": {
+  "pos": "n.",
+  "ipa": "/məˈdʒɪʃn/",
+  "zh": "魔术师；术士",
+  "en": "a person who performs magic or tricks, here the piper",
+  "ex": "The magician pulled a white rabbit from his hat."
+ },
+ "mint": {
+  "pos": "v.",
+  "ipa": "/mɪnt/",
+  "zh": "铸造（硬币）",
+  "en": "to make a coin by stamping metal",
+  "ex": "The country minted a special coin for its centenary.",
+  "forms": [
+   "minted"
+  ]
+ },
+ "in memory of": {
+  "pos": "phr.",
+  "ipa": "/ɪn ˈmeməri əv/",
+  "zh": "为纪念……",
+  "en": "to honour and remember someone or something",
+  "ex": "They planted an oak in memory of their late neighbour."
+ },
+ "illegible": {
+  "pos": "adj.",
+  "ipa": "/ɪˈledʒəbl/",
+  "zh": "难以辨认的",
+  "en": "too unclear or damaged to be read",
+  "ex": "His signature was almost illegible on the faded form."
+ },
+ "accompanying": {
+  "pos": "adj.",
+  "ipa": "/əˈkʌmpəniɪŋ/",
+  "zh": "附带的，随附的",
+  "en": "supplied together with something else",
+  "ex": "The accompanying booklet explains how to assemble the shelf."
+ },
+ "portray": {
+  "pos": "v.",
+  "ipa": "/pɔːˈtreɪ/",
+  "zh": "描绘，表现",
+  "en": "to show or describe someone or something in words or pictures",
+  "ex": "The novel portrays village life in the nineteenth century.",
+  "forms": [
+   "portrayed"
+  ]
+ },
+ "town hall": {
+  "pos": "n.",
+  "ipa": "/ˌtaʊn ˈhɔːl/",
+  "zh": "市政厅",
+  "en": "the building where a town's local government meets",
+  "ex": "Residents gathered at the town hall to hear the new plan."
+ },
+ "town gate": {
+  "pos": "n.",
+  "ipa": "/ˌtaʊn ˈɡeɪt/",
+  "zh": "城门，市镇入口",
+  "en": "the gate forming the entrance to a town",
+  "ex": "Travellers waited outside the town gate until sunrise.",
+  "forms": [
+   "town gates"
+  ]
+ },
+ "according to": {
+  "pos": "phr.",
+  "ipa": "/əˈkɔːdɪŋ tuː/",
+  "zh": "根据，按照（某记载或来源）",
+  "en": "as stated or recorded by a particular source",
+  "ex": "According to the old map, a well once stood on this corner."
+ },
+ "in the form of": {
+  "pos": "phr.",
+  "ipa": "/ɪn ðə ˈfɔːm əv/",
+  "zh": "以……的形式，形状为……",
+  "en": "shaped or existing as a particular thing",
+  "ex": "The gift arrived in the form of a plain wooden box."
+ },
+ "within the hour": {
+  "pos": "phr.",
+  "ipa": "/wɪˌðɪn ði ˈaʊə/",
+  "zh": "在一小时之内，不到一小时",
+  "en": "before one hour has passed",
+  "ex": "The plumber promised to arrive within the hour."
+ },
+ "in addition": {
+  "pos": "phr.",
+  "ipa": "/ɪn əˈdɪʃn/",
+  "zh": "此外，另外",
+  "en": "used to add a further point or item",
+  "ex": "The museum charges for entry and, in addition, for the audio guide."
  }
 }
