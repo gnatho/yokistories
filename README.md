@@ -1,5 +1,9 @@
-<img src="assets/icon.svg" width="64" height="64" alt="">
+# demo-reader
 
-# 50_SHORT_STORIES
+Small static ESL reading demo. A couple of sample texts with tappable words, short notes and a local word list.
 
-Created in [T3 Code](https://t3.codes).
+- Plain HTML/CSS/JS. No runtime build step, no external services.
+- Open `index.html` directly, or serve the folder.
+- Regenerate data from `content/` with `python tools/build.py`.
+
+Sample content for demonstration only.

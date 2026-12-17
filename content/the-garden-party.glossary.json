@@ -1,0 +1,1609 @@
+{
+  "veil": {
+    "pos": "v.",
+    "zh": "笼罩；遮掩",
+    "en": "to cover or hide something, like with a thin curtain",
+    "ex": "The distant hills were veiled in morning mist.",
+    "note": "Here: the blue sky was covered by a thin golden haze.",
+    "forms": ["veiled", "veils", "veiling"]
+  },
+  "haze": {
+    "pos": "n.",
+    "zh": "薄雾；朦胧",
+    "en": "a thin mist that makes things look slightly unclear",
+    "ex": "A soft haze hung over the lake at sunrise."
+  },
+  "dawn": {
+    "pos": "n.",
+    "zh": "黎明；拂晓",
+    "en": "the time when the sun first comes up",
+    "ex": "The gardener started work at dawn."
+  },
+  "mow": {
+    "pos": "v.",
+    "zh": "割（草）",
+    "en": "to cut grass",
+    "ex": "He mows the lawn every Saturday.",
+    "forms": ["mowing", "mowed", "mows"]
+  },
+  "lawn": {
+    "pos": "n.",
+    "zh": "草坪",
+    "en": "an area of neatly cut grass, usually in a garden",
+    "ex": "The children played on the lawn.",
+    "forms": ["lawns"]
+  },
+  "rosette": {
+    "pos": "n.",
+    "zh": "莲座状叶丛；玫瑰花结",
+    "en": "a round cluster of leaves or petals that looks like a rose",
+    "ex": "The daisy plants formed flat green rosettes on the lawn.",
+    "forms": ["rosettes"]
+  },
+  "daisy": {
+    "pos": "n.",
+    "zh": "雏菊",
+    "en": "a small white flower with a yellow centre",
+    "ex": "She picked a daisy from the grass.",
+    "forms": ["daisies"]
+  },
+  "archangel": {
+    "pos": "n.",
+    "zh": "天使长；大天使",
+    "en": "a chief angel",
+    "ex": "The old painting shows an archangel with golden wings.",
+    "forms": ["archangels"]
+  },
+  "marquee": {
+    "pos": "n.",
+    "zh": "大帐篷",
+    "en": "a large tent used for parties and events",
+    "ex": "They put up a marquee on the lawn for the wedding.",
+    "note": "British English; the big tent for the garden party."
+  },
+  "honoured": {
+    "pos": "adj.",
+    "zh": "受尊敬的；荣幸的",
+    "en": "respected and treated as an important guest",
+    "ex": "She was an honoured guest at the dinner.",
+    "note": "honoured guest = a special guest who is treated with respect. British spelling."
+  },
+  "supervise": {
+    "pos": "v.",
+    "zh": "监督；指导",
+    "en": "to watch over people and make sure work is done properly",
+    "ex": "A teacher supervised the students during the exam.",
+    "forms": ["supervise", "supervised", "supervising"]
+  },
+  "turban": {
+    "pos": "n.",
+    "zh": "头巾",
+    "en": "a long piece of cloth wrapped around the head",
+    "ex": "She wrapped a towel around her hair like a turban."
+  },
+  "petticoat": {
+    "pos": "n.",
+    "zh": "衬裙",
+    "en": "an old-fashioned underskirt worn under a dress",
+    "ex": "In the old days women wore petticoats under their dresses.",
+    "note": "Old-fashioned."
+  },
+  "kimono": {
+    "pos": "n.",
+    "zh": "和服；宽松晨袍",
+    "en": "a loose Japanese robe with wide sleeves",
+    "ex": "He wore a silk kimono after his bath."
+  },
+  "bread-and-butter": {
+    "pos": "n.",
+    "zh": "涂黄油的面包",
+    "en": "bread spread with butter",
+    "ex": "She took a piece of bread-and-butter to eat in the garden."
+  },
+  "shirt-sleeves": {
+    "pos": "n.",
+    "zh": "只穿衬衫（未穿外套）",
+    "en": "wearing only a shirt, without a jacket",
+    "ex": "The workers stood in their shirt-sleeves in the warm sun.",
+    "note": "in one's shirt-sleeves = wearing a shirt but no jacket."
+  },
+  "stave": {
+    "pos": "n.",
+    "zh": "杆；棍",
+    "en": "a thick wooden pole or stick",
+    "ex": "The men carried long staves on their shoulders.",
+    "note": "Plural: staves.",
+    "forms": ["staves"]
+  },
+  "canvas": {
+    "pos": "n.",
+    "zh": "帆布",
+    "en": "a strong heavy cloth",
+    "ex": "The tent is made of thick canvas."
+  },
+  "sling": {
+    "pos": "v.",
+    "zh": "挂；挎",
+    "en": "to hang something loosely over your shoulder or back",
+    "ex": "He slung his bag over one shoulder.",
+    "forms": ["slung", "slings", "slinging"]
+  },
+  "blush": {
+    "pos": "v.",
+    "zh": "脸红",
+    "en": "to turn red in the face from shyness or embarrassment",
+    "ex": "She blushed when he smiled at her.",
+    "forms": ["blushed", "blushes", "blushing"]
+  },
+  "short-sighted": {
+    "pos": "adj.",
+    "zh": "近视的",
+    "en": "not able to see things far away clearly",
+    "ex": "He wears glasses because he is short-sighted."
+  },
+  "affected": {
+    "pos": "adj.",
+    "zh": "做作的；装腔作势的",
+    "en": "not natural; trying too hard to sound important",
+    "ex": "Her affected voice made everyone laugh.",
+    "note": "Here: Laura tried to copy her mother's posh voice."
+  },
+  "stammer": {
+    "pos": "v.",
+    "zh": "结巴；口吃",
+    "en": "to speak with pauses and repeated sounds because of nervousness",
+    "ex": "He stammered an apology and ran away.",
+    "forms": ["stammered", "stammering", "stammers"]
+  },
+  "lanky": {
+    "pos": "adj.",
+    "zh": "瘦长的",
+    "en": "tall and thin with long arms and legs",
+    "ex": "A lanky young man answered the door."
+  },
+  "freckled": {
+    "pos": "adj.",
+    "zh": "长雀斑的",
+    "en": "covered with small brown spots on the skin",
+    "ex": "The freckled boy smiled at me."
+  },
+  "fellow": {
+    "pos": "n.",
+    "zh": "小伙子；家伙",
+    "en": "a man or boy (informal and old-fashioned)",
+    "ex": "He's a friendly fellow who works at the shop.",
+    "note": "Old-fashioned British.",
+    "forms": ["fellows"]
+  },
+  "workman": {
+    "pos": "n.",
+    "zh": "工人",
+    "en": "a man who does physical work",
+    "ex": "The workmen repaired the road.",
+    "forms": ["workmen"]
+  },
+  "business-like": {
+    "pos": "adj.",
+    "zh": "公事公办的；一本正经的",
+    "en": "serious and practical, not playful",
+    "ex": "She gave a business-like nod and opened her notebook."
+  },
+  "chap": {
+    "pos": "n.",
+    "zh": "小伙子；家伙",
+    "en": "a man or boy (informal British)",
+    "ex": "The little chap was hiding behind the door."
+  },
+  "conspicuous": {
+    "pos": "adj.",
+    "zh": "显眼的；引人注目的",
+    "en": "very easy to see; attracting attention",
+    "ex": "Her bright red coat was conspicuous in the crowd."
+  },
+  "a bang slap in the eye": {
+    "pos": "phr.",
+    "display": "a bang slap in the eye",
+    "zh": "直扑眼帘；一眼就能看见",
+    "en": "right in front of your eyes, so you cannot miss it",
+    "ex": "The new sign hangs right there, a bang slap in the eye.",
+    "note": "Informal. 'bang' and 'slap' both add the idea of 'exactly / right'.",
+    "forms": ["bangs slap in the eye"]
+  },
+  "frown": {
+    "pos": "v.",
+    "zh": "皱眉",
+    "en": "to make a serious or angry face with lines on your forehead",
+    "ex": "He frowned when he read the letter.",
+    "forms": ["frowned", "frowns", "frowning"]
+  },
+  "upbringing": {
+    "pos": "n.",
+    "zh": "教养；成长经历",
+    "en": "the way you were raised and taught as a child",
+    "ex": "Her polite manners came from a strict upbringing."
+  },
+  "haggard": {
+    "pos": "adj.",
+    "zh": "憔悴的；疲惫的",
+    "en": "looking tired and ill, often from worry",
+    "ex": "His face looked haggard after the long journey."
+  },
+  "karaka": {
+    "pos": "n.",
+    "zh": "卡拉卡树",
+    "en": "a New Zealand tree with thick leaves and yellow fruit",
+    "ex": "The karaka trees grew along the path.",
+    "note": "A Maori word; New Zealand.",
+    "forms": ["karakas", "karaka-trees"]
+  },
+  "cluster": {
+    "pos": "n.",
+    "zh": "一簇；一串",
+    "en": "a small group of things growing close together",
+    "ex": "A cluster of yellow fruit hung from the branch.",
+    "forms": ["clusters"]
+  },
+  "gleam": {
+    "pos": "v.",
+    "zh": "闪耀；发亮",
+    "en": "to shine softly",
+    "ex": "The wet leaves gleamed in the sun.",
+    "forms": ["gleamed", "gleaming", "gleams"]
+  },
+  "solitary": {
+    "pos": "adj.",
+    "zh": "孤独的；独自的",
+    "en": "alone; single",
+    "ex": "A solitary tree stood on the hill."
+  },
+  "splendour": {
+    "pos": "n.",
+    "zh": "壮丽；光辉",
+    "en": "great beauty and brightness",
+    "ex": "The palace was famous for its splendour.",
+    "note": "British spelling; American: splendor."
+  },
+  "shoulder": {
+    "pos": "v.",
+    "zh": "扛；肩负",
+    "en": "to carry something on your shoulder",
+    "ex": "He shouldered the heavy bag and walked home.",
+    "forms": ["shouldered", "shouldering"]
+  },
+  "sprig": {
+    "pos": "n.",
+    "zh": "小枝",
+    "en": "a small twig with leaves or flowers",
+    "ex": "She pinned a sprig of lavender to her dress."
+  },
+  "lavender": {
+    "pos": "n.",
+    "zh": "薰衣草",
+    "en": "a plant with small purple flowers and a strong pleasant smell",
+    "ex": "The garden smelled of lavender."
+  },
+  "snuff up": {
+    "pos": "v.",
+    "zh": "吸（气味）；吸入",
+    "en": "to breathe a smell in through the nose",
+    "ex": "He snuffed up the fresh smell of the rain.",
+    "forms": ["snuffed up", "snuffing up"]
+  },
+  "gesture": {
+    "pos": "n.",
+    "zh": "手势；姿态",
+    "en": "a movement of the hands or body that shows meaning",
+    "ex": "She made a gesture for me to sit down."
+  },
+  "extraordinarily": {
+    "pos": "adv.",
+    "zh": "非常；格外",
+    "en": "very; much more than usual",
+    "ex": "The old man was extraordinarily kind to us."
+  },
+  "supper": {
+    "pos": "n.",
+    "zh": "晚饭；夜宵",
+    "en": "a light evening meal",
+    "ex": "We had soup and bread for supper."
+  },
+  "absurd": {
+    "pos": "adj.",
+    "zh": "荒谬的；可笑的",
+    "en": "silly; not reasonable",
+    "ex": "It is absurd to go out in such heavy rain."
+  },
+  "class distinctions": {
+    "pos": "phr.",
+    "display": "class distinctions",
+    "zh": "阶级差别",
+    "en": "the differences between rich people and poor people",
+    "ex": "Class distinctions were very strong in Victorian England."
+  },
+  "atom": {
+    "pos": "n.",
+    "zh": "原子；丝毫",
+    "en": "a tiny piece of matter; here: a tiny amount",
+    "ex": "I don't care a bit, not an atom.",
+    "note": "not an atom = not even a tiny bit."
+  },
+  "matey": {
+    "pos": "n.",
+    "zh": "伙计；朋友（称呼）",
+    "en": "a friendly British word for a friend or mate",
+    "ex": "Are you all right there, matey?",
+    "note": "Informal, old-fashioned British."
+  },
+  "despise": {
+    "pos": "v.",
+    "zh": "鄙视；看不起",
+    "en": "to hate or look down on someone or something",
+    "ex": "She despised people who were rude to servants.",
+    "forms": ["despised", "despises", "despising"]
+  },
+  "convention": {
+    "pos": "n.",
+    "zh": "习俗；社会惯例",
+    "en": "a way of behaving that most people accept as normal",
+    "ex": "He didn't care about social conventions.",
+    "forms": ["conventions"]
+  },
+  "work-girl": {
+    "pos": "n.",
+    "zh": "女工",
+    "en": "a young working-class woman who earns her own living",
+    "ex": "She felt just like a work-girl eating her lunch outside."
+  },
+  "skim": {
+    "pos": "v.",
+    "zh": "轻快地掠过",
+    "en": "to move quickly and lightly over a surface",
+    "ex": "The bird skimmed over the water.",
+    "forms": ["skimmed", "skimming"]
+  },
+  "veranda": {
+    "pos": "n.",
+    "zh": "游廊；门廊",
+    "en": "a roofed area along the outside of a house",
+    "ex": "We drank tea on the veranda and watched the rain."
+  },
+  "porch": {
+    "pos": "n.",
+    "zh": "门廊；入口处",
+    "en": "a covered entrance to a building",
+    "ex": "She waited for us in the porch."
+  },
+  "squiz": {
+    "pos": "n.",
+    "zh": "瞥一眼；看一眼",
+    "en": "a quick look (Australian / New Zealand slang)",
+    "ex": "Give my coat a squiz before I go out.",
+    "note": "Slang; New Zealand and Australia."
+  },
+  "squeeze": {
+    "pos": "n.",
+    "zh": "拥抱；紧握",
+    "en": "a tight hug with your arms",
+    "ex": "She gave her brother a quick squeeze."
+  },
+  "gasp": {
+    "pos": "v.",
+    "zh": "喘着气说；倒吸一口气",
+    "en": "to speak while breathing in suddenly, from excitement or surprise",
+    "ex": "Oh, I love parties! gasped Laura.",
+    "forms": ["gasped", "gasps", "gasping"]
+  },
+  "ra-ther": {
+    "pos": "interj.",
+    "display": "Ra-ther",
+    "zh": "当然啦；那还用说",
+    "en": "an old-fashioned upper-class British way of saying 'yes, definitely'",
+    "ex": "Ra-ther! I'd love some tea.",
+    "note": "Dated, very British upper-class speech.",
+    "forms": ["ra-ther"]
+  },
+  "dash off": {
+    "pos": "v.",
+    "zh": "赶紧去；匆匆走开",
+    "en": "to leave quickly",
+    "ex": "I must dash off to the station.",
+    "forms": ["dashed off", "dashing off"]
+  },
+  "scratch meal": {
+    "pos": "n.",
+    "zh": "临时凑合的便饭",
+    "en": "a simple meal made quickly from whatever is available",
+    "ex": "We only had a scratch meal of bread and cheese.",
+    "note": "British, informal."
+  },
+  "crust": {
+    "pos": "n.",
+    "zh": "面包皮",
+    "en": "the hard outer part of bread",
+    "ex": "The birds ate the bread crusts.",
+    "forms": ["crusts"]
+  },
+  "meringue": {
+    "pos": "n.",
+    "zh": "蛋白霜；蛋白饼",
+    "en": "a sweet food made from egg whites and sugar, baked until crisp",
+    "ex": "The cake was topped with cream and meringue.",
+    "forms": ["meringue-shells"]
+  },
+  "hold the line": {
+    "pos": "phr.",
+    "zh": "稍等（别挂电话）",
+    "en": "to wait on the telephone",
+    "ex": "Please hold the line while I find her.",
+    "note": "Used on the telephone; dated."
+  },
+  "receiver": {
+    "pos": "n.",
+    "zh": "电话听筒",
+    "en": "the part of a telephone you hold to your ear",
+    "ex": "She put the receiver back on the phone."
+  },
+  "fling": {
+    "pos": "v.",
+    "zh": "猛甩；猛扔",
+    "en": "to throw or move something with great force or energy",
+    "ex": "She flung her arms around his neck.",
+    "forms": ["flung", "flinging", "flings"]
+  },
+  "baize": {
+    "pos": "n.",
+    "zh": "粗呢绒",
+    "en": "a thick soft woollen cloth",
+    "ex": "A green baize door separated the kitchen from the hall.",
+    "note": "A 'green baize door' hid the servants' rooms from guests in a British house."
+  },
+  "muffled": {
+    "pos": "adj.",
+    "zh": "沉闷的；被捂住的",
+    "en": "not clear or loud because something blocks the sound",
+    "ex": "I heard a muffled sound from the next room."
+  },
+  "thud": {
+    "pos": "n.",
+    "zh": "沉闷的撞击声",
+    "en": "a dull, heavy sound",
+    "ex": "The door closed with a thud."
+  },
+  "chuckle": {
+    "pos": "v.",
+    "zh": "咯咯响；暗自笑",
+    "en": "to make a low sound like quiet laughter",
+    "ex": "The old engine chuckled as it started.",
+    "forms": ["chuckling", "chuckled"]
+  },
+  "castor": {
+    "pos": "n.",
+    "zh": "脚轮",
+    "en": "a small wheel on the bottom of furniture so it can roll",
+    "ex": "The piano stood on heavy castors.",
+    "forms": ["castors"]
+  },
+  "inkpot": {
+    "pos": "n.",
+    "zh": "墨水瓶",
+    "en": "a small pot that holds ink for writing",
+    "ex": "He dipped his pen into the inkpot."
+  },
+  "peal": {
+    "pos": "v.",
+    "zh": "鸣响；大声响起",
+    "en": "to ring loudly",
+    "ex": "The church bells pealed all morning.",
+    "forms": ["pealed", "peals", "pealing"]
+  },
+  "rustle": {
+    "pos": "n.",
+    "zh": "窸窣声；沙沙声",
+    "en": "the soft sound of leaves, paper or cloth moving",
+    "ex": "I heard the rustle of her silk skirt on the stairs."
+  },
+  "murmur": {
+    "pos": "v.",
+    "zh": "低声说；喃喃地说",
+    "en": "to speak in a soft low voice",
+    "ex": "He murmured a few words to the servant.",
+    "forms": ["murmured", "murmurs", "murmuring"]
+  },
+  "florist": {
+    "pos": "n.",
+    "zh": "花商；花店",
+    "en": "a person who sells flowers",
+    "ex": "The florist delivered a huge bunch of roses."
+  },
+  "lily": {
+    "pos": "n.",
+    "zh": "百合花",
+    "en": "a large white or pink flower with long petals",
+    "ex": "A vase of white lilies stood on the table.",
+    "forms": ["lilies"]
+  },
+  "canna lilies": {
+    "pos": "phr.",
+    "display": "canna lilies",
+    "zh": "美人蕉",
+    "en": "a tropical plant with big bright pink or red flowers",
+    "ex": "The canna lilies by the door were tall and bright."
+  },
+  "radiant": {
+    "pos": "adj.",
+    "zh": "光彩夺目的；喜气洋洋的",
+    "en": "shining brightly; glowing with happiness",
+    "ex": "She looked radiant in her new dress."
+  },
+  "crimson": {
+    "pos": "adj.",
+    "zh": "深红色的；绯红的",
+    "en": "a deep rich red colour",
+    "ex": "The leaves turned crimson in autumn."
+  },
+  "stem": {
+    "pos": "n.",
+    "zh": "茎；花梗",
+    "en": "the long thin part of a flower or plant that supports it",
+    "ex": "Cut the stems of the flowers and put them in water.",
+    "forms": ["stems"]
+  },
+  "moan": {
+    "pos": "n.",
+    "zh": "呻吟声；低鸣",
+    "en": "a long low sound that shows pain or sadness",
+    "ex": "She let out a little moan when she heard the news."
+  },
+  "crouch": {
+    "pos": "v.",
+    "zh": "蹲下；蜷伏",
+    "en": "to bend your knees and lower your body close to the ground",
+    "ex": "He crouched down to look at the ants.",
+    "forms": ["crouched", "crouching"]
+  },
+  "blaze": {
+    "pos": "n.",
+    "zh": "炽光；烈火",
+    "en": "a bright strong light or fire",
+    "ex": "The blazing fire lit up the whole room.",
+    "note": "Here: 'at that blaze of lilies' = in the bright glow of the flowers."
+  },
+  "faintly": {
+    "pos": "adv.",
+    "zh": "微弱地；轻声地",
+    "en": "weakly; in a soft voice that is hard to hear",
+    "ex": "I'm sorry, she said faintly."
+  },
+  "interfere": {
+    "pos": "v.",
+    "zh": "干涉；插手",
+    "en": "to get involved in something that is not your business",
+    "ex": "Don't interfere in other people's business.",
+    "forms": ["interfered", "interfering", "interferes"]
+  },
+  "van": {
+    "pos": "n.",
+    "zh": "厢式货车",
+    "en": "a small covered vehicle for carrying goods",
+    "ex": "The florist's man waited outside in his van."
+  },
+  "logical": {
+    "pos": "adj.",
+    "zh": "讲逻辑的；合乎情理的",
+    "en": "reasonable; thinking clearly",
+    "ex": "It was a logical decision to save money."
+  },
+  "bank up": {
+    "pos": "v.",
+    "zh": "堆叠；堆放",
+    "en": "to pile things up in a pile or row",
+    "ex": "They banked up the snow along the path.",
+    "forms": ["bank them up", "banked up", "banking up", "banks up"]
+  },
+  "drawing-room": {
+    "pos": "n.",
+    "zh": "客厅",
+    "en": "an old-fashioned word for a formal sitting room",
+    "ex": "The guests gathered in the drawing-room before dinner.",
+    "note": "Dated, upper-class British."
+  },
+  "chesterfield": {
+    "pos": "n.",
+    "zh": "切斯特菲尔德沙发",
+    "en": "a large soft sofa with a high back and buttoned arms",
+    "ex": "He fell asleep on the old chesterfield by the fire."
+  },
+  "smoking-room": {
+    "pos": "n.",
+    "zh": "吸烟室",
+    "en": "a room where men went to smoke in old-fashioned houses",
+    "ex": "The men went to the smoking-room after dinner."
+  },
+  "sweeper": {
+    "pos": "n.",
+    "zh": "清扫器；扫帚",
+    "en": "a person or tool that sweeps",
+    "ex": "Bring a sweeper to clean the marks off the carpet."
+  },
+  "echo": {
+    "pos": "v.",
+    "zh": "重复；附和",
+    "en": "to repeat what someone just said",
+    "ex": "The flags for the sandwiches? echoed Mrs. Sheridan.",
+    "forms": ["echoed", "echoes", "echoing"]
+  },
+  "dreamily": {
+    "pos": "adv.",
+    "zh": "恍惚地；心不在焉地",
+    "en": "in a dreamy way, not paying full attention",
+    "ex": "She smiled dreamily out of the window."
+  },
+  "pacify": {
+    "pos": "v.",
+    "zh": "安抚；使平静",
+    "en": "to calm someone who is angry or upset",
+    "ex": "He tried to pacify the crying child.",
+    "forms": ["pacify", "pacified", "pacifying"]
+  },
+  "vividly": {
+    "pos": "adv.",
+    "zh": "清楚地；生动地",
+    "en": "very clearly in the mind",
+    "ex": "I remember that day vividly."
+  },
+  "lemon-curd": {
+    "pos": "n.",
+    "zh": "柠檬凝乳",
+    "en": "a thick sweet spread made from lemons, sugar, eggs and butter",
+    "ex": "She spread lemon-curd on her bread."
+  },
+  "combination": {
+    "pos": "n.",
+    "zh": "组合；搭配",
+    "en": "two or more things joined or mixed together",
+    "ex": "Egg and olive is a strange combination."
+  },
+  "exquisite": {
+    "pos": "adj.",
+    "zh": "精致的；极佳的",
+    "en": "extremely beautiful or finely made",
+    "ex": "The sandwiches were exquisite, the guests said."
+  },
+  "rapturous": {
+    "pos": "adj.",
+    "zh": "狂喜的；赞不绝口的",
+    "en": "full of great joy and praise",
+    "ex": "She gave the cake a rapturous look."
+  },
+  "congratulate": {
+    "pos": "v.",
+    "zh": "祝贺",
+    "en": "to tell someone you are happy about their success",
+    "ex": "I congratulate you on your fine work.",
+    "forms": ["congratulated", "congratulating"]
+  },
+  "broadly": {
+    "pos": "adv.",
+    "zh": "咧嘴地；灿烂地",
+    "en": "in a wide, clear way",
+    "ex": "Cook smiled broadly and went back to work."
+  },
+  "pantry": {
+    "pos": "n.",
+    "zh": "食品储藏室",
+    "en": "a small room where food and dishes are kept",
+    "ex": "She took the bread from the pantry."
+  },
+  "cream puff": {
+    "pos": "n.",
+    "zh": "奶油泡芙",
+    "en": "a small light pastry filled with sweet whipped cream",
+    "ex": "The children ate cream puffs at the party.",
+    "forms": ["cream puffs"]
+  },
+  "icing sugar": {
+    "pos": "n.",
+    "zh": "糖粉",
+    "en": "very fine white sugar used on cakes",
+    "ex": "Dust the cake with icing sugar before serving.",
+    "note": "British English; American: powdered sugar."
+  },
+  "feathery": {
+    "pos": "adj.",
+    "zh": "羽毛般轻盈的",
+    "en": "soft and light like feathers",
+    "ex": "The pastry was light and feathery."
+  },
+  "shudder": {
+    "pos": "v.",
+    "zh": "战栗；发抖",
+    "en": "to shake suddenly because of fear or disgust",
+    "ex": "She shuddered at the thought of eating so soon after breakfast.",
+    "forms": ["shuddered", "shuddering", "shudders"]
+  },
+  "absorbed": {
+    "pos": "adj.",
+    "zh": "全神贯注的",
+    "en": "so interested that you do not notice anything else",
+    "ex": "He was completely absorbed in his book."
+  },
+  "whipped cream": {
+    "pos": "n.",
+    "zh": "打发的淡奶油",
+    "en": "cream beaten until it is thick and soft",
+    "ex": "The strawberries were served with whipped cream."
+  },
+  "cluck": {
+    "pos": "v.",
+    "zh": "咯咯叫",
+    "en": "to make the short sound that a hen makes",
+    "ex": "The hen clucked and ran across the yard.",
+    "forms": ["clucked", "clucking", "clucks"]
+  },
+  "agitated": {
+    "pos": "adj.",
+    "zh": "焦躁不安的",
+    "en": "worried and upset",
+    "ex": "The cook looked agitated and kept looking at the door."
+  },
+  "hen": {
+    "pos": "n.",
+    "zh": "母鸡",
+    "en": "a female chicken",
+    "ex": "The sick hens stood in the muddy garden.",
+    "forms": ["hens"]
+  },
+  "toothache": {
+    "pos": "n.",
+    "zh": "牙痛",
+    "en": "pain in a tooth",
+    "ex": "She held her cheek as if she had toothache."
+  },
+  "cottage": {
+    "pos": "n.",
+    "zh": "小屋；村舍",
+    "en": "a small simple house, especially in the countryside",
+    "ex": "They lived in a little cottage below the hill.",
+    "forms": ["cottages"]
+  },
+  "carter": {
+    "pos": "n.",
+    "zh": "赶车人；运货马车的车夫",
+    "en": "a person whose job is driving a horse-drawn cart",
+    "ex": "The carter delivered coal to the village."
+  },
+  "shy": {
+    "pos": "v.",
+    "zh": "（马等）受惊",
+    "en": "to jump back in fear (used of a horse)",
+    "ex": "The horse shied at the passing train.",
+    "note": "shied = past tense of 'shy' (of a horse).",
+    "forms": ["shied", "shies", "shying"]
+  },
+  "traction-engine": {
+    "pos": "n.",
+    "zh": "牵引机车；蒸汽拖拉机",
+    "en": "a heavy steam machine that pulled loads along roads or fields",
+    "ex": "A traction-engine slowly pulled the heavy wagon down the road."
+  },
+  "relish": {
+    "pos": "n.",
+    "zh": "津津有味；兴趣",
+    "en": "great enjoyment or pleasure",
+    "ex": "He told the story with relish.",
+    "note": "with relish = with obvious enjoyment."
+  },
+  "sleeve": {
+    "pos": "n.",
+    "zh": "袖子",
+    "en": "the part of clothing that covers your arm",
+    "ex": "She caught hold of her sister's sleeve."
+  },
+  "lean": {
+    "pos": "v.",
+    "zh": "倚靠；斜靠",
+    "en": "to rest against something",
+    "ex": "She leaned against the door and waited.",
+    "forms": ["leaned", "leaning"]
+  },
+  "horrified": {
+    "pos": "adj.",
+    "zh": "惊恐的；震惊的",
+    "en": "very shocked and frightened",
+    "ex": "She was horrified to hear the news."
+  },
+  "astonishment": {
+    "pos": "n.",
+    "zh": "惊讶；惊愕",
+    "en": "great surprise",
+    "ex": "To my astonishment, he agreed at once."
+  },
+  "extravagant": {
+    "pos": "adj.",
+    "zh": "过分的；铺张的",
+    "en": "wasteful; going beyond what is reasonable",
+    "ex": "It was extravagant to buy so many flowers."
+  },
+  "lane": {
+    "pos": "n.",
+    "zh": "小巷；小路",
+    "en": "a narrow road between houses or hedges",
+    "ex": "The cottages stood at the end of a narrow lane."
+  },
+  "eyesore": {
+    "pos": "n.",
+    "zh": "难看的景象；眼中钉",
+    "en": "something ugly that spoils the view",
+    "ex": "The old factory is an eyesore in this pretty town."
+  },
+  "neighbourhood": {
+    "pos": "n.",
+    "zh": "街区；邻近地区",
+    "en": "the area around where you live",
+    "ex": "They live in a quiet neighbourhood.",
+    "note": "British spelling; American: neighborhood."
+  },
+  "mean dwellings": {
+    "pos": "phr.",
+    "display": "mean dwellings",
+    "zh": "简陋寒酸的住所",
+    "en": "poor, shabby little houses",
+    "ex": "They lived in mean dwellings with no gardens at all.",
+    "note": "mean (adj.) = shabby, poor-looking. Not 'mean' = unkind."
+  },
+  "dwelling": {
+    "pos": "n.",
+    "zh": "住所；住宅",
+    "en": "a house or place to live (formal)",
+    "ex": "The little dwellings had only one room each.",
+    "forms": ["dwellings"]
+  },
+  "stalk": {
+    "pos": "n.",
+    "zh": "茎；梗",
+    "en": "the stem of a plant",
+    "ex": "Nothing grew there but a few dry cabbage stalks.",
+    "forms": ["stalks"]
+  },
+  "chimney": {
+    "pos": "n.",
+    "zh": "烟囱",
+    "en": "the tall pipe on a roof that carries smoke away",
+    "ex": "Smoke rose from the cottage chimney.",
+    "forms": ["chimneys"]
+  },
+  "poverty-stricken": {
+    "pos": "adj.",
+    "zh": "极度贫困的",
+    "en": "extremely poor",
+    "ex": "The poverty-stricken family had no coal for the winter."
+  },
+  "rag": {
+    "pos": "n.",
+    "zh": "破布；碎片",
+    "en": "a small piece of old torn cloth",
+    "ex": "The smoke came out in little rags and shreds.",
+    "forms": ["rags"]
+  },
+  "shred": {
+    "pos": "n.",
+    "zh": "碎片；细条",
+    "en": "a small thin torn piece",
+    "ex": "Shreds of mist hung in the valley.",
+    "note": "Here: 'rags and shreds of smoke' = thin torn pieces of smoke.",
+    "forms": ["shreds"]
+  },
+  "plume": {
+    "pos": "n.",
+    "zh": "羽状烟柱；飘升物",
+    "en": "a tall soft shape that rises like a feather",
+    "ex": "A plume of white smoke rose from the chimney.",
+    "forms": ["plumes"]
+  },
+  "uncurl": {
+    "pos": "v.",
+    "zh": "舒展；卷曲着升起",
+    "en": "to straighten out from a curled shape",
+    "ex": "The smoke uncurled slowly into the sky.",
+    "forms": ["uncurled", "uncurling"]
+  },
+  "washer-woman": {
+    "pos": "n.",
+    "zh": "洗衣妇",
+    "en": "a woman whose job is washing clothes (old-fashioned)",
+    "ex": "A washer-woman lived in the tiny house by the river.",
+    "note": "Old-fashioned British. Plural: washer-women.",
+    "forms": ["washer-women"]
+  },
+  "sweep": {
+    "pos": "n.",
+    "zh": "扫烟囱工人",
+    "en": "a person who cleans chimneys (old-fashioned)",
+    "ex": "In old London, sweeps climbed up inside the chimneys.",
+    "note": "Here: 'sweeps' = chimney sweeps.",
+    "forms": ["sweeps"]
+  },
+  "cobbler": {
+    "pos": "n.",
+    "zh": "修鞋匠",
+    "en": "a person who mends shoes",
+    "ex": "The cobbler repaired the soles of my boots."
+  },
+  "studded": {
+    "pos": "adj.",
+    "zh": "密布的；镶满的",
+    "en": "covered with many small things spread over the surface",
+    "ex": "The wall was studded with small windows."
+  },
+  "minute bird-cages": {
+    "pos": "phr.",
+    "display": "minute bird-cages",
+    "zh": "极小的鸟笼",
+    "en": "very tiny bird-cages",
+    "ex": "The wall was covered with minute bird-cages.",
+    "note": "minute (adj., pronounced my-NYOOT) = very small. Not 'a minute' = a moment."
+  },
+  "bird-cage": {
+    "pos": "n.",
+    "zh": "鸟笼",
+    "en": "a cage for keeping birds",
+    "ex": "Bird-cages hung outside the little shop.",
+    "forms": ["bird-cages"]
+  },
+  "swarm": {
+    "pos": "v.",
+    "zh": "成群地移动；挤满",
+    "en": "to move in large numbers",
+    "ex": "Children swarmed around the ice-cream seller.",
+    "forms": ["swarmed", "swarming", "swarms"]
+  },
+  "revolting": {
+    "pos": "adj.",
+    "zh": "令人作呕的",
+    "en": "extremely unpleasant or disgusting",
+    "ex": "There was a revolting smell in the kitchen."
+  },
+  "prowl": {
+    "pos": "n.",
+    "zh": "游荡；四处走",
+    "en": "the act of moving around quietly, looking for something",
+    "ex": "She went out on the prowl for bargains.",
+    "note": "Here: 'on their prowls' = when they wandered around.",
+    "forms": ["prowls"]
+  },
+  "sordid": {
+    "pos": "adj.",
+    "zh": "肮脏的；卑微的",
+    "en": "dirty, poor and unpleasant",
+    "ex": "The story described the sordid life of the poor quarter."
+  },
+  "strenuous": {
+    "pos": "adj.",
+    "zh": "费力的；紧张的",
+    "en": "needing a lot of effort or energy",
+    "ex": "Climbing the hill was a strenuous walk."
+  },
+  "sympathetic": {
+    "pos": "adj.",
+    "zh": "同情的；体谅的",
+    "en": "showing that you understand and care about someone's problems",
+    "ex": "She was very sympathetic when I told her the news."
+  },
+  "sentimental": {
+    "pos": "adj.",
+    "zh": "伤感的；多愁善感的",
+    "en": "showing too much soft emotion",
+    "ex": "He said it was sentimental to cry at the film."
+  },
+  "coo": {
+    "pos": "v.",
+    "zh": "柔声说；咕咕叫",
+    "en": "to speak in a soft, gentle voice",
+    "ex": "Oh, how lovely, she cooed.",
+    "forms": ["cooed", "cooing", "coos"]
+  },
+  "doorknob": {
+    "pos": "n.",
+    "zh": "门把手",
+    "en": "the round handle on a door",
+    "ex": "She turned the doorknob and pushed the door open."
+  },
+  "dressing-table": {
+    "pos": "n.",
+    "zh": "梳妆台",
+    "en": "a bedroom table with a mirror",
+    "ex": "Her brushes lay on the dressing-table."
+  },
+  "sigh": {
+    "pos": "v.",
+    "zh": "叹气；叹息",
+    "en": "to breathe out slowly and noisily when tired or sad",
+    "ex": "She sighed with relief when she heard the news.",
+    "forms": ["sighed", "sighs", "sighing"]
+  },
+  "relief": {
+    "pos": "n.",
+    "zh": "宽慰；如释重负",
+    "en": "the good feeling when worry or pain stops",
+    "ex": "To my relief, the children were safe.",
+    "note": "with relief = feeling relieved."
+  },
+  "breathless": {
+    "pos": "adj.",
+    "zh": "上气不接下气的；屏息的",
+    "en": "unable to breathe easily because of excitement or running",
+    "ex": "She was breathless after running up the stairs."
+  },
+  "dreadful": {
+    "pos": "adj.",
+    "zh": "可怕的；糟糕的",
+    "en": "very bad or frightening",
+    "ex": "She told us the dreadful story of the accident."
+  },
+  "plead": {
+    "pos": "v.",
+    "zh": "恳求；哀求",
+    "en": "to ask for something in a strong, emotional way",
+    "ex": "Please come with me, she pleaded.",
+    "forms": ["pleaded", "pleading", "pleads"]
+  },
+  "poky": {
+    "pos": "adj.",
+    "zh": "狭小的；简陋的",
+    "en": "small and cramped (informal British)",
+    "ex": "They lived in a poky little flat above the shop.",
+    "note": "Informal British."
+  },
+  "pinch": {
+    "pos": "v.",
+    "zh": "捏；掐",
+    "en": "to squeeze something tightly between your fingers",
+    "ex": "She pinched the cushion and looked at the floor.",
+    "forms": ["pinched", "pinching", "pinches"]
+  },
+  "cushion": {
+    "pos": "n.",
+    "zh": "靠垫；坐垫",
+    "en": "a soft bag filled with soft material, used to sit or lean on",
+    "ex": "There were silk cushions on the sofa."
+  },
+  "frill": {
+    "pos": "n.",
+    "zh": "花边；褶边",
+    "en": "a decorative edge of cloth with folds",
+    "ex": "The cushion had a white lace frill."
+  },
+  "heartless": {
+    "pos": "adj.",
+    "zh": "无情的；狠心的",
+    "en": "cruel; without kindness",
+    "ex": "It was heartless to laugh at the poor man."
+  },
+  "hand-mirror": {
+    "pos": "n.",
+    "zh": "手镜",
+    "en": "a small mirror you hold in your hand",
+    "ex": "She held up her hand-mirror to look at her hair."
+  },
+  "sacrifice": {
+    "pos": "n.",
+    "zh": "牺牲",
+    "en": "giving up something important for someone else",
+    "ex": "They made great sacrifices to help their children.",
+    "forms": ["sacrifices"]
+  },
+  "trim": {
+    "pos": "v.",
+    "zh": "装饰；给…镶边",
+    "en": "to decorate something, especially the edge of clothes",
+    "ex": "Her hat was trimmed with gold daisies.",
+    "forms": ["trimmed", "trimming", "trims"]
+  },
+  "velvet": {
+    "pos": "n.",
+    "zh": "天鹅绒",
+    "en": "a soft cloth with a thick smooth surface",
+    "ex": "She wore a long black velvet ribbon."
+  },
+  "ribbon": {
+    "pos": "n.",
+    "zh": "丝带；缎带",
+    "en": "a long thin piece of cloth used for tying or decoration",
+    "ex": "She tied a red ribbon in her hair."
+  },
+  "glimpse": {
+    "pos": "n.",
+    "zh": "一瞥；短暂的感受",
+    "en": "a quick look at something",
+    "ex": "She caught a glimpse of the poor woman in the mirror."
+  },
+  "blurred": {
+    "pos": "adj.",
+    "zh": "模糊的",
+    "en": "unclear; not sharp",
+    "ex": "Everything in the photo was blurred."
+  },
+  "unreal": {
+    "pos": "adj.",
+    "zh": "不真实的；梦幻般的",
+    "en": "like a dream; not real",
+    "ex": "The quiet house felt unreal after the party."
+  },
+  "fray": {
+    "pos": "n.",
+    "zh": "热闹场面；争斗",
+    "en": "an exciting or busy situation; a fight",
+    "ex": "They were all ready for the fray after lunch.",
+    "note": "Here: 'ready for the fray' = ready for the busy party."
+  },
+  "trill": {
+    "pos": "v.",
+    "zh": "用颤音说；清脆地说",
+    "en": "to speak in a high, shaking, musical voice",
+    "ex": "My dear! she trilled.",
+    "forms": ["trilled", "trills", "trilling"]
+  },
+  "conductor": {
+    "pos": "n.",
+    "zh": "乐队指挥",
+    "en": "a person who directs an orchestra or band",
+    "ex": "The conductor raised his arms and the band began to play."
+  },
+  "hail": {
+    "pos": "v.",
+    "zh": "招呼；呼喊",
+    "en": "to call out to someone to greet them",
+    "ex": "Laurie hailed them from the hall.",
+    "forms": ["hailed", "hailing", "hails"]
+  },
+  "puff out": {
+    "pos": "v.",
+    "zh": "鼓起（腮帮）",
+    "en": "to make something swell out with air",
+    "ex": "He puffed out his cheeks to make her laugh.",
+    "forms": ["puffed out", "puffing out", "puffs out"]
+  },
+  "goggle": {
+    "pos": "v.",
+    "zh": "瞪大眼睛看",
+    "en": "to look at someone with eyes opened very wide",
+    "ex": "He goggled at her in surprise.",
+    "forms": ["goggled", "goggling", "goggles"]
+  },
+  "stunning": {
+    "pos": "adj.",
+    "zh": "惊艳的；极美的",
+    "en": "extremely beautiful; amazing",
+    "ex": "You look stunning in that hat."
+  },
+  "topping": {
+    "pos": "adj.",
+    "zh": "极好的；一流的",
+    "en": "old-fashioned British slang for excellent",
+    "ex": "What a topping idea!",
+    "note": "Dated British slang, used by upper-class young people."
+  },
+  "alight": {
+    "pos": "v.",
+    "zh": "降落；停落",
+    "en": "to come down and settle on something (formal)",
+    "ex": "Birds alighted on the garden wall.",
+    "forms": ["alighted", "alighting", "alights"]
+  },
+  "becoming": {
+    "pos": "adj.",
+    "zh": "合身的；相称的",
+    "en": "making the wearer look attractive",
+    "ex": "What a becoming hat!"
+  },
+  "passion-fruit": {
+    "pos": "n.",
+    "zh": "百香果",
+    "en": "a round tropical fruit with a strong sweet smell",
+    "ex": "The passion-fruit ices were delicious in the heat."
+  },
+  "ripen": {
+    "pos": "v.",
+    "zh": "成熟；变得圆满",
+    "en": "to become ready to eat; to develop fully",
+    "ex": "The apples ripened in the autumn sun.",
+    "forms": ["ripened", "ripening", "ripens"]
+  },
+  "petal": {
+    "pos": "n.",
+    "zh": "花瓣",
+    "en": "one of the coloured parts of a flower",
+    "ex": "Pink petals lay on the garden path.",
+    "forms": ["petals"]
+  },
+  "exhausted": {
+    "pos": "adj.",
+    "zh": "筋疲力尽的",
+    "en": "very tired",
+    "ex": "I was exhausted after the long party."
+  },
+  "deserted": {
+    "pos": "adj.",
+    "zh": "空无一人的；被遗弃的",
+    "en": "empty of people",
+    "ex": "The tent stood deserted after the guests went home."
+  },
+  "beastly": {
+    "pos": "adj.",
+    "zh": "讨厌的；糟糕的",
+    "en": "very unpleasant (old-fashioned British)",
+    "ex": "What a beastly day, it has been raining since morning.",
+    "note": "Dated British upper-class speech."
+  },
+  "tease": {
+    "pos": "v.",
+    "zh": "取笑；逗弄",
+    "en": "to laugh at someone playfully",
+    "ex": "They teased her about her new hat.",
+    "forms": ["teased", "teasing", "teases"]
+  },
+  "awkward": {
+    "pos": "adj.",
+    "zh": "尴尬的；令人不自在的",
+    "en": "embarrassing and uncomfortable",
+    "ex": "There was an awkward silence after his remark."
+  },
+  "fidget": {
+    "pos": "v.",
+    "zh": "坐立不安；摆弄",
+    "en": "to move your hands or body nervously",
+    "ex": "She fidgeted with her cup and said nothing.",
+    "forms": ["fidgeted", "fidgeting", "fidgets"]
+  },
+  "tactless": {
+    "pos": "adj.",
+    "zh": "不圆通的；不得体的",
+    "en": "saying things that hurt people's feelings without meaning to",
+    "ex": "It was tactless of him to mention money at dinner."
+  },
+  "cupboard": {
+    "pos": "n.",
+    "zh": "橱柜；储物柜",
+    "en": "a piece of furniture or small room with shelves for storing things",
+    "ex": "She fetched the big basket from the cupboard under the stairs."
+  },
+  "scrap": {
+    "pos": "n.",
+    "zh": "剩饭；碎片",
+    "en": "small pieces of food left after a meal",
+    "ex": "She fed the scraps to the dog.",
+    "note": "Here: 'scraps from their party' = leftover party food.",
+    "forms": ["scraps"]
+  },
+  "heap": {
+    "pos": "v.",
+    "zh": "堆满；堆积",
+    "en": "to put things in a large pile",
+    "ex": "She heaped the sandwiches onto the plate.",
+    "forms": ["heaped", "heaping", "heaps"]
+  },
+  "arum lily": {
+    "pos": "n.",
+    "zh": "马蹄莲",
+    "en": "a tall white flower with a yellow centre",
+    "ex": "White arum lilies stood in a vase in the hall.",
+    "forms": ["arum lilies"]
+  },
+  "lace": {
+    "pos": "n.",
+    "zh": "蕾丝；花边",
+    "en": "fine cloth with patterns of holes, made from thread",
+    "ex": "Her dress had a white lace collar."
+  },
+  "frock": {
+    "pos": "n.",
+    "zh": "连衣裙；长袍",
+    "en": "a woman's or girl's dress (old-fashioned)",
+    "ex": "She changed into her best frock for the party.",
+    "note": "Old-fashioned British.",
+    "forms": ["frocks"]
+  },
+  "on any account": {
+    "pos": "phr.",
+    "display": "on any account",
+    "zh": "无论如何（都不）",
+    "en": "for any reason (used with 'don't')",
+    "ex": "Don't open the door on any account."
+  },
+  "dusky": {
+    "pos": "adj.",
+    "zh": "昏暗的；暮色中的",
+    "en": "dark because evening is coming",
+    "ex": "The garden looked dusky in the evening light."
+  },
+  "hollow": {
+    "pos": "n.",
+    "zh": "洼地；山谷",
+    "en": "a low area of land between hills",
+    "ex": "The cottages lay in the hollow below the road."
+  },
+  "tinkle": {
+    "pos": "v.",
+    "zh": "叮当作响",
+    "en": "to make a light ringing sound",
+    "ex": "The spoons tinkled as she stirred the tea.",
+    "forms": ["tinkling", "tinkled", "tinkles"]
+  },
+  "crush": {
+    "pos": "v.",
+    "zh": "压碎；碾碎",
+    "en": "to press something so hard that it breaks or loses its shape",
+    "ex": "The smell of crushed grass filled the air.",
+    "forms": ["crushed", "crushing"]
+  },
+  "shawl": {
+    "pos": "n.",
+    "zh": "披肩",
+    "en": "a large piece of cloth worn over the shoulders",
+    "ex": "The women wore thick shawls against the cold.",
+    "forms": ["shawls"]
+  },
+  "tweed": {
+    "pos": "n.",
+    "zh": "粗花呢",
+    "en": "a rough woollen cloth",
+    "ex": "He wore a tweed cap and a thick coat."
+  },
+  "paling": {
+    "pos": "n.",
+    "zh": "木栅栏",
+    "en": "a wooden fence made of thin boards",
+    "ex": "The children watched from behind the palings.",
+    "forms": ["palings"]
+  },
+  "hum": {
+    "pos": "n.",
+    "zh": "嗡嗡声；低语声",
+    "en": "a low steady sound",
+    "ex": "A low hum came from the kitchen."
+  },
+  "flicker": {
+    "pos": "n.",
+    "zh": "闪烁；摇曳",
+    "en": "a quick unsteady movement of light",
+    "ex": "A flicker of light showed under the door."
+  },
+  "crab-like": {
+    "pos": "adj.",
+    "zh": "像螃蟹一样横着移动的",
+    "en": "moving sideways like a crab",
+    "ex": "A dark shape moved crab-like across the wall."
+  },
+  "streamer": {
+    "pos": "n.",
+    "zh": "飘带；长丝带",
+    "en": "a long narrow piece of ribbon that hangs or floats",
+    "ex": "A long velvet streamer hung from her hat."
+  },
+  "crutch": {
+    "pos": "n.",
+    "zh": "拐杖",
+    "en": "a stick with a curved top used for support when walking",
+    "ex": "The old man walked slowly with a crutch."
+  },
+  "queerly": {
+    "pos": "adv.",
+    "zh": "奇怪地；古怪地",
+    "en": "strangely",
+    "ex": "She looked at me queerly and said nothing.",
+    "note": "Old-fashioned use = strangely."
+  },
+  "gloom": {
+    "pos": "n.",
+    "zh": "昏暗；阴暗",
+    "en": "darkness that makes it hard to see",
+    "ex": "A little woman in black appeared out of the gloom."
+  },
+  "passage": {
+    "pos": "n.",
+    "zh": "过道；走廊",
+    "en": "a narrow way between rooms or buildings",
+    "ex": "She was shut in the dark passage."
+  },
+  "gloomy": {
+    "pos": "adj.",
+    "zh": "阴暗的；忧郁的",
+    "en": "dark and sad-looking",
+    "ex": "The passage was narrow and gloomy."
+  },
+  "oily": {
+    "pos": "adj.",
+    "zh": "油滑的；奉承的",
+    "en": "trying too hard to be polite in a false way",
+    "ex": "He gave an oily smile and held out his hand."
+  },
+  "wretched": {
+    "pos": "adj.",
+    "zh": "可怜的；糟糕透顶的",
+    "en": "very poor, unhappy or of bad quality",
+    "ex": "They lived in a wretched little room with no fire."
+  },
+  "creature": {
+    "pos": "n.",
+    "zh": "人；生物",
+    "en": "a person (often said with pity) or an animal",
+    "ex": "The poor creature had no one to help her."
+  },
+  "swollen": {
+    "pos": "adj.",
+    "zh": "肿胀的",
+    "en": "larger than normal because of illness or crying",
+    "ex": "Her eyes were red and swollen from crying."
+  },
+  "pucker up": {
+    "pos": "v.",
+    "zh": "皱起；撅起",
+    "en": "to pull into small folds or wrinkles",
+    "ex": "Her face puckered up and she began to cry.",
+    "forms": ["puckered up", "puckering up", "puckers up"]
+  },
+  "sly": {
+    "pos": "adj.",
+    "zh": "狡黠的；狡黠地",
+    "en": "clever in a secret, slightly dishonest way",
+    "ex": "He gave a sly look toward the door."
+  },
+  "fondly": {
+    "pos": "adv.",
+    "zh": "深情地；温柔地",
+    "en": "in a loving way",
+    "ex": "She looked fondly at the sleeping child."
+  },
+  "remote": {
+    "pos": "adj.",
+    "zh": "遥远的；孤寂的",
+    "en": "far away; distant",
+    "ex": "He seemed remote, as if he were in another world."
+  },
+  "eyelid": {
+    "pos": "n.",
+    "zh": "眼睑；眼皮",
+    "en": "the skin that covers your eye when it closes",
+    "ex": "His eyes were closed under heavy eyelids.",
+    "forms": ["eyelids"]
+  },
+  "marvel": {
+    "pos": "n.",
+    "zh": "奇迹；令人惊叹的人或事",
+    "en": "something wonderful and surprising",
+    "ex": "The sleeping face was a marvel of peace."
+  },
+  "content": {
+    "pos": "adj.",
+    "zh": "满足的；心满意足的",
+    "en": "happy with what you have",
+    "ex": "I am content with my simple life.",
+    "note": "Pronounced kuhn-TENT. Not 'content' = 内容."
+  },
+  "childish": {
+    "pos": "adj.",
+    "zh": "孩子气的；幼稚的",
+    "en": "like a child",
+    "ex": "She gave a loud childish sob."
+  },
+  "sob": {
+    "pos": "v.",
+    "zh": "抽泣；呜咽",
+    "en": "to cry while making short noisy breaths",
+    "ex": "She sobbed quietly in her brother's arms.",
+    "forms": ["sobbed", "sobbing", "sobs"]
+  },
+  "marvellous": {
+    "pos": "adj.",
+    "zh": "了不起的；极好的",
+    "en": "wonderful; very good",
+    "ex": "It was simply marvellous, she said.",
+    "note": "British spelling; American: marvelous."
+  },
+  "fearfully": {
+    "pos": "adv.",
+    "zh": "非常；极其（旧式口语）",
+    "en": "very; terribly (old-fashioned British spoken English)",
+    "ex": "She was fearfully late for the party.",
+    "note": "Dated British upper-class intensifier; here: 'so fearfully affected' = so unnaturally posh."
+  },
+  "fancy": {
+    "pos": "v.",
+    "zh": "想要；喜欢；（表示惊讶）想不到",
+    "en": "to want or like (British); 'Fancy that!' = how surprising",
+    "ex": "I don't fancy going out in this rain. Fancy meeting you here!",
+    "forms": ["fancied"]
+  },
+  "fright": {
+    "pos": "n.",
+    "zh": "惊吓；惊恐",
+    "en": "a sudden feeling of fear",
+    "ex": "Oh, what a fright you gave me!"
+  },
+  "strike up": {
+    "pos": "v.",
+    "zh": "开始演奏；开始（交谈）",
+    "en": "to begin to play music or start a conversation",
+    "ex": "The band struck up as the guests arrived.",
+    "forms": ["struck up", "striking up", "strikes up"]
+  },
+  "set foot": {
+    "pos": "phr.",
+    "zh": "踏入；涉足",
+    "en": "to go into or visit a place",
+    "ex": "The children were forbidden to set foot in the lane."
+  },
+  "given up to": {
+    "pos": "phr.",
+    "zh": "沉浸在…之中；完全交给",
+    "en": "completely taken over by a feeling or dream",
+    "ex": "He was given up to his thoughts and did not hear us."
+  },
+  "carry one back": {
+    "pos": "phr.",
+    "zh": "使人回想起（往事）",
+    "en": "to make someone remember past times",
+    "ex": "Those old songs carry me back to my childhood.",
+    "forms": ["carried back", "carries one back", "carrying one back"]
+  },
+  "stroll": {
+    "pos": "v.",
+    "zh": "漫步；闲逛",
+    "en": "to walk slowly and in a relaxed way",
+    "ex": "Couples strolled around the garden after lunch.",
+    "forms": ["strolling", "strolled", "strolls"]
+  },
+  "striking": {
+    "pos": "adj.",
+    "zh": "引人注目的；出众的",
+    "en": "very noticeable and attractive",
+    "ex": "You look so striking in that black hat."
+  },
+  "glow": {
+    "pos": "v.",
+    "zh": "容光焕发；发光",
+    "en": "to look warm and happy; to shine softly",
+    "ex": "Laura glowed with happiness at the compliments.",
+    "forms": ["glowing", "glowed"]
+  },
+  "bound to": {
+    "pos": "phr.",
+    "zh": "一定会；必定",
+    "en": "certain to happen",
+    "ex": "If Laurie agrees, it is bound to be all right."
+  },
+  "m'm": {
+    "pos": "n.",
+    "zh": "夫人；太太（仆人对女主人的称呼）",
+    "en": "short for 'madam', used by servants",
+    "ex": "If you please, m'm, cook says the flags are ready.",
+    "note": "Old-fashioned British; how servants addressed the lady of the house."
+  },
+  "yer ma": {
+    "pos": "phr.",
+    "zh": "你妈妈（口语/方言）",
+    "en": "'your mother', written as it sounds in working-class speech",
+    "ex": "Yer ma won't know you had a second cream puff.",
+    "note": "Dialect spelling of 'your ma' (= your mother)."
+  },
+  "meaningly": {
+    "pos": "adv.",
+    "zh": "意味深长地",
+    "en": "in a way that clearly shows a hidden message",
+    "ex": "She said meaningly, 'The young lady has come to see you.'"
+  },
+  "to-day": {
+    "pos": "adv.",
+    "zh": "今天（旧式拼写）",
+    "en": "today (old-fashioned spelling)",
+    "ex": "What's the matter with you to-day?",
+    "note": "Old-fashioned hyphenated spelling of 'today'. The text also uses 'to-night'."
+  },
+  "some one": {
+    "pos": "phr.",
+    "zh": "某人（旧式拼写）",
+    "en": "someone (old-fashioned two-word spelling)",
+    "ex": "Some one whistled in the garden.",
+    "note": "Old-fashioned spelling of 'someone'."
+  }
+}
