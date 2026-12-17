@@ -394,13 +394,78 @@ try {
   await evaluate(`document.querySelector('#sheetClose').click()`);
   await sleep(300);
 
-  // library shows three stories
+  // library now shows only the last-read story + a browse button
   await evaluate(`document.querySelector('#btnBack').click()`);
   await waitFor('.card[href]');
   await sleep(400);
   results.libraryCards = await evaluate(`document.querySelectorAll('.card[href]').length`);
   results.libraryLabels = await evaluate(`[...document.querySelectorAll('.card[href]')].map(x => x.getAttribute('aria-label'))`);
-  files.push(await shot('lib-three-mobile', true));
+  results.libIndexCount = await evaluate(`window.LIBRARY_INDEX.length`);
+  results.lastReadLabel = await evaluate(`document.querySelector('#lastReadLabel').textContent`);
+  results.featuredTitle = await evaluate(`document.querySelector('.card.featured .card-title').textContent`);
+  results.browseHiddenByDefault = await evaluate(`document.querySelector('#libBrowse').hidden`);
+  results.browseRowsBefore = await evaluate(`document.querySelectorAll('.story-row').length`);
+  files.push(await shot('lib-last-mobile', true));
+
+  // open browse list: compact rows for all 101 stories
+  await evaluate(`document.querySelector('#btnBrowse').click()`);
+  await sleep(350);
+  results.browseHiddenAfter = await evaluate(`document.querySelector('#libBrowse').hidden`);
+  results.browseRows = await evaluate(`document.querySelectorAll('.story-row').length`);
+  results.browseCountText = await evaluate(`document.querySelector('#libCount').textContent`);
+  results.browseLabel = await evaluate(`document.querySelector('#browseLabel').textContent`);
+  files.push(await shot('lib-browse-mobile', true));
+
+  // search filters the compact list
+  await evaluate(`(() => { const i = document.querySelector('#libSearch'); i.value = 'lottery'; i.dispatchEvent(new Event('input', { bubbles: true })); })()`);
+  await sleep(200);
+  results.searchRows = await evaluate(`[...document.querySelectorAll('.story-row')].map(x => x.querySelector('.row-title').textContent)`);
+  results.searchCount = await evaluate(`document.querySelector('#libCount').textContent`);
+  await evaluate(`document.querySelector('.story-row').click()`);
+  await waitFor('#storyBody .w');
+  await sleep(500);
+  results.newStory = {};
+  results.newStory.title = await evaluate(`document.querySelector('.story-head h1').textContent`);
+  results.newStory.highlighted = await evaluate(`document.querySelectorAll('#storyBody .w').length`);
+  results.newStory.sheet = await evaluate(`(() => {
+    const w = document.querySelector('#storyBody .w');
+    w.scrollIntoView({ block: 'center' });
+    w.click();
+    return {
+      word: document.querySelector('#sheetWord').textContent,
+      zh: document.querySelector('#sheetZh').textContent,
+      en: document.querySelector('#sheetEn').textContent,
+      ex: document.querySelector('#sheetEx').textContent,
+      ctx: document.querySelector('#sheetCtx').textContent,
+      ipaShown: !document.querySelector('#sheetIpa').hidden
+    };
+  })()`);
+  await sleep(400);
+  files.push(await shot('new-story-sheet-mobile'));
+  await evaluate(`document.querySelector('#sheetClose').click()`);
+  await sleep(250);
+
+  // back to library: featured story becomes the last one read
+  await evaluate(`document.querySelector('#btnBack').click()`);
+  await waitFor('.card[href]');
+  await sleep(350);
+  results.lastReadFeatured = await evaluate(`document.querySelector('.card.featured .card-title').textContent`);
+  results.lastReadNote = await evaluate(`document.querySelector('#lastReadLabel').textContent`);
+
+  // The Index (shortest story) loads too
+  await evaluate(`location.hash = '#/read/the-index'`);
+  await waitFor('#storyBody .w');
+  await sleep(450);
+  results.indexStory = await evaluate(`({ title: document.querySelector('.story-head h1').textContent, paragraphs: document.querySelectorAll('#storyBody p').length, highlighted: document.querySelectorAll('#storyBody .w').length })`);
+  await evaluate(`document.querySelector('#btnBack').click()`);
+  await waitFor('.card[href]');
+  await sleep(300);
+
+  // desktop library after story 3 is read: compact list open
+  await viewport(1280, 900, false);
+  await evaluate(`document.querySelector('#btnBrowse').click()`);
+  await sleep(350);
+  files.push(await shot('lib-browse-desktop'));
 
   results.errors = consoleErrors;
   results.files = files;

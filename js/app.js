@@ -170,11 +170,28 @@
 
   /* ---------- library view ---------- */
 
+  function getLastRead() {
+    var all = loadJSON(KEY_PROGRESS, {}) || {};
+    var best = null;
+    var bestAt = -1;
+    INDEX.forEach(function (s) {
+      var p = all[s.id];
+      if (p && typeof p.at === 'number' && p.at > bestAt) {
+        bestAt = p.at;
+        best = { story: s, progress: p };
+      }
+    });
+    return best;
+  }
+
   function renderLibrary() {
     state.story = null;
-    document.title = 'Fifty Short Stories · Read & Learn';
+    document.title = 'Short Stories · Read & Learn';
     var totalGloss = INDEX.reduce(function (a, s) { return a + (s.glossaryCount || 0); }, 0);
-    var first = INDEX[0];
+    var last = getLastRead();
+    var featured = last ? last.story : INDEX[0];
+    var featuredLabel = last ? ((last.progress && last.progress.pct > 1) ? 'Continue reading' : 'Last read') : 'Start here';
+    if (last && last.progress && last.progress.pct >= 0.98) featuredLabel = 'Last read · Finished';
 
     app.innerHTML =
       '<div class="lib">' +
@@ -182,33 +199,50 @@
           '<header class="lib-hero">' +
             '<div class="brand">' +
               '<span class="brand-mark">' + ICON.book + '</span>' +
-              '<div><div class="brand-name">Fifty Short Stories</div><div class="brand-sub">Read slowly · Learn deeply</div></div>' +
+              '<div><div class="brand-name">Short Stories</div><div class="brand-sub">Read slowly · Learn deeply</div></div>' +
             '</div>' +
-            '<p class="hero-zh">五十篇短篇小说 · 精读与词汇</p>' +
+            '<p class="hero-zh">短篇小说 · 精读与词汇</p>' +
             '<h1 class="hero-title">Read the world’s great short stories, <em>word by word.</em></h1>' +
             '<p class="hero-lede">An offline-friendly reading library for English learners. Tap any <strong>underlined word</strong> for its <strong class="zh">中文翻译</strong>, a <strong>simple English explanation</strong> and a fresh example sentence — all built into the page, with no internet needed.</p>' +
             '<div class="feature-row">' +
               '<span class="feature"><span class="zh">中文</span><b>Chinese</b> translation</span>' +
               '<span class="feature"><b>Simple English</b> definitions</span>' +
               '<span class="feature"><b>Examples</b> in real sentences</span>' +
-              '<span class="feature"><b>' + (first ? fmt(totalGloss) : 0) + '</b> words explained</span>' +
+              '<span class="feature"><b>' + (featured ? fmt(INDEX.length) : 0) + '</b> stories · <b>' + fmt(totalGloss) + '</b> words explained</span>' +
             '</div>' +
           '</header>' +
-          '<div class="lib-head">' +
-            '<div><h2>Library</h2><div class="count" id="libCount"></div></div>' +
-            '<label class="search">' + ICON.search + '<input id="libSearch" type="search" placeholder="Search stories or authors" autocomplete="off" aria-label="Search stories"></label>' +
-          '</div>' +
-          '<div class="grid" id="libGrid"></div>' +
+          (featured ? '<section class="lib-last" aria-labelledby="lastReadLabel">' +
+            '<div class="section-head"><span class="kicker" id="lastReadLabel">' + featuredLabel + '</span>' +
+              (last ? '<span class="last-note">Your most recent story</span>' : '<span class="last-note">' + fmt(INDEX.length) + ' stories in the library</span>') +
+            '</div>' +
+            cardHTML(featured, true) +
+          '</section>' : '') +
+          '<section class="lib-browse-wrap">' +
+            '<button class="browse-btn" id="btnBrowse" aria-expanded="false" aria-controls="libBrowse">' +
+              '<span class="browse-icon">' + ICON.vocab + '</span>' +
+              '<span class="browse-txt"><b id="browseLabel">Browse all ' + fmt(INDEX.length) + ' stories</b><small>Search by title or author · 浏览全部故事</small></span>' +
+              '<span class="browse-arrow">' + ICON.arrow + '</span>' +
+            '</button>' +
+          '</section>' +
+          '<section class="lib-browse" id="libBrowse" hidden>' +
+            '<div class="lib-head">' +
+              '<div><h2>All stories</h2><div class="count" id="libCount"></div></div>' +
+              '<label class="search">' + ICON.search + '<input id="libSearch" type="search" placeholder="Search stories or authors" autocomplete="off" aria-label="Search stories"></label>' +
+            '</div>' +
+            '<div class="story-list" id="libList"></div>' +
+          '</section>' +
           '<footer class="lib-foot">' +
-            '<span>Built for 50 stories and beyond · <span class="zh">可离线阅读</span></span>' +
+            '<span>' + fmt(INDEX.length) + ' stories · <span class="zh">可离线阅读</span></span>' +
             '<span>Progress and saved words stay on this device.</span>' +
           '</footer>' +
         '</div>' +
       '</div>';
 
-    var grid = $('#libGrid');
+    var list = $('#libList');
     var input = $('#libSearch');
     var count = $('#libCount');
+    var browse = $('#libBrowse');
+    var browseBtn = $('#btnBrowse');
 
     function paint(query) {
       var q = norm(query || '').trim();
@@ -216,27 +250,56 @@
         if (!q) return true;
         return norm(s.title + ' ' + s.author + ' ' + (s.blurb || '') + ' ' + (s.tags || []).join(' ')).indexOf(q) >= 0;
       });
-      count.textContent = items.length + (items.length === 1 ? ' story available' : ' stories available') + ' · more on the way';
+      count.textContent = q
+        ? items.length + (items.length === 1 ? ' match' : ' matches')
+        : fmt(INDEX.length) + ' stories · pick up where you left off';
       if (!items.length) {
-        grid.innerHTML = '<div class="no-results">No story matches “' + esc(query) + '”.</div>';
+        list.innerHTML = '<div class="no-results">No story matches “' + esc(query) + '”.</div>';
         return;
       }
-      var html = items.map(cardHTML).join('');
-      html += '<div class="card soon">' +
-        '<span class="plus">+</span>' +
-        '<div class="big">More stories coming</div>' +
-        '<p>The library is made for fifty stories. New titles only need a text file and a glossary — no app update required.</p>' +
-      '</div>';
-      grid.innerHTML = html;
+      list.innerHTML = items.map(rowHTML).join('');
     }
 
-    paint('');
+    function toggleBrowse(open) {
+      var next = open == null ? browse.hidden : open;
+      browse.hidden = !next;
+      browseBtn.setAttribute('aria-expanded', next ? 'true' : 'false');
+      browseBtn.classList.toggle('open', next);
+      $('#browseLabel').textContent = next ? 'Hide story list' : 'Browse all ' + fmt(INDEX.length) + ' stories';
+      if (next) {
+        if (!list.children.length) paint(input ? input.value : '');
+        if (input && window.matchMedia && window.matchMedia('(min-width: 640px)').matches) input.focus();
+      }
+    }
+
+    browseBtn.addEventListener('click', function () { toggleBrowse(); });
     if (input) {
       input.addEventListener('input', function () { paint(input.value); });
     }
+    paint('');
   }
 
-  function cardHTML(s) {
+  function rowHTML(s) {
+    var prog = getProgress(s.id);
+    var pct = prog ? Math.round(prog.pct * 100) : 0;
+    var finished = pct >= 98;
+    var started = pct > 1 && !finished;
+    var mins = readMinutes(s.wordCount || 0);
+    var status = finished
+      ? '<span class="row-status done">Finished</span>'
+      : (started ? '<span class="row-status pct">' + pct + '%</span>' : '');
+    return '' +
+      '<a class="story-row" href="#/read/' + encodeURIComponent(s.id) + '" style="--row-accent:' + esc(s.accent || '#1f4b3f') + '" aria-label="Read ' + esc(s.title) + ' by ' + esc(s.author) + '">' +
+        '<span class="row-num">' + String(s.number || 1).padStart(2, '0') + '</span>' +
+        '<span class="row-main">' +
+          '<span class="row-title">' + esc(s.title) + '</span>' +
+          '<span class="row-sub">' + esc(s.author) + ' · ' + fmt(s.wordCount || 0) + ' words · ≈ ' + mins + ' min</span>' +
+        '</span>' +
+        '<span class="row-side">' + status + '<span class="row-arrow">' + ICON.arrow + '</span></span>' +
+      '</a>';
+  }
+
+  function cardHTML(s, feature) {
     var prog = getProgress(s.id);
     var pct = prog ? Math.round(prog.pct * 100) : 0;
     var finished = pct >= 98;
@@ -245,7 +308,7 @@
     var metaRight = s.setting || (s.year ? String(s.year) : '');
     var cta = finished ? 'Read again' : (started ? 'Continue reading' : 'Start reading');
     return '' +
-      '<a class="card" href="#/read/' + encodeURIComponent(s.id) + '" style="--card-accent:' + esc(s.accent || '#1f4b3f') + '" aria-label="Read ' + esc(s.title) + ' by ' + esc(s.author) + '">' +
+      '<a class="card' + (feature ? ' featured' : '') + '" href="#/read/' + encodeURIComponent(s.id) + '" style="--card-accent:' + esc(s.accent || '#1f4b3f') + '" aria-label="Read ' + esc(s.title) + ' by ' + esc(s.author) + '">' +
         '<span class="cover">' +
           '<span class="cover-num">' + String(s.number || 1).padStart(2, '0') + '</span>' +
           '<span class="cover-art" aria-hidden="true">' + ICON.sprig + '</span>' +
@@ -258,7 +321,7 @@
           '</span>' +
           '<span class="card-title">' + esc(s.title) + '</span>' +
           '<span class="card-author">' + esc(s.author) + (s.year ? ' · ' + esc(s.year) : '') + '</span>' +
-          '<span class="card-blurb">' + esc(s.blurb || '') + '</span>' +
+          (s.blurb ? '<span class="card-blurb">' + esc(s.blurb) + '</span>' : '') +
           ((s.tags && s.tags.length) ? '<span class="tags">' + s.tags.map(function (t) { return '<span class="tag">' + esc(t) + '</span>'; }).join('') + '</span>' : '') +
           '<span class="card-foot">' +
             '<span class="card-stats"><b>' + fmt(s.wordCount || 0) + '</b> words · <b>' + (s.glossaryCount || 0) + '</b> explained<br>≈ ' + mins + ' min read</span>' +
@@ -451,7 +514,7 @@
 
   function renderReader(id) {
     var meta = INDEX.filter(function (s) { return s.id === id; })[0];
-    document.title = (meta ? meta.title + ' · ' : '') + 'Fifty Short Stories';
+    document.title = (meta ? meta.title + ' · ' : '') + 'Short Stories';
     app.innerHTML = '<div class="loading"><div class="spinner"></div><div>Opening the story…</div></div>';
     window.scrollTo(0, 0);
 

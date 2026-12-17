@@ -8,7 +8,11 @@
     "setting": "New Zealand · 1920s",
     "blurb": "A wealthy family is preparing a lavish garden party when a poor neighbour dies just down the lane. Young Laura must decide what a party means when someone nearby is grieving.",
     "accent": "#1f4b3f",
-    "tags": ["Coming of age", "Class", "Empathy"]
+    "tags": [
+      "Coming of age",
+      "Class",
+      "Empathy"
+    ]
   },
   {
     "id": "the-three-day-blow",
@@ -19,7 +23,11 @@
     "setting": "Michigan · 1920s",
     "blurb": "A cold autumn storm traps two friends in a cabin with a bottle of whisky. As they talk about baseball, books and fishing, Nick tries to talk himself into believing he is over the girl he just lost.",
     "accent": "#8a3f2a",
-    "tags": ["Friendship", "Heartbreak", "Coming of age"]
+    "tags": [
+      "Friendship",
+      "Heartbreak",
+      "Coming of age"
+    ]
   },
   {
     "id": "the-book-of-jonah",
@@ -30,6 +38,794 @@
     "setting": "Ancient Near East",
     "blurb": "A reluctant prophet is told to warn a wicked city, sails the other way, is swallowed by a great fish, and then sulks when the city repents and is spared.",
     "accent": "#1f3a5f",
-    "tags": ["Parable", "Mercy", "Repentance"]
+    "tags": [
+      "Parable",
+      "Mercy",
+      "Repentance"
+    ]
+  },
+  {
+    "id": "the-deceitful-marriage",
+    "number": 4,
+    "title": "The Deceitful Marriage",
+    "author": "Miguel de Cervantes",
+    "accent": "#5a3b6e",
+    "tags": []
+  },
+  {
+    "id": "the-children-of-hameln",
+    "number": 5,
+    "title": "The Children of Hameln",
+    "author": "Jacob and Wilhelm Grimm",
+    "accent": "#2f5d62",
+    "tags": []
+  },
+  {
+    "id": "the-tell-tale-heart",
+    "number": 6,
+    "title": "The Tell-Tale Heart",
+    "author": "Edgar Allan Poe",
+    "accent": "#7a2e3b",
+    "tags": []
+  },
+  {
+    "id": "the-nose",
+    "number": 7,
+    "title": "The Nose",
+    "author": "Nikolai Gogol",
+    "accent": "#3d5a2a",
+    "tags": []
+  },
+  {
+    "id": "the-signal-man",
+    "number": 8,
+    "title": "The Signal-Man",
+    "author": "Charles Dickens",
+    "accent": "#6b4a1f",
+    "tags": []
+  },
+  {
+    "id": "a-simple-heart",
+    "number": 9,
+    "title": "A Simple Heart",
+    "author": "Gustave Flaubert",
+    "accent": "#4a3b70",
+    "tags": []
+  },
+  {
+    "id": "desirees-baby",
+    "number": 10,
+    "title": "Desiree’s Baby",
+    "author": "Kate Chopin",
+    "accent": "#8a5a1f",
+    "tags": []
+  },
+  {
+    "id": "the-horla",
+    "number": 11,
+    "title": "The Horla",
+    "author": "Guy de Maupassant",
+    "accent": "#2c4a6e",
+    "tags": []
+  },
+  {
+    "id": "the-lagoon",
+    "number": 12,
+    "title": "The Lagoon",
+    "author": "Joseph Conrad",
+    "accent": "#6e2f4f",
+    "tags": []
+  },
+  {
+    "id": "fleet-footed-hester",
+    "number": 13,
+    "title": "Fleet-Footed Hester",
+    "author": "George Gissing",
+    "accent": "#1f4b3f",
+    "tags": []
+  },
+  {
+    "id": "a-scandal-in-bohemia",
+    "number": 14,
+    "title": "A Scandal in Bohemia",
+    "author": "Sir Arthur Conan Doyle",
+    "accent": "#8a3f2a",
+    "tags": []
+  },
+  {
+    "id": "a-lecture-tour",
+    "number": 15,
+    "title": "A Lecture Tour",
+    "author": "Knut Hamsun",
+    "accent": "#1f3a5f",
+    "tags": []
+  },
+  {
+    "id": "cree-queery-and-mysy-drolly",
+    "number": 16,
+    "title": "Cree Queery and Mysy Drolly",
+    "author": "J.M. Barrie",
+    "accent": "#5a3b6e",
+    "tags": []
+  },
+  {
+    "id": "the-lady-with-the-dog",
+    "number": 17,
+    "title": "The Lady with the Dog",
+    "author": "Anton Chekhov",
+    "accent": "#2f5d62",
+    "tags": []
+  },
+  {
+    "id": "the-cop-and-the-anthem",
+    "number": 18,
+    "title": "The Cop and the Anthem",
+    "author": "O. Henry",
+    "accent": "#7a2e3b",
+    "tags": []
+  },
+  {
+    "id": "the-other-two",
+    "number": 19,
+    "title": "The Other Two",
+    "author": "Edith Wharton",
+    "accent": "#3d5a2a",
+    "tags": []
+  },
+  {
+    "id": "oh-whistle-and-ill-come-to-you-my-lad",
+    "number": 20,
+    "title": "“Oh Whistle, and I’ll Come to You, My Lad”",
+    "author": "M.R. James",
+    "accent": "#6b4a1f",
+    "tags": []
+  },
+  {
+    "id": "mary-postgate",
+    "number": 21,
+    "title": "Mary Postgate",
+    "author": "Rudyard Kipling",
+    "accent": "#4a3b70",
+    "tags": []
+  },
+  {
+    "id": "the-loaded-dog",
+    "number": 22,
+    "title": "The Loaded Dog",
+    "author": "Henry Lawson",
+    "accent": "#8a5a1f",
+    "tags": []
+  },
+  {
+    "id": "a-cold-autumn",
+    "number": 23,
+    "title": "A Cold Autumn",
+    "author": "Ivan Bunin",
+    "accent": "#2c4a6e",
+    "tags": []
+  },
+  {
+    "id": "sredni-vashtar",
+    "number": 24,
+    "title": "Sredni Vashtar",
+    "author": "Saki",
+    "accent": "#6e2f4f",
+    "tags": []
+  },
+  {
+    "id": "consequences",
+    "number": 25,
+    "title": "Consequences",
+    "author": "Willa Cather",
+    "accent": "#1f4b3f",
+    "tags": []
+  },
+  {
+    "id": "the-three-horsemen",
+    "number": 26,
+    "title": "The Three Horsemen",
+    "author": "G.K. Chesterton",
+    "accent": "#8a3f2a",
+    "tags": []
+  },
+  {
+    "id": "mr-know-all",
+    "number": 27,
+    "title": "Mr Know-all",
+    "author": "W. Somerset Maugham",
+    "accent": "#1f3a5f",
+    "tags": []
+  },
+  {
+    "id": "a-little-ramble",
+    "number": 28,
+    "title": "A Little Ramble",
+    "author": "Robert Walser",
+    "accent": "#5a3b6e",
+    "tags": []
+  },
+  {
+    "id": "lord-emsworth-and-the-girl-friend",
+    "number": 29,
+    "title": "Lord Emsworth and the Girl Friend",
+    "author": "P.G. Wodehouse",
+    "accent": "#2f5d62",
+    "tags": []
+  },
+  {
+    "id": "forgotten-dreams",
+    "number": 30,
+    "title": "Forgotten Dreams",
+    "author": "Stefan Zweig",
+    "accent": "#7a2e3b",
+    "tags": []
+  },
+  {
+    "id": "solid-objects",
+    "number": 31,
+    "title": "Solid Objects",
+    "author": "Virginia Woolf",
+    "accent": "#3d5a2a",
+    "tags": []
+  },
+  {
+    "id": "eveline",
+    "number": 32,
+    "title": "Eveline",
+    "author": "James Joyce",
+    "accent": "#6b4a1f",
+    "tags": []
+  },
+  {
+    "id": "a-hunger-artist",
+    "number": 33,
+    "title": "A Hunger Artist",
+    "author": "Franz Kafka",
+    "accent": "#4a3b70",
+    "tags": []
+  },
+  {
+    "id": "the-ring",
+    "number": 34,
+    "title": "The Ring",
+    "author": "Isak Dinesen",
+    "accent": "#8a5a1f",
+    "tags": []
+  },
+  {
+    "id": "the-rocking-horse-winner",
+    "number": 35,
+    "title": "The Rocking-Horse Winner",
+    "author": "D.H. Lawrence",
+    "accent": "#2c4a6e",
+    "tags": []
+  },
+  {
+    "id": "a-married-mans-story",
+    "number": 36,
+    "title": "A Married Man’s Story",
+    "author": "Katherine Mansfield",
+    "accent": "#6e2f4f",
+    "tags": []
+  },
+  {
+    "id": "the-fall-of-the-idol",
+    "number": 37,
+    "title": "The Fall of the Idol",
+    "author": "Richmal Crompton",
+    "accent": "#1f4b3f",
+    "tags": []
+  },
+  {
+    "id": "my-first-fee",
+    "number": 38,
+    "title": "My First Fee",
+    "author": "Isaac Babel",
+    "accent": "#8a3f2a",
+    "tags": []
+  },
+  {
+    "id": "the-hare-and-the-tortoise",
+    "number": 39,
+    "title": "The Hare and the Tortoise",
+    "author": "Aesop",
+    "accent": "#1f3a5f",
+    "tags": []
+  },
+  {
+    "id": "babylon-revisited",
+    "number": 40,
+    "title": "Babylon Revisited",
+    "author": "F. Scott Fitzgerald",
+    "accent": "#5a3b6e",
+    "tags": []
+  },
+  {
+    "id": "pierre-menard-author-of-the-quixote",
+    "number": 41,
+    "title": "Pierre Menard, Author of the Quixote",
+    "author": "Jorge Luis Borges",
+    "accent": "#2f5d62",
+    "tags": []
+  },
+  {
+    "id": "sunday-afternoon",
+    "number": 42,
+    "title": "Sunday Afternoon",
+    "author": "Elizabeth Bowen",
+    "accent": "#7a2e3b",
+    "tags": []
+  },
+  {
+    "id": "how-to-write-a-short-story",
+    "number": 43,
+    "title": "How to Write a Short Story",
+    "author": "Sean O'Faolain",
+    "accent": "#3d5a2a",
+    "tags": []
+  },
+  {
+    "id": "a-family-man",
+    "number": 44,
+    "title": "A Family Man",
+    "author": "V.S. Pritchett",
+    "accent": "#6b4a1f",
+    "tags": []
+  },
+  {
+    "id": "gimpel-the-fool",
+    "number": 45,
+    "title": "Gimpel the Fool",
+    "author": "Isaac Bashevis Singer",
+    "accent": "#4a3b70",
+    "tags": []
+  },
+  {
+    "id": "guests-of-the-nation",
+    "number": 46,
+    "title": "Guests of the Nation",
+    "author": "Frank O'Connor",
+    "accent": "#8a5a1f",
+    "tags": []
+  },
+  {
+    "id": "the-red-shoes",
+    "number": 47,
+    "title": "The Red Shoes",
+    "author": "Hans Christian Andersen",
+    "accent": "#2c4a6e",
+    "tags": []
+  },
+  {
+    "id": "love",
+    "number": 48,
+    "title": "Love",
+    "author": "William Maxwell",
+    "accent": "#6e2f4f",
+    "tags": []
+  },
+  {
+    "id": "petrified-man",
+    "number": 49,
+    "title": "Petrified Man",
+    "author": "Eudora Welty",
+    "accent": "#1f4b3f",
+    "tags": []
+  },
+  {
+    "id": "the-swimmer",
+    "number": 50,
+    "title": "The Swimmer",
+    "author": "John Cheever",
+    "accent": "#8a3f2a",
+    "tags": []
+  },
+  {
+    "id": "the-blush",
+    "number": 51,
+    "title": "The Blush",
+    "author": "Elizabeth Taylor",
+    "accent": "#1f3a5f",
+    "tags": []
+  },
+  {
+    "id": "in-dreams-begin-responsibilities",
+    "number": 52,
+    "title": "In Dreams Begin Responsibilities",
+    "author": "Delmore Schwartz",
+    "accent": "#5a3b6e",
+    "tags": []
+  },
+  {
+    "id": "raspberry-jam",
+    "number": 53,
+    "title": "Raspberry Jam",
+    "author": "Angus Wilson",
+    "accent": "#2f5d62",
+    "tags": []
+  },
+  {
+    "id": "the-last-mohican",
+    "number": 54,
+    "title": "The Last Mohican",
+    "author": "Bernard Malamud",
+    "accent": "#7a2e3b",
+    "tags": []
+  },
+  {
+    "id": "parsons-pleasure",
+    "number": 55,
+    "title": "Parson’s Pleasure",
+    "author": "Roald Dahl",
+    "accent": "#3d5a2a",
+    "tags": []
+  },
+  {
+    "id": "the-red-haired-girl",
+    "number": 56,
+    "title": "The Red-Haired Girl",
+    "author": "Penelope Fitzgerald",
+    "accent": "#6b4a1f",
+    "tags": []
+  },
+  {
+    "id": "the-lottery",
+    "number": 57,
+    "title": "The Lottery",
+    "author": "Shirley Jackson",
+    "accent": "#4a3b70",
+    "tags": []
+  },
+  {
+    "id": "the-executor",
+    "number": 58,
+    "title": "The Executor",
+    "author": "Muriel Spark",
+    "accent": "#8a5a1f",
+    "tags": []
+  },
+  {
+    "id": "the-smallest-woman-in-the-world",
+    "number": 59,
+    "title": "The Smallest Woman in the World",
+    "author": "Clarice Lispector",
+    "accent": "#2c4a6e",
+    "tags": []
+  },
+  {
+    "id": "the-wedding-ring",
+    "number": 60,
+    "title": "The Wedding Ring",
+    "author": "Mavis Gallant",
+    "accent": "#6e2f4f",
+    "tags": []
+  },
+  {
+    "id": "a-good-man-is-hard-to-find",
+    "number": 61,
+    "title": "A Good Man is Hard to Find",
+    "author": "Flannery O'Connor",
+    "accent": "#1f4b3f",
+    "tags": []
+  },
+  {
+    "id": "the-bride-comes-to-yellow-sky",
+    "number": 62,
+    "title": "The Bride Comes to Yellow Sky",
+    "author": "Stephen Crane",
+    "accent": "#8a3f2a",
+    "tags": []
+  },
+  {
+    "id": "live-bait",
+    "number": 63,
+    "title": "Live Bait",
+    "author": "Frank Tuohy",
+    "accent": "#1f3a5f",
+    "tags": []
+  },
+  {
+    "id": "the-pagan-rabbi",
+    "number": 64,
+    "title": "The Pagan Rabbi",
+    "author": "Cynthia Ozick",
+    "accent": "#5a3b6e",
+    "tags": []
+  },
+  {
+    "id": "broken-homes",
+    "number": 65,
+    "title": "Broken Homes",
+    "author": "William Trevor",
+    "accent": "#2f5d62",
+    "tags": []
+  },
+  {
+    "id": "dream-cargoes",
+    "number": 66,
+    "title": "Dream Cargoes",
+    "author": "J.G. Ballard",
+    "accent": "#7a2e3b",
+    "tags": []
+  },
+  {
+    "id": "the-children-stay",
+    "number": 67,
+    "title": "The Children Stay",
+    "author": "Alice Munro",
+    "accent": "#3d5a2a",
+    "tags": []
+  },
+  {
+    "id": "under-the-rose",
+    "number": 68,
+    "title": "Under the Rose",
+    "author": "Julia O'Faolain",
+    "accent": "#6b4a1f",
+    "tags": []
+  },
+  {
+    "id": "the-wine-breath",
+    "number": 69,
+    "title": "The Wine Breath",
+    "author": "John McGahern",
+    "accent": "#4a3b70",
+    "tags": []
+  },
+  {
+    "id": "toyfolk",
+    "number": 70,
+    "title": "ToyFolk",
+    "author": "Edith Pearlman",
+    "accent": "#8a5a1f",
+    "tags": []
+  },
+  {
+    "id": "private-tuition-by-mr-bose",
+    "number": 71,
+    "title": "Private Tuition by Mr Bose",
+    "author": "Anita Desai",
+    "accent": "#2c4a6e",
+    "tags": []
+  },
+  {
+    "id": "entropy",
+    "number": 72,
+    "title": "Entropy",
+    "author": "Thomas Pynchon",
+    "accent": "#6e2f4f",
+    "tags": []
+  },
+  {
+    "id": "errand",
+    "number": 73,
+    "title": "Errand",
+    "author": "Raymond Carver",
+    "accent": "#1f4b3f",
+    "tags": []
+  },
+  {
+    "id": "the-dying-room",
+    "number": 74,
+    "title": "The Dying Room",
+    "author": "Georgina Hammick",
+    "accent": "#8a3f2a",
+    "tags": []
+  },
+  {
+    "id": "lizzies-tiger",
+    "number": 75,
+    "title": "Lizzie’s Tiger",
+    "author": "Angela Carter",
+    "accent": "#1f3a5f",
+    "tags": []
+  },
+  {
+    "id": "at-the-beach",
+    "number": 76,
+    "title": "At the Beach",
+    "author": "Bernard MacLaverty",
+    "accent": "#5a3b6e",
+    "tags": []
+  },
+  {
+    "id": "report-on-the-shadow-industry",
+    "number": 77,
+    "title": "Report on the Shadow Industry",
+    "author": "Peter Carey",
+    "accent": "#2f5d62",
+    "tags": []
+  },
+  {
+    "id": "the-teachers-story",
+    "number": 78,
+    "title": "The Teacher’s Story",
+    "author": "Gita Mehta",
+    "accent": "#7a2e3b",
+    "tags": []
+  },
+  {
+    "id": "radio-gannet",
+    "number": 79,
+    "title": "Radio Gannet",
+    "author": "Shena Mackay",
+    "accent": "#3d5a2a",
+    "tags": []
+  },
+  {
+    "id": "marriage-lines",
+    "number": 80,
+    "title": "Marriage Lines",
+    "author": "Julian Barnes",
+    "accent": "#6b4a1f",
+    "tags": []
+  },
+  {
+    "id": "solid-geometry",
+    "number": 81,
+    "title": "Solid Geometry",
+    "author": "Ian McEwan",
+    "accent": "#4a3b70",
+    "tags": []
+  },
+  {
+    "id": "emergency",
+    "number": 82,
+    "title": "Emergency",
+    "author": "Denis Johnson",
+    "accent": "#8a5a1f",
+    "tags": []
+  },
+  {
+    "id": "let-me-count-the-times",
+    "number": 83,
+    "title": "Let Me Count the Times",
+    "author": "Martin Amis",
+    "accent": "#2c4a6e",
+    "tags": []
+  },
+  {
+    "id": "cun",
+    "number": 84,
+    "title": "Cun",
+    "author": "Nguyen Huy Thiep",
+    "accent": "#6e2f4f",
+    "tags": []
+  },
+  {
+    "id": "unseen-translation",
+    "number": 85,
+    "title": "Unseen Translation",
+    "author": "Kate Atkinson",
+    "accent": "#1f4b3f",
+    "tags": []
+  },
+  {
+    "id": "daccord-baby",
+    "number": 86,
+    "title": "D’accord, Baby",
+    "author": "Hanif Kureishi",
+    "accent": "#8a3f2a",
+    "tags": []
+  },
+  {
+    "id": "the-tangling-point",
+    "number": 87,
+    "title": "The Tangling Point",
+    "author": "Tim Parks",
+    "accent": "#1f3a5f",
+    "tags": []
+  },
+  {
+    "id": "the-cold-outside",
+    "number": 88,
+    "title": "The Cold Outside",
+    "author": "John Burnside",
+    "accent": "#5a3b6e",
+    "tags": []
+  },
+  {
+    "id": "summer-of-38",
+    "number": 89,
+    "title": "Summer of ’38",
+    "author": "Colm Tóibín",
+    "accent": "#2f5d62",
+    "tags": []
+  },
+  {
+    "id": "two-boys",
+    "number": 90,
+    "title": "Two Boys",
+    "author": "Lorrie Moore",
+    "accent": "#7a2e3b",
+    "tags": []
+  },
+  {
+    "id": "boner-mcpharlins-moll",
+    "number": 91,
+    "title": "Boner McPharlin’s Moll",
+    "author": "Tim Winton",
+    "accent": "#3d5a2a",
+    "tags": []
+  },
+  {
+    "id": "the-wavemaker-falters",
+    "number": 92,
+    "title": "The Wavemaker Falters",
+    "author": "George Saunders",
+    "accent": "#6b4a1f",
+    "tags": []
+  },
+  {
+    "id": "a-real-doll",
+    "number": 93,
+    "title": "A Real Doll",
+    "author": "A.M. Homes",
+    "accent": "#4a3b70",
+    "tags": []
+  },
+  {
+    "id": "the-toymaker-and-his-wife",
+    "number": 94,
+    "title": "The Toymaker and his Wife",
+    "author": "Joanne Harris",
+    "accent": "#8a5a1f",
+    "tags": []
+  },
+  {
+    "id": "marching-songs",
+    "number": 95,
+    "title": "Marching Songs",
+    "author": "Keith Ridgway",
+    "accent": "#2c4a6e",
+    "tags": []
+  },
+  {
+    "id": "mixed-breeding",
+    "number": 96,
+    "title": "Mixed Breeding",
+    "author": "Nicola Barker",
+    "accent": "#6e2f4f",
+    "tags": []
+  },
+  {
+    "id": "beautys-sister",
+    "number": 97,
+    "title": "Beauty’s Sister",
+    "author": "James Bradley",
+    "accent": "#1f4b3f",
+    "tags": []
+  },
+  {
+    "id": "nothing-visible",
+    "number": 98,
+    "title": "Nothing Visible",
+    "author": "Siddhartha Deb",
+    "accent": "#8a3f2a",
+    "tags": []
+  },
+  {
+    "id": "the-deep",
+    "number": 99,
+    "title": "The Deep",
+    "author": "Anthony Doerr",
+    "accent": "#1f3a5f",
+    "tags": []
+  },
+  {
+    "id": "the-thing-around-your-neck",
+    "number": 100,
+    "title": "The Thing Around Your Neck",
+    "author": "Chimamanda Ngozi Adichie",
+    "accent": "#5a3b6e",
+    "tags": []
+  },
+  {
+    "id": "the-index",
+    "number": 101,
+    "title": "The Index",
+    "author": "J.G. Ballard",
+    "accent": "#2f5d62",
+    "tags": []
   }
 ]
