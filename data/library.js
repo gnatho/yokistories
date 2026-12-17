@@ -789,7 +789,7 @@ window.LIBRARY_INDEX = [
   "accent": "#6e2f4f",
   "tags": [],
   "wordCount": 1533,
-  "glossaryCount": 77
+  "glossaryCount": 57
  },
  {
   "id": "a-good-man-is-hard-to-find",
