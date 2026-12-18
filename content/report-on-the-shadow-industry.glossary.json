@@ -1,425 +1,243 @@
 {
- "abstract": {
-  "pos": "adj./n.",
-  "ipa": "/ˈæbstrækt/",
-  "zh": "抽象的, 深奥的；摘要, 抽象概念",
-  "en": "existing only in the mind; separated from embodiment; consider a concept without thinking of a specific example; consider abstractly or theoretically",
-  "ex": "Let's abstract away from this particular example."
- },
- "accurately": {
-  "pos": "adv.",
-  "ipa": "/ˈækjurətli/",
-  "zh": "正确地, 精确地",
-  "en": "with few mistakes; strictly correctly",
-  "ex": "He works very accurately."
- },
- "aisle": {
-  "pos": "n.",
-  "ipa": "/ail/",
-  "zh": "走廊, 侧廊, 过道",
-  "en": "a long narrow passage (as in a cave or woods); passageway between seating areas as in an auditorium or passenger vehicle or between areas of shelves of goods as in stores",
-  "ex": "There are great boxes all along the aisles, some as expensive as fifty dollars but most of them only five.",
+ "Alsatian dog": {
+  "pos": "phr.",
+  "ipa": "/ælˈseɪʃən dɒɡ/",
+  "zh": "德国牧羊犬（英国英语旧称）",
+  "en": "A German shepherd dog, especially in British English, where Alsatian is a traditional name for the breed.",
+  "ex": "Their Alsatian dog waited quietly beside the garden gate.",
   "forms": [
-   "aisles"
+   "Alsatian dogs"
   ]
  },
- "awful": {
+ "ambivalent": {
   "pos": "adj.",
-  "ipa": "/ˈɒːful/",
-  "zh": "可怕的, 庄严的, 虔敬的",
-  "en": "causing fear or dread or terror",
-  "ex": "Awful worshippers with bowed heads."
+  "ipa": "/æmˈbɪvələnt/",
+  "zh": "矛盾的；对某事同时抱有相反感受的",
+  "en": "Having mixed or conflicting feelings about someone or something.",
+  "ex": "She felt ambivalent about accepting a promotion that meant leaving her friends."
  },
- "beautifully": {
-  "pos": "adv.",
-  "ipa": "/ˈbjuːtifuli/",
-  "zh": "美好地, 漂亮地",
-  "en": "in a beautiful manner",
-  "ex": "Her face was beautifully made up."
- },
- "brilliant": {
-  "pos": "adj.",
-  "ipa": "/ˈbriljənt/",
-  "zh": "光辉的, 灿烂的, 有才气的",
-  "en": "of surpassing excellence; characterized by grandeur",
-  "ex": "A brilliant solution to the problem."
- },
- "bureau": {
+ "apocalypse": {
   "pos": "n.",
-  "ipa": "/ˈbjuərəu/",
-  "zh": "局, 办公处",
-  "en": "an administrative unit of government; furniture with drawers for keeping clothes",
-  "ex": "The Bureau of Statistics reveals that the average householder spends 25 per cent of his income on these expensive goods and that this percentage increases as the income decreases."
+  "ipa": "/əˈpɒkəlɪps/",
+  "zh": "世界末日；灾难性的毁灭",
+  "en": "The complete destruction of the world, or a catastrophic event imagined as its end.",
+  "ex": "The novel imagines an apocalypse after the sun goes dark."
  },
- "chemical": {
-  "pos": "n./adj.",
-  "ipa": "/ˈkemikl/",
-  "zh": "化学药品；化学的, 化学上用的",
-  "en": "material produced by or used in a reaction involving changes in atoms or molecules; relating to or used in chemistry",
-  "ex": "There are a few who say the smoke is dangerous because of carcinogenic chemicals used in the manufacture of shadows.",
-  "forms": [
-   "chemicals"
-  ]
+ "billow forth": {
+  "pos": "phr.",
+  "ipa": "/ˌbɪləʊ ˈfɔːθ/",
+  "zh": "翻涌而出；滚滚涌出",
+  "en": "To pour or surge outward in a large, rolling mass.",
+  "ex": "Steam billowed forth from the cracked kettle."
  },
- "chimney": {
-  "pos": "n.",
-  "ipa": "/ˈtʃimni/",
-  "zh": "烟囱, 灯罩",
-  "en": "a vertical flue that provides a path through which smoke from a fire is carried away through the wall or roof of a building",
-  "ex": "The shadow factories have huge chimneys that reach far into the sky, chimneys which billow forth smoke of different, brilliant colours.",
-  "forms": [
-   "chimneys"
-  ]
- },
- "clever": {
+ "carcinogenic": {
   "pos": "adj.",
-  "ipa": "/ˈklevə/",
-  "zh": "聪明的, 精明的",
-  "en": "showing inventiveness and skill",
-  "ex": "Too clever to be sound."
- },
- "communicate": {
-  "pos": "v.",
-  "ipa": "/kəˈmjuːnikeit/",
-  "zh": "显露, 传达, 感染；通讯",
-  "en": "transmit information; transmit thoughts or feelings",
-  "ex": "Do you communicate well with your advisor?",
-  "forms": [
-   "communicating"
-  ]
- },
- "confess": {
-  "pos": "v.",
-  "ipa": "/kənˈfes/",
-  "zh": "承认, 坦白, 忏悔",
-  "en": "confess to a punishable or reprehensible deed, usually under pressure; confess to God in the presence of a priest, as in the Catholic faith",
-  "ex": "She confessed that she had taken the money.",
-  "forms": [
-   "confessed"
-  ]
+  "ipa": "/ˌkɑːsɪnəˈdʒenɪk/",
+  "zh": "致癌的",
+  "en": "Capable of causing cancer.",
+  "ex": "The warning says the dust may contain carcinogenic fibres."
  },
  "correlation": {
   "pos": "n.",
-  "ipa": "/kɒrəˈleiʃən/",
-  "zh": "相互关系, 相关, 关联",
-  "en": "a reciprocal relation between two or more things; a statistical relation between two or more variables such that systematic changes in the value of one variable are…",
-  "ex": "What is the correlation between those two variables?"
+  "ipa": "/ˌkɒrəˈleɪʃən/",
+  "zh": "相关关系；统计上的关联（不一定表示因果）",
+  "en": "A statistical relationship between two things, which does not by itself prove that one causes the other.",
+  "ex": "The study found a correlation between sleep duration and concentration."
  },
  "cynical": {
   "pos": "adj.",
-  "ipa": "/ˈsinikəl/",
-  "zh": "愤世嫉俗的, 讽刺的, 冷嘲的",
-  "en": "believing the worst of human nature and motives; having a sneering disbelief in e.g. selflessness of others",
-  "ex": "It is said by some of my more cynical friends that the smoke has nothing to do with any manufacturing proce…"
- },
- "decrease": {
-  "pos": "n./v.",
-  "ipa": "/ˈdiːkriːs/",
-  "zh": "减少, 减少量",
-  "en": "a change downward; a process of becoming smaller or shorter",
-  "ex": "There was a decrease in his temperature as the fever subsided.",
-  "forms": [
-   "decreases"
-  ]
+  "ipa": "/ˈsɪnɪkəl/",
+  "zh": "愤世嫉俗的；认为他人动机自私而不真诚的",
+  "en": "Distrusting people's motives and assuming they are mainly selfish.",
+  "ex": "The cynical reviewer assumed the charity's campaign was only a way to sell more products."
  },
  "despair": {
-  "pos": "n./v.",
-  "ipa": "/diˈspeə/",
-  "zh": "绝望, 失望",
-  "en": "a state in which all hope is lost or absent; the feeling that everything is wrong and nothing will turn out well",
-  "ex": "In the depths of despair."
- },
- "disappointment": {
   "pos": "n.",
-  "ipa": "/disəˈpɒintmənt/",
-  "zh": "失望",
-  "en": "a feeling of dissatisfaction that results when your expectations are not realized; an act (or failure to act) that disappoints someone",
-  "ex": "His hopes were so high he was doomed to disappointment.",
+  "ipa": "/dɪˈspeə/",
+  "zh": "绝望；失去希望的痛苦感受",
+  "en": "A deep feeling that there is no hope or possibility of improvement.",
+  "ex": "After weeks without news, a feeling of despair settled over the family."
+ },
+ "detract": {
+  "pos": "v.",
+  "ipa": "/dɪˈtrækt/",
+  "zh": "减损；削弱某物的价值或吸引力",
+  "en": "To make something seem less valuable, impressive, or attractive.",
+  "ex": "A few spelling errors did not detract from the force of her argument.",
   "forms": [
-   "disappointments"
+   "detracting"
   ]
  },
- "dollar": {
-  "pos": "n.",
-  "ipa": "/ˈdɒlə/",
-  "zh": "美元, 元(加、澳等国货币单位)",
-  "en": "the basic monetary unit in many countries; equal to 100 cents; a piece of paper money worth one dollar",
-  "ex": "He worships the almighty dollar.",
+ "elusive": {
+  "pos": "adj.",
+  "ipa": "/ɪˈluːsɪv/",
+  "zh": "难以捉摸的；难以获得或理解的",
+  "en": "Difficult to find, catch, achieve, or understand.",
+  "ex": "The final clue remained elusive despite hours of searching."
+ },
+ "faceless": {
+  "pos": "adj.",
+  "ipa": "/ˈfeɪsləs/",
+  "zh": "冷漠无个性的；看不出个体特征的",
+  "en": "Lacking individual features or a personal identity, often in a way that feels impersonal.",
+  "ex": "A faceless committee rejected the request without explanation."
+ },
+ "give someone the shits": {
+  "pos": "phr.",
+  "ipa": "/ɡɪv ˌsʌmwʌn ðə ˈʃɪts/",
+  "zh": "使某人极为恼火（澳大利亚英语粗俗口语）",
+  "en": "In vulgar Australian slang, to annoy or irritate someone intensely.",
+  "ex": "The endless paperwork gave him the shits by lunchtime.",
   "forms": [
-   "dollars"
+   "gives me the shits"
   ]
- },
- "dreadful": {
-  "pos": "adj.",
-  "ipa": "/ˈdredful/",
-  "zh": "可怕的",
-  "en": "very unpleasant",
-  "ex": "Others say that the clouds now contain the dreadful beauty of the apocalypse."
- },
- "fake": {
-  "pos": "n./adj.",
-  "ipa": "/feik/",
-  "zh": "假货, 欺骗, 诡计；假的",
-  "en": "something that is a counterfeit; not what it seems to be; not genuine or real; being an imitation of the genuine article; it's real synthetic fur\"",
-  "ex": "…s nothing to do with any manufacturing process and is merely a trick, fake evidence that technological miracles are being performed within the f…"
- },
- "fond": {
-  "pos": "adj.",
-  "ipa": "/fɒnd/",
-  "zh": "喜欢的, 宠爱的, 温柔的",
-  "en": "having a strong preference or liking for; absurd or silly because unlikely",
-  "ex": "Fond hopes of becoming President."
- },
- "gossip": {
-  "pos": "n./v.",
-  "ipa": "/ˈgɒsip/",
-  "zh": "闲聊, 随笔, 流言；说闲话",
-  "en": "a report (often malicious) about the behavior of other people; a person given to gossiping and divulging personal information about others",
-  "ex": "The divorce caused much gossip."
  },
  "grasp": {
-  "pos": "n./v.",
-  "ipa": "/græsp/",
-  "zh": "把握, 抓紧, 理解；抓住, 紧握, 领会",
-  "en": "hold firmly",
-  "ex": "A terrible power had her in its grasp."
+  "pos": "v.",
+  "ipa": "/ɡrɑːsp/",
+  "zh": "抓住；获得（难以把握的目标、机会等）",
+  "en": "To seize or attain something desired or difficult to hold onto.",
+  "ex": "She tried to grasp the opportunity to study abroad."
  },
- "happiness": {
-  "pos": "n.",
-  "ipa": "/ˈhæpinis/",
-  "zh": "快乐, 幸运, 适当",
-  "en": "state of well-being characterized by emotions ranging from contentment to intense joy; emotions experienced when in a state of well-being",
-  "ex": "They point to the advantages of the smoke: the beautifully coloured patterns in the clouds which serve as a reminder of the happiness to be obtained from a fully realized shadow."
- },
- "hint": {
-  "pos": "n./v.",
-  "ipa": "/hint/",
-  "zh": "暗示, 提示；示意",
-  "en": "an indirect suggestion; a slight indication",
-  "ex": "It was she who hinted at the feeling of emptiness, that awful despair that comes when one has failed to grasp the shadow.",
+ "hint at": {
+  "pos": "phr.",
+  "ipa": "/ˈhɪnt æt/",
+  "zh": "暗示；间接提及",
+  "en": "To suggest or refer to something indirectly rather than state it openly.",
+  "ex": "The guide hinted at a hidden room behind the old library.",
   "forms": [
-   "hinted",
-   "hinting"
+   "hinted at",
+   "hinting at"
   ]
  },
- "indication": {
-  "pos": "n.",
-  "ipa": "/indiˈkeiʃən/",
-  "zh": "指示, 象征, 暗示",
-  "en": "something that serves to indicate or suggest; the act of indicating or pointing out by name",
-  "ex": "An indication of foul play."
+ "lavish": {
+  "pos": "adj.",
+  "ipa": "/ˈlævɪʃ/",
+  "zh": "奢华的；装饰华丽的",
+  "en": "Elaborate and expensive in appearance or style.",
+  "ex": "They held a lavish reception for the visiting scholars."
  },
- "kiss": {
-  "pos": "n./v.",
-  "ipa": "/kis/",
-  "zh": "吻；接吻",
-  "en": "the act of caressing with the lips (or an instance thereof); a cookie made of egg whites and sugar",
-  "ex": "The newly married couple kissed.",
-  "forms": [
-   "kissed"
-  ]
- },
- "lottery": {
-  "pos": "n.",
-  "ipa": "/ˈlɒtəri/",
-  "zh": "奖券, 彩票, 运气",
-  "en": "something that is regarded as a chance event; players buy (or are given) chances and prizes are distributed by casting lots",
-  "ex": "The election was just a lottery to them."
- },
- "luck": {
-  "pos": "n./v.",
-  "ipa": "/lʌk/",
-  "zh": "运气, 幸运, 好运；靠好运成功",
-  "en": "an unknown and unpredictable phenomenon that causes an event to result one way rather than another; an unknown and unpredictable phenomenon that leads to a favorable…",
-  "ex": "The luck of the Irish."
- },
- "manufacture": {
-  "pos": "n./v.",
-  "ipa": "/mænjuˈfæktʃə/",
-  "zh": "产品, 制造；假造",
-  "en": "put together out of artificial or natural components or parts; He manufactured a popular cereal\"; produce naturally",
-  "ex": "They manufacture small toys.",
-  "forms": [
-   "manufactured",
-   "manufacturing"
-  ]
+ "make capital of": {
+  "pos": "phr.",
+  "ipa": "/ˌmeɪk ˈkæpɪtl əv/",
+  "zh": "利用；把某事当作谋取好处的机会",
+  "en": "To exploit a situation or fact for one's own advantage.",
+  "ex": "He made capital of the mistake to win support for his proposal."
  },
  "merit": {
-  "pos": "n./v.",
-  "ipa": "/ˈmerit/",
-  "zh": "优点, 功绩, 价值；值得",
-  "en": "any admirable quality or attribute",
-  "ex": "There may be some merit in this last argument, for on cloudy days the skies above our city ar…"
- },
- "miracle": {
   "pos": "n.",
-  "ipa": "/ˈmirəkl/",
-  "zh": "奇迹, 奇事",
-  "en": "any amazing or wonderful occurrence; a marvellous event manifesting a supernatural act of a divine agent",
-  "ex": "…uring process and is merely a trick, fake evidence that technological miracles are being performed within the factories.",
+  "ipa": "/ˈmerɪt/",
+  "zh": "可取之处；值得认真考虑的价值",
+  "en": "A quality that makes an idea or argument worth considering.",
+  "ex": "There is some merit in her suggestion, even though it needs revision."
+ },
+ "mirror": {
+  "pos": "n.",
+  "ipa": "/ˈmɪrə/",
+  "zh": "映照内心的事物；心灵的镜子（比喻）",
+  "en": "Something that reflects or reveals a person's inner feelings or character.",
+  "ex": "Her diary became a mirror of her changing moods.",
   "forms": [
-   "miracles"
+   "mirrors"
   ]
  },
- "mystery": {
+ "Muzak": {
   "pos": "n.",
-  "ipa": "/ˈmistəri/",
-  "zh": "秘密, 神秘, 奥秘",
-  "en": "something that baffles understanding and cannot be explained; a story about a crime (usually murder) presented as a novel or play or movie",
-  "ex": "How it got out is a mystery.",
-  "forms": [
-   "mysteries"
-  ]
+  "ipa": "/ˈmjuːzæk/",
+  "zh": "商业背景音乐；公共场所连续播放的轻音乐（品牌名）",
+  "en": "A brand name used for recorded background music played continuously in public places such as shops.",
+  "ex": "The hotel corridor was filled with soft Muzak."
  },
- "packet": {
-  "pos": "n./v.",
-  "ipa": "/ˈpækit/",
-  "zh": "小包, 一批信件, 大量；打包, 装进小包",
-  "en": "a message or message fragment; a small package or bundle",
-  "ex": "They come to browse through the boxes of shadows although the packets give no indication of what's inside.",
-  "forms": [
-   "packets"
-  ]
- },
- "parcel": {
-  "pos": "n./v.",
-  "ipa": "/ˈpɑːsl/",
-  "zh": "包裹, 部分, 片；分配, 打包",
-  "en": "the allotment of some amount by dividing something; divide into parts",
-  "ex": "\"Ah-hah,\" she said knowingly, tapping the bulky parcel I had hidden under my coat."
- },
- "popularity": {
+ "Negro": {
   "pos": "n.",
-  "ipa": "/pɒpjuˈlæriti/",
-  "zh": "名声, 受大众欢迎, 流行",
-  "en": "the quality of being widely admired or accepted or sought after",
-  "ex": "The universal popularity of American movies."
+  "ipa": "/ˈniːɡrəʊ/",
+  "zh": "黑人（旧称，如今已过时且可能冒犯）",
+  "en": "An old term for a Black person, now generally considered outdated and potentially offensive.",
+  "ex": "The old census category “Negro” is now considered outdated and can offend."
  },
  "poverty": {
   "pos": "n.",
   "ipa": "/ˈpɒvəti/",
-  "zh": "贫穷, 贫困, 缺乏",
-  "en": "the state of having little or no money and few or no material possessions",
-  "ex": "…here is his own beauty and what despair he experiences is born of the poverty of his spirit."
- },
- "privacy": {
-  "pos": "n.",
-  "ipa": "/ˈpraivəsi/",
-  "zh": "隐私, 隐居, 秘密",
-  "en": "the quality of being secluded from the presence or view of others; the condition of being concealed or hidden",
-  "ex": "Knowing her weakness for shadows I brought her several of the more expensive varieties which she retired to examine in the privacy of the shadow room."
+  "zh": "（比喻）缺乏；精神或思想上的贫乏",
+  "en": "A severe lack of a quality or resource; figuratively, a lack of inner or intellectual richness.",
+  "ex": "The critic traced the play's weakness to a poverty of ideas."
  },
  "profound": {
   "pos": "adj.",
-  "ipa": "/prəˈfaund/",
-  "zh": "极深的, 深厚的, 深刻的",
-  "en": "showing intellectual penetration or emotional depth; of the greatest intensity; complete",
-  "ex": "A state of profound shock."
+  "ipa": "/prəˈfaʊnd/",
+  "zh": "深刻的；深奥的",
+  "en": "Deep and difficult to understand, especially in meaning or significance.",
+  "ex": "The lecture raised a profound question about human memory."
  },
- "pure": {
-  "pos": "adj.",
-  "ipa": "/pjuə/",
-  "zh": "纯的, 纯净的, 纯洁的",
-  "en": "free of extraneous elements of any kind; free from discordant qualities",
-  "ex": "Pure as the driven snow."
- },
- "reminder": {
-  "pos": "n.",
-  "ipa": "/riˈmaində/",
-  "zh": "提醒的人, 暗示",
-  "en": "a message that helps you remember something; an experience that causes you to remember something",
-  "ex": "They point to the advantages of the smoke: the beautifully coloured patterns in the clouds which serve as a reminder of the happiness to be obtained from a fully realized shadow."
+ "realize": {
+  "pos": "v.",
+  "ipa": "/ˈrɪəlaɪz/",
+  "zh": "实现；使设想或可能性成为现实",
+  "en": "To achieve or make something fully real; to fulfil a possibility or plan.",
+  "ex": "The team finally realized its plan to open a free clinic.",
+  "forms": [
+   "realized"
+  ]
  },
  "retire": {
-  "pos": "n./v.",
-  "ipa": "/riˈtaiə/",
-  "zh": "隐居；引退, 退役, 退休",
-  "en": "go into retirement; stop performing one's work or withdraw from one's position; withdraw from active participation",
-  "ex": "He retired at age 68.",
+  "pos": "v.",
+  "ipa": "/rɪˈtaɪə/",
+  "zh": "退到安静或私密的地方；暂避",
+  "en": "To withdraw to a quieter or more private place.",
+  "ex": "After the reception, she retired to her room to read.",
   "forms": [
    "retired"
   ]
  },
- "shit": {
-  "pos": "v.",
-  "ipa": "/ʃit/",
-  "zh": "拉屎；欺骗, 在...拉屎",
-  "en": "a coarse term for defecation",
-  "ex": "It gives me the shits more than the shadows.",
-  "forms": [
-   "shits"
-  ]
- },
- "smoke": {
-  "pos": "n./v.",
-  "ipa": "/sməuk/",
-  "zh": "烟, 雾气, 烟熏剂；吸烟, 冒烟, 弥漫",
-  "en": "a cloud of fine particles suspended in a gas; a hot vapor containing fine particles of carbon being produced by combustion",
-  "ex": "It was just smoke and mirrors."
- },
- "statistical": {
-  "pos": "adj.",
-  "ipa": "/stəˈtistikl/",
-  "zh": "统计的, 统计上的, 统计学的",
-  "en": "of or relating to statistics",
-  "ex": "…s connected with the popularity of shadows and that there is a direct statistical correlation between shadow sales and suicide rates."
- },
- "statistics": {
+ "shadow": {
   "pos": "n.",
-  "ipa": "/stəˈtistiks/",
-  "zh": "统计学, 统计资料",
-  "en": "a branch of applied mathematics concerned with the collection and interpretation of quantitative data and the use of probability theory to estimate population parameters",
-  "ex": "The Bureau of Statistics reveals that the average householder spends 25 per cent of his income on these expensive goods and that this percentage increases as the income decreases."
+  "ipa": "/ˈʃædəʊ/",
+  "zh": "（文中比喻）可购买的幻梦或欲望投射，人们寄望它带来幸福",
+  "en": "Here, a packaged fantasy onto which people project their desires in the hope of finding happiness.",
+  "ex": "For him, the perfect house became a shadow he spent years pursuing.",
+  "forms": [
+   "shadows"
+  ]
  },
- "supermarket": {
+ "spring up": {
+  "pos": "phr.",
+  "ipa": "/ˌsprɪŋ ˈʌp/",
+  "zh": "迅速出现；涌现",
+  "en": "To appear or develop quickly and often unexpectedly.",
+  "ex": "Food stalls spring up around the station during the festival.",
+  "forms": [
+   "springing up"
+  ]
+ },
+ "vermilion": {
   "pos": "n.",
-  "ipa": "/ˈsjuːpəmɑːkit/",
-  "zh": "超级市场",
-  "en": "a large self-service grocery store selling groceries and dairy products and household goods",
-  "ex": "\"You see people in dark glasses wandering around the supermarkets at 2 a.",
+  "ipa": "/vəˈmɪliən/",
+  "zh": "朱红色；鲜艳的橙红色",
+  "en": "A bright red colour with an orange tinge.",
+  "ex": "A streak of vermilion crossed the evening sky.",
   "forms": [
-   "supermarkets"
-  ]
- },
- "tap": {
-  "pos": "n./v.",
-  "ipa": "/ˈtæp/",
-  "zh": "轻打, 水龙头；轻敲, 敲打出, 选择",
-  "en": "a small metal plate that attaches to the toe or heel of a shoe (as in tap dancing); a tool for cutting female (internal) screw threads",
-  "ex": "Tap a source of money.",
-  "forms": [
-   "tapping"
-  ]
- },
- "technological": {
-  "pos": "adj.",
-  "ipa": "/teknəˈlɒdʒikl/",
-  "zh": "技术的",
-  "en": "based in scientific and industrial progress",
-  "ex": "…h any manufacturing process and is merely a trick, fake evidence that technological miracles are being performed within the factories."
- },
- "trick": {
-  "pos": "n./v.",
-  "ipa": "/trik/",
-  "zh": "诡计, 欺诈, 谋略；愚弄, 欺骗, 装饰",
-  "en": "a cunning or deceitful action or device; a period of work or duty",
-  "ex": "He played a trick on me."
- },
- "wander": {
-  "pos": "v.",
-  "ipa": "/ˈwɒndə/",
-  "zh": "游荡, 漫步, 徘徊；在...漫游",
-  "en": "go via an indirect route or at no set pace",
-  "ex": "Might her husband be wandering?",
-  "forms": [
-   "wandering"
+   "vermilions"
   ]
  },
  "weakness": {
   "pos": "n.",
-  "ipa": "/ˈwiːknis/",
-  "zh": "虚弱, 薄弱, 弱点",
-  "en": "the property of lacking physical or mental strength; liability to failure under pressure or stress or strain; the condition of being financially weak",
-  "ex": "He has a weakness for chocolate."
+  "ipa": "/ˈwiːknəs/",
+  "zh": "对某物难以抗拒的偏爱；嗜好",
+  "en": "A strong liking for something that is difficult to resist.",
+  "ex": "He has a weakness for old detective novels."
+ },
+ "wherein": {
+  "pos": "adv.",
+  "ipa": "/weəˈrɪn/",
+  "zh": "其中；在其中（较正式）",
+  "en": "In which; a formal word used to refer to something contained in a document or situation.",
+  "ex": "She sent a report wherein she explained the delay."
+ },
+ "wondrous": {
+  "pos": "adj.",
+  "ipa": "/ˈwʌndrəs/",
+  "zh": "令人惊叹的；奇妙的",
+  "en": "Causing wonder or delight; extraordinary.",
+  "ex": "The telescope revealed a wondrous view of Saturn."
  }
 }
