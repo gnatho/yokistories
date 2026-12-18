@@ -1,1405 +1,432 @@
 {
- "accomplish": {
-  "pos": "v.",
-  "ipa": "/əˈkʌmpliʃ/",
-  "zh": "完成, 达到, 实现",
-  "en": "put in effect; to gain with effort",
-  "ex": "He had told me only that he was writing something strong and cruel, and that this was easier to accomplish in a historical novel."
- },
- "accumulate": {
-  "pos": "v.",
-  "ipa": "/əˈkjuːmjuleit/",
-  "zh": "积聚, 堆积",
-  "en": "collect or gather",
-  "ex": "My uncle had left a pile of notes he had accumulated towards this novel, and I retained these along with the manuscript.",
-  "forms": [
-   "accumulated"
-  ]
- },
- "admire": {
-  "pos": "v.",
-  "ipa": "/ədˈmaiə/",
-  "zh": "赞美, 钦佩, 爱慕；称赞, 惊奇",
-  "en": "feel admiration for; look at with admiration",
-  "ex": "But I could see he was forced to admire my good sense."
- },
- "afresh": {
-  "pos": "adv.",
-  "ipa": "/əˈfreʃ/",
-  "zh": "重新",
-  "en": "again but in a new or different way",
-  "ex": "My uncle always started the page afresh with \"Chapter Eleven\", followed by a new message."
- },
- "alarm": {
-  "pos": "n./v.",
-  "ipa": "/əˈlɑːm/",
-  "zh": "惊恐, 警报, 警钟；使惊恐, 警告",
-  "en": "fear resulting from the awareness of danger; a device that signals the occurrence of some undesirable event",
-  "ex": "…aid it was strong and cruel; he had often said things to frighten and alarm me, I don't know why."
- },
- "almighty": {
-  "pos": "adj.",
-  "ipa": "/ɒːlˈmaiti/",
-  "zh": "万能的, 全能的",
-  "en": "having unlimited power",
-  "ex": "\"O God, everlasting and almighty,\" I prayed, \"make me strong and guide and lead me as to how Mrs Thatcher would conduct herself in circumstances of this nature.\""
- },
- "apostle": {
+ "literary executor": {
   "pos": "n.",
-  "ipa": "/əˈpɒsl/",
-  "zh": "基督十二使徒之一, 早期基督教传士",
-  "en": "an ardent early supporter of a cause or reform; any important early teacher of Christianity or a Christian missionary to a people",
-  "ex": "An apostle of revolution.",
+  "ipa": "/ˈlɪtərəri ɪɡˈzekjətə/",
+  "zh": "文学遗嘱执行人",
+  "en": "a person appointed to manage and carry out the wishes of a writer's estate and papers",
+  "ex": "She was named literary executor of her teacher's estate and sorted every draft."
+ },
+ "manuscript": {
   "forms": [
-   "apostles"
-  ]
- },
- "archive": {
-  "pos": "v./n.",
-  "ipa": "/ˈɑːkaiv/",
-  "zh": "把...存档；档案馆, 档案文件",
-  "en": "a depository containing historical records and documents; put into an archive",
-  "ex": "They came and took the total archive as they called it away, all the correspondence and manuscripts except one."
- },
- "ashtray": {
+   "manuscripts"
+  ],
   "pos": "n.",
-  "ipa": "/ˈæʃtrei/",
-  "zh": "烟灰缸",
-  "en": "a receptacle for the ash from smokers' cigars or cigarettes",
-  "ex": "Everything, they said, would be desirable and it would make a good price if I let the whole room go – his chair, his desk, the carpet, even his ashtrays.",
-  "forms": [
-   "ashtrays"
-  ]
- },
- "assure": {
-  "pos": "v.",
-  "ipa": "/əˈʃuə/",
-  "zh": "保证, 使确信, 弄清楚",
-  "en": "inform positively and with certainty and confidence; assure somebody of the truth of something with the intention of giving the listener confidence",
-  "ex": "I assured him that traveling to Cambodia was safe.",
-  "forms": [
-   "assured"
-  ]
- },
- "astonish": {
-  "pos": "v.",
-  "ipa": "/əˈstɒniʃ/",
-  "zh": "使惊讶",
-  "en": "affect with wonder",
-  "ex": "Such an enormous response was astonishing.",
-  "forms": [
-   "astonishing"
-  ]
- },
- "attribution": {
-  "pos": "n.",
-  "ipa": "/ətriˈbjuːʃən/",
-  "zh": "归因",
-  "en": "assigning some quality or character to a person or thing; assigning to a cause or source",
-  "ex": "The attribution of language to birds."
- },
- "avow": {
-  "pos": "v.",
-  "ipa": "/əˈvau/",
-  "zh": "坦率承认, 断言",
-  "en": "admit openly and bluntly; make no bones about",
-  "ex": "That's an impudence, I thought, to make such a comparison from the Bible, when he was an open and avowed sinner himself.",
-  "forms": [
-   "avowed"
-  ]
- },
- "await": {
-  "pos": "v.",
-  "ipa": "/əˈweit/",
-  "zh": "等候；等待着",
-  "en": "look forward to the probable occurrence of",
-  "ex": "As they said later, he was sitting peacefully awaiting the catch and of course they didn't disturb him.",
-  "forms": [
-   "awaiting"
-  ]
- },
- "awful": {
-  "pos": "adj.",
-  "ipa": "/ˈɒːful/",
-  "zh": "可怕的, 庄严的, 虔敬的",
-  "en": "causing fear or dread or terror",
-  "ex": "Awful worshippers with bowed heads."
- },
- "bait": {
-  "pos": "n./v.",
-  "ipa": "/beit/",
-  "zh": "饵；以饵引诱, 欺负",
-  "en": "anything that serves as an enticement; something used to lure fish or other animals into danger so they can be trapped or killed",
-  "ex": "The fish was still struggling with the bait."
- },
- "bathroom": {
-  "pos": "n.",
-  "ipa": "/ˈbɑːθruːm/",
-  "zh": "浴室, 厕所",
-  "en": "a room (as in a residence) containing a bathtub or shower and usually a washbasin and toilet",
-  "ex": "He even knew if I took a dose of salts and how long I had sat in the bathroom, the awful old man."
- },
- "bell": {
-  "pos": "n.",
-  "ipa": "/bel/",
-  "zh": "铃, 钟",
-  "en": "a hollow device made of metal that makes a ringing sound when struck; the sound of a bell being struck",
-  "ex": "I pulled the curtains shut, and when Jaimie rang the bell at five o'clock I didn't open, I just let him ring."
- },
- "bite": {
-  "pos": "n./v.",
-  "ipa": "/bait/",
-  "zh": "咬, 一口；刺痛, 穿透",
-  "en": "a wound resulting from biting by an animal or a person; a light informal meal",
-  "ex": "All they had left was a bit of bread.",
-  "forms": [
-   "bit"
-  ]
- },
- "blade": {
-  "pos": "n.",
-  "ipa": "/bleid/",
-  "zh": "叶片, 刀锋, 刀口",
-  "en": "especially a leaf of grass or the broad portion of a leaf as distinct from the petiole; a dashing young man",
-  "ex": "A blade of lint on his suit."
- },
- "blank": {
-  "pos": "n./adj.",
-  "ipa": "/blæŋk/",
-  "zh": "空格, 空白；空白的, 空虚的, 完全的",
-  "en": "a piece of material ready to be made into something; a cartridge containing an explosive charge but no bullet",
-  "ex": "Fill in the blank spaces."
- },
- "boiler": {
-  "pos": "n.",
-  "ipa": "/ˈbɒilə/",
-  "zh": "煮器, 汽锅, 锅炉",
-  "en": "sealed vessel where water is converted to steam",
-  "ex": "We have had experiences together, but nobody is to know that, least of all Mrs Donaldson who introduced him into the household merely to clean the windows and stoke the boiler."
- },
- "bulge": {
-  "pos": "n./v.",
-  "ipa": "/bʌldʒ/",
-  "zh": "胀, 膨胀；凸出",
-  "en": "something that bulges out or is protuberant or projects from its surroundings; swell or protrude outwards",
-  "ex": "The gun in his pocket made an obvious bulge.",
-  "forms": [
-   "bulging"
-  ]
- },
- "carpet": {
-  "pos": "n./v.",
-  "ipa": "/ˈkɑːpit/",
-  "zh": "地毯, 地毯状物；铺以地毯, 铺盖",
-  "en": "a natural object that resembles or suggests a carpet; form a carpet-like cover (over)",
-  "ex": "Carpet the floors of the house."
- },
- "clothe": {
-  "pos": "v.",
-  "ipa": "/kləuð/",
-  "zh": "给...穿衣, 盖上, 赋予",
-  "en": "cover as if with clothing",
-  "ex": "He always bought his clothes at the same store.",
-  "forms": [
-   "clothes"
-  ]
- },
- "cocoa": {
-  "pos": "n.",
-  "ipa": "/ˈkəukəu/",
-  "zh": "可可粉, 可可茶, 可可色",
-  "en": "a beverage made from cocoa powder and milk and sugar; usually drunk hot; powder of ground roasted cacao beans with most of the fat removed",
-  "ex": "Go up to your study and do your scribbling; I'll bring you a cup of cocoa.\""
- },
- "colonel": {
-  "pos": "n.",
-  "ipa": "/ˈkəːnəl/",
-  "zh": "陆军上校, 长官",
-  "en": "a commissioned military officer in the United States Army or Air Force or Marines who ranks above a lieutenant colonel and below a brigadier general",
-  "ex": "As night fell the colonel and his wife passed by; they were on their way home from their daily walk."
- },
- "common-law": {
-  "pos": "adj.",
-  "zh": "根据习惯法的, 由同居男女所生的, 按习惯法同居的",
-  "en": "based on common law",
-  "ex": "\"My common-law wife,\" he called her, explaining that in Scotland, by tradition, the woman you are living with is your wife."
- },
- "completion": {
-  "pos": "n.",
-  "ipa": "/kəmˈpliːʃən/",
-  "zh": "完成",
-  "en": "a successful forward pass in football; a concluding action",
-  "ex": "A few weeks later I brought the notebooks out again, intending to consider how I might proceed with the completion of the book and so enhance its value."
- },
- "condemn": {
-  "pos": "v.",
-  "ipa": "/kənˈdem/",
-  "zh": "判刑, 责备, 谴责",
-  "en": "express strong disapproval of; declare or judge unfit for use or habitation",
-  "ex": "Her strange behavior condemned her.",
-  "forms": [
-   "condemned"
-  ]
- },
- "condolence": {
-  "pos": "n.",
-  "ipa": "/kənˈdəuləns/",
-  "zh": "哀悼, 吊唁",
-  "en": "an expression of sympathy with another's grief",
-  "ex": "…n introduced her to all his friends; I could tell from the letters of condolence, how they said things like \"He never got over the loss of Elaine\" and…"
- },
- "copulate": {
-  "pos": "v./adj.",
-  "ipa": "/ˈkɒpjuleit/",
-  "zh": "交媾, 交配, 交尾；连接的, 结合的",
-  "en": "engage in sexual intercourse",
-  "ex": "…the action were in the foreground, full of colour, eating, stealing, copulating, laughing, courting each other, excreting, and stabbing each other, s…",
-  "forms": [
-   "copulating"
-  ]
+  "ipa": "/ˈmænjuskrɪpt/",
+  "zh": "手稿",
+  "en": "a book or other text written by hand or not yet published",
+  "ex": "The archive held a handwritten manuscript of the poet's first novel."
  },
  "correspondence": {
   "pos": "n.",
-  "ipa": "/kɒriˈspɒndəns/",
-  "zh": "相符, 通信, 信件",
-  "en": "communication by the exchange of letters",
-  "ex": "The results of two tests were in correspondence."
+  "ipa": "/ˌkɒrəˈspɒndəns/",
+  "zh": "通信；信件",
+  "en": "letters written and received by a person",
+  "ex": "His correspondence with the editor filled three boxes."
  },
- "correspondent": {
-  "pos": "n.",
-  "ipa": "/kɒriˈspɒndənt/",
-  "zh": "通讯记者, 通信者",
-  "en": "someone who communicates by means of letters; a journalist employed to provide news stories for newspapers or broadcast media",
-  "ex": "…s on a train, for a letter of his, kindly provided by one of his many correspondents, proved this.",
+ "survey": {
   "forms": [
-   "correspondents"
-  ]
+   "surveyed"
+  ],
+  "pos": "v.",
+  "ipa": "/səˈveɪ/",
+  "zh": "审视；查看",
+  "en": "to look carefully at something as a whole",
+  "ex": "The buyer surveyed the old shop from the doorway."
  },
- "cruel": {
+ "ashtray": {
+  "forms": [
+   "ashtrays"
+  ],
+  "pos": "n.",
+  "ipa": "/ˈæʃtreɪ/",
+  "zh": "烟灰缸",
+  "en": "a small dish for cigarette ash",
+  "ex": "He tapped the ash into a glass ashtray."
+ },
+ "rusty": {
   "pos": "adj.",
-  "ipa": "/ˈkruːəl/",
-  "zh": "残酷的, 令人极痛苦的",
-  "en": "able or disposed to inflict pain or suffering",
-  "ex": "He had told me only that he was writing something strong and cruel, and that this was easier to accomplish in a historical novel."
+  "ipa": "/ˈrʌsti/",
+  "zh": "生锈的",
+  "en": "covered with reddish-brown rust",
+  "ex": "A rusty hinge creaked as the gate opened."
  },
- "curse": {
-  "pos": "n./v.",
-  "ipa": "/kəːs/",
-  "zh": "咒骂, 诅咒",
-  "en": "profane or obscene expression usually of surprise or anger; a severe affliction",
-  "ex": "A witch put a curse on his whole family."
- },
- "curtain": {
-  "pos": "n./v.",
-  "ipa": "/ˈkəːtən/",
-  "zh": "帐, 幕, 窗帘；装帘子于, 遮蔽",
-  "en": "hanging cloth used as a blind (especially for a window); any barrier to communication or vision",
-  "ex": "A curtain of secrecy.",
-  "forms": [
-   "curtains"
-  ]
- },
- "decipher": {
-  "pos": "v./n.",
-  "ipa": "/diˈsaifə/",
-  "zh": "译解, 解释；密电译文",
-  "en": "read with difficulty",
-  "ex": "Can you decipher this letter?"
- },
- "desirable": {
-  "pos": "adj.",
-  "ipa": "/diˈzairəbl/",
-  "zh": "令人想望的, 可取的",
-  "en": "worth having or seeking or achieving; worthy of being chosen especially as a spouse",
-  "ex": "Computer with many desirable features."
- },
- "dining-room": {
+ "razor blade": {
   "pos": "n.",
-  "zh": "餐厅",
-  "en": "a room used for dining",
-  "ex": "I put the twelve notebooks, together with the sheaf of loose notes, in a drawer of the solid-mahogany dining-room sideboard."
+  "ipa": "/ˈreɪzə bleɪd/",
+  "zh": "剃须刀片",
+  "en": "a thin sharp piece of metal used for shaving",
+  "ex": "He wrapped the old razor blade in paper before throwing it out."
  },
- "disorder": {
-  "pos": "n./v.",
-  "ipa": "/disˈɒːdə/",
-  "zh": "杂乱, 混乱；扰乱, 使失调",
-  "en": "a physical condition in which there is a disturbance of normal functioning; a disturbance of the peace or of public order",
-  "ex": "The files are in complete disorder."
+ "playing a fish": {
+  "pos": "phr.",
+  "ipa": "/ˌpleɪɪŋ ə ˈfɪʃ/",
+  "zh": "遛鱼（钓鱼时收放鱼线）",
+  "en": "letting a hooked fish tire itself by pulling and releasing the line",
+  "ex": "The boy was playing a fish when it suddenly jumped."
  },
- "disrespectful": {
-  "pos": "adj.",
-  "ipa": "/disriˈspektful/",
-  "zh": "失礼的, 无礼的, 不尊敬的",
-  "en": "exhibiting lack of respect; rude and discourteous",
-  "ex": "Disrespectful toward his teacher."
+ "pottery": {
+  "pos": "n.",
+  "ipa": "/ˈpɒtəri/",
+  "zh": "陶器；陶艺",
+  "en": "pots and dishes made of baked clay",
+  "ex": "Her pottery was displayed on shelves along the wall."
  },
- "distribute": {
+ "await": {
+  "forms": [
+   "awaiting"
+  ],
   "pos": "v.",
-  "ipa": "/diˈstribjuːt/",
-  "zh": "分配, 散布, 分发",
-  "en": "administer or bestow, as in small portions; make available",
-  "ex": "The publisher wants to distribute the book in Asia.",
-  "forms": [
-   "distributed"
-  ]
+  "ipa": "/əˈweɪt/",
+  "zh": "等待",
+  "en": "to wait for something to happen",
+  "ex": "The crowd stood quietly awaiting the announcement."
  },
- "disturb": {
+ "catch": {
+  "pos": "n.",
+  "ipa": "/kætʃ/",
+  "zh": "捕获物；钓到的鱼",
+  "en": "the number or amount of fish caught",
+  "ex": "The morning's catch was only two small trout."
+ },
+ "colonel": {
+  "pos": "n.",
+  "ipa": "/ˈkɜːnl/",
+  "zh": "上校",
+  "en": "a senior officer in the army",
+  "ex": "The colonel retired to a cottage by the sea."
+ },
+ "pronounce": {
+  "forms": [
+   "pronounced"
+  ],
   "pos": "v.",
-  "ipa": "/disˈtəːb/",
-  "zh": "扰乱, 妨碍, 使不安",
-  "en": "move deeply; damage as if by shaking or jarring",
-  "ex": "Don't disturb the patient's wounds by moving him too rapidly!"
+  "ipa": "/prəˈnaʊns/",
+  "zh": "宣布；断定",
+  "en": "to state officially or solemnly",
+  "ex": "The doctor pronounced him fit to travel."
  },
- "divan": {
+ "bait": {
   "pos": "n.",
-  "ipa": "/diˈvæn/",
-  "zh": "长沙发, 咖啡馆",
-  "en": "a long backless sofa (usually with pillows against a wall); a Muslim council of state",
-  "ex": "…him his supper, and take off my clothes there in the back room on the divan with him, in front of the television, while Uncle and Elaine were loo…"
+  "ipa": "/beɪt/",
+  "zh": "鱼饵",
+  "en": "food put on a hook to attract fish",
+  "ex": "He threaded a worm onto the hook as bait."
  },
- "dose": {
-  "pos": "n./v.",
-  "ipa": "/dəus/",
-  "zh": "剂量, 服用量；给药, (用药)医治",
-  "en": "a measured portion of medicine taken at any one time; the quantity of an active agent (substance or radiation) taken in or absorbed at any one time",
-  "ex": "He even knew if I took a dose of salts and how long I had sat in the bathroom, the awful old man."
+ "far out": {
+  "pos": "phr.",
+  "ipa": "/ˌfɑːr ˈaʊt/",
+  "zh": "前卫；离经叛道",
+  "en": "unconventional and hard to understand, often outside ordinary ideas",
+  "ex": "His paintings were considered far out in their day."
  },
- "drawer": {
-  "pos": "n.",
-  "ipa": "/ˈdrɒːə/",
-  "zh": "抽屉, 开票人",
-  "en": "a boxlike container in a piece of furniture; made so as to slide in and out; the person who writes a check or draft instructing the drawee to pay someone else",
-  "ex": "I left everything in the drawers of the desk just as it was when my uncle died, including the bottle of Librium and a rusty razor blade.",
-  "forms": [
-   "drawers"
-  ]
- },
- "economise": {
-  "pos": "v.",
-  "ipa": "/iˈkɔnəmaiz/",
-  "zh": "vt. 节约, 避免浪费, 节省",
-  "en": "spend sparingly, avoid the waste of; use cautiously and frugally",
-  "ex": "That's a matter of opinion, and who did the economising, anyway?",
-  "forms": [
-   "economising"
-  ]
- },
- "elder": {
-  "pos": "n./adj.",
-  "ipa": "/ˈeldə/",
-  "zh": "年长者, 老人, 前辈；年长的, 资深的",
-  "en": "a person who is older than you are; any of numerous shrubs or small trees of temperate and subtropical northern hemisphere having white flowers and berrylike fruit",
-  "ex": "…ould imagine modern literature as a painting, perhaps by Brueghel the Elder, the people and the action were in the foreground, full of colour, ea…"
- },
- "enhance": {
-  "pos": "v.",
-  "ipa": "/inˈhæns/",
-  "zh": "提高, 加强, 增加",
-  "en": "increase; make better or more attractive",
-  "ex": "This will enhance your enjoyment."
- },
- "everlasting": {
-  "pos": "adj./n.",
-  "ipa": "/evəˈlæstiŋ/",
-  "zh": "永恒的, 持久的；上帝, 神",
-  "en": "any of various plants of various genera of the family Compositae having flowers that can be dried without loss of form or color",
-  "ex": "\"O God, everlasting and almighty,\" I prayed, \"make me strong and guide and lead me as to how Mrs Thatcher would conduct herself in circumstances of this nature.\""
- },
- "evidently": {
-  "pos": "adv.",
-  "ipa": "/ˈevidəntli/",
-  "zh": "明显地, 根据现有证据来看",
-  "en": "unmistakably (`plain' is often used informally for `plainly')",
-  "ex": "She was in bed and evidently in great pain."
- },
- "exam": {
-  "pos": "n.",
-  "ipa": "/igˈzæm/",
-  "zh": "考试, 测验",
-  "en": "a set of questions or exercises evaluating skill or knowledge",
-  "ex": "I asked him to tell me what information he ever got out of Elaine, who never passed an exam in her life."
- },
- "excrete": {
-  "pos": "v.",
-  "ipa": "/ekˈskriːt/",
-  "zh": "排泄, 分泌",
-  "en": "eliminate from the body",
-  "ex": "…colour, eating, stealing, copulating, laughing, courting each other, excreting, and stabbing each other, selling things, climbing trees.",
-  "forms": [
-   "excreting"
-  ]
- },
- "execution": {
-  "pos": "n.",
-  "ipa": "/eksiˈkjuːʃən/",
-  "zh": "实行, 完成, 执行",
-  "en": "putting a condemned person to death; the process of carrying out an instruction by a computer",
-  "ex": "In the end the witch Edith is condemned to be burned, but dies of her own will power before the execution, he said, but there must be ten more chapters leading up to it."
- },
- "executor": {
-  "pos": "n.",
-  "ipa": "/igˈzekjutə/",
-  "zh": "执行者",
-  "en": "a person appointed by a testator to carry out the terms of the will",
-  "ex": "\"I appoint my niece Susan Kyle to be my sole literary executor.\""
- },
- "faction": {
-  "pos": "n.",
-  "ipa": "/ˈfækʃən/",
-  "zh": "小派系, 内讧",
-  "en": "a dissenting clique",
-  "ex": "Her fate depended entirely on chapter eleven, and on the negotiations that were being conducted behind the scenes by the opposing factions of intrigue.",
-  "forms": [
-   "factions"
-  ]
- },
- "fade": {
-  "pos": "v.",
-  "ipa": "/feid/",
-  "zh": "褪色, 消失, 凋谢；使褪色",
-  "en": "become less clearly visible or distinguishable; disappear gradually or seemingly; lose freshness, vigor, or vitality",
-  "ex": "The scene begins to fade.",
-  "forms": [
-   "faded"
-  ]
- },
- "fate": {
-  "pos": "n./v.",
-  "ipa": "/feit/",
-  "zh": "命运, 运气；注定",
-  "en": "an event (or a course of events) that will inevitably happen in the future; the ultimate agency regarded as predetermining the course of events (often personified as a…",
-  "ex": "Deserved a better fate."
- },
- "fearful": {
-  "pos": "adj.",
-  "ipa": "/ˈfiəful/",
-  "zh": "可怕的, 恐怕的, 担心的",
-  "en": "experiencing or showing fear; extremely distressing",
-  "ex": "Cast fearful glances at the large dog."
- },
- "fetch": {
-  "pos": "n./v.",
-  "ipa": "/fetʃ/",
-  "zh": "取得, 拿, 诡计；接来, 取来, 售得",
-  "en": "the action of fetching; be sold for a certain price",
-  "ex": "The devil will fetch you!"
- },
- "fold": {
-  "pos": "n./v.",
-  "ipa": "/fəuld/",
-  "zh": "折层, 折, 羊栏；折叠, 包, 合拢",
-  "en": "an angular or rounded shape made by folding; a geological process that causes a bend in a stratum of rock",
-  "ex": "A fold in the napkin."
- },
- "folklore": {
-  "pos": "n.",
-  "ipa": "/ˈfəuklɒː/",
-  "zh": "民俗学, 民间风俗, 民间传说",
-  "en": "the unwritten lore (stories and proverbs and riddles and songs) of a culture",
-  "ex": "As if I didn't know all that nineteenth-century folklore; and it's long died out."
- },
- "fool": {
-  "pos": "n./v.",
-  "ipa": "/fuːl/",
-  "zh": "愚人, 受骗者, 奶油拌水果；愚弄, 欺骗, 浪费",
-  "en": "a person who lacks good judgment; make a fool or dupe of",
-  "ex": "I am no fool, and he knew it."
+ "still waters run deep": {
+  "pos": "phr.",
+  "ipa": "/ˌstɪl wɔːtəz rʌn ˈdiːp/",
+  "zh": "静水流深；沉默寡言者内心深沉",
+  "en": "a quiet person may have deep thoughts or strong feelings",
+  "ex": "He rarely speaks at meetings, but still waters run deep."
  },
  "foreground": {
   "pos": "n.",
-  "ipa": "/ˈfɒːgraund/",
-  "zh": "前景, 最显著的位置",
-  "en": "the part of a scene that is near the viewer; a window for an active application",
-  "ex": "…perhaps by Brueghel the Elder, the people and the action were in the foreground, full of colour, eating, stealing, copulating, laughing, courting eac…"
+  "ipa": "/ˈfɔːɡraʊnd/",
+  "zh": "前景",
+  "en": "the part of a picture nearest the viewer",
+  "ex": "A dark tree dominated the foreground of the landscape."
  },
- "forger": {
-  "pos": "n.",
-  "ipa": "/ˈfɒːdʒə/",
-  "zh": "铁匠, 伪造者, 赝造者",
-  "en": "someone who operates a forge; someone who makes copies illegally",
-  "ex": "Beyond a doubt they were, and in my uncle's handwriting – that handwriting it would take an expert forger to copy."
- },
- "forty-one": {
-  "ipa": "/ˈfɔːtɪˌwʌn/",
-  "zh": "四十一",
-  "en": "being one more than forty",
-  "ex": "He called me a Scottish puritan girl, and at forty-one it was nice to be a girl and I wasn't against the Scottish puritanica…"
- },
- "frighten": {
-  "pos": "v.",
-  "ipa": "/ˈfraitn/",
-  "zh": "使惊吓；惊恐",
-  "en": "cause fear in; drive out by frightening",
-  "ex": "…ing when he said it was strong and cruel; he had often said things to frighten and alarm me, I don't know why."
- },
- "funeral": {
-  "pos": "n.",
-  "ipa": "/ˈfjuːnərəl/",
-  "zh": "葬礼, 出殡",
-  "en": "a ceremony at which a dead person is buried or cremated",
-  "ex": "Hundreds of people attended his funeral."
- },
- "furious": {
-  "pos": "adj.",
-  "ipa": "/ˈfjuəriəs/",
-  "zh": "狂怒的, 激烈的, 吵闹的",
-  "en": "marked by extreme and violent energy; marked by extreme anger",
-  "ex": "Furious about the accident."
- },
- "genius": {
-  "pos": "n.",
-  "ipa": "/ˈdʒiːnjəs/",
-  "zh": "天才, 天赋, 精神",
-  "en": "someone who has exceptional intellectual ability and originality; exceptional creative ability",
-  "ex": "Mozart was a child genius."
- },
- "ghost": {
-  "pos": "n./v.",
-  "ipa": "/gəust/",
-  "zh": "鬼, 灵魂, 幻影；鬼似地游荡",
-  "en": "a mental representation of some haunting experience; the visible disembodied soul of a dead person",
-  "ex": "He looked like he had seen a ghost."
- },
- "goodbye": {
-  "pos": "int.",
-  "ipa": "/gudˈbai/",
-  "zh": "再见",
-  "en": "a farewell remark",
-  "ex": "Goodbye, Susan."
- },
- "grandmother": {
-  "pos": "n.",
-  "ipa": "/ˈgrændmʌðə/",
-  "zh": "祖母, 女祖先",
-  "en": "the mother of your father or mother",
-  "ex": "His mother was my grandmother Janet Kyle."
- },
- "grateful": {
-  "pos": "adj.",
-  "ipa": "/ˈgreitful/",
-  "zh": "感谢的, 感激的, 令人快意的",
-  "en": "feeling or showing gratitude; affording comfort or pleasure",
-  "ex": "Grateful for the tree's shade."
- },
- "greedy": {
-  "pos": "adj.",
-  "ipa": "/ˈgriːdi/",
-  "zh": "贪婪的, 贪得的, 贪吃的",
-  "en": "wanting to eat or drink more than one can reasonably consume",
-  "ex": "Greedy for money and power."
- },
- "halfway": {
-  "pos": "adj./adv.",
-  "ipa": "/ˈhɑːfˈwei/",
-  "zh": "中途的, 不彻底的, 部分的；半路地, 在中途, 在半途",
-  "en": "at a point midway between two extremes; including only half or a portion",
-  "ex": "He was halfway down the ladder when he fell."
- },
- "handwriting": {
-  "pos": "n.",
-  "ipa": "/ˈhændraitiŋ/",
-  "zh": "笔迹",
-  "en": "something written by hand; the activity of writing by hand",
-  "ex": "She recognized his handwriting."
- },
- "hath": {
-  "ipa": "/hæθ/",
-  "zh": "vbl.<废>have的第三人称单数现在式",
-  "en": "3d pers. sing. pres. Has.",
-  "ex": "But Peter said, Ananias, why hath Satan filled thine heart to lie to the Holy Ghost, and to keep back part of the land?"
- },
- "haunt": {
-  "pos": "n./v.",
-  "ipa": "/hɒːnt/",
-  "zh": "常到的地方, 生息地；常到, 出没于, 萦绕于",
-  "en": "a frequently visited place; follow stealthily or recur constantly and spontaneously to",
-  "ex": "The cathedral organ and the distant voices have a haunting beauty.",
+ "copulate": {
   "forms": [
-   "haunting"
-  ]
+   "copulating"
+  ],
+  "pos": "v.",
+  "ipa": "/ˈkɒpjuleɪt/",
+  "zh": "交配；性交",
+  "en": "to have sexual intercourse",
+  "ex": "The insects copulate in spring."
  },
- "holy": {
-  "pos": "adj./n.",
-  "ipa": "/ˈhəuli/",
-  "zh": "神圣的, 圣洁的, 至善的；神圣的东西",
-  "en": "belonging to or derived from or associated with a divine power",
-  "ex": "But Peter said, Ananias, why hath Satan filled thine heart to lie to the Holy Ghost, and to keep back part of the land?"
+ "court": {
+  "forms": [
+   "courting"
+  ],
+  "pos": "v.",
+  "ipa": "/kɔːt/",
+  "zh": "求爱；追求",
+  "en": "to try to win someone's love",
+  "ex": "He spent the summer courting the farmer's daughter."
+ },
+ "excrete": {
+  "forms": [
+   "excreting"
+  ],
+  "pos": "v.",
+  "ipa": "/ɪkˈskriːt/",
+  "zh": "排泄",
+  "en": "to pass waste matter from the body",
+  "ex": "The creature excretes a sticky substance to build its nest."
+ },
+ "speck": {
+  "pos": "n.",
+  "ipa": "/spek/",
+  "zh": "小点；微粒",
+  "en": "a tiny spot or mark",
+  "ex": "A speck of dust landed on the lens."
  },
  "horizon": {
   "pos": "n.",
-  "ipa": "/həˈraizən/",
-  "zh": "地平线, 眼界, (天)视地平",
-  "en": "the line at which the sky and Earth appear to meet; the range of interest or activity that can be anticipated",
-  "ex": "It is beyond the horizon of present knowledge."
+  "ipa": "/həˈraɪzn/",
+  "zh": "地平线",
+  "en": "the line where the sky seems to meet the land or sea",
+  "ex": "The sun sank below the horizon."
  },
- "housekeep": {
-  "pos": "v.",
-  "ipa": "/ˈhauskiːp/",
-  "zh": "自立门户, 主持家务",
-  "en": "maintain a household; take care of all business related to a household",
-  "ex": "He even went so far as to put in that I had kept back bits of the housekeeping money, although, he wrote, I was well paid enough.",
+ "recede": {
   "forms": [
-   "housekeeping"
-  ]
+   "receding"
+  ],
+  "pos": "v.",
+  "ipa": "/rɪˈsiːd/",
+  "zh": "逐渐远去；后退",
+  "en": "to move away into the distance",
+  "ex": "The shoreline receded as the tide came in."
  },
- "hungry": {
+ "vague": {
   "pos": "adj.",
-  "ipa": "/ˈhʌŋgi/",
-  "zh": "饥饿的, 荒年的, 渴望的",
-  "en": "feeling hunger; feeling a need or desire to eat food",
-  "ex": "A world full of hungry people."
+  "ipa": "/veɪɡ/",
+  "zh": "模糊的；不清晰的",
+  "en": "not clear or distinct in shape or meaning",
+  "ex": "She had only a vague memory of the room."
  },
- "identification": {
+ "plod": {
+  "forms": [
+   "plodding"
+  ],
+  "pos": "v.",
+  "ipa": "/plɒd/",
+  "zh": "沉重缓慢地走",
+  "en": "to walk slowly with heavy steps",
+  "ex": "The tired hikers plodded up the muddy track."
+ },
+ "snoot": {
   "pos": "n.",
-  "ipa": "/ai.dentifiˈkeiʃən/",
-  "zh": "识别, 身份证明, 认同",
-  "en": "evidence of identity; something that identifies a person or thing; the condition of having the identity (of a person or object) established",
-  "ex": "Identification of the gun was an important clue."
+  "ipa": "/snuːt/",
+  "zh": "自以为是的家伙；势利鬼",
+  "en": "a slang term for a snobbish or conceited person",
+  "ex": "Don't be a snoot; share the tickets with your friends."
+ },
+ "have on": {
+  "forms": [
+   "having you on"
+  ],
+  "pos": "phr.",
+  "ipa": "/ˈhæv ɒn/",
+  "zh": "捉弄；哄骗",
+  "en": "to trick or tease someone as a joke",
+  "ex": "He's only having you on about the dress code."
+ },
+ "melodramatic": {
+  "pos": "adj.",
+  "ipa": "/ˌmeləˈdræmətɪk/",
+  "zh": "夸张的；戏剧化的",
+  "en": "more dramatic or emotional than the situation deserves",
+  "ex": "Her farewell speech was rather melodramatic for a short trip."
+ },
+ "shroud": {
+  "pos": "n.",
+  "ipa": "/ʃraʊd/",
+  "zh": "裹尸布",
+  "en": "a cloth used to wrap a dead body",
+  "ex": "The old woman had sewn her own shroud years before."
+ },
+ "inventory": {
+  "forms": [
+   "inventoried"
+  ],
+  "pos": "v.",
+  "ipa": "/ˈɪnvəntri/",
+  "zh": "清点；编目",
+  "en": "to make a complete list of items",
+  "ex": "They inventoried the furniture before the move."
+ },
+ "decipher": {
+  "pos": "v.",
+  "ipa": "/dɪˈsaɪfə/",
+  "zh": "辨认；破译",
+  "en": "to work out the meaning of unclear handwriting or writing",
+  "ex": "It took an hour to decipher the doctor's note."
+ },
+ "sheaf": {
+  "pos": "n.",
+  "ipa": "/ʃiːf/",
+  "zh": "一叠；一束",
+  "en": "a bundle of loose papers held together",
+  "ex": "He handed over a sheaf of receipts."
+ },
+ "sideboard": {
+  "pos": "n.",
+  "ipa": "/ˈsaɪdbɔːd/",
+  "zh": "餐边柜",
+  "en": "a piece of furniture with drawers and cupboards for dishes and dining things",
+  "ex": "The silver spoons were kept in the sideboard."
+ },
+ "scour": {
+  "forms": [
+   "scouring"
+  ],
+  "pos": "v.",
+  "ipa": "/ˈskaʊə/",
+  "zh": "擦洗；刷净",
+  "en": "to clean a surface by rubbing hard",
+  "ex": "She spent the morning scouring the burnt pan."
+ },
+ "stoke": {
+  "forms": [
+   "stoking",
+   "stoked"
+  ],
+  "pos": "v.",
+  "ipa": "/stəʊk/",
+  "zh": "给（炉火）添燃料；拨旺",
+  "en": "to add coal or fuel to keep a fire burning",
+  "ex": "He stoked the stove before the guests arrived."
+ },
+ "condolence": {
+  "pos": "n.",
+  "ipa": "/kənˈdəʊləns/",
+  "zh": "吊唁；慰问",
+  "en": "an expression of sympathy for someone who has suffered a death",
+  "ex": "The family received many letters of condolence."
+ },
+ "sly": {
+  "pos": "adj.",
+  "ipa": "/slaɪ/",
+  "zh": "狡黠的；心照不宣的",
+  "en": "mischievous or knowing in a quiet, secretive way",
+  "ex": "He gave me a sly grin across the table."
+ },
+ "glaze-eyed": {
+  "pos": "adj.",
+  "ipa": "/ˈɡleɪz aɪd/",
+  "zh": "目光呆滞的；眼神茫然的",
+  "en": "having a blank, unfocused stare",
+  "ex": "He sat glaze-eyed at his desk after the long shift."
+ },
+ "divan": {
+  "pos": "n.",
+  "ipa": "/dɪˈvæn/",
+  "zh": "长沙发；躺椅",
+  "en": "a low couch or bed without a back or arms",
+  "ex": "A faded divan stood under the window."
  },
  "impudence": {
   "pos": "n.",
-  "ipa": "/ˈimpjudəns/",
-  "zh": "厚颜无耻, 无耻行为",
-  "en": "an impudent statement",
-  "ex": "That's an impudence, I thought, to make such a comparison from the Bible, when he was an open and avowed sinner himself."
+  "ipa": "/ˈɪmpjʊdəns/",
+  "zh": "无礼；放肆",
+  "en": "rude and disrespectful behaviour",
+  "ex": "She had the impudence to answer back to the judge."
  },
- "indoor": {
+ "avowed": {
   "pos": "adj.",
-  "ipa": "/ˈindɒː/",
-  "zh": "户内的, 室内的",
-  "en": "located, suited for, or taking place within a building; within doors",
-  "ex": "Indoor activities for a rainy day."
+  "ipa": "/əˈvaʊd/",
+  "zh": "公开承认的；自认的",
+  "en": "openly declared or admitted",
+  "ex": "He was an avowed fan of old westerns."
  },
- "inherit": {
-  "pos": "v.",
-  "ipa": "/inˈherit/",
-  "zh": "继承, 遗传；接受遗产",
-  "en": "obtain from someone after their death; receive from a predecessor",
-  "ex": "I inherited my good eyesight from my mother.",
-  "forms": [
-   "inherited"
-  ]
- },
- "instruct": {
-  "pos": "v.",
-  "ipa": "/inˈstrʌkt/",
-  "zh": "教, 教育, 命令",
-  "en": "give instructions or directions for some task; make aware of",
-  "ex": "I went to fetch my Bible, praying, \"O God omnipotent and all-seeing direct and instruct me as to the way out of this situation, astonishing as it must appear to Thee.\""
- },
- "interrupt": {
-  "pos": "v.",
-  "ipa": "/intəˈrʌpt/",
-  "zh": "中断, 妨碍, 插嘴；打断",
-  "en": "make a break in; destroy the peace or tranquility of",
-  "ex": "She interrupted her pregnancy.",
-  "forms": [
-   "interrupted"
-  ]
- },
- "intrigue": {
-  "pos": "n./v.",
-  "ipa": "/inˈtriːg/",
-  "zh": "阴谋, 复杂的事；密谋, 私通",
-  "en": "a crafty and involved plot to achieve your (usually sinister) ends; a clandestine love affair",
-  "ex": "Her fate depended entirely on chapter eleven, and on the negotiations that were being conducted behind the scenes by the opposing factions of intrigue."
- },
- "inventory": {
-  "pos": "n./v.",
-  "ipa": "/ˈinvəntəri/",
-  "zh": "详细目录, 存货清单；列入详细目录, 清点存货",
-  "en": "a detailed list of all the items in stock; the value of a firm's current assets including raw materials and work in progress and finished goods",
-  "ex": "They held an inventory every month.",
-  "forms": [
-   "inventoried"
-  ]
- },
- "kindly": {
-  "pos": "adj./adv.",
-  "ipa": "/ˈkaindli/",
-  "zh": "和蔼的, 温和的, 爽快的；温和地, 亲切地",
-  "en": "pleasant and agreeable; in a kind manner or out of kindness",
-  "ex": "He spoke kindly to the boy."
- },
- "lazy": {
-  "pos": "adj./v.",
-  "ipa": "/ˈleizi/",
-  "zh": "懒惰的, 怠惰的, 缓慢的；懒散",
-  "en": "moving slowly and gently",
-  "ex": "Too lazy to wash the dishes."
- },
- "literary": {
+ "omnipotent": {
   "pos": "adj.",
-  "ipa": "/ˈlitərəri/",
-  "zh": "文学的, 文艺的, 精通文学的",
-  "en": "of or relating to or characteristic of literature; knowledgeable about literature",
-  "ex": "When trying to impress someone she spoke in an affected literary style."
+  "ipa": "/ɒmˈnɪpətənt/",
+  "zh": "全能的",
+  "en": "having unlimited power",
+  "ex": "The story describes a ruler who seemed almost omnipotent."
  },
- "lonely": {
+ "privy": {
   "pos": "adj.",
-  "ipa": "/ˈləunli/",
-  "zh": "孤单的, 孤寂的, 荒凉的",
-  "en": "marked by dejection from being alone; devoid of creatures",
-  "ex": "A lonely fisherman stood on a tuft of gravel."
+  "ipa": "/ˈprɪvi/",
+  "zh": "知情的（privy to）",
+  "en": "sharing knowledge of something secret",
+  "ex": "Only two clerks were privy to the merger plan."
  },
- "loose": {
-  "pos": "n./adj.",
-  "ipa": "/luːs/",
-  "zh": "发射, 放任, 放纵；宽松的, 松的, 宽的",
-  "en": "not compact or dense in structure or arrangement; not in the possession or control of any player",
-  "ex": "Loose terrible plagues upon humanity."
- },
- "mail": {
-  "pos": "n./v.",
-  "ipa": "/meil/",
-  "zh": "邮件, 邮政, 邮递；邮寄, 给...穿盔甲",
-  "en": "the bags of letters and packages that are transported by the postal service; the system whereby messages are transmitted via the post office",
-  "ex": "Your mail is on the table."
+ "economise": {
+  "forms": [
+   "economising"
+  ],
+  "pos": "v.",
+  "ipa": "/ɪˈkɒnəmaɪz/",
+  "zh": "节省；精打细算",
+  "en": "to spend less or use resources carefully",
+  "ex": "The family economised by growing their own vegetables."
  },
  "manse": {
   "pos": "n.",
   "ipa": "/mæns/",
   "zh": "牧师住宅",
-  "en": "the residence of a clergyman (especially a Presbyterian clergyman)",
-  "ex": "…ll afternoon he would be on the links with that girl who works at the manse, Greta, younger sister of Elaine, the one who moved in here openly, r…"
+  "en": "the house provided for a minister of a church",
+  "ex": "The minister's wife tended roses outside the manse."
  },
- "manuscript": {
-  "pos": "n./adj.",
-  "ipa": "/ˈmænjuskript/",
-  "zh": "手稿, 原稿, 底稿；手写的",
-  "en": "the form of a literary work submitted for publication; handwritten book or document",
-  "ex": "When my uncle died all the literary manuscripts went to a university foundation, except one.",
-  "forms": [
-   "manuscripts"
-  ]
+ "links": {
+  "pos": "n.",
+  "ipa": "/lɪŋks/",
+  "zh": "海边高尔夫球场",
+  "en": "a golf course, especially one on sandy coastal land",
+  "ex": "He played eighteen holes on the links every Saturday."
  },
- "meantime": {
-  "pos": "n./adv.",
-  "ipa": "/ˈmiːntaim/",
-  "zh": "间隔时间, 其时；其间",
-  "en": "the time between one event, process, or period and another; during the intervening time",
-  "ex": "In the meantime the police were notified."
- },
- "melodramatic": {
-  "pos": "adj.",
-  "ipa": "/melədrəˈmætik/",
-  "zh": "传奇剧风格的, 戏剧似的, 夸张的",
-  "en": "having the excitement and emotional appeal of melodrama",
-  "ex": "An attitude of melodramatic despair."
+ "rot": {
+  "pos": "v.",
+  "ipa": "/rɒt/",
+  "zh": "腐烂；荒废",
+  "en": "to decay or fall into ruin through neglect",
+  "ex": "Left empty, the old barn was left to rot."
  },
  "metaphysical": {
   "pos": "adj.",
-  "ipa": "/metəˈfizikl/",
-  "zh": "形而上学的, 纯粹哲学的, 抽象的",
-  "en": "pertaining to or of the nature of metaphysics; without material form or substance",
-  "ex": "This was Uncle's most metaphysical work, and based on a true history, the man said, and he must stress that it was very important."
+  "ipa": "/ˌmetəˈfɪzɪkl/",
+  "zh": "玄学的；形而上学的",
+  "en": "relating to abstract questions of existence and reality",
+  "ex": "The novel asks metaphysical questions about memory and time."
  },
- "midday": {
-  "pos": "n./adj.",
-  "ipa": "/ˈmiddei/",
-  "zh": "正午, 中午；正午的",
-  "en": "the middle of the day",
-  "ex": "…me in that sly way of his that Jaimie wandered in the hours after the midday meal which we called lunch and they called their dinner."
- },
- "mild": {
-  "pos": "adj.",
-  "ipa": "/maild/",
-  "zh": "温和的, 温柔的, 淡味的",
-  "en": "moderate in type or degree or effect or force; far from extreme",
-  "ex": "Fortunately the pain was mild."
- },
- "mistress": {
+ "execution": {
   "pos": "n.",
-  "ipa": "/ˈmistris/",
-  "zh": "主妇, 女主人, 情妇",
-  "en": "an adulterous woman; a woman who has an ongoing extramarital sexual relationship with a man; a woman master who directs the work of others",
-  "ex": "Elaine was his mistress, that is the stark truth."
- },
- "mysterious": {
-  "pos": "adj.",
-  "ipa": "/misˈtiəriəs/",
-  "zh": "神秘的, 难解的, 不可思议的",
-  "en": "having an import not apparent to the senses nor obvious to the intelligence; beyond ordinary understanding",
-  "ex": "In its mysterious past it encompasses all the dim origins of life."
- },
- "nationalistic": {
-  "pos": "adj.",
-  "ipa": "/næʃənəˈlistik/",
-  "zh": "国家主义的",
-  "en": "fanatically patriotic; devotion to the interests or culture of a particular nation including promoting the interests of one country over those of others",
-  "ex": "…puritanical attribution either since I am proud to be a Scot; I feel nationalistic about it."
- },
- "neglect": {
-  "pos": "n./v.",
-  "ipa": "/niˈglekt/",
-  "zh": "疏忽, 忽略, 漏做；忽视, 不顾",
-  "en": "the state of something that has been unused and neglected; leave undone or leave out",
-  "ex": "The house was in a terrible state of neglect.",
-  "forms": [
-   "neglected"
-  ]
- },
- "niece": {
-  "pos": "n.",
-  "ipa": "/niːs/",
-  "zh": "侄女, 甥女",
-  "en": "a daughter of your brother or sister",
-  "ex": "\"I appoint my niece Susan Kyle to be my sole literary executor.\""
- },
- "noon": {
-  "pos": "n.",
-  "ipa": "/nuːn/",
-  "zh": "正午, 中午, 全盛期",
-  "en": "the middle of the day",
-  "ex": "After Mrs Donaldson left the house, at noon, I went up to my bedroom, half dropping from lack of sleep."
- },
- "notebook": {
-  "pos": "n.",
-  "ipa": "/ˈnəutbuk/",
-  "zh": "笔记本, 手册, 期票簿",
-  "en": "a book with blank pages for recording notes or memoranda; a small compact portable computer",
-  "ex": "I put the notebooks and papers away, for there were many other things to be done following the death of my famous uncle.",
-  "forms": [
-   "notebooks"
-  ]
- },
- "nowadays": {
-  "pos": "n./adv.",
-  "ipa": "/ˈnauədeiz/",
-  "zh": "现在, 现时, 当今；时下, 现今",
-  "en": "in these times",
-  "ex": "It is solely by their language that the upper classes nowadays are distinguished."
- },
- "o'clock": {
-  "pos": "n.",
-  "ipa": "/əˈklɔk/",
-  "zh": "...点钟, 钟头",
-  "en": "according to the clock",
-  "ex": "It's three o'clock in Tokyo now."
- },
- "omnipotent": {
-  "pos": "adj.",
-  "ipa": "/ɒmˈnipətənt/",
-  "zh": "全能的, 无所不能的, 彻头彻尾的",
-  "en": "having unlimited power",
-  "ex": "I went to fetch my Bible, praying, \"O God omnipotent and all-seeing direct and instruct me as to the way out of this situation, astonishing as it must appear to Thee.\""
- },
- "openly": {
-  "pos": "adv.",
-  "ipa": "/ˈəjpənli/",
-  "zh": "公开地, 坦率地, 直率地",
-  "en": "in an open way",
-  "ex": "He openly flaunted his affection for his sister."
- },
- "overwork": {
-  "pos": "n./v.",
-  "ipa": "/əuvəˈwəːk/",
-  "zh": "过度操劳的工作, 额外工作；(使)工作过度, 使过分劳累",
-  "en": "the act of working too much or too long; use too much",
-  "ex": "He became ill from overwork.",
-  "forms": [
-   "overworking"
-  ]
- },
- "pace": {
-  "pos": "n./v.",
-  "ipa": "/peis/",
-  "zh": "速度, 步调, 步法；踱步, 缓慢走",
-  "en": "the rate of moving (especially walking or running); the relative speed of progress or change",
-  "ex": "He lived at a fast pace.",
-  "forms": [
-   "pacing"
-  ]
- },
- "painter": {
-  "pos": "n.",
-  "ipa": "/ˈpeintə/",
-  "zh": "画家, 油漆匠",
-  "en": "an artist who paints; a worker who is employed to cover objects with paint",
-  "ex": "I got the painters in to clean the study.",
-  "forms": [
-   "painters"
-  ]
- },
- "panic": {
-  "pos": "n./adj.",
-  "ipa": "/ˈpænik/",
-  "zh": "恐慌, 惊慌；惊慌的, 没有理由的, 恐慌的",
-  "en": "an overwhelming feeling of fear and anxiety; sudden mass fear and anxiety over anticipated events",
-  "ex": "Panic in the stock market."
- },
- "paragraph": {
-  "pos": "n./v.",
-  "ipa": "/ˈpærəgrɑːf/",
-  "zh": "段落, 短评；将...分段, 分段落",
-  "en": "one of several distinct subdivisions of a text intended to separate ideas; the beginning is usually marked by a new indented line; divide into paragraphs, as of text",
-  "ex": "Not only were the words that I had read last night there, new words were added, a whole paragraph:"
- },
- "peacefully": {
-  "pos": "adv.",
-  "zh": "平静地",
-  "en": "in a peaceful manner",
-  "ex": "The hen settled herself on the nest most peacefully."
- },
- "pile": {
-  "pos": "n./v.",
-  "ipa": "/pail/",
-  "zh": "堆, 大堆, 大厦；堆起, 堆积, 积累",
-  "en": "a collection of objects laid on top of each other; a large sum of money (especially as pay or profit)",
-  "ex": "My uncle had left a pile of notes he had accumulated towards this novel, and I retained these along with the manuscript."
- },
- "plain": {
-  "pos": "n./adj.",
-  "ipa": "/plein/",
-  "zh": "平原, 草原, 朴实无华的东西；简单的, 明白的, 平常的",
-  "en": "extensive tract of level open land; not elaborate or elaborated; simple",
-  "ex": "Made his meaning plain."
- },
- "plod": {
-  "pos": "n./v.",
-  "ipa": "/plɒd/",
-  "zh": "沉重的步伐, 辛勤工作；沉重地走, 孜孜从事",
-  "en": "the act of walking with a slow heavy gait; walk heavily and firmly, as when weary, or through mud",
-  "ex": "I could recognize his plod anywhere.",
-  "forms": [
-   "plodding"
-  ]
- },
- "possession": {
-  "pos": "n.",
-  "ipa": "/pəˈzeʃən/",
-  "zh": "拥有, 占有, 所有",
-  "en": "the act of having and controlling property; anything owned or possessed",
-  "ex": "But a certain man named Ananias, with Sapphira his wife, sold a possession."
- },
- "pottery": {
-  "pos": "n.",
-  "ipa": "/ˈpɒtəri/",
-  "zh": "陶器, 陶器厂",
-  "en": "ceramic ware made from clay and baked in a kiln; the craft of making earthenware",
-  "ex": "As the afternoon faded a man passed by, and then a young couple who made pottery passed him."
- },
- "pray": {
-  "pos": "v.",
-  "ipa": "/prei/",
-  "zh": "祈祷, 恳求, 请",
-  "en": "address a deity, a prophet, a saint or an object of worship; say a prayer",
-  "ex": "\"O God, everlasting and almighty,\" I prayed, \"make me strong and guide and lead me as to how Mrs Thatcher would conduct herself in circumstances of this nature.\"",
-  "forms": [
-   "prayed",
-   "praying"
-  ]
- },
- "privy": {
-  "pos": "adj./n.",
-  "ipa": "/ˈprivi/",
-  "zh": "个人的, 私人的, 秘密的；有利害关系的人, 当事人, 厕所",
-  "en": "hidden from general view or use; informed about something secret or not generally known",
-  "ex": "A privy place to rest and think."
- },
- "pronounce": {
-  "pos": "v.",
-  "ipa": "/prəˈnauns/",
-  "zh": "发音, 宣告, 断言",
-  "en": "speak, pronounce, or utter in a certain way; pronounce judgment on",
-  "ex": "A pronounced flavor of cinnamon.",
-  "forms": [
-   "pronounced"
-  ]
- },
- "puritan": {
-  "pos": "n./adj.",
-  "ipa": "/ˈpjuəritn/",
-  "zh": "清教徒；清教徒的",
-  "en": "a member of a group of English Protestants who in the 16th and 17th centuries thought that the Protestant Reformation under Elizabeth was incomplete and advocated the…",
-  "ex": "He called me a Scottish puritan girl, and at forty-one it was nice to be a girl and I wasn't against…"
- },
- "puritanical": {
-  "pos": "adj.",
-  "ipa": "/ˌpjuəriˈtænikəl/",
-  "zh": "清教徒的, 清教主义的, 宗教上极端拘谨的",
-  "en": "of or relating to Puritans or Puritanism",
-  "ex": "She was anything but puritanical in her behavior."
- },
- "puzzle": {
-  "pos": "n./v.",
-  "ipa": "/ˈpʌzl/",
-  "zh": "难题, 迷惑；使困惑, 使为难",
-  "en": "a particularly baffling problem that is said to have a correct solution; a game that tests your ingenuity",
-  "ex": "We puzzled over her sudden departure.",
-  "forms": [
-   "puzzled"
-  ]
- },
- "quiz": {
-  "pos": "n./v.",
-  "ipa": "/kwiz/",
-  "zh": "考查, 课堂测验, 恶作剧；戏弄",
-  "en": "an examination consisting of a few short questions; examine someone's knowledge of something",
-  "ex": "I switched to TV One, and got a quiz show."
- },
- "razor": {
-  "pos": "n./v.",
-  "ipa": "/ˈreizə/",
-  "zh": "剃刀；剃",
-  "en": "edge tool used in shaving; shave with a razor",
-  "ex": "I left everything in the drawers of the desk just as it was when my uncle died, including the bottle of Librium and a rusty razor blade."
- },
- "recede": {
-  "pos": "v.",
-  "ipa": "/riˈsiːd/",
-  "zh": "向后退, 退却, 收回",
-  "en": "become faint or more distant",
-  "ex": "…nd of a vast plain, there he would be, a speck on the horizon, always receding and always there, and always a necessary and mysterious component of…",
-  "forms": [
-   "receding"
-  ]
- },
- "rend": {
-  "pos": "v.",
-  "ipa": "/rend/",
-  "zh": "分裂, 劈开, 强夺；撕开, 裂开",
-  "en": "tear or be torn violently",
-  "ex": "Under my uncle's will I inherited the house, and I planned eventually to rent rooms to tourists in the summer, bed and breakfast.",
-  "forms": [
-   "rent"
-  ]
- },
- "rot": {
-  "pos": "n./v.",
-  "ipa": "/rɒt/",
-  "zh": "腐烂, 腐蚀, 败坏；烂, 堕落, 憔悴",
-  "en": "a state of decay usually accompanied by an offensive odor; the process of decay caused by bacterial or fungal action",
-  "ex": "…moved in here openly, ruining my uncle's morals, leaving the house to rot."
- },
- "ruin": {
-  "pos": "n./v.",
-  "ipa": "/ruin/",
-  "zh": "毁灭, 推翻, 废墟；衰败, 破坏, 破产",
-  "en": "an irrecoverable state of devastation and destruction; a ruined building",
-  "ex": "You have brought ruin on this entire family.",
-  "forms": [
-   "ruining"
-  ]
- },
- "rusty": {
-  "pos": "adj.",
-  "ipa": "/ˈrʌsti/",
-  "zh": "生锈的, 腐蚀的, 生疏的",
-  "en": "covered with or consisting of rust",
-  "ex": "I left everything in the drawers of the desk just as it was when my uncle died, including the bottle of Librium and a rusty razor blade."
- },
- "satan": {
-  "pos": "n.",
-  "ipa": "/ˈseitən/",
-  "zh": "撒旦, 魔鬼",
-  "en": "chief spirit of evil and adversary of God; tempter of mankind; master of Hell",
-  "ex": "But Peter said, Ananias, why hath Satan filled thine heart to lie to the Holy Ghost, and to keep back part of the land?"
- },
- "saul": {
-  "pos": "n.",
-  "ipa": "/sɔːl/",
-  "zh": "索尔（男名）",
-  "en": "the first king of the Israelites who defended Israel against many enemies (especially the Philistines)",
-  "ex": "Paul's name was Saul prior to his conversion to Christianity."
- },
- "scot": {
-  "pos": "n.",
-  "ipa": "/skɒt/",
-  "zh": "摊派的款项, 税赋",
-  "en": "a native or inhabitant of Scotland",
-  "ex": "…the Scottish puritanical attribution either since I am proud to be a Scot; I feel nationalistic about it."
- },
- "scour": {
-  "pos": "v.",
-  "ipa": "/ˈskauə/",
-  "zh": "擦亮, 洗涤, 清洗；擦, 洗, 冲刷",
-  "en": "examine minutely; rub hard or scrub",
-  "ex": "Scour the counter tops.",
-  "forms": [
-   "scouring"
-  ]
- },
- "scribble": {
-  "pos": "n./v.",
-  "ipa": "/ˈskribl/",
-  "zh": "潦草的写法, 潦草写成的东西, 拙劣的作品；潦草地书写, 乱写, 滥写",
-  "en": "poor handwriting; an aimless drawing",
-  "ex": "Go up to your study and do your scribbling; I'll bring you a cup of cocoa.\"",
-  "forms": [
-   "scribbling"
-  ]
- },
- "sensible": {
-  "pos": "adj.",
-  "ipa": "/ˈsensəbl/",
-  "zh": "有感觉的, 敏感的, 明智的",
-  "en": "able to feel or perceive; readily perceived by the senses",
-  "ex": "Made sensible of his mistakes."
- },
- "seventeenth": {
-  "pos": "num.",
-  "ipa": "/sevnˈtiːnθ/",
-  "zh": "第十七, 十七分之一",
-  "en": "position 17 in a countable series of things; coming next after the sixteenth in position",
-  "ex": "This last work of my uncle's was an unusual story for him, set in the seventeenth century here among the Pentland Hills."
- },
- "sew": {
-  "pos": "v.",
-  "ipa": "/səu/",
-  "zh": "缝纫, 缝合, 缝",
-  "en": "fasten by sewing; do needlework; create (clothes) with cloth",
-  "ex": "Can the seamstress sew me a suit by next week?",
-  "forms": [
-   "sewn"
-  ]
- },
- "sheaf": {
-  "pos": "n./v.",
-  "ipa": "/ʃiːf/",
-  "zh": "束, 捆, 扎",
-  "en": "a package of several things tied together for carrying or storing",
-  "ex": "I put the twelve notebooks, together with the sheaf of loose notes, in a drawer of the solid-mahogany dining-room sideboard."
+  "ipa": "/ˌeksɪˈkjuːʃn/",
+  "zh": "处决；行刑",
+  "en": "the carrying out of a death sentence",
+  "ex": "The prisoner awaited execution for three years."
  },
  "sheer": {
-  "pos": "adj./v.",
-  "ipa": "/ʃiə/",
-  "zh": "绝对的, 全然的, 纯粹的；偏转, 偏航",
-  "en": "cause to sheer; straight up or down without a break",
-  "ex": "A sheer descent of rock."
- },
- "shove": {
-  "pos": "n./v.",
-  "ipa": "/ʃʌv/",
-  "zh": "推, 挤；推挤, 猛推, 强使",
-  "en": "the act of shoving (giving a push to someone or something); push roughly",
-  "ex": "He gave the door a shove.",
-  "forms": [
-   "shoved"
-  ]
- },
- "shroud": {
-  "pos": "n./v.",
-  "ipa": "/ʃraud/",
-  "zh": "尸衣, 寿衣, 覆盖物；包以尸衣, 遮蔽, 隐藏",
-  "en": "a line that suspends the harness from the canopy of a parachute; cover as if with a shroud",
-  "ex": "He said, \"You remind me of my mother, who prepared her shroud all ready for her funeral.\""
- },
- "sideboard": {
-  "pos": "n.",
-  "ipa": "/ˈsaidbɒːd/",
-  "zh": "餐具柜",
-  "en": "a removable board fitted on the side of a wagon to increase its capacity; a board that forms part of the side of a bed or crib",
-  "ex": "I put the twelve notebooks, together with the sheaf of loose notes, in a drawer of the solid-mahogany dining-room sideboard."
- },
- "sinner": {
-  "pos": "n.",
-  "ipa": "/ˈsinə/",
-  "zh": "罪人, 不知礼仪的人, 无赖",
-  "en": "a person who sins (without repenting)",
-  "ex": "That's an impudence, I thought, to make such a comparison from the Bible, when he was an open and avowed sinner himself."
- },
- "sly": {
   "pos": "adj.",
-  "ipa": "/slai/",
-  "zh": "狡猾的, 诡密的, 俏皮的",
-  "en": "marked by skill in deception",
-  "ex": "I told him so many a time, but he smiled in that sly way, that smile he still had on his face when they found him fishing and stone dead."
+  "ipa": "/ʃɪə/",
+  "zh": "纯粹的；十足的",
+  "en": "used to emphasize that something is complete and nothing else",
+  "ex": "He stayed home out of sheer laziness."
  },
- "snoot": {
-  "pos": "n.",
-  "ipa": "/snuːt/",
-  "zh": "鼻子, 脸, 鬼脸",
-  "en": "a person regarded as arrogant and annoying; informal terms for the nose",
-  "ex": "Aren't you a greedy little snoot, holding back my unfinished work, when you know the Foundation paid for the lot?"
- },
- "soda": {
-  "pos": "n.",
-  "ipa": "/ˈsəudə/",
-  "zh": "苏打, 碳酸水",
-  "en": "a sodium salt of carbonic acid; used in making soap powders and glass and paper; a sweet drink containing carbonated water and flavoring",
-  "ex": "Just before he arrived I took a good drink, whisky and soda, as, indeed, I had been taking from sheer need all the past month."
- },
- "sole": {
-  "pos": "n./adj.",
-  "ipa": "/səul/",
-  "zh": "脚掌, 鞋底, 底部；唯一的, 仅有的, 单独的",
-  "en": "the underside of footwear or a golf club; lean flesh of any of several flatfish",
-  "ex": "Sole rights of publication."
- },
- "speck": {
-  "pos": "n./v.",
-  "ipa": "/spek/",
-  "zh": "斑点, 有斑点的东西, 污点；使有斑点",
-  "en": "a very small spot; produce specks in or on",
-  "ex": "The plane was just a speck in the sky."
- },
- "stab": {
-  "pos": "n./v.",
-  "ipa": "/stæb/",
-  "zh": "刺, 戳, 剧痛；刺入, 刺痛, 直入",
-  "en": "a strong blow with a knife or other sharp pointed instrument; stab or pierce",
-  "ex": "She felt a stab of excitement.",
+ "condemn": {
   "forms": [
-   "stabbing"
-  ]
- },
- "stark": {
-  "pos": "adj./adv.",
-  "ipa": "/stɑːk/",
-  "zh": "僵硬的, 完全的, 刻板的；突出地, 简直, 全然",
-  "en": "complete or extreme; completely",
-  "ex": "Facing the stark reality of the deadline."
- },
- "stoke": {
+   "condemned"
+  ],
   "pos": "v.",
-  "ipa": "/stəuk/",
-  "zh": "司炉, (使)大吃",
-  "en": "stir up or tend; of a fire",
-  "ex": "We have had experiences together, but nobody is to know that, least of all Mrs Donaldson who introduced him into the household merely to clean the windows and stoke the boiler.",
-  "forms": [
-   "stoking"
-  ]
+  "ipa": "/kənˈdem/",
+  "zh": "判处；定罪",
+  "en": "to sentence someone to a punishment",
+  "ex": "The court condemned the traitor to exile."
  },
- "supper": {
+ "puzzled": {
+  "pos": "adj.",
+  "ipa": "/ˈpʌzld/",
+  "zh": "困惑的",
+  "en": "confused because something is hard to understand",
+  "ex": "The mechanic looked puzzled by the strange noise."
+ },
+ "archive": {
   "pos": "n.",
-  "ipa": "/ˈsʌpə/",
-  "zh": "晚餐",
-  "en": "a light evening meal; served in early evening if dinner is at midday or served late in the evening at bedtime; a social gathering where a light evening meal is served",
-  "ex": "But I couldn't face any supper until I had assured myself about that manuscript."
+  "ipa": "/ˈɑːkaɪv/",
+  "zh": "档案；档案库",
+  "en": "a collection of historical documents or records",
+  "ex": "The letters were donated to the city archive."
  },
- "suspicious": {
-  "pos": "adj.",
-  "ipa": "/səˈspiʃəs/",
-  "zh": "可疑的, 多疑的, 怀疑的",
-  "en": "openly distrustful and unwilling to confide; not as expected",
-  "ex": "On the phone he sounded very suspicious, in case there were more manuscripts."
- },
- "thee": {
-  "pos": "pron.",
-  "ipa": "/ðiː/",
-  "zh": "你",
-  "en": "The objective case of thou. See Thou.; To thrive; to prosper.",
-  "ex": "I went to fetch my Bible, praying, \"O God omnipotent and all-seeing direct and instruct me as to the way out of this situation, astonishing as it must appear to Thee.\""
- },
- "thine": {
-  "pos": "pron.",
-  "ipa": "/ðain/",
-  "zh": "你的东西, 你的",
-  "en": "a. A form of the possessive case of the pronoun thou,; now superseded in common discourse by your, the possessive of you, but",
-  "ex": "But Peter said, Ananias, why hath Satan filled thine heart to lie to the Holy Ghost, and to keep back part of the land?"
- },
- "till": {
-  "pos": "prep./conj.",
-  "ipa": "/til/",
-  "zh": "直到, 在...以前, 迄；直到...为止",
-  "en": "unstratified soil deposited by a glacier; consists of sand and clay and gravel and boulders mixed together; work land as by ploughing, harrowing, and manuring, in…",
-  "ex": "I slept till four."
- },
- "tourist": {
-  "pos": "n./adj.",
-  "ipa": "/ˈtuərist/",
-  "zh": "观光客, 旅行者；旅游的",
-  "en": "someone who travels for pleasure",
-  "ex": "Under my uncle's will I inherited the house, and I planned eventually to rent rooms to tourists in the summer, bed and breakfast.",
+ "correspondent": {
   "forms": [
-   "tourists"
-  ]
- },
- "trap": {
-  "pos": "n./v.",
-  "ipa": "/træp/",
-  "zh": "圈套, 陷阱, 诡计；设圈套, 设陷阱",
-  "en": "a device in which something (usually an animal) can be caught and penned; drain consisting of a U-shaped section of drainpipe that holds liquid and so prevents a…",
-  "ex": "The exam was full of trap questions.",
-  "forms": [
-   "trapping"
-  ]
- },
- "treasure": {
-  "pos": "n./v.",
-  "ipa": "/ˈtreʒə/",
-  "zh": "宝物, 财富；珍爱, 重视, 秘藏",
-  "en": "accumulated wealth in the form of money or jewels etc.; any possession that is highly valued by its owner",
-  "ex": "The pirates hid their treasure on a small island in the West Indies."
- },
- "trick": {
-  "pos": "n./v.",
-  "ipa": "/trik/",
-  "zh": "诡计, 欺诈, 谋略；愚弄, 欺骗, 装饰",
-  "en": "a cunning or deceitful action or device; a period of work or duty",
-  "ex": "He played a trick on me."
- },
- "twelfth": {
-  "pos": "num.",
-  "ipa": "/twelfθ/",
-  "zh": "第十二, 十二分之一",
-  "en": "position 12 in a countable series of things; coming next after the eleventh and just before the thirteenth in position",
-  "ex": "In the twelfth only the first two pages had been filled, the rest of the pages were blank; I am sure of this."
- },
- "uncle": {
+   "correspondents"
+  ],
   "pos": "n.",
-  "ipa": "/ʌŋkl/",
-  "zh": "叔父, 伯父, 姨丈",
-  "en": "the brother of your father or mother; the husband of your aunt; a source of help and advice and encouragement",
-  "ex": "He played uncle to lonely students.",
-  "forms": [
-   "uncle's"
-  ]
- },
- "unfinished": {
-  "pos": "adj.",
-  "ipa": "/ʌnˈfiniʃt/",
-  "zh": "未完成的",
-  "en": "not brought to the desired final state; not brought to an end or conclusion",
-  "ex": "The building is still unfinished."
- },
- "unthinkable": {
-  "pos": "adj.",
-  "ipa": "/ʌnˈθiŋkəbl/",
-  "zh": "不能考虑的, 不能想像的, 想像不到的",
-  "en": "incapable of being conceived or considered",
-  "ex": "It was unthinkable."
- },
- "vague": {
-  "pos": "adj.",
-  "ipa": "/veig/",
-  "zh": "含糊的, 不清楚的, 茫然的",
-  "en": "not clearly understood or expressed; not precisely limited, determined, or distinguished",
-  "ex": "Vague feelings of sadness."
- },
- "verse": {
-  "pos": "n./v.",
-  "ipa": "/vəːs/",
-  "zh": "诗, 韵文, 诗句；用诗表达",
-  "en": "a piece of poetry; a line of metrical text",
-  "ex": "Look up the Acts of the Apostles, Chapter 5, verses 1 to 10.",
-  "forms": [
-   "verses"
-  ]
- },
- "wander": {
-  "pos": "v.",
-  "ipa": "/ˈwɒndə/",
-  "zh": "游荡, 漫步, 徘徊；在...漫游",
-  "en": "go via an indirect route or at no set pace",
-  "ex": "After dinner, we wandered into town.",
-  "forms": [
-   "wandered"
-  ]
- },
- "whisky": {
-  "pos": "n.",
-  "ipa": "/ˈhwiski/",
-  "zh": "威士忌酒, 轻便马车",
-  "en": "a liquor made from fermented mash of grain",
-  "ex": "Just before he arrived I took a good drink, whisky and soda, as, indeed, I had been taking from sheer need all the past month."
- },
- "witch": {
-  "pos": "n./v.",
-  "ipa": "/witʃ/",
-  "zh": "巫婆, 女巫；施巫术, 迷惑",
-  "en": "a being (usually female) imagined to have special powers derived from the devil",
-  "ex": "By chapter ten the trial of the witch in Edinburgh was only halfway through."
+  "ipa": "/ˌkɒrəˈspɒndənt/",
+  "zh": "通信者；通信人",
+  "en": "a person who writes letters to someone",
+  "ex": "Several correspondents wrote to praise the article."
  }
 }
