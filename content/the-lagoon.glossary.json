@@ -1,290 +1,295 @@
 {
- "absolute": {
-  "pos": "adj./n.",
-  "ipa": "/ˈæbsəluːt/",
-  "zh": "绝对的, 专制的, 完全的；绝对事物",
-  "en": "something that is conceived or that exists independently and not in relation to other things; something that does not depend on anything else and is beyond human…",
-  "ex": "No mortal being can influence the absolute."
+ "abode": {
+  "pos": "n.",
+  "ipa": "/əˈbəʊd/",
+  "zh": "住所，居所",
+  "en": "a place where someone lives",
+  "ex": "The hermit welcomed us into his modest abode."
  },
- "absorb": {
+ "absorbed": {
+  "pos": "adj.",
+  "ipa": "/əbˈzɔːbd/",
+  "zh": "全神贯注的",
+  "en": "completely focused on something so that nothing else is noticed",
+  "ex": "The absorbed pianist did not hear the door open."
+ },
+ "abysmal": {
+  "pos": "adj.",
+  "ipa": "/əˈbɪzməl/",
+  "zh": "深渊般的，深不可测的",
+  "en": "extremely deep and dark, like a bottomless abyss",
+  "ex": "Beyond the ridge lay an abysmal valley with no visible floor."
+ },
+ "amphibious": {
+  "pos": "adj.",
+  "ipa": "/æmˈfɪbiəs/",
+  "zh": "两栖的",
+  "en": "able to live or move both on land and in water",
+  "ex": "Frogs are amphibious animals that spend part of their lives in ponds."
+ },
+ "anticipate": {
   "pos": "v.",
-  "ipa": "/əbˈsɒːb/",
-  "zh": "吸收, 使全神贯注, 同化",
-  "en": "become imbued; take up mentally",
-  "ex": "Absorb the costs for something.",
+  "ipa": "/ænˈtɪsɪpeɪt/",
+  "zh": "预料到并抢先回应",
+  "en": "to expect something and act before it is said or done",
+  "ex": "She anticipated his question and handed him the report.",
   "forms": [
-   "absorbed"
+   "anticipating"
   ]
  },
- "alongside": {
-  "pos": "adv./prep.",
-  "ipa": "/əˈlɒŋˈsaid/",
-  "zh": "在旁边, 靠拢着；在...旁边, 与...在一起",
-  "en": "side by side",
-  "ex": "The churned up water frothed alongside with a confused murmur."
- },
- "aloud": {
+ "ardently": {
   "pos": "adv.",
-  "ipa": "/əˈlaud/",
-  "zh": "出声地, 大声地",
-  "en": "using the voice; not silently",
-  "ex": "Cried aloud for help."
+  "ipa": "/ˈɑːdəntli/",
+  "zh": "热切地，炽烈地",
+  "en": "with intense passion or eager feeling",
+  "ex": "He ardently defended the plan at every meeting."
  },
- "anger": {
-  "pos": "n./v.",
-  "ipa": "/ˈæŋgə/",
-  "zh": "忿怒；激怒, 使发怒",
-  "en": "a strong emotion; a feeling that is oriented toward some real or supposed grievance; the state of being angry",
-  "ex": "All my strength and all my spirit were in my hands that held the paddle – for I longed to be with her in a safe place beyond the reach of men's anger and of women's spite."
+ "arrested": {
+  "pos": "adj.",
+  "ipa": "/əˈrestɪd/",
+  "zh": "突然停住的，僵住的",
+  "en": "suddenly stopped in motion, as if frozen",
+  "ex": "The deer stood in an arrested pose, one hoof lifted above the path."
  },
- "bamboo": {
+ "aspect": {
   "pos": "n.",
-  "ipa": "/bæmˈbuː/",
-  "zh": "竹子",
-  "en": "the hard woody stems of bamboo plants; used in construction and crafts and fishing poles; woody tropical grass having hollow woody stems; mature canes used for…",
-  "ex": "The white man began to climb the rude ladder giving access to the bamboo platform before the house.",
+  "ipa": "/ˈæspekt/",
+  "zh": "外观，样子",
+  "en": "the appearance or quality something has when seen",
+  "ex": "The cottage took on a welcoming aspect in the morning light."
+ },
+ "astern": {
+  "pos": "adv.",
+  "ipa": "/əˈstɜːn/",
+  "zh": "在船尾，向船尾",
+  "en": "at or towards the back of a boat",
+  "ex": "The smaller boat drifted astern while the crew adjusted the sails."
+ },
+ "audacious": {
+  "pos": "adj.",
+  "ipa": "/ɔːˈdeɪʃəs/",
+  "zh": "大胆无畏的",
+  "en": "showing bold courage, often in a striking way",
+  "ex": "Her audacious rescue plan surprised even the experienced firefighters."
+ },
+ "august": {
+  "pos": "adj.",
+  "ipa": "/ɔːˈɡʌst/",
+  "zh": "威严的，尊贵的",
+  "en": "majestic and inspiring deep respect",
+  "ex": "The august hall was lined with portraits of the city's founders."
+ },
+ "bar": {
+  "pos": "v.",
+  "ipa": "/bɑː/",
+  "zh": "阻挡，挡住",
+  "en": "to block the way or prevent passage",
+  "ex": "A fallen tree barred the path through the woods."
+ },
+ "bewitch": {
+  "pos": "v.",
+  "ipa": "/bɪˈwɪtʃ/",
+  "zh": "施魔法于，使着迷",
+  "en": "to cast a spell on someone or charm them completely",
+  "ex": "The old legend says a jealous fairy bewitched the entire orchard.",
   "forms": [
-   "bamboos"
+   "bewitched"
   ]
  },
- "basket": {
-  "pos": "n./v.",
-  "ipa": "/ˈbɑːskit/",
-  "zh": "篮, 篮子；装入篮",
-  "en": "a container that is usually woven and has handles; the quantity contained in a basket",
-  "ex": "\"Pass my blankets and the basket,\" said the white man curtly."
+ "beyond recall": {
+  "pos": "phr.",
+  "ipa": "/bɪˈjɒnd rɪˈkɔːl/",
+  "zh": "无法挽回，无从追忆",
+  "en": "no longer possible to recover or bring back",
+  "ex": "The letters were burned, and their contents passed beyond recall."
  },
- "bay": {
-  "pos": "n./v.",
-  "ipa": "/bei/",
-  "zh": "海湾, 狗吠声, 月桂；吠, 使走投无路",
-  "en": "an indentation of a shoreline larger than a cove but smaller than a gulf; the sound of a hound on the scent",
-  "ex": "He opened the bomb bay."
- },
- "blackness": {
-  "pos": "n.",
-  "ipa": "/ˈblæknis/",
-  "zh": "黑, 黑色, 邪恶",
-  "en": "the quality or state of the achromatic color of least lightness (bearing the least resemblance to white); total absence of light",
-  "ex": "Here and there, near the glistening blackness of the water, a twisted root of some tall tree showed amongst the tra…"
+ "beyond the reach of": {
+  "pos": "phr.",
+  "ipa": "/bɪˈjɒnd ðə ˈriːtʃ əv/",
+  "zh": "在……力所能及的范围之外",
+  "en": "too far away or too powerful to be reached or affected",
+  "ex": "The island village lay beyond the reach of the main road."
  },
  "blade": {
   "pos": "n.",
-  "ipa": "/bleid/",
-  "zh": "叶片, 刀锋, 刀口",
-  "en": "especially a leaf of grass or the broad portion of a leaf as distinct from the petiole; a dashing young man",
-  "ex": "A blade of lint on his suit.",
+  "ipa": "/bleɪd/",
+  "zh": "桨叶，叶片",
+  "en": "the flat part of a paddle, or a long leaf of grass",
+  "ex": "The rower lifted the wet blade and shook the water from it.",
   "forms": [
    "blades"
   ]
  },
- "blanket": {
-  "pos": "n./v.",
-  "ipa": "/ˈblæŋkit/",
-  "zh": "毛毯, 毯子；掩盖, 覆盖",
-  "en": "bedding that keeps a person warm in bed; anything that covers",
-  "ex": "There was a blanket of snow.",
+ "blaze": {
+  "pos": "v.",
+  "ipa": "/bleɪz/",
+  "zh": "熊熊燃烧，闪耀",
+  "en": "to burn or shine very brightly",
+  "ex": "The bonfire blazed on the beach until midnight.",
   "forms": [
-   "blankets"
+   "blazed"
   ]
  },
- "blossom": {
-  "pos": "n./v.",
-  "ipa": "/ˈblɒsəm/",
-  "zh": "花, 花开的状态, 兴旺期；开花, 兴旺, 发展",
-  "en": "develop or come to a promising stage",
-  "ex": "A fleecy pink cloud drifted high above, trailing the delicate colouring of its image under the floating leaves and the silvery blossoms of the lotus.",
+ "boast": {
+  "pos": "v.",
+  "ipa": "/bəʊst/",
+  "zh": "自夸，吹嘘",
+  "en": "to speak with pride about one's own achievements",
+  "ex": "He boasted about his new record to everyone at the club.",
   "forms": [
-   "blossoms"
-  ]
- },
- "boatman": {
-  "pos": "n.",
-  "ipa": "/ˈbəutmən/",
-  "zh": "出租船者, 船夫",
-  "en": "someone who drives or rides in a boat",
-  "ex": "The boatmen with uplifted faces shouted discordantly, \"Arsat!",
-  "forms": [
-   "boatmen"
+   "boasted"
   ]
  },
  "bough": {
   "pos": "n.",
-  "ipa": "/bau/",
+  "ipa": "/baʊ/",
   "zh": "大树枝",
-  "en": "any of the larger branches of a tree",
-  "ex": "The forests came out of the clear shadows of the morning, became distinct, as if they had rushed nearer – to stop short in a great stir of leaves, of nodding boughs, of swaying branches.",
+  "en": "a large branch of a tree",
+  "ex": "A heavy bough bent low under the weight of the snow.",
   "forms": [
    "boughs"
   ]
  },
- "bow": {
-  "pos": "n./v.",
-  "ipa": "/bəu.bau/",
-  "zh": "弓, 眼睛框；用弓拉琴, 弯成弓形",
-  "en": "a knot with two loops and loose ends; used to tie shoelaces; a slightly curved piece of resilient wood with taut horsehair strands; used in playing certain stringed…",
-  "ex": "He pointed the bow of the boat toward the finish line.",
+ "bound": {
+  "pos": "v.",
+  "ipa": "/baʊnd/",
+  "zh": "跳跃着前进",
+  "en": "to move forward in fast, energetic leaps",
+  "ex": "The dog bounded across the field after the ball.",
   "forms": [
-   "bowed",
-   "bows"
+   "bounding"
   ]
- },
- "brave": {
-  "pos": "adj./n.",
-  "ipa": "/breiv/",
-  "zh": "勇敢的, 美好的, 华丽的；勇敢者",
-  "en": "a North American Indian warrior; people who are brave",
-  "ex": "The home of the free and the brave.",
-  "forms": [
-   "braver"
-  ]
- },
- "breeze": {
-  "pos": "n./v.",
-  "ipa": "/briːz/",
-  "zh": "微风, 煤屑, 轻而易举的事；吹微风, 逃走",
-  "en": "a slight wind (usually refreshing); blow gently and lightly",
-  "ex": "The breeze was cooled by the lake."
  },
  "brilliance": {
   "pos": "n.",
-  "ipa": "/ˈbriljəns/",
-  "zh": "卓越, 光辉",
-  "en": "unusual mental ability",
-  "ex": "His `Hamlet' lacks the brilliance that one expects."
+  "ipa": "/ˈbrɪliəns/",
+  "zh": "光辉，灿烂",
+  "en": "great brightness or shining intensity",
+  "ex": "The brilliance of the lighthouse beam cut through the storm."
  },
- "brilliant": {
-  "pos": "adj.",
-  "ipa": "/ˈbriljənt/",
-  "zh": "光辉的, 灿烂的, 有才气的",
-  "en": "of surpassing excellence; characterized by grandeur",
-  "ex": "A brilliant solution to the problem."
- },
- "bunch": {
+ "broadside": {
   "pos": "n.",
-  "ipa": "/bʌntʃ/",
-  "zh": "串, 束",
-  "en": "a grouping of a number of similar things; any collection in its entirety",
-  "ex": "At the foot of big, towering trees, trunkless nipa palms rose from the mud of the bank, in bunches of leaves enormous and heavy, that hung unstirring over the brown swirl of eddies.",
-  "forms": [
-   "bunches"
-  ]
+  "ipa": "/ˈbrɔːdsaɪd/",
+  "zh": "船身侧面",
+  "en": "the side of a boat above the waterline",
+  "ex": "Sunlight struck the old schooner broadside and lit every porthole."
  },
- "bundle": {
-  "pos": "n./v.",
-  "ipa": "/ˈbʌndl/",
-  "zh": "捆, 束；包扎, 胡乱塞进",
-  "en": "a package of several things tied together for carrying or storing; make into a bundle",
-  "ex": "She made a bundle selling real estate.",
-  "forms": [
-   "bundles"
-  ]
+ "burst out": {
+  "pos": "phr.",
+  "ipa": "/bɜːst ˈaʊt/",
+  "zh": "突然激动地说",
+  "en": "to speak suddenly and with strong emotion",
+  "ex": "She burst out that she had never trusted the new manager."
  },
- "burst": {
-  "pos": "n./v.",
-  "ipa": "/bəːst/",
-  "zh": "破裂, 突发, 爆发；爆裂, 充满",
-  "en": "a sudden flurry of activity (often for no obvious reason); come open suddenly and violently, as if from internal pressure",
-  "ex": "A burst of lightning."
- },
- "bush": {
+ "calamity": {
   "pos": "n.",
-  "ipa": "/buʃ/",
-  "zh": "矮树丛",
-  "en": "a large wilderness area; 43rd President of the United States; son of George Herbert Walker Bush (born in 1946)",
-  "ex": "The course of the boat had been altered at right-angles to the stream, and the carved dragon-head of its prow was pointing now at a gap in the fringing bushes of the bank.",
-  "forms": [
-   "bushes"
-  ]
- },
- "calm": {
-  "pos": "n./adj.",
-  "ipa": "/kɑːm/",
-  "zh": "平稳, 风平浪静；平静的, 冷静的",
-  "en": "not agitated; without losing self-possession; free from storm or wind",
-  "ex": "\"Enter and see,\" replied Arsat, in the same calm manner, and turning short round, passed again through the small doorway."
- },
- "canoe": {
-  "pos": "n./v.",
-  "ipa": "/kəˈnuː/",
-  "zh": "独木舟, 轻舟；乘独木舟",
-  "en": "small and light boat; pointed at both ends; propelled with a paddle; travel by canoe",
-  "ex": "Canoe along the canal."
+  "ipa": "/kəˈlæməti/",
+  "zh": "灾祸，不幸",
+  "en": "a sudden event that brings great suffering",
+  "ex": "The flood was the worst calamity the valley had seen."
  },
  "cape": {
   "pos": "n.",
-  "ipa": "/keip/",
-  "zh": "岬, 海角, 披肩",
-  "en": "a strip of land projecting into a body of water; a sleeveless garment like a cloak but shorter",
-  "ex": "\"We ran our canoe on the white beach of a little bay close to a long tongue of land that seemed to bar our road; a long wooded cape going far into the sea."
+  "ipa": "/keɪp/",
+  "zh": "海角，岬",
+  "en": "a large piece of land that sticks out into the sea",
+  "ex": "The lighthouse stands at the tip of the rocky cape."
+ },
+ "cast out": {
+  "pos": "phr.",
+  "ipa": "/kɑːst ˈaʊt/",
+  "zh": "被驱逐，被放逐",
+  "en": "forced to leave a group or homeland",
+  "ex": "The villagers cast out the stranger after the barn burned down."
  },
  "cease": {
-  "pos": "n./v.",
+  "pos": "v.",
   "ipa": "/siːs/",
-  "zh": "停止；终了",
-  "en": "end",
-  "ex": "My brother fired – once – twice – and the booming of the gong ceased.",
+  "zh": "停止，中止",
+  "en": "to stop happening or come to an end",
+  "ex": "The rain finally ceased around midnight.",
   "forms": [
    "ceased"
   ]
  },
- "cheek": {
-  "pos": "n.",
-  "ipa": "/tʃiːk/",
-  "zh": "颊, 厚颜, 脸蛋",
-  "en": "either side of the face below the eyes; speak impudently to",
-  "ex": "Her cheeks were sunk slightly, her lips were partly open, and on the young face…",
+ "ceaseless": {
+  "pos": "adj.",
+  "ipa": "/ˈsiːsləs/",
+  "zh": "不间断的，无休止的",
+  "en": "never stopping, continuing all the time",
+  "ex": "The ceaseless hum of traffic kept the residents awake."
+ },
+ "churn": {
+  "pos": "v.",
+  "ipa": "/tʃɜːn/",
+  "zh": "搅动，翻腾",
+  "en": "to stir or turn water violently",
+  "ex": "The ferry's propellers churned the harbour water into foam.",
   "forms": [
-   "cheeks"
+   "churned"
   ]
  },
- "chin": {
+ "cluster": {
+  "pos": "v.",
+  "ipa": "/ˈklʌstə/",
+  "zh": "聚集，群集",
+  "en": "to gather closely together in a group",
+  "ex": "The villagers clustered around the well to hear the news.",
+  "forms": [
+   "clustered"
+  ]
+ },
+ "composed": {
+  "pos": "adj.",
+  "ipa": "/kəmˈpəʊzd/",
+  "zh": "沉着冷静的",
+  "en": "calm and in control of one's feelings",
+  "ex": "Though nervous inside, the speaker looked perfectly composed."
+ },
+ "composure": {
   "pos": "n.",
-  "ipa": "/tʃin/",
-  "zh": "下巴, 颏",
-  "en": "the protruding part of the lower jaw; raise oneself while hanging from one's hands until one's chin is level with the support bar",
-  "ex": "The white man rested his chin on his crossed arms and gazed at the wake of the boat."
+  "ipa": "/kəmˈpəʊʒə/",
+  "zh": "镇定，沉着",
+  "en": "the state of being calm and self-controlled",
+  "ex": "She regained her composure before answering the judge."
+ },
+ "conflagration": {
+  "pos": "n.",
+  "ipa": "/ˌkɒnfləˈɡreɪʃn/",
+  "zh": "大火，烈焰",
+  "en": "a large and destructive fire",
+  "ex": "The conflagration lit the sky for miles around."
  },
  "confront": {
   "pos": "v.",
   "ipa": "/kənˈfrʌnt/",
-  "zh": "使面对, 对抗, 遭遇",
-  "en": "oppose, as in hostility or a competition; deal with (something unpleasant) head on",
-  "ex": "You must confront your opponent.",
+  "zh": "面对，迎面遇上",
+  "en": "to face someone or something directly",
+  "ex": "She confronted her fears and stepped onto the stage.",
   "forms": [
    "confronted"
   ]
  },
- "confuse": {
-  "pos": "v.",
-  "ipa": "/kənˈfjuːz/",
-  "zh": "使混乱, 使狼狈, 使困惑",
-  "en": "mistake one thing for another; be confusing or perplexing to; cause to be unable to think clearly",
-  "ex": "Her remarks confused the debate.",
-  "forms": [
-   "confused"
-  ]
- },
- "courage": {
-  "pos": "n.",
-  "ipa": "/ˈkʌridʒ/",
-  "zh": "勇气, 胆量",
-  "en": "a quality of spirit that enables you to face danger or pain without showing fear",
-  "ex": "And in the time of prosperity Si Dendring showed us favor, as we, in time of sorrow, had showed to him the faithfulness of our courage."
+ "confused": {
+  "pos": "adj.",
+  "ipa": "/kənˈfjuːzd/",
+  "zh": "含混不清的，杂乱的",
+  "en": "disordered and hard to make out",
+  "ex": "A confused murmur came from the crowded hallway."
  },
  "creek": {
   "pos": "n.",
   "ipa": "/kriːk/",
-  "zh": "小溪, 小河, 小湾",
-  "en": "any member of the Creek Confederacy (especially the Muskogee) formerly living in Georgia and Alabama but now chiefly in Oklahoma",
-  "ex": "The creek dried up every summer."
+  "zh": "小湾，小河",
+  "en": "a narrow inlet or small stream",
+  "ex": "The fishing boat turned into a sheltered creek."
  },
  "creep": {
-  "pos": "n./v.",
+  "pos": "v.",
   "ipa": "/kriːp/",
-  "zh": "爬, 徐行, 蠕动；蔓延, 潜行",
-  "en": "someone unpleasantly strange or eccentric; a slow longitudinal movement or deformation",
-  "ex": "The traffic moved at a creep.",
+  "zh": "悄悄移动，潜行",
+  "en": "to move slowly and quietly so as not to be noticed",
+  "ex": "He crept past the sleeping guard and out the gate.",
   "forms": [
    "crept"
   ]
@@ -292,1045 +297,1309 @@
  "creeper": {
   "pos": "n.",
   "ipa": "/ˈkriːpə/",
-  "zh": "爬行者",
-  "en": "any plant (as ivy or periwinkle) that grows by creeping; any of various small insectivorous birds of the northern hemisphere that climb up a tree trunk supporting…",
-  "ex": "Immense trees soared up, invisible behind the festooned draperies of creepers.",
+  "zh": "攀缘植物，藤本植物",
+  "en": "a plant that climbs up trees or walls",
+  "ex": "Thick creepers covered the walls of the abandoned temple.",
   "forms": [
    "creepers"
   ]
  },
- "darkness": {
-  "pos": "n.",
-  "ipa": "/ˈdɑːknis/",
-  "zh": "黑暗, 暗, 深色",
-  "en": "an unilluminated area; having a dark or somber color",
-  "ex": "The powers of darkness."
+ "crude": {
+  "pos": "adj.",
+  "ipa": "/kruːd/",
+  "zh": "未加修饰的，粗糙刺眼的",
+  "en": "plain, harsh and without softening or refinement",
+  "ex": "The crude light of the bare bulb made the room look shabby."
  },
- "daylight": {
-  "pos": "n./v.",
-  "ipa": "/ˈdeilait/",
-  "zh": "白昼, 日光；使沐浴于日光",
-  "en": "light during the daytime",
-  "ex": "We should have taken her in daylight.'"
+ "cunning": {
+  "pos": "n.",
+  "ipa": "/ˈkʌnɪŋ/",
+  "zh": "狡黠，诡计",
+  "en": "cleverness used to deceive or manipulate others",
+  "ex": "The fox survived by its cunning rather than its speed."
+ },
+ "curtly": {
+  "pos": "adv.",
+  "ipa": "/ˈkɜːtli/",
+  "zh": "简短生硬地",
+  "en": "in a brief and rude manner",
+  "ex": "He answered curtly and turned back to his newspaper."
+ },
+ "deceptive": {
+  "pos": "adj.",
+  "ipa": "/dɪˈseptɪv/",
+  "zh": "具有欺骗性的，靠不住的",
+  "en": "giving a false impression of what is really there",
+  "ex": "The deceptive calm of the morning hid an approaching storm."
+ },
+ "defiance": {
+  "pos": "n.",
+  "ipa": "/dɪˈfaɪəns/",
+  "zh": "公然反抗，挑衅",
+  "en": "open refusal to obey or show respect",
+  "ex": "The young soldier's defiance earned him a night in the guardhouse."
+ },
+ "deliberate": {
+  "pos": "adj.",
+  "ipa": "/dɪˈlɪbərət/",
+  "zh": "从容审慎的，不慌不忙的",
+  "en": "slow, careful and unhurried in manner",
+  "ex": "He spoke in a deliberate voice so that every word could be understood."
+ },
+ "demeanour": {
+  "pos": "n.",
+  "ipa": "/dɪˈmiːnə/",
+  "zh": "举止，神态",
+  "en": "the way a person looks and behaves",
+  "ex": "Her calm demeanour reassured the frightened child.",
+  "forms": [
+   "demeanor"
+  ]
  },
  "depart": {
   "pos": "v.",
-  "ipa": "/diˈpɑːt/",
-  "zh": "离开, 出发, 背离",
-  "en": "leave; go away or leave",
-  "ex": "But the sower watched the young rice-shoots grow up without fear, and the traders came and went, departed lean and returned fat into the river of peace.",
+  "ipa": "/dɪˈpɑːt/",
+  "zh": "离开，启程",
+  "en": "to leave a place",
+  "ex": "The last ferry departs at nine in the evening.",
   "forms": [
    "departed",
    "departing"
   ]
  },
+ "despise": {
+  "pos": "v.",
+  "ipa": "/dɪˈspaɪz/",
+  "zh": "鄙视，看不起",
+  "en": "to feel strong contempt for someone or something",
+  "ex": "The old craftsman despised anything shoddily made.",
+  "forms": [
+   "despised"
+  ]
+ },
  "destruction": {
   "pos": "n.",
-  "ipa": "/diˈstrʌkʃən/",
-  "zh": "破坏, 毁灭",
-  "en": "the termination of something by causing so much damage to it that it cannot be repaired or no longer exists; an event (or the result of an event) that completely…",
-  "ex": "…and impalpable illusion of a sea; seemed the only thing surviving the destruction of the world by that undulating and voiceless phantom of a flood."
+  "ipa": "/dɪˈstrʌkʃn/",
+  "zh": "毁灭，破坏",
+  "en": "the complete ruining of something",
+  "ex": "The earthquake caused destruction across the whole town."
  },
- "dig": {
-  "pos": "v.",
-  "ipa": "/dig/",
-  "zh": "挖, 翻土, 发掘；挖掘",
-  "en": "turn up, loosen, or remove earth; the site of an archeological exploration",
-  "ex": "They set up camp next to the dig.",
-  "forms": [
-   "dug"
-  ]
- },
- "dip": {
-  "pos": "v./n.",
-  "ipa": "/dip/",
-  "zh": "浸, 降下, 把(手、勺等)伸入；涉猎",
-  "en": "a depression in an otherwise level surface; the angle that a magnetic needle makes with the plane of the horizon",
-  "ex": "There was a dip in the road.",
-  "forms": [
-   "dipped"
-  ]
+ "discordant": {
+  "pos": "adj.",
+  "ipa": "/dɪsˈkɔːdənt/",
+  "zh": "刺耳的，不和谐的",
+  "en": "harsh and unpleasant to hear, lacking harmony",
+  "ex": "A discordant note from the broken piano made everyone wince."
  },
  "distinct": {
   "pos": "adj.",
-  "ipa": "/disˈtiŋkt/",
-  "zh": "清楚的, 显著的, 不同的",
-  "en": "not alike; different in nature or quality; easy to perceive; especially clearly outlined",
-  "ex": "On two distinct occasions."
+  "ipa": "/dɪˈstɪŋkt/",
+  "zh": "清晰的，分明的",
+  "en": "clear and easy to see, hear or recognize",
+  "ex": "Her voice was distinct even at the back of the hall."
+ },
+ "distorted": {
+  "pos": "adj.",
+  "ipa": "/dɪˈstɔːtɪd/",
+  "zh": "扭曲变形的",
+  "en": "pulled or twisted out of its natural shape",
+  "ex": "The distorted reflection in the old mirror made her laugh."
  },
  "disturbance": {
   "pos": "n.",
-  "ipa": "/disˈtəːbəns/",
-  "zh": "扰乱, 不安, 忧虑",
-  "en": "an unhappy and worried mental state; a disorderly outburst or tumult",
-  "ex": "There was too much anger and disturbance."
+  "ipa": "/dɪˈstɜːbəns/",
+  "zh": "扰动，搅动",
+  "en": "a sudden change that breaks the calm of something",
+  "ex": "The disturbance of the water faded behind the boat."
  },
- "doorway": {
+ "downstream": {
+  "pos": "adv.",
+  "ipa": "/ˌdaʊnˈstriːm/",
+  "zh": "顺流而下",
+  "en": "in the direction in which a river flows",
+  "ex": "The logs floated downstream towards the sawmill."
+ },
+ "drapery": {
   "pos": "n.",
-  "ipa": "/ˈdɒːwei/",
-  "zh": "门口, 途径",
-  "en": "the entrance (the space in a wall) through which you enter or leave a room or building; the space that a door can close",
-  "ex": "He stuck his head in the doorway."
+  "ipa": "/ˈdreɪpəri/",
+  "zh": "垂挂的帷幔状物",
+  "en": "cloth or hanging material arranged in loose folds",
+  "ex": "Moss hung over the rocks like green drapery.",
+  "forms": [
+   "draperies"
+  ]
  },
  "dreamy": {
   "pos": "adj.",
   "ipa": "/ˈdriːmi/",
-  "zh": "空幻的, 梦想的",
-  "en": "dreamy in mood or nature; lacking spirit or liveliness",
-  "ex": "Arsat, motionless and shadowy, sitting with bowed head under the stars, was speaking in a low and dreamy tone."
+  "zh": "恍恍惚惚的，如梦般的",
+  "en": "gentle and vague, as if lost in a dream",
+  "ex": "He answered in a dreamy voice, hardly noticing the question."
  },
  "drift": {
-  "pos": "n./v.",
-  "ipa": "/drift/",
-  "zh": "漂流物, 漂流, 动向；(使)漂流",
-  "en": "a force that moves something along; the gradual departure from an intended course due to external influences (as a ship or plane)",
-  "ex": "Caught the general drift of the conversation.",
+  "pos": "v.",
+  "ipa": "/drɪft/",
+  "zh": "漂浮，飘移",
+  "en": "to float slowly on water or through the air",
+  "ex": "Pale clouds drifted over the quiet valley.",
   "forms": [
    "drifted",
    "drifting"
   ]
  },
  "droop": {
-  "pos": "v.",
+  "pos": "n.",
   "ipa": "/druːp/",
-  "zh": "下垂, 消沉；使下垂",
-  "en": "hang loosely or laxly",
-  "ex": "Lilacs with drooping panicles of fragrant flowers.",
-  "forms": [
-   "drooping"
-  ]
- },
- "dull": {
-  "pos": "adj./v.",
-  "ipa": "/dʌl/",
-  "zh": "钝的, 无趣的, 呆滞的；使迟钝, 使阴暗, 缓和",
-  "en": "make dull in appearance; become dull or lusterless in appearance; lose shine or brightness",
-  "ex": "The forests, somber and dull, stood motionless and silent on each side of the broad stream."
+  "zh": "低垂，下垂",
+  "en": "the way something bends or hangs downward",
+  "ex": "The droop of the willow branches touched the pond."
  },
  "dumb": {
   "pos": "adj.",
   "ipa": "/dʌm/",
-  "zh": "哑的, 不说话的, 无声音的",
-  "en": "lacking the power of human speech; unable to speak because of hereditary deafness",
-  "ex": "Dumb officials make some really dumb decisions."
+  "zh": "无声的，沉默的",
+  "en": "completely silent, as if without speech",
+  "ex": "The dumb forest seemed to hold its breath."
  },
  "dwell": {
   "pos": "v.",
   "ipa": "/dwel/",
-  "zh": "居住, 居住(于), 存在(于)",
-  "en": "originate (in); exist or be situated within",
-  "ex": "Don't dwell on the past.",
+  "zh": "居住，栖身",
+  "en": "to live in a particular place",
+  "ex": "Few people dwell on that remote island today.",
   "forms": [
-   "dwelling",
-   "dwells"
+   "dwells",
+   "dwelling"
   ]
  },
  "eddy": {
-  "pos": "n./v.",
+  "pos": "n.",
   "ipa": "/ˈedi/",
-  "zh": "逆流, 漩涡；(使)起漩涡",
-  "en": "founder of Christian Science in 1866 (1821-1910); a miniature whirlpool or whirlwind resulting when the current of a fluid doubles back on itself",
-  "ex": "At the foot of big, towering trees, trunkless nipa palms rose from the mud of the bank, in bunches of leaves enormous and heavy, that hung unstirring over the brown swirl of eddies.",
+  "zh": "漩涡，涡流",
+  "en": "a small circular current of water",
+  "ex": "Leaves spun slowly in an eddy beside the bridge.",
   "forms": [
-   "eddied",
    "eddies"
   ]
  },
  "ember": {
   "pos": "n.",
   "ipa": "/ˈembə/",
-  "zh": "灰烬, 余烬",
-  "en": "a hot fragment of wood or coal that is left from a fire and is glowing or smoldering",
-  "ex": "The water swallowed our fire, and we floated back to the shore that was dark with only here and there the glimmer of embers.",
+  "zh": "余烬，炭火",
+  "en": "a small glowing piece of coal or wood left after a fire",
+  "ex": "She warmed her fingers over the glowing embers in the hearth.",
   "forms": [
    "embers"
   ]
  },
- "entrance": {
-  "pos": "n./v.",
-  "ipa": "/ˈentrəns/",
-  "zh": "入口, 进入点, 入场；使出神, 使入迷",
-  "en": "something that provides access (to get in or get out); a movement into or inward",
-  "ex": "She made a grand entrance."
- },
- "evil": {
-  "pos": "n./adj.",
-  "ipa": "/ˈiːvl/",
-  "zh": "邪恶, 不幸, 罪恶；邪恶的, 不幸的, 有害的",
-  "en": "morally objectionable behavior; that which causes harm or destruction or misfortune; the good is oft interred with their bones\"- Shakespeare",
-  "ex": "Attempts to explain the origin of evil in the world."
- },
- "excitement": {
+ "emblem": {
   "pos": "n.",
-  "ipa": "/ikˈsaitmənt/",
-  "zh": "刺激, 兴奋",
-  "en": "the state of being emotionally aroused and worked up",
-  "ex": "He could hardly conceal his excitement when she agreed."
+  "ipa": "/ˈembləm/",
+  "zh": "象征，徽记",
+  "en": "an object or sign that represents a quality or power",
+  "ex": "The golden lion was the emblem of the ancient family."
+ },
+ "enfold": {
+  "pos": "v.",
+  "ipa": "/ɪnˈfəʊld/",
+  "zh": "包裹，笼罩",
+  "en": "to wrap or surround completely",
+  "ex": "A thick blanket of fog enfolded the harbour at dawn.",
+  "forms": [
+   "enfolded"
+  ]
+ },
+ "entice": {
+  "pos": "v.",
+  "ipa": "/ɪnˈtaɪs/",
+  "zh": "诱惑，吸引",
+  "en": "to attract someone by offering something appealing",
+  "ex": "The smell of fresh bread enticed customers into the bakery.",
+  "forms": [
+   "enticed"
+  ]
+ },
+ "entrance": {
+  "pos": "n.",
+  "ipa": "/ˈentrəns/",
+  "zh": "入口，河口",
+  "en": "the place where you enter a river, bay or building",
+  "ex": "The entrance to the harbour was marked by two lights."
+ },
+ "entreat": {
+  "pos": "v.",
+  "ipa": "/ɪnˈtriːt/",
+  "zh": "恳求，哀求",
+  "en": "to ask someone earnestly and emotionally",
+  "ex": "The child entreated her father to let her keep the puppy.",
+  "forms": [
+   "entreated"
+  ]
+ },
+ "erode": {
+  "pos": "v.",
+  "ipa": "/ɪˈrəʊd/",
+  "zh": "渐渐抹去，侵蚀",
+  "en": "to wear something away gradually",
+  "ex": "Wind and rain slowly eroded the carved letters on the stone.",
+  "forms": [
+   "erasing"
+  ]
  },
  "expanse": {
   "pos": "n.",
-  "ipa": "/ikˈspæns/",
-  "zh": "宽阔区域, 宽阔, 天空",
-  "en": "a wide and open space or area as of surface or land or sky",
-  "ex": "The white man, turning his back upon the setting sun, looked along the empty and broad expanse of the sea-reach."
+  "ipa": "/ɪkˈspæns/",
+  "zh": "广阔的区域，茫茫一片",
+  "en": "a wide, open area of land, water or sky",
+  "ex": "A vast expanse of ice stretched before the explorers."
+ },
+ "expiring": {
+  "pos": "adj.",
+  "ipa": "/ɪkˈspaɪərɪŋ/",
+  "zh": "将尽的，渐渐消逝的",
+  "en": "coming to an end or dying away",
+  "ex": "An expiring lamp flickered in the corner of the cabin."
+ },
+ "fabulously": {
+  "pos": "adv.",
+  "ipa": "/ˈfæbjələsli/",
+  "zh": "惊人地，难以置信地",
+  "en": "to an astonishing or almost unbelievable degree",
+  "ex": "The old mine was said to be fabulously rich in silver."
  },
  "faint": {
-  "pos": "n./adj.",
-  "ipa": "/feint/",
-  "zh": "昏厥, 昏倒；模糊的, 微弱的, 无力的",
-  "en": "a spontaneous loss of consciousness caused by insufficient blood to the brain; deficient in magnitude; barely perceptible; lacking clarity or brightness or loudness etc",
-  "ex": "A faint hissing sound."
+  "pos": "adj.",
+  "ipa": "/feɪnt/",
+  "zh": "微弱的，隐约的",
+  "en": "weak and hard to see or hear clearly",
+  "ex": "A faint smell of woodsmoke hung in the air."
  },
  "faintly": {
   "pos": "adv.",
-  "ipa": "/ˈfeintli/",
-  "zh": "微弱地, 模糊地, 朦胧地",
-  "en": "to a faint degree or weakly perceived",
-  "ex": "The rumors weren't even faintly true."
+  "ipa": "/ˈfeɪntli/",
+  "zh": "微弱地，隐约地",
+  "en": "weakly and indistinctly",
+  "ex": "A bell rang faintly somewhere across the fields."
  },
- "fate": {
-  "pos": "n./v.",
-  "ipa": "/feit/",
-  "zh": "命运, 运气；注定",
-  "en": "an event (or a course of events) that will inevitably happen in the future; the ultimate agency regarded as predetermining the course of events (often personified as a…",
-  "ex": "Deserved a better fate."
+ "fascination": {
+  "pos": "n.",
+  "ipa": "/ˌfæsɪˈneɪʃn/",
+  "zh": "着迷，强烈吸引力",
+  "en": "a powerful feeling of interest and attraction",
+  "ex": "The children watched the magician with fascination."
  },
- "favor": {
-  "pos": "n./v.",
-  "ipa": "/ˈfeivə/",
-  "zh": "好意, 喜爱；赐予, 支持, 喜欢",
-  "en": "an act of gracious kindness; an advantage to the benefit of someone or something",
-  "ex": "The outcome was in his favor."
+ "fast": {
+  "pos": "adv.",
+  "ipa": "/fɑːst/",
+  "zh": "牢牢地，紧紧地",
+  "en": "firmly fixed and unable to move",
+  "ex": "The rope was wound fast around the post."
+ },
+ "fatigue": {
+  "pos": "n.",
+  "ipa": "/fəˈtiːɡ/",
+  "zh": "疲惫，疲乏",
+  "en": "extreme tiredness after effort or strain",
+  "ex": "After the long climb, fatigue slowed every step."
+ },
+ "feeble": {
+  "pos": "adj.",
+  "ipa": "/ˈfiːbl/",
+  "zh": "微弱的，虚弱的",
+  "en": "weak and lacking strength or force",
+  "ex": "The patient gave a feeble nod and closed her eyes."
+ },
+ "festooned": {
+  "pos": "adj.",
+  "ipa": "/feˈstuːnd/",
+  "zh": "缀满垂挂物的",
+  "en": "decorated with chains or loops of hanging material",
+  "ex": "The village square was festooned with lanterns for the festival."
+ },
+ "fiery": {
+  "pos": "adj.",
+  "ipa": "/ˈfaɪəri/",
+  "zh": "火红的，炽烈的",
+  "en": "glowing like fire, or intensely passionate",
+  "ex": "The fiery sunset turned the whole lake orange."
  },
  "fitful": {
   "pos": "adj.",
-  "ipa": "/ˈfitful/",
-  "zh": "断断续续的, 一阵阵的, 间歇的",
-  "en": "occurring in spells and often abruptly; intermittently stopping and starting",
-  "ex": "Fitful bursts of energy."
+  "ipa": "/ˈfɪtfl/",
+  "zh": "断断续续的，一阵阵的",
+  "en": "starting and stopping irregularly",
+  "ex": "He slept a fitful sleep, waking at every sound."
  },
- "flash": {
-  "pos": "n./v.",
-  "ipa": "/flæʃ/",
-  "zh": "闪光, 闪现, 一瞬间；反射",
-  "en": "a sudden intense burst of radiant energy; a momentary brightness",
-  "ex": "He had a flash of intuition.",
-  "forms": [
-   "flashed",
-   "flashing"
-  ]
+ "fleecy": {
+  "pos": "adj.",
+  "ipa": "/ˈfliːsi/",
+  "zh": "羊毛般蓬松的",
+  "en": "soft, white and fluffy like sheep's wool",
+  "ex": "Fleecy clouds drifted across the summer sky."
+ },
+ "fleeting": {
+  "pos": "adj.",
+  "ipa": "/ˈfliːtɪŋ/",
+  "zh": "短暂的，转瞬即逝的",
+  "en": "lasting only a very short time",
+  "ex": "We caught a fleeting glimpse of the fox before it vanished."
  },
  "fling": {
-  "pos": "n./v.",
-  "ipa": "/fliŋ/",
-  "zh": "投掷, 急冲, 嘲弄；投, 丢下, 抛弃",
-  "en": "the act of flinging; throw with force or recklessness",
-  "ex": "He flung himself onto the sofa.",
+  "pos": "v.",
+  "ipa": "/flɪŋ/",
+  "zh": "猛力抛，张开",
+  "en": "to throw or move something with sudden force",
+  "ex": "She flung the curtains open to let in the sun.",
   "forms": [
    "flung"
   ]
  },
- "float": {
-  "pos": "n./v.",
-  "ipa": "/fləut/",
-  "zh": "漂流物, 浮舟, 漂浮；浮动, 飘动, 散播",
-  "en": "the time interval between the deposit of a check in a bank and its payment; the number of shares outstanding and available for trading by the public",
-  "ex": "He floated the logs down the river.",
+ "flourish": {
+  "pos": "n.",
+  "ipa": "/ˈflʌrɪʃ/",
+  "zh": "挥动，炫耀性的动作",
+  "en": "a bold, sweeping or showy movement",
+  "ex": "With a dramatic flourish, the conductor raised both arms."
+ },
+ "forbidding": {
+  "pos": "adj.",
+  "ipa": "/fəˈbɪdɪŋ/",
+  "zh": "令人望而生畏的，森然的",
+  "en": "looking harsh and unwelcoming",
+  "ex": "A forbidding wall of dark cliffs surrounded the cove."
+ },
+ "freeborn": {
+  "pos": "adj.",
+  "ipa": "/ˌfriːˈbɔːn/",
+  "zh": "生而自由的",
+  "en": "born free rather than enslaved or subject to a master",
+  "ex": "The freeborn citizens refused to accept a hereditary ruler."
+ },
+ "fringe": {
+  "pos": "v.",
+  "ipa": "/frɪndʒ/",
+  "zh": "在……边缘点缀，镶边",
+  "en": "to form a border along the edge of something",
+  "ex": "Tall pines fringed the far side of the frozen lake.",
   "forms": [
-   "floated",
-   "floating"
+   "fringing"
   ]
  },
- "freeze": {
+ "froth": {
   "pos": "v.",
-  "ipa": "/friːz/",
-  "zh": "冻结, 冷冻, 僵硬；使结冰, 使冻住, 使呆住",
-  "en": "the withdrawal of heat to change something from a liquid to a solid; weather cold enough to cause freezing",
-  "ex": "Freeze the leftover food.",
+  "ipa": "/frɒθ/",
+  "zh": "起泡沫，泛起白沫",
+  "en": "to form a mass of small white bubbles",
+  "ex": "The river frothed over the rocks below the weir.",
   "forms": [
-   "frozen"
+   "frothed"
   ]
+ },
+ "frozen": {
+  "pos": "adj.",
+  "ipa": "/ˈfrəʊzn/",
+  "zh": "冰封的，冰冷的",
+  "en": "extremely cold, or fixed stiff like ice",
+  "ex": "The frozen lake creaked under their skates."
+ },
+ "fury": {
+  "pos": "n.",
+  "ipa": "/ˈfjʊəri/",
+  "zh": "狂怒，猛烈",
+  "en": "wild, violent anger or force",
+  "ex": "The wind blew with such fury that the shutters rattled."
  },
  "gaze": {
-  "pos": "n./v.",
-  "ipa": "/geiz/",
-  "zh": "注视, 凝视",
-  "en": "a long fixed look; look at with fixed eyes",
-  "ex": "He fixed his paternal gaze on me.",
+  "pos": "v.",
+  "ipa": "/ɡeɪz/",
+  "zh": "凝视，注视",
+  "en": "to look steadily at something for a long time",
+  "ex": "He gazed at the painting without speaking.",
   "forms": [
    "gazed",
    "gazing"
   ]
  },
- "gentle": {
-  "pos": "adj.",
-  "ipa": "/ˈdʒentl/",
-  "zh": "温和的, 文雅的",
-  "en": "soft and mild; not harsh or stern or severe; having or showing a kindly or tender nature",
-  "ex": "A vein of gentle irony."
- },
- "gesture": {
-  "pos": "n./v.",
-  "ipa": "/ˈdʒestʃə/",
-  "zh": "手势, 姿态；作手势, 作姿态",
-  "en": "motion of hands or body to emphasize or help to express a thought or feeling; the use of movements (especially of the hands) to communicate familiar or prearranged…",
-  "ex": "A gesture of defiance."
- },
- "ghost": {
-  "pos": "n./v.",
-  "ipa": "/gəust/",
-  "zh": "鬼, 灵魂, 幻影；鬼似地游荡",
-  "en": "a mental representation of some haunting experience; the visible disembodied soul of a dead person",
-  "ex": "He looked like he had seen a ghost.",
-  "forms": [
-   "ghosts"
-  ]
- },
  "glade": {
   "pos": "n.",
-  "ipa": "/gleid/",
-  "zh": "林间空地, 沼泽地",
-  "en": "a tract of land with few or no trees in the middle of a wooded area",
-  "ex": "We crossed a grassy glade."
+  "ipa": "/ɡleɪd/",
+  "zh": "林间空地",
+  "en": "a small open clearing in a forest",
+  "ex": "Sunlight reached the quiet glade for the first time that morning."
  },
  "gleam": {
-  "pos": "n./v.",
-  "ipa": "/gliːm/",
-  "zh": "光束, 微光, 反光；闪烁, 隐约地闪现",
-  "en": "an appearance of reflected light; a flash of light (especially reflected light)",
-  "ex": "The gleaming brass on the altar.",
-  "forms": [
-   "gleaming"
-  ]
+  "pos": "n.",
+  "ipa": "/ɡliːm/",
+  "zh": "微光，闪光",
+  "en": "a small, soft flash of reflected light",
+  "ex": "The gleam of a lantern showed between the trees."
  },
  "glide": {
-  "pos": "n./v.",
-  "ipa": "/glaid/",
-  "zh": "滑动, 滑过, 流水；滑翔, 溜走, 流逝",
-  "en": "the activity of flying a glider; move smoothly and effortlessly",
-  "ex": "It glided through, brushing the overhanging twigs, and disappeared from the river like some slim and amphibious creature leaving the water for its lair in the forests.",
+  "pos": "v.",
+  "ipa": "/ɡlaɪd/",
+  "zh": "滑行，轻快地移动",
+  "en": "to move smoothly and quietly",
+  "ex": "The swan glided across the still water.",
   "forms": [
    "glided"
   ]
  },
+ "glimmer": {
+  "pos": "n.",
+  "ipa": "/ˈɡlɪmə/",
+  "zh": "微光，隐约的光亮",
+  "en": "a faint, unsteady light",
+  "ex": "A glimmer of candlelight showed under the locked door."
+ },
+ "glinting": {
+  "pos": "adj.",
+  "ipa": "/ˈɡlɪntɪŋ/",
+  "zh": "闪着微光的",
+  "en": "shining with quick flashes of reflected light",
+  "ex": "The glinting surface of the lake blinded us at noon."
+ },
+ "glistening": {
+  "pos": "adj.",
+  "ipa": "/ˈɡlɪsnɪŋ/",
+  "zh": "闪闪发亮的，湿润发光的",
+  "en": "shining softly as if wet or polished",
+  "ex": "Glistening leaves dripped after the summer shower."
+ },
  "glitter": {
-  "pos": "n./v.",
-  "ipa": "/ˈglitə/",
-  "zh": "灿烂, 闪烁, 辉耀",
-  "en": "the quality of shining with a bright reflected light; the occurrence of a small flash or spark",
-  "ex": "His glittering eyes were cold and malevolent.",
-  "forms": [
-   "glittered",
-   "glittering"
-  ]
+  "pos": "n.",
+  "ipa": "/ˈɡlɪtə/",
+  "zh": "闪光，粼粼微光",
+  "en": "the sparkling light of something bright and reflective",
+  "ex": "The glitter of frost on the roof caught the morning sun."
  },
  "gloom": {
-  "pos": "n./v.",
-  "ipa": "/gluːm/",
-  "zh": "忧郁, 暗处, 幽暗；变忧沉, 变黑暗",
-  "en": "a state of partial or total darkness; a feeling of melancholy apprehension",
-  "ex": "Gloom pervaded the office."
+  "pos": "n.",
+  "ipa": "/ɡluːm/",
+  "zh": "幽暗，昏暗",
+  "en": "darkness and dimness, especially indoors",
+  "ex": "The lamp barely pierced the gloom of the cellar."
+ },
+ "gloomily": {
+  "pos": "adv.",
+  "ipa": "/ˈɡluːmɪli/",
+  "zh": "阴沉地，忧郁地",
+  "en": "in a dark, sad or hopeless manner",
+  "ex": "He stared gloomily at the rain streaming down the window."
+ },
+ "gloomy": {
+  "pos": "adj.",
+  "ipa": "/ˈɡluːmi/",
+  "zh": "阴郁的，忧郁的",
+  "en": "dark and sad, without cheer or hope",
+  "ex": "The gloomy corridor smelled of damp stone."
  },
  "glow": {
-  "pos": "n./v.",
-  "ipa": "/gləu/",
-  "zh": "赤热, 光辉, 热情；发红光, 红光焕发, 发热",
-  "en": "a feeling of considerable warmth; a steady even light without flames",
-  "ex": "The glow of new love."
+  "pos": "n.",
+  "ipa": "/ɡləʊ/",
+  "zh": "红光，柔光",
+  "en": "a soft steady light or warm colour",
+  "ex": "The glow of the fireplace warmed the whole room."
+ },
+ "gnawing": {
+  "pos": "adj.",
+  "ipa": "/ˈnɔːɪŋ/",
+  "zh": "啃噬般的，萦绕不去的",
+  "en": "persistently troubling, like a slow, painful bite",
+  "ex": "A gnawing doubt kept her from signing the contract."
  },
  "gong": {
-  "pos": "n./v.",
-  "ipa": "/gɒŋ/",
-  "zh": "铜锣, 皿形钟；鸣锣召唤",
-  "en": "a percussion instrument consisting of a metal plate that is struck with a softheaded drumstick; sound a gong",
-  "ex": "They beat the gong, and turned the head of the prau into the bay."
+  "pos": "n.",
+  "ipa": "/ɡɒŋ/",
+  "zh": "铜锣",
+  "en": "a round metal disc that makes a deep sound when struck",
+  "ex": "A servant struck the gong to announce dinner."
+ },
+ "gurgle": {
+  "pos": "v.",
+  "ipa": "/ˈɡɜːɡl/",
+  "zh": "发出汩汩声",
+  "en": "to make the low bubbling sound of flowing water",
+  "ex": "The stream gurgled over the stones in the garden.",
+  "forms": [
+   "gurgled"
+  ]
+ },
+ "hasten": {
+  "pos": "v.",
+  "ipa": "/ˈheɪsn/",
+  "zh": "急忙，催促",
+  "en": "to hurry or make something happen sooner",
+  "ex": "The guide hastened the group along before the tide turned."
+ },
+ "haunt": {
+  "pos": "v.",
+  "ipa": "/hɔːnt/",
+  "zh": "（鬼魂）出没，萦绕",
+  "en": "to visit a place as a ghost, or keep appearing in the mind",
+  "ex": "They say a sailor's ghost still haunts the old lighthouse."
+ },
+ "hazy": {
+  "pos": "adj.",
+  "ipa": "/ˈheɪzi/",
+  "zh": "朦胧的，雾蒙蒙的",
+  "en": "blurred or dim because of mist or weak light",
+  "ex": "The hazy outline of the island appeared at sunrise."
  },
  "heaven": {
   "pos": "n.",
   "ipa": "/ˈhevn/",
-  "zh": "天堂, 上帝, 天空",
-  "en": "the abode of God and the angels",
-  "ex": "The narrow creek was like a ditch: tortuous, fabulously deep; filled with gloom under the thin strip of pure and shining blue of the heaven.",
+  "zh": "天空，天穹",
+  "en": "the sky above the earth",
+  "ex": "Dark clouds gathered across the heavens before the storm."
+ },
+ "hedge": {
+  "pos": "n.",
+  "ipa": "/hedʒ/",
+  "zh": "树篱",
+  "en": "a row of bushes forming a boundary",
+  "ex": "A neat hedge separated the garden from the lane.",
   "forms": [
-   "heavens"
+   "hedges"
   ]
  },
- "hesitate": {
-  "pos": "v.",
-  "ipa": "/ˈheziteit/",
-  "zh": "犹豫, 迟疑, 踌躇",
-  "en": "pause or hold back in uncertainty or unwillingness; interrupt temporarily an activity before continuing",
-  "ex": "Authorities hesitate to quote exact figures.",
-  "forms": [
-   "hesitating"
-  ]
+ "hold out": {
+  "pos": "phr.",
+  "ipa": "/həʊld ˈaʊt/",
+  "zh": "坚持，抵抗",
+  "en": "to continue resisting or surviving for a time",
+  "ex": "The trapped climbers held out until rescue arrived."
  },
  "hopeless": {
   "pos": "adj.",
-  "ipa": "/ˈhəuplis/",
-  "zh": "无希望的, 绝望的, 不可救药的",
-  "en": "without hope because there seems to be no possibility of comfort or success; of a person unable to do something skillfully",
-  "ex": "The situation is hopeless."
+  "ipa": "/ˈhəʊpləs/",
+  "zh": "绝望的，无望的",
+  "en": "feeling or showing no hope at all",
+  "ex": "He felt hopeless after failing the exam twice."
  },
  "horizon": {
   "pos": "n.",
-  "ipa": "/həˈraizən/",
-  "zh": "地平线, 眼界, (天)视地平",
-  "en": "the line at which the sky and Earth appear to meet; the range of interest or activity that can be anticipated",
-  "ex": "It is beyond the horizon of present knowledge."
+  "ipa": "/həˈraɪzn/",
+  "zh": "地平线，天边",
+  "en": "the line where the sky seems to meet the earth or sea",
+  "ex": "The sun slowly disappeared below the horizon."
  },
- "hut": {
-  "pos": "n./v.",
-  "ipa": "/hʌt/",
-  "zh": "小屋, 茅舍, 临时军营；(使)住在茅舍",
-  "en": "temporary military shelter",
-  "ex": "Then the boat shoved off, and the white man, standing up, confronted Arsat, who had come out through the low door of his hut."
+ "ignoble": {
+  "pos": "adj.",
+  "ipa": "/ɪɡˈnəʊbl/",
+  "zh": "卑劣的，不光彩的",
+  "en": "dishonourable and base in character",
+  "ex": "He abandoned his post in an ignoble panic."
  },
  "immense": {
   "pos": "adj.",
-  "ipa": "/iˈmens/",
-  "zh": "极广大的, 无边的, 非常好的",
-  "en": "unusually great in size or amount or degree or especially extent or scope",
-  "ex": "Immense numbers of birds."
+  "ipa": "/ɪˈmens/",
+  "zh": "巨大的，无边的",
+  "en": "extremely large in size or extent",
+  "ex": "An immense shadow fell across the courtyard."
+ },
+ "immobility": {
+  "pos": "n.",
+  "ipa": "/ˌɪməˈbɪləti/",
+  "zh": "静止不动，纹丝不动",
+  "en": "the state of being completely unable to move",
+  "ex": "A strange immobility seized the crowd as the lights went out."
  },
  "impalpable": {
   "pos": "adj.",
-  "ipa": "/imˈpælpəbl/",
-  "zh": "不可触知的, 不能感知的, 难以理解的",
-  "en": "imperceptible to the senses or the mind; not perceptible to the touch",
-  "ex": "As impalpable as a dream."
+  "ipa": "/ɪmˈpælpəbl/",
+  "zh": "无法触碰的，难以捉摸的",
+  "en": "impossible to touch or grasp because it has no solid form",
+  "ex": "An impalpable uneasiness settled over the town."
  },
  "impenetrable": {
   "pos": "adj.",
-  "ipa": "/imˈpenitrəbl/",
-  "zh": "不能通过的, 不可理喻的, 费解的",
-  "en": "not admitting of penetration or passage into or through; impossible to understand",
-  "ex": "…ess, mysterious and invincible; the darkness scented and poisonous of impenetrable forests."
+  "ipa": "/ɪmˈpenɪtrəbl/",
+  "zh": "难以进入的，密不透风的",
+  "en": "impossible to pass through or see into",
+  "ex": "An impenetrable wall of fog hid the road."
+ },
+ "imperceptible": {
+  "pos": "adj.",
+  "ipa": "/ˌɪmpəˈseptəbl/",
+  "zh": "几乎察觉不到的",
+  "en": "too slight or gradual to be noticed",
+  "ex": "There was an imperceptible change in the room's temperature."
+ },
+ "in league with": {
+  "pos": "phr.",
+  "ipa": "/ɪn ˈliːɡ wɪð/",
+  "zh": "与……勾结，与……串通",
+  "en": "working secretly together with someone, usually for a bad purpose",
+  "ex": "The thieves were in league with a guard at the museum."
+ },
+ "in the face of": {
+  "pos": "phr.",
+  "ipa": "/ɪn ðə ˈfeɪs əv/",
+  "zh": "面对，尽管",
+  "en": "when facing something difficult or threatening",
+  "ex": "She stayed calm in the face of the angry crowd."
+ },
+ "in the midst of": {
+  "pos": "phr.",
+  "ipa": "/ɪn ðə ˈmɪdst əv/",
+  "zh": "在……之中，正当……时",
+  "en": "in the middle of a place, group or activity",
+  "ex": "A bell rang in the midst of the lecture."
+ },
+ "in the name of": {
+  "pos": "phr.",
+  "ipa": "/ɪn ðə ˈneɪm əv/",
+  "zh": "以……的名义",
+  "en": "using the authority or memory of someone as a reason",
+  "ex": "The mayor opened the ceremony in the name of the whole town."
+ },
+ "incurious": {
+  "pos": "adj.",
+  "ipa": "/ɪnˈkjʊəriəs/",
+  "zh": "毫不好奇的，冷淡的",
+  "en": "showing no interest or curiosity at all",
+  "ex": "The incurious clerk stamped the form without looking up."
+ },
+ "indifference": {
+  "pos": "n.",
+  "ipa": "/ɪnˈdɪfrəns/",
+  "zh": "冷漠，无动于衷",
+  "en": "a lack of interest or concern",
+  "ex": "She listened to the complaints with cold indifference."
  },
  "indistinct": {
   "pos": "adj.",
-  "ipa": "/indisˈtiŋkt/",
-  "zh": "不清楚的, 朦胧的, 难以清楚辨认的",
-  "en": "not clearly defined or easy to perceive or understand",
-  "ex": "Indistinct shapes in the gloom."
+  "ipa": "/ˌɪndɪˈstɪŋkt/",
+  "zh": "模糊的，不清楚的",
+  "en": "unclear and difficult to see or hear",
+  "ex": "The distant hills were only an indistinct grey shape."
+ },
+ "inextinguishable": {
+  "pos": "adj.",
+  "ipa": "/ˌɪnɪkˈstɪŋɡwɪʃəbl/",
+  "zh": "无法熄灭的，难以遏制的",
+  "en": "impossible to put out or bring to an end",
+  "ex": "An inextinguishable hope kept the refugees walking."
+ },
+ "infamous": {
+  "pos": "adj.",
+  "ipa": "/ˈɪnfəməs/",
+  "zh": "臭名昭著的，邪恶的",
+  "en": "well known for being wicked or shameful",
+  "ex": "The infamous prison stood empty on the hill."
+ },
+ "inhuman": {
+  "pos": "adj.",
+  "ipa": "/ɪnˈhjuːmən/",
+  "zh": "非人的，冷酷无情的",
+  "en": "cruel and cold, without human warmth or mercy",
+  "ex": "The machine gave an inhuman shriek as it started up."
  },
  "invisible": {
   "pos": "adj.",
-  "ipa": "/inˈvizəbl/",
-  "zh": "看不见的, 无形的",
-  "en": "impossible or nearly impossible to see; imperceptible by the eye",
-  "ex": "Immense trees soared up, invisible behind the festooned draperies of creepers."
+  "ipa": "/ɪnˈvɪzəbl/",
+  "zh": "看不见的，隐形的",
+  "en": "unable to be seen",
+  "ex": "The bird's call came from an invisible spot in the leaves."
+ },
+ "jasmine": {
+  "pos": "n.",
+  "ipa": "/ˈdʒæzmɪn/",
+  "zh": "茉莉",
+  "en": "a sweet-smelling flower that grows on a shrub or climbing plant",
+  "ex": "The night air was heavy with the scent of jasmine."
+ },
+ "jeer": {
+  "pos": "v.",
+  "ipa": "/dʒɪə/",
+  "zh": "嘲笑，讥讽",
+  "en": "to shout rude or mocking words at someone",
+  "ex": "The crowd jeered when the referee reversed the decision.",
+  "forms": [
+   "jeered"
+  ]
+ },
+ "juragan": {
+  "pos": "n.",
+  "ipa": "/dʒʊˈrɑːɡən/",
+  "zh": "船长，船主",
+  "en": "the master or captain of a native sailing boat",
+  "ex": "The juragan checked the mooring rope before the evening tide."
+ },
+ "keep faith": {
+  "pos": "phr.",
+  "ipa": "/kiːp ˈfeɪθ/",
+  "zh": "守信用，保持忠诚",
+  "en": "to remain loyal and true to a promise or person",
+  "ex": "He kept faith with his old friends despite the pressure."
  },
  "kneel": {
   "pos": "v.",
   "ipa": "/niːl/",
-  "zh": "跪下",
-  "en": "rest one's weight on one's knees; supporting yourself on your knees",
-  "ex": "In church you have to kneel during parts of the service.",
+  "zh": "跪下，跪着",
+  "en": "to rest on one's knees",
+  "ex": "She knelt beside the garden bed to pull out weeds.",
   "forms": [
-   "kneeling",
-   "knelt"
+   "knelt",
+   "kneeling"
   ]
  },
  "lagoon": {
   "pos": "n.",
-  "ipa": "/ləˈ^uːn/",
-  "zh": "环礁湖, 近海岸的浅水区, 泻湖",
-  "en": "a body of water cut off from a larger body by a reef of sand or coral",
-  "ex": "The creek broadened, opening out into a wide sweep of a stagnant lagoon."
+  "ipa": "/ləˈɡuːn/",
+  "zh": "泻湖，环礁湖",
+  "en": "a shallow stretch of water separated from the sea by land or reefs",
+  "ex": "The resort was built beside a calm lagoon full of colourful fish."
+ },
+ "lair": {
+  "pos": "n.",
+  "ipa": "/leə/",
+  "zh": "巢穴，兽穴",
+  "en": "the hidden resting place of a wild animal",
+  "ex": "The fox returned to its lair beneath the fallen oak."
  },
  "leap": {
-  "pos": "n./v.",
+  "pos": "v.",
   "ipa": "/liːp/",
-  "zh": "跳跃, 剧增, 急变；突然经过",
-  "en": "a light, self-propelled movement upwards or forwards; an abrupt transition",
-  "ex": "A successful leap from college to the major leagues.",
+  "zh": "跳起，跃起",
+  "en": "to jump suddenly and quickly",
+  "ex": "The cat leaped onto the fence and vanished.",
   "forms": [
    "leaped"
   ]
  },
- "loud": {
-  "pos": "adj./adv.",
-  "ipa": "/laud/",
-  "zh": "大声的, 不断的, 喧吵的；高声地, 大声地",
-  "en": "characterized by or producing sound of great volume or intensity",
-  "ex": "Her voice was too loud.",
+ "lofty": {
+  "pos": "adj.",
+  "ipa": "/ˈlɒfti/",
+  "zh": "高耸的，崇高的",
+  "en": "very tall and high, or noble in feeling",
+  "ex": "Lofty mountains surrounded the quiet village."
+ },
+ "lurk": {
+  "pos": "v.",
+  "ipa": "/lɜːk/",
+  "zh": "潜伏，暗藏",
+  "en": "to wait or exist unseen, often with a sense of danger",
+  "ex": "A quiet suspicion lurked behind his smile.",
   "forms": [
-   "louder"
+   "lurks"
   ]
  },
- "loudly": {
-  "pos": "adv.",
-  "ipa": "/ˈlaudli/",
-  "zh": "高声地, 大声地, 吵闹地",
-  "en": "with relatively high volume",
-  "ex": "The band played loudly."
- },
- "mad": {
-  "pos": "adj./n.",
-  "ipa": "/mæd/",
-  "zh": "疯狂的, 发疯的, 生气的；狂怒",
-  "en": "roused to anger; affected with madness or insanity",
-  "ex": "A man who had gone mad."
+ "make out": {
+  "pos": "phr.",
+  "ipa": "/meɪk ˈaʊt/",
+  "zh": "勉强辨认出",
+  "en": "to manage to see or understand something with difficulty",
+  "ex": "Through the fog we could just make out the outline of the north pier.",
+  "forms": [
+   "made out"
+  ]
  },
  "malay": {
-  "pos": "n./adj.",
-  "ipa": "/məˈlei/",
-  "zh": "马来；马来人的, 马来语的",
-  "en": "a member of a people inhabiting the northern Malay Peninsula and Malaysia and parts of the western Malay Archipelago; a western subfamily of Western Malayo-Polynesian…",
-  "ex": "The Malay only grunted, and went on looking fixedly at the river."
+  "pos": "n.",
+  "ipa": "/məˈleɪ/",
+  "zh": "马来人",
+  "en": "a person from the Malay peninsula or nearby islands",
+  "ex": "The old Malay rowed his boat out at dawn."
  },
  "mankind": {
   "pos": "n.",
-  "ipa": "/mænˈkaind/",
-  "zh": "人类, 男性",
-  "en": "all of the living human inhabitants of the earth",
-  "ex": "She always used `humankind' because `mankind' seemed to slight the women."
+  "ipa": "/mænˈkaɪnd/",
+  "zh": "全人类",
+  "en": "all human beings considered together",
+  "ex": "The invention changed the history of mankind."
+ },
+ "marsh": {
+  "pos": "adj.",
+  "ipa": "/ˈmɑːʃi/",
+  "zh": "沼泽的，多沼泽的",
+  "en": "soft, wet and muddy like a marsh",
+  "ex": "The marsh ground squelched under their boots.",
+  "forms": [
+   "marshy"
+  ]
  },
  "mask": {
-  "pos": "n./v.",
-  "ipa": "/mæsk/",
-  "zh": "面具, 假面具, 掩饰；戴面具, 使模糊",
-  "en": "a covering to disguise or conceal the face; activity that tries to conceal something",
-  "ex": "Mask the children for Halloween."
- },
- "men's": {
   "pos": "n.",
-  "ipa": "/menz/",
-  "zh": "男公共厕所; 男式",
-  "en": "a public toilet for men",
-  "ex": "All my strength and all my spirit were in my hands that held the paddle – for I longed to be with her in a safe place beyond the reach of men's anger and of women's spite."
+  "ipa": "/mɑːsk/",
+  "zh": "掩饰，伪装的外表",
+  "en": "something that hides the true appearance or feeling",
+  "ex": "Her cheerful smile was only a mask for worry."
  },
  "midst": {
-  "pos": "n./prep.",
-  "ipa": "/midst/",
-  "zh": "中间；在...中间",
-  "en": "the location of something surrounded by other things",
-  "ex": "In the midst of the crowd."
+  "pos": "n.",
+  "ipa": "/mɪdst/",
+  "zh": "中间，当中",
+  "en": "the middle of a group or situation",
+  "ex": "A stranger stood calmly among the celebrating crowd."
  },
  "mist": {
-  "pos": "n./v.",
-  "ipa": "/mist/",
-  "zh": "雾, 迷蒙, 朦胧不清；使模糊, 使蒙上雾",
-  "en": "a thin fog with condensation near the ground; become covered with mist",
-  "ex": "The smoke of cooking-fires was like a blue mist of the evening, and many voices rang in it joyfully."
+  "pos": "n.",
+  "ipa": "/mɪst/",
+  "zh": "薄雾，雾气",
+  "en": "a thin cloud of tiny drops hanging close to the ground",
+  "ex": "Morning mist hung over the fields."
  },
  "motionless": {
   "pos": "adj.",
-  "ipa": "/ˈməuʃənlis/",
-  "zh": "不动的, 静止的",
-  "en": "not in physical motion",
-  "ex": "The forests, somber and dull, stood motionless and silent on each side of the broad stream."
+  "ipa": "/ˈməʊʃnləs/",
+  "zh": "一动不动的，静止的",
+  "en": "not moving at all",
+  "ex": "The heron stood motionless beside the garden pond."
  },
  "mournful": {
   "pos": "adj.",
-  "ipa": "/ˈmɒːnful/",
-  "zh": "悲恸的, 悲哀的, 令人惋惜的",
-  "en": "expressing sorrow",
-  "ex": "Stared with mournful eyes."
+  "ipa": "/ˈmɔːnfl/",
+  "zh": "悲伤的，凄凉的",
+  "en": "sounding or looking very sad",
+  "ex": "A mournful tune floated from the empty house."
  },
- "mud": {
-  "pos": "n./v.",
-  "ipa": "/mʌd/",
-  "zh": "泥, 诽谤；弄脏",
-  "en": "water soaked soil; soft wet earth; slanderous remarks or charges",
-  "ex": "At the foot of big, towering trees, trunkless nipa palms rose from the mud of the bank, in bunches of leaves enormous and heavy, that hung unstirring over the brown swirl of eddies."
+ "muffled": {
+  "pos": "adj.",
+  "ipa": "/ˈmʌfld/",
+  "zh": "裹住的，闷住的",
+  "en": "wrapped up to stay warm or be hidden, or made quieter by covering",
+  "ex": "Her head was muffled in a thick woollen scarf."
  },
  "murmur": {
-  "pos": "n./v.",
-  "ipa": "/ˈməːmə/",
-  "zh": "低语, 低声的怨言；低声而言",
-  "en": "speak softly or indistinctly; make complaining remarks or noises under one's breath",
-  "ex": "She murmured softly to the baby in her arms.",
+  "pos": "n.",
+  "ipa": "/ˈmɜːmə/",
+  "zh": "低语，潺潺声",
+  "en": "a soft, low, continuous sound of voices or water",
+  "ex": "The murmur of the stream made the garden feel peaceful.",
   "forms": [
-   "murmured",
-   "murmuring",
    "murmurs"
   ]
  },
  "mysterious": {
   "pos": "adj.",
-  "ipa": "/misˈtiəriəs/",
-  "zh": "神秘的, 难解的, 不可思议的",
-  "en": "having an import not apparent to the senses nor obvious to the intelligence; beyond ordinary understanding",
-  "ex": "In its mysterious past it encompasses all the dim origins of life."
+  "ipa": "/mɪˈstɪəriəs/",
+  "zh": "神秘的，难以理解的",
+  "en": "strange and difficult to explain",
+  "ex": "A mysterious light glowed in the abandoned tower."
+ },
+ "nibong": {
+  "pos": "n.",
+  "ipa": "/ˈniːbɒŋ/",
+  "zh": "尼邦棕榈",
+  "en": "a tall palm tree of Southeast Asia",
+  "ex": "The nibong palms swayed above the village roofs."
+ },
+ "nipa": {
+  "pos": "n.",
+  "ipa": "/ˈniːpə/",
+  "zh": "尼帕棕榈（水椰）",
+  "en": "a low palm that grows in muddy coastal swamps",
+  "ex": "The villagers thatched their roofs with nipa leaves."
  },
  "noiseless": {
   "pos": "adj.",
-  "ipa": "/ˈnɒizlis/",
-  "zh": "无声的, 寂静的",
-  "en": "making no sound",
-  "ex": "Th' inaudible and noiseless foot of time."
+  "ipa": "/ˈnɔɪzləs/",
+  "zh": "无声的，静悄悄的",
+  "en": "making no sound at all",
+  "ex": "The noiseless swing of the door startled her."
  },
  "noiselessly": {
   "pos": "adv.",
-  "ipa": "/ˈnɔɪzləslɪ/",
-  "zh": "无声地, 静静地",
-  "en": "without a sound",
-  "ex": "The big canoe glided on swiftly, noiselessly and smoothly, towards Arsat's clearing, till, in a great rattling of poles thrown down, and the loud murmurs of \"Allah be praised!\""
+  "ipa": "/ˈnɔɪzləsli/",
+  "zh": "无声地，悄然地",
+  "en": "without making any sound",
+  "ex": "He closed the gate noiselessly behind him."
+ },
+ "ooze": {
+  "pos": "v.",
+  "ipa": "/uːz/",
+  "zh": "缓缓渗出，弥漫",
+  "en": "to flow or spread out slowly and softly",
+  "ex": "Dark smoke oozed through the cracks around the old door.",
+  "forms": [
+   "oozed"
+  ]
  },
  "outline": {
-  "pos": "n./v.",
-  "ipa": "/ˈautlain/",
-  "zh": "大纲, 轮廓, 概要；描画轮廓, 描述要点",
-  "en": "the line that appears to bound an object; a sketchy summary of the main points of an argument or theory",
-  "ex": "Sketch the outline of the book.",
+  "pos": "v.",
+  "ipa": "/ˈaʊtlaɪn/",
+  "zh": "显出轮廓",
+  "en": "to show the outer shape of something against a background",
+  "ex": "The bare trees were outlined against the pale sky.",
   "forms": [
    "outlined"
   ]
  },
  "outstretched": {
   "pos": "adj.",
-  "ipa": "/autˈstretʃt/",
-  "zh": "伸开的, 扩张的, 延伸的",
-  "en": "fully extended especially in length",
-  "ex": "A kitten with one paw outstretched."
+  "ipa": "/ˌaʊtˈstretʃt/",
+  "zh": "伸展开的",
+  "en": "extended outward to full length",
+  "ex": "He ran towards us with outstretched arms."
  },
  "paddle": {
-  "pos": "n./v.",
+  "pos": "n.",
   "ipa": "/ˈpædl/",
-  "zh": "桨, 划桨, 明轮翼；戏水, 涉水",
-  "en": "small wooden bat with a flat surface; used for hitting balls in various games; a blade of a paddle wheel or water wheel",
-  "ex": "Paddle your own canoe.",
-  "forms": [
-   "paddled",
-   "paddles",
-   "paddling"
-  ]
- },
- "paddler": {
-  "ipa": "/ˈpædlɚ/",
-  "zh": "涉水者, 涉泥浆者; 明轮船; 划桨者",
-  "en": "someone paddling a canoe",
-  "ex": "The short words of the paddlers reverberated loudly between the thick and somber walls of vegetation.",
-  "forms": [
-   "paddlers"
-  ]
+  "zh": "短桨，桨",
+  "en": "a short pole with a wide flat end used to move a small boat",
+  "ex": "The guide pushed his wooden paddle slowly into the clear water."
  },
  "pale": {
-  "pos": "n./adj.",
-  "ipa": "/peil/",
-  "zh": "栅栏, 界线, 范围；苍白的, 暗淡的, 无力的",
-  "en": "very light colored; highly diluted with white; lacking in intensity or brightness; dim or feeble",
-  "ex": "The pale (or wan) stars.",
+  "pos": "adj.",
+  "ipa": "/peɪl/",
+  "zh": "苍白的，变淡的",
+  "en": "lighter or weaker in colour than usual",
+  "ex": "The stars grew pale as dawn approached.",
   "forms": [
    "paler"
   ]
  },
  "palm": {
-  "pos": "n./v.",
+  "pos": "n.",
   "ipa": "/pɑːm/",
-  "zh": "手掌, 棕榈, 胜利；与...握手, 藏...于掌中",
-  "en": "the inner surface of the hand from the wrist to the base of the fingers; a linear unit based on the length or width of the human hand",
-  "ex": "At the foot of big, towering trees, trunkless nipa palms rose from the mud of the bank, in bunches of leaves enormous and heavy, that hung unstirring over the brown swirl of eddies.",
+  "zh": "棕榈树",
+  "en": "a tall tropical tree with large leaves at the top",
+  "ex": "A line of palms shaded the sandy road.",
   "forms": [
    "palms"
   ]
  },
  "pant": {
-  "pos": "n./v.",
+  "pos": "v.",
   "ipa": "/pænt/",
-  "zh": "喘息, 悸动；渴望",
-  "en": "the noise made by a short puff of steam (as from an engine); breathe noisily, as when one is exhausted",
-  "ex": "She panted.",
+  "zh": "气喘吁吁",
+  "en": "to breathe quickly and heavily after running or effort",
+  "ex": "The runners panted as they crossed the finish line.",
   "forms": [
    "panted"
   ]
  },
  "patch": {
-  "pos": "n./v.",
+  "pos": "n.",
   "ipa": "/pætʃ/",
-  "zh": "片, 补缀, 碎片；掩饰, 拼凑, 平息",
-  "en": "a piece of cloth used as decoration or to mend or cover a hole; a short set of commands to correct a bug in a computer program",
-  "ex": "A patch of bad weather.",
+  "zh": "一小片，斑块",
+  "en": "a small area of something that differs from its surroundings",
+  "ex": "A patch of blue sky appeared between the clouds.",
   "forms": [
    "patches"
   ]
  },
- "pause": {
-  "pos": "n./v.",
-  "ipa": "/pɒːz/",
-  "zh": "暂停, 中止, 停顿；踌躇",
-  "en": "a time interval during which there is a temporary cessation of something; temporary inactivity",
-  "ex": "We pause for station identification.",
-  "forms": [
-   "paused"
-  ]
- },
  "phantom": {
-  "pos": "n./adj.",
+  "pos": "n.",
   "ipa": "/ˈfæntəm/",
-  "zh": "幻影, 虚位, 幽灵；幻觉的, 幻影的, 幽灵的",
-  "en": "something apparently sensed but having no physical reality",
-  "ex": "Seemed to hear faint phantom bells.",
+  "zh": "幻影，幽灵",
+  "en": "a ghostly image or unreal appearance",
+  "ex": "The mist looked like a phantom drifting across the lake.",
   "forms": [
    "phantoms"
   ]
  },
  "pile": {
-  "pos": "n./v.",
-  "ipa": "/pail/",
-  "zh": "堆, 大堆, 大厦；堆起, 堆积, 积累",
-  "en": "a collection of objects laid on top of each other; a large sum of money (especially as pay or profit)",
-  "ex": "A little house, perched on high piles, appeared black in the distance.",
+  "pos": "n.",
+  "ipa": "/paɪl/",
+  "zh": "木桩，桩柱",
+  "en": "a strong post driven into the ground or water as a support",
+  "ex": "The wooden house stood on piles above the river.",
   "forms": [
    "piles"
   ]
  },
- "pink": {
-  "pos": "n./adj.",
-  "ipa": "/piŋk/",
-  "zh": "粉红色, 石竹花, 化身；粉红的, 石竹科的, 比较激进的",
-  "en": "a light shade of red; any of various flowers of plants of the genus Dianthus cultivated for their fragrant flowers",
-  "ex": "A fleecy pink cloud drifted high above, trailing the delicate colouring of its image under the floating leaves and the silvery blossoms of the lotus."
+ "pivot": {
+  "pos": "v.",
+  "ipa": "/ˈpɪvət/",
+  "zh": "绕轴旋转",
+  "en": "to turn around a central point",
+  "ex": "The door pivoted smoothly on its metal hinge."
  },
- "platform": {
-  "pos": "n.",
-  "ipa": "/ˈplætfɒːm/",
-  "zh": "站台, 月台, 讲台",
-  "en": "a raised horizontal surface; a document stating the aims and principles of a political party",
-  "ex": "The speaker mounted the platform."
+ "plaintive": {
+  "pos": "adj.",
+  "ipa": "/ˈpleɪntɪv/",
+  "zh": "哀伤的，凄婉的",
+  "en": "sounding sad and mournful",
+  "ex": "A plaintive tune drifted from the old violin."
+ },
+ "poised": {
+  "pos": "adj.",
+  "ipa": "/pɔɪzd/",
+  "zh": "悬着不动的，作好准备的",
+  "en": "suspended or held steady in one position, ready to move",
+  "ex": "The heron stood poised above the water, waiting for a fish."
  },
  "pole": {
-  "pos": "n./v.",
-  "ipa": "/pəul/",
-  "zh": "波兰人, 极点, 磁极；用竿支撑",
-  "en": "a long (usually round) rod of wood or metal or plastic; a native or inhabitant of Poland",
-  "ex": "They are poles apart.",
+  "pos": "v.",
+  "ipa": "/pəʊl/",
+  "zh": "用竿撑船",
+  "en": "to push a boat along by pressing a long pole against the bottom",
+  "ex": "The ferryman poled the raft slowly across the shallows.",
   "forms": [
-   "poled",
-   "poles"
-  ]
- },
- "poler": {
-  "ipa": "/ˈpəulə/",
-  "zh": "(=pole horse)辕马",
-  "en": "a draft horse harnessed alongside the shaft or pole of a vehicle",
-  "ex": "The polers ran along the sides of the boat glancing over their shoulders at the end of the day's journey.",
-  "forms": [
-   "polers"
+   "poled"
   ]
  },
  "possession": {
   "pos": "n.",
-  "ipa": "/pəˈzeʃən/",
-  "zh": "拥有, 占有, 所有",
-  "en": "the act of having and controlling property; anything owned or possessed",
-  "ex": "…terrible and charming, august or ignoble, struggling ardently for the possession of our helpless hearts."
+  "ipa": "/pəˈzeʃn/",
+  "zh": "占有，拥有",
+  "en": "the state of owning or having control of something",
+  "ex": "The castle came into the family's possession in 1802."
  },
  "praise": {
-  "pos": "n./v.",
-  "ipa": "/preiz/",
-  "zh": "赞美, 称赞, 崇拜；赞扬, 表扬",
-  "en": "an expression of approval and commendation; offering words of homage as an act of worship",
-  "ex": "They sang a hymn of praise to God.",
+  "pos": "v.",
+  "ipa": "/preɪz/",
+  "zh": "赞美，颂扬",
+  "en": "to express admiration or thanks for something",
+  "ex": "The villagers praised the doctor for her long service.",
   "forms": [
    "praised"
   ]
  },
+ "prau": {
+  "pos": "n.",
+  "ipa": "/praʊ/",
+  "zh": "马来帆船，独木舟",
+  "en": "a fast sailing or paddled boat used in the Malay archipelago",
+  "ex": "The prau carried salt and dried fish between the islands.",
+  "forms": [
+   "praus"
+  ]
+ },
  "profound": {
   "pos": "adj.",
-  "ipa": "/prəˈfaund/",
-  "zh": "极深的, 深厚的, 深刻的",
-  "en": "showing intellectual penetration or emotional depth; of the greatest intensity; complete",
-  "ex": "A state of profound shock."
+  "ipa": "/prəˈfaʊnd/",
+  "zh": "深沉的，深切的",
+  "en": "very deep and intense",
+  "ex": "A profound silence filled the empty church."
+ },
+ "prow": {
+  "pos": "n.",
+  "ipa": "/praʊ/",
+  "zh": "船头",
+  "en": "the front part of a boat or ship",
+  "ex": "A carved figurehead decorated the prow of the ship."
  },
  "pure": {
   "pos": "adj.",
-  "ipa": "/pjuə/",
-  "zh": "纯的, 纯净的, 纯洁的",
-  "en": "free of extraneous elements of any kind; free from discordant qualities",
-  "ex": "Pure as the driven snow."
+  "ipa": "/pjʊə/",
+  "zh": "纯净的，清澈的",
+  "en": "clean and clear, not mixed with anything else",
+  "ex": "The mountain stream was pure enough to drink from."
  },
  "pursuit": {
   "pos": "n.",
   "ipa": "/pəˈsjuːt/",
-  "zh": "追踪, 追求, 追赶",
-  "en": "the act of pursuing in an effort to overtake or capture; a search for an alternative that meets cognitive criteria",
-  "ex": "They criticized the boy for his limited pursuits.",
+  "zh": "追求，追逐",
+  "en": "the act of chasing or trying to achieve something",
+  "ex": "He gave up his pursuit of wealth for a quiet life.",
   "forms": [
    "pursuits"
   ]
  },
+ "put out": {
+  "pos": "phr.",
+  "ipa": "/pʊt ˈaʊt/",
+  "zh": "熄灭，使出",
+  "en": "to extinguish a fire, or to use all one's effort",
+  "ex": "The firefighters put out the blaze before it reached the houses."
+ },
  "rag": {
-  "pos": "n./v.",
-  "ipa": "/ræg/",
-  "zh": "碎布, 抹布, 碎片；责骂, 揶揄, 戏弄",
-  "en": "a small piece of cloth or paper; a week at British universities during which side-shows and processions of floats are organized to raise money for charities",
-  "ex": "The deputy ragged the Prime Minister.",
+  "pos": "n.",
+  "ipa": "/ræɡ/",
+  "zh": "破布，碎布",
+  "en": "a piece of old, torn cloth",
+  "ex": "She wiped the dusty shelf with a damp rag.",
   "forms": [
-   "ragged",
    "rags"
   ]
  },
  "rajah": {
   "pos": "n.",
   "ipa": "/ˈrɑːdʒə/",
-  "zh": "印度王公, 统治者",
-  "en": "a prince or king in India",
-  "ex": "There were hundreds of boats, and on the white sand, between the water and the forests, dwellings of leaves were built for the households of the Rajahs.",
+  "zh": "拉者（马来统治者）",
+  "en": "a Malay prince or local ruler",
+  "ex": "The rajah ruled the coastal district for thirty years.",
   "forms": [
-   "rajah's",
    "rajahs"
   ]
- },
- "rapid": {
-  "pos": "adj./n.",
-  "ipa": "/ˈræpid/",
-  "zh": "迅速的, 飞快的, 急促的；急流",
-  "en": "a part of a river where the current is very fast; done or occurring in a brief period of time",
-  "ex": "A rapid rise through the ranks."
  },
  "rattle": {
   "pos": "v.",
   "ipa": "/ˈrætl/",
-  "zh": "使嘎嘎响, 喋喋不休地说；格格响, 喋喋不休",
-  "en": "make short successive sounds; a rapid series of short loud sounds (as might be heard with a stethoscope in some types of respiratory disorders)",
-  "ex": "A rattling good yarn.",
+  "zh": "发出咔嗒声，嘎嘎作响",
+  "en": "to make a series of short knocking sounds",
+  "ex": "The shutters rattled in the wind.",
   "forms": [
    "rattled",
    "rattling"
   ]
  },
  "repair": {
-  "pos": "n./v.",
-  "ipa": "/riˈpeə/",
-  "zh": "修理, 补救, 修复；修补, 恢复, 补偿",
-  "en": "the act of putting something in working order again; a formal way of referring to the condition of something",
-  "ex": "Repair my shoes please.",
+  "pos": "v.",
+  "ipa": "/rɪˈpeə/",
+  "zh": "修缮，修理",
+  "en": "to mend something that is broken or damaged",
+  "ex": "They repaired the roof before the rainy season.",
   "forms": [
    "repairs"
   ]
  },
- "rice": {
-  "pos": "n./v.",
-  "ipa": "/rais/",
-  "zh": "米, 米饭, 稻；将...压成米粒状",
-  "en": "grains used as food either unpolished or more often polished; annual or perennial rhizomatous marsh grasses; seed used for food; straw used for paper",
-  "ex": "We made a fire and cooked rice."
- },
  "ripple": {
-  "pos": "n./v.",
-  "ipa": "/ˈripl/",
-  "zh": "涟波, 涟漪, 波纹；使起涟漪",
-  "en": "a small wave on the surface of a liquid; an oscillation of small amplitude imposed on top of a steady value",
-  "ex": "The breeze freshened; a great brilliance burst upon the lagoon, sparkled on the rippling water.",
-  "forms": [
-   "rippling"
-  ]
+  "pos": "n.",
+  "ipa": "/ˈrɪpl/",
+  "zh": "涟漪，波纹",
+  "en": "a small wave on the surface of water",
+  "ex": "A breeze sent ripples across the pond."
+ },
+ "rude": {
+  "pos": "adj.",
+  "ipa": "/ruːd/",
+  "zh": "简陋的，粗糙的",
+  "en": "roughly and simply made, without refinement",
+  "ex": "A rude shelter of branches stood beside the field."
  },
  "ruler": {
   "pos": "n.",
   "ipa": "/ˈruːlə/",
-  "zh": "统治者, 管理者, 尺；划线板",
-  "en": "a person who rules or commands",
-  "ex": "Inchi Midah may die or our Ruler may throw off his fear of a woman!'",
+  "zh": "统治者，首领",
+  "en": "a person who governs a country or people",
+  "ex": "The ruler ordered a new bridge to be built over the river.",
   "forms": [
-   "ruler's",
    "rulers"
   ]
  },
- "rumour": {
-  "pos": "n./v.",
-  "ipa": "/ˈruːmə/",
-  "zh": "谣言, 传闻；谣传",
-  "en": "gossip (usually a mixture of truth and untruth) passed around by word of mouth; tell or spread rumors",
-  "ex": "A rumour powerful and gentle, a rumour vast and faint; the rumour of trembling…"
- },
  "sake": {
   "pos": "n.",
-  "ipa": "/seik/",
-  "zh": "目的, 缘故, 理由",
-  "en": "a reason for wanting something done; Japanese alcoholic beverage made from fermented rice; usually served hot",
-  "ex": "For the sake of argument."
+  "ipa": "/seɪk/",
+  "zh": "缘故，为了……",
+  "en": "the purpose or benefit of someone or something",
+  "ex": "She moved to the countryside to protect her health."
  },
  "sampan": {
   "pos": "n.",
   "ipa": "/ˈsæmpæn/",
-  "zh": "舢板",
-  "en": "an Asian skiff usually propelled by two oars",
-  "ex": "The juragan of the boat said sulkily, \"We will cook in the sampan, and sleep on the water.\""
+  "zh": "舢板，小船",
+  "en": "a small flat-bottomed boat used in Asian waters",
+  "ex": "The sampan glided through the busy harbour at dusk."
+ },
+ "sarong": {
+  "pos": "n.",
+  "ipa": "/səˈrɒŋ/",
+  "zh": "纱笼，围裙布",
+  "en": "a long piece of cloth wrapped around the waist or body",
+  "ex": "He wore a bright sarong and a faded cotton shirt."
  },
  "scent": {
-  "pos": "n./v.",
+  "pos": "n.",
   "ipa": "/sent/",
-  "zh": "气味, 香味, 香水；闻出, 嗅, 发觉",
-  "en": "an odor left in passing by which a person or animal can be traced; catch the scent of; get wind of",
-  "ex": "…tirring leaves; the darkness, mysterious and invincible; the darkness scented and poisonous of impenetrable forests.",
-  "forms": [
-   "scented"
-  ]
+  "zh": "气味，芳香",
+  "en": "a pleasant smell given off by something",
+  "ex": "The scent of pine filled the forest path."
  },
  "semicircle": {
   "pos": "n.",
-  "ipa": "/ˈsemi.səːkl/",
+  "ipa": "/ˈsemisɜːkl/",
   "zh": "半圆形",
-  "en": "a plane figure with the shape of half a circle",
-  "ex": "Then from behind the black and wavy line of the forests a column of golden light shot up into the heavens and spread over the semicircle of the eastern horizon."
+  "en": "a half-circle shape",
+  "ex": "The children sat in a semicircle around the storyteller."
  },
  "shade": {
-  "pos": "n./v.",
-  "ipa": "/ʃeid/",
-  "zh": "荫, 阴暗, 遮光物；渐变",
-  "en": "relative darkness caused by light rays being intercepted by an opaque body; a quality of a given color that differs slightly from another color",
-  "ex": "It is much cooler in the shade."
+  "pos": "n.",
+  "ipa": "/ʃeɪd/",
+  "zh": "阴凉处，树荫",
+  "en": "slightly dark shelter from direct sunlight",
+  "ex": "We ate lunch in the cool shade of a broad oak."
  },
  "shadowy": {
   "pos": "adj.",
-  "ipa": "/ˈʃædəui/",
-  "zh": "有影的, 暗黑的, 朦胧的",
-  "en": "lacking in substance",
-  "ex": "Shadowy figures in the gloom."
+  "ipa": "/ˈʃædəʊi/",
+  "zh": "幽暗的，朦胧的",
+  "en": "dim and full of shadows, hard to see clearly",
+  "ex": "A shadowy figure waited silently on the lane."
  },
- "shine": {
-  "pos": "n./v.",
-  "ipa": "/ʃain/",
-  "zh": "光泽, 阳光；使发光",
-  "en": "emit light; be bright, as of the sun or a light; be distinguished or eminent",
-  "ex": "The sun shone bright that day.",
-  "forms": [
-   "shining",
-   "shone"
-  ]
- },
- "shiver": {
-  "pos": "v.",
-  "ipa": "/ˈʃivə/",
-  "zh": "颤抖, 哆嗦, 被打碎；使迎风飘动, 粉碎",
-  "en": "shake, as from cold",
-  "ex": "A breath of wind made him shiver.",
-  "forms": [
-   "shivered"
-  ]
+ "shoaling": {
+  "pos": "adj.",
+  "ipa": "/ˈʃəʊlɪŋ/",
+  "zh": "水变浅的，形成浅滩的",
+  "en": "becoming shallow so that boats risk running aground",
+  "ex": "The shoaling river forced the crew to use poles."
  },
  "shore": {
-  "pos": "n./v.",
-  "ipa": "/ʃɒː/",
-  "zh": "海岸, 海滨, 斜撑柱；把...送上岸, 支撑, 支持",
-  "en": "the land along the edge of a body of water; a beam or timber that is propped against a structure to provide support",
-  "ex": "Shore and buttress an old building."
+  "pos": "n.",
+  "ipa": "/ʃɔː/",
+  "zh": "岸，海岸",
+  "en": "the land along the edge of a sea or lake",
+  "ex": "Waves broke gently along the shore."
  },
- "sigh": {
-  "pos": "n./v.",
-  "ipa": "/sai/",
-  "zh": "叹息；渴望",
-  "en": "an utterance made by exhaling audibly; a sound like a person sighing",
-  "ex": "She heard the sigh of the wind in the trees."
- },
- "sink": {
-  "pos": "n./v.",
-  "ipa": "/siŋk/",
-  "zh": "藏垢的场所, 沟渠, 污水槽；下沉, 沉没, 下陷",
-  "en": "plumbing fixture consisting of a water basin fixed to a wall or floor and having a drainpipe; a process that acts to absorb or remove energy or a substance from a system",
-  "ex": "He sank to his knees.",
-  "forms": [
-   "sank",
-   "sunk"
-  ]
- },
- "skirt": {
-  "pos": "n./v.",
-  "ipa": "/skəːt/",
-  "zh": "裙子, 下摆, 边缘；位于...边缘, 绕过, 回避",
-  "en": "cloth covering that forms the part of a garment below the waist; a garment hanging from the waist; worn mainly by girls and women",
-  "ex": "She skirted the problem.",
-  "forms": [
-   "skirted"
-  ]
- },
- "slant": {
-  "pos": "n./adj.",
-  "ipa": "/slænt/",
-  "zh": "倾斜, 斜面, 观点；倾斜的",
-  "en": "a biased way of looking at or presenting something; lie obliquely",
-  "ex": "The ceiling is slanting.",
-  "forms": [
-   "slanting"
-  ]
+ "slanting": {
+  "pos": "adj.",
+  "ipa": "/ˈslɑːntɪŋ/",
+  "zh": "斜的，倾斜的",
+  "en": "sloping or falling at an angle",
+  "ex": "Slanting sunlight came through the narrow window."
  },
  "slender": {
   "pos": "adj.",
   "ipa": "/ˈslendə/",
-  "zh": "苗条的, 纤弱的, 微少的",
-  "en": "being of delicate or slender build; very narrow",
-  "ex": "She was slender as a willow shoot is slender."
- },
- "smoke": {
-  "pos": "n./v.",
-  "ipa": "/sməuk/",
-  "zh": "烟, 雾气, 烟熏剂；吸烟, 冒烟, 弥漫",
-  "en": "a cloud of fine particles suspended in a gas; a hot vapor containing fine particles of carbon being produced by combustion",
-  "ex": "It was just smoke and mirrors.",
-  "forms": [
-   "smoking"
-  ]
- },
- "smooth": {
-  "pos": "adj./v.",
-  "ipa": "/smuːð/",
-  "zh": "平滑的, 平稳的, 流畅的；使光滑, 烫平, 使平和",
-  "en": "make smooth or smoother, as if by rubbing; free from obstructions",
-  "ex": "Water as smooth as a mirror."
- },
- "smoothly": {
-  "pos": "adv.",
-  "ipa": "/ˈsmuːðli/",
-  "zh": "平滑地, 流畅地, 流利地",
-  "en": "with no problems or difficulties; in a smooth and diplomatic manner",
-  "ex": "Put the plans into effect quickly and smoothly."
+  "zh": "细长的，纤细的",
+  "en": "thin and graceful in shape",
+  "ex": "The dancer had long slender arms."
  },
  "soar": {
-  "pos": "n./v.",
-  "ipa": "/sɒː/",
-  "zh": "高扬, 翱翔；往上飞舞, 高耸",
-  "en": "the act of rising upward into the air; rise rapidly",
-  "ex": "The dollar soared against the yen.",
+  "pos": "v.",
+  "ipa": "/sɔː/",
+  "zh": "高飞，耸立",
+  "en": "to rise high into the air",
+  "ex": "The eagle soared above the mountain ridge.",
   "forms": [
    "soared",
    "soaring"
   ]
  },
- "softly": {
-  "pos": "adv.",
-  "ipa": "/ˈsɒftli/",
-  "zh": "柔和地, 静静地, 温柔地",
-  "en": "with low volume; in a manner that is pleasing to the senses",
-  "ex": "The radio was playing softly."
+ "solitude": {
+  "pos": "n.",
+  "ipa": "/ˈsɒlɪtjuːd/",
+  "zh": "孤寂，荒僻之地",
+  "en": "the state of being alone, or a lonely empty place",
+  "ex": "She loved the solitude of the mountain cabin.",
+  "forms": [
+   "solitudes"
+  ]
  },
  "somber": {
   "pos": "adj.",
   "ipa": "/ˈsɒmbə/",
-  "zh": "昏暗的, 阴天的, 严峻的",
-  "en": "grave or even gloomy in character",
-  "ex": "A suit of somber black."
+  "zh": "昏暗的，阴沉的",
+  "en": "dark, dull and serious in mood",
+  "ex": "The somber grey clouds warned of a coming storm."
  },
  "sorrow": {
-  "pos": "n./v.",
-  "ipa": "/ˈsɒrəu/",
-  "zh": "悲伤, 哀惜, 不幸；懊悔, 遗憾",
-  "en": "an emotion of great sadness associated with loss or bereavement; sadness associated with some wrong done or some disappointment",
-  "ex": "He tried to express his sorrow at her loss."
+  "pos": "n.",
+  "ipa": "/ˈsɒrəʊ/",
+  "zh": "悲伤，哀愁",
+  "en": "deep sadness caused by loss or trouble",
+  "ex": "Her face was full of sorrow after the news."
+ },
+ "speck": {
+  "pos": "n.",
+  "ipa": "/spek/",
+  "zh": "小点，微粒",
+  "en": "a tiny mark or spot seen in the distance",
+  "ex": "The boat shrank to a speck on the horizon."
  },
  "spite": {
-  "pos": "n./v.",
-  "ipa": "/spait/",
-  "zh": "恶意, 怨恨, 使人烦恼的事物；故意刁难, 欺侮",
-  "en": "feeling a need to see others suffer; malevolence by virtue of being malicious or spiteful or nasty",
-  "ex": "All my strength and all my spirit were in my hands that held the paddle – for I longed to be with her in a safe place beyond the reach of men's anger and of women's spite."
+  "pos": "n.",
+  "ipa": "/spaɪt/",
+  "zh": "恶意，怨恨",
+  "en": "a desire to hurt or annoy someone",
+  "ex": "He broke the toy out of spite."
  },
- "splash": {
-  "pos": "n./v.",
-  "ipa": "/splæʃ/",
-  "zh": "飞溅, 污点, 一点儿；溅湿, 溅开",
-  "en": "the sound like water splashing; a patch of bright color",
-  "ex": "Just a splash of whiskey."
+ "stagnant": {
+  "pos": "adj.",
+  "ipa": "/ˈstæɡnənt/",
+  "zh": "停滞的，不流动的",
+  "en": "not flowing, still and often stale",
+  "ex": "Mosquitoes bred quickly in the stagnant pond."
  },
  "startle": {
-  "pos": "n./v.",
+  "pos": "v.",
   "ipa": "/ˈstɑːtl/",
-  "zh": "惊愕, 惊恐；吃惊, 使惊愕",
-  "en": "a sudden involuntary movement; to stimulate to action",
-  "ex": "She startled when I walked into the room.",
+  "zh": "使吃惊，惊吓",
+  "en": "to make someone jump or feel sudden surprise",
+  "ex": "The loud horn startled the birds in the tree.",
   "forms": [
    "startled",
    "startling"
@@ -1338,179 +1607,204 @@
  },
  "steadily": {
   "pos": "adv.",
-  "ipa": "/ˈstedili/",
-  "zh": "稳定地, 无变化地, 有规则地",
-  "en": "at a steady rate or pace; in a steady manner",
-  "ex": "His interest eroded steadily."
+  "ipa": "/ˈstedəli/",
+  "zh": "平稳地，持续地",
+  "en": "in a regular, continuous and controlled way",
+  "ex": "The climbers moved steadily up the snowy slope."
  },
  "stealthy": {
   "pos": "adj.",
   "ipa": "/ˈstelθi/",
-  "zh": "秘密的, 掩人耳目的, 鬼鬼祟祟的",
-  "en": "marked by quiet and caution and secrecy; taking pains to avoid being observed",
-  "ex": "But I fed the hunger of my heart on short glances and stealthy words."
+  "zh": "鬼鬼祟祟的，悄无声息的",
+  "en": "quiet and secret, trying not to be noticed",
+  "ex": "The cat made a stealthy approach towards the bird."
  },
  "steersman": {
   "pos": "n.",
-  "ipa": "/ˈstiəzmən/",
-  "zh": "舵手",
-  "en": "the person who steers a ship",
-  "ex": "The white man, leaning with both arms over the roof of the little house in the stern of the boat, said to the steersman –"
+  "ipa": "/ˈstɪəzmən/",
+  "zh": "舵手，掌舵者",
+  "en": "a person who steers a boat",
+  "ex": "The steersman kept the boat straight through the narrow channel."
  },
  "stern": {
-  "pos": "n./adj.",
-  "ipa": "/stəːn/",
-  "zh": "尾部, 船尾, 臀；严厉的, 严格的, 坚定的",
-  "en": "the rear part of a ship; United States concert violinist (born in Russia in 1920)",
-  "ex": "The stern demands of parenthood."
+  "pos": "n.",
+  "ipa": "/stɜːn/",
+  "zh": "船尾",
+  "en": "the back part of a boat",
+  "ex": "Two sailors stood at the stern watching the wake."
  },
  "stillness": {
   "pos": "n.",
-  "ipa": "/ˈstilnis/",
-  "zh": "静止, 沉静",
-  "en": "calmness without winds",
-  "ex": "It was as though there had been nothing left in the world but the glitter of stars streaming, ceaseless and vain, through the black stillness of the night."
+  "ipa": "/ˈstɪlnəs/",
+  "zh": "寂静，静止",
+  "en": "a state of complete quiet and lack of movement",
+  "ex": "Only birdsong disturbed the stillness near the lake."
+ },
+ "stony": {
+  "pos": "adj.",
+  "ipa": "/ˈstəʊni/",
+  "zh": "冷硬的，无表情的",
+  "en": "showing no feeling or warmth, like stone",
+  "ex": "The guard gave a stony stare and said nothing."
  },
  "strip": {
-  "pos": "n./v.",
-  "ipa": "/strip/",
-  "zh": "长条, 条状, 带；脱衣, 被剥去, 剥夺",
-  "en": "a relatively long narrow piece of something; artifact consisting of a narrow flat piece of material",
-  "ex": "He felt a flat strip of muscle."
- },
- "sunset": {
   "pos": "n.",
-  "ipa": "/ˈsʌnset/",
-  "zh": "日落, 晚年",
-  "en": "the time in the evening at which the sun begins to fall below the horizon; atmospheric phenomena accompanying the daily disappearance of the sun",
-  "ex": "A program with a sunset provision."
+  "ipa": "/strɪp/",
+  "zh": "狭长的一片，长条",
+  "en": "a long narrow piece of something",
+  "ex": "A narrow strip of sand bordered the quiet beach."
  },
- "sunshine": {
+ "sumpitan": {
   "pos": "n.",
-  "ipa": "/ˈsʌnʃain/",
-  "zh": "阳光, 光明, 晴天",
-  "en": "the rays of the sun; moderate weather; suitable for outdoor activities",
-  "ex": "In the merciless sunshine the whisper of unconscious life grew louder, speaking in an incomprehensible voice round the dumb darkness of that human sorrow."
+  "ipa": "/sʊmˈpiːtɑːn/",
+  "zh": "吹箭筒",
+  "en": "a long blowpipe used to shoot poisoned darts",
+  "ex": "The hunter aimed the sumpitan at a bird high in the canopy."
  },
  "suspicion": {
   "pos": "n.",
-  "ipa": "/səˈspiʃən/",
-  "zh": "怀疑, 觉察, 嫌疑",
-  "en": "the state of being suspected; being of a suspicious nature",
-  "ex": "He tried to shield me from suspicion."
+  "ipa": "/səˈspɪʃn/",
+  "zh": "疑虑，猜疑",
+  "en": "a feeling that something is wrong or untrustworthy",
+  "ex": "He eyed the stranger with suspicion."
  },
  "sweep": {
-  "pos": "n./v.",
+  "pos": "n.",
   "ipa": "/swiːp/",
-  "zh": "扫除, 打扫, 肃清；掸去, 猛拉, 扫荡",
-  "en": "a wide scope; a long oar used in an open boat",
-  "ex": "The sweep of the plains.",
-  "forms": [
-   "swept"
-  ]
- },
- "swiftly": {
-  "pos": "adv.",
-  "ipa": "/ˈswiftli/",
-  "zh": "很快地, 即刻",
-  "en": "in a swift manner",
-  "ex": "The big canoe glided on swiftly, noiselessly and smoothly, towards Arsat's clearing, till, in a great rattling of poles thrown down, and the loud murmurs of \"Allah be praised!\""
+  "zh": "弯曲的水域，一片弧形地带",
+  "en": "a long curving stretch of water, land or movement",
+  "ex": "A broad sweep of beach curved around the bay."
  },
  "swing": {
-  "pos": "n./v.",
-  "ipa": "/swiŋ/",
-  "zh": "摇摆, 振幅, 音律；悬挂, 旋转, 大摇大摆地走",
-  "en": "a state of steady vigorous action that is characteristic of an activity; mechanical device used as a plaything to support someone swinging back and forth",
-  "ex": "The party went with a swing.",
+  "pos": "v.",
+  "ipa": "/swɪŋ/",
+  "zh": "旋转，摆动",
+  "en": "to move or turn in a wide curve",
+  "ex": "The gate swung shut behind her.",
   "forms": [
    "swung"
   ]
  },
+ "swirl": {
+  "pos": "n.",
+  "ipa": "/swɜːl/",
+  "zh": "漩涡，涡动",
+  "en": "a twisting, circular movement of water or air",
+  "ex": "The canoe was caught in a swirl of brown water."
+ },
  "tangle": {
-  "pos": "n./v.",
-  "ipa": "/ˈtæŋgl/",
-  "zh": "缠结, 纠结的一团, 困惑；使缠结, 缠住",
-  "en": "a twisted and tangled mass that is highly interwoven; something jumbled or confused",
-  "ex": "A tangle of government regulations.",
+  "pos": "n.",
+  "ipa": "/ˈtæŋɡl/",
+  "zh": "缠绕的一团，乱丛",
+  "en": "a twisted, confused mass of things",
+  "ex": "The garden was overgrown with a tangle of weeds.",
   "forms": [
    "tangled"
   ]
  },
- "till": {
-  "pos": "prep./conj.",
-  "ipa": "/til/",
-  "zh": "直到, 在...以前, 迄；直到...为止",
-  "en": "unstratified soil deposited by a glacier; consists of sand and clay and gravel and boulders mixed together; work land as by ploughing, harrowing, and manuring, in…",
-  "ex": "The big canoe glided on swiftly, noiselessly and smoothly, towards Arsat's clearing, till, in a great rattling of poles thrown down, and the loud murmurs of \"Allah be praised!\""
+ "tendril": {
+  "pos": "n.",
+  "ipa": "/ˈtendrəl/",
+  "zh": "卷须，藤蔓",
+  "en": "a thin curling stem by which a climbing plant holds on",
+  "ex": "A green tendril curled around the garden railing."
+ },
+ "throw off": {
+  "pos": "phr.",
+  "ipa": "/θrəʊ ˈɒf/",
+  "zh": "摆脱，甩掉",
+  "en": "to free yourself from something that holds you back",
+  "ex": "The young prince threw off his fear and spoke to the crowd."
  },
  "timber": {
-  "pos": "n./v.",
-  "ipa": "/ˈtimbə/",
-  "zh": "木材, 木料；用木材建造",
-  "en": "a beam made of wood; a post made of wood",
-  "ex": "…hness of the lagoon, and the water between the piles lapped the slimy timber once with a sudden splash."
- },
- "tongue": {
-  "pos": "n./v.",
-  "ipa": "/tʌŋ/",
-  "zh": "舌, 语言能力, 讲话方式；舔, 斥责, 发...的音",
-  "en": "a mobile mass of muscular tissue covered with mucous membrane and located in the oral cavity; any long thin projection that is transient",
-  "ex": "She has a glib tongue."
+  "pos": "n.",
+  "ipa": "/ˈtɪmbə/",
+  "zh": "木料，木材",
+  "en": "wood prepared for building or other use",
+  "ex": "The bridge was built from heavy timber."
  },
  "torch": {
   "pos": "n.",
-  "ipa": "/tɒːtʃ/",
-  "zh": "火把, 启发之物",
-  "en": "a light usually carried in the hand; consists of some flammable substance; burn maliciously, as by arson",
-  "ex": "I made ready my weapons, and when the time came our canoe took its place in the circle of boats carrying the torches.",
+  "ipa": "/tɔːtʃ/",
+  "zh": "火把，火炬",
+  "en": "a stick with burning material at one end used for light",
+  "ex": "The villagers carried torches along the dark road.",
   "forms": [
    "torches"
   ]
  },
+ "tortuous": {
+  "pos": "adj.",
+  "ipa": "/ˈtɔːtʃuəs/",
+  "zh": "蜿蜒曲折的",
+  "en": "twisting and turning many times",
+  "ex": "The tortuous mountain road took nearly two hours to climb."
+ },
  "trace": {
-  "pos": "n./v.",
-  "ipa": "/treis/",
-  "zh": "痕迹, 踪迹, 微量；追踪, 回溯, 描绘",
-  "en": "a just detectable amount; an indication that something has been present",
-  "ex": "He speaks French with a trace of an accent."
+  "pos": "n.",
+  "ipa": "/treɪs/",
+  "zh": "痕迹，踪迹",
+  "en": "a small sign that something has been there",
+  "ex": "There was no trace of the missing hikers."
+ },
+ "tracery": {
+  "pos": "n.",
+  "ipa": "/ˈtreɪsəri/",
+  "zh": "网状的细纹，枝蔓图案",
+  "en": "a delicate pattern of branching lines",
+  "ex": "Frost had left a tracery of silver across the window."
+ },
+ "triumphant": {
+  "pos": "adj.",
+  "ipa": "/traɪˈʌmfənt/",
+  "zh": "得意洋洋的，胜利的",
+  "en": "feeling or showing great pride after success",
+  "ex": "The triumphant team carried the trophy around the field."
+ },
+ "tuan": {
+  "pos": "n.",
+  "ipa": "/ˈtuːɑːn/",
+  "zh": "先生，老爷（马来语尊称）",
+  "en": "a Malay title of respect meaning lord or sir",
+  "ex": "The servant bowed and addressed the visitor as Tuan."
  },
  "unconscious": {
   "pos": "adj.",
   "ipa": "/ʌnˈkɒnʃəs/",
-  "zh": "未意识到的, 无意识的, 无知觉的",
-  "en": "not conscious; lacking awareness and the capacity for sensory perception as if asleep or dead; without conscious volition",
-  "ex": "Lay unconscious on the floor."
+  "zh": "失去知觉的，昏迷的",
+  "en": "not awake or aware of what is happening",
+  "ex": "The injured man lay unconscious on the ice."
+ },
+ "undulating": {
+  "pos": "adj.",
+  "ipa": "/ˈʌndjuleɪtɪŋ/",
+  "zh": "起伏的，波浪般移动的",
+  "en": "moving or shaped in gentle waves",
+  "ex": "The undulating hills stretched as far as we could see."
  },
  "unseeing": {
   "pos": "adj.",
-  "ipa": "/ʌnˈsiːiŋ/",
-  "zh": "不注意的, 视而不见的",
-  "en": "not consciously observing; lacking sight",
-  "ex": "Looked through him with blank unseeing eyes."
- },
- "upwards": {
-  "pos": "adv.",
-  "ipa": "/ˈʌpwədz/",
-  "zh": "以上, 向上",
-  "en": "spatially or metaphorically from a lower to a higher position; to a later time",
-  "ex": "The fragments flew upwards."
+  "ipa": "/ʌnˈsiːɪŋ/",
+  "zh": "视而不见的，目光空洞的",
+  "en": "looking without really seeing or noticing anything",
+  "ex": "She stared out of the window with unseeing eyes."
  },
  "vanish": {
   "pos": "v.",
-  "ipa": "/ˈvæniʃ/",
-  "zh": "消失, 不见, 成为零",
-  "en": "become invisible or unnoticeable; cease to exist",
-  "ex": "An entire civilization vanished.",
+  "ipa": "/ˈvænɪʃ/",
+  "zh": "消失，消散",
+  "en": "to disappear suddenly or completely",
+  "ex": "The train vanished into the tunnel.",
   "forms": [
    "vanished"
   ]
  },
  "veil": {
-  "pos": "n./v.",
-  "ipa": "/veil/",
-  "zh": "面纱, 面罩, 借口；戴面纱, 隐藏, 遮蔽",
-  "en": "a membranous covering attached to the immature fruiting body of certain mushrooms; to obscure, or conceal with or as if with a veil",
-  "ex": "Women in Afghanistan veil their faces.",
+  "pos": "n.",
+  "ipa": "/veɪl/",
+  "zh": "面纱，薄幕",
+  "en": "a thin cloth worn over the face, or something that hides like a curtain",
+  "ex": "A veil of cloud covered the moon.",
   "forms": [
    "veiled"
   ]
@@ -1518,9 +1812,9 @@
  "wander": {
   "pos": "v.",
   "ipa": "/ˈwɒndə/",
-  "zh": "游荡, 漫步, 徘徊；在...漫游",
-  "en": "go via an indirect route or at no set pace",
-  "ex": "Might her husband be wandering?",
+  "zh": "游移，漫游",
+  "en": "to move slowly without a fixed purpose or direction",
+  "ex": "They wandered through the old town all afternoon.",
   "forms": [
    "wandered",
    "wandering"
@@ -1528,45 +1822,75 @@
  },
  "warmth": {
   "pos": "n.",
-  "ipa": "/wɒːmθ/",
-  "zh": "温暖, 温情, 暖和",
-  "en": "the quality of having a moderate degree of heat",
-  "ex": "An agreeable warmth in the house."
+  "ipa": "/wɔːmθ/",
+  "zh": "温暖，暖意",
+  "en": "the gentle heat of something warm",
+  "ex": "The warmth of the sun felt good on her face."
+ },
+ "weary": {
+  "pos": "adj.",
+  "ipa": "/ˈwɪəri/",
+  "zh": "疲惫的，令人厌倦的",
+  "en": "very tired, especially after a long effort",
+  "ex": "The weary travellers finally reached the inn."
+ },
+ "whirl": {
+  "pos": "n.",
+  "ipa": "/wɜːl/",
+  "zh": "旋转，回旋",
+  "en": "a fast circular turning movement",
+  "ex": "Leaves were caught in a whirl of wind.",
+  "forms": [
+   "whirls"
+  ]
  },
  "whisper": {
-  "pos": "n./v.",
-  "ipa": "/ˈhwispə/",
-  "zh": "耳语, 密谈, 谣传；沙沙地响",
-  "en": "speaking softly without vibration of the vocal cords; speak softly; in a low voice",
-  "ex": "He stopped to exclaim in an intense whisper, \"O Mara bahia!",
+  "pos": "n.",
+  "ipa": "/ˈwɪspə/",
+  "zh": "低语，沙沙声",
+  "en": "a very quiet sound of speaking or of leaves and water",
+  "ex": "The whisper of the wind woke her at night.",
   "forms": [
-   "whispering",
    "whispers"
   ]
  },
+ "wilderness": {
+  "pos": "n.",
+  "ipa": "/ˈwɪldənəs/",
+  "zh": "荒野，荒原",
+  "en": "a wild natural area where few people live",
+  "ex": "They hiked for days through the frozen wilderness."
+ },
  "wisdom": {
   "pos": "n.",
-  "ipa": "/ˈwizdəm/",
-  "zh": "智慧, 明智行为, 学识",
-  "en": "accumulated knowledge or erudition or enlightenment; the trait of utilizing knowledge and experience with common sense and insight",
-  "ex": "…solitudes of surrounding woods had tried to whisper into his ear the wisdom of their immense and lofty indifference."
+  "ipa": "/ˈwɪzdəm/",
+  "zh": "智慧，明智",
+  "en": "good judgment and deep understanding",
+  "ex": "The old teacher was admired for her wisdom."
  },
  "women": {
-  "pos": "pl.",
-  "ipa": "/ˈwimin/",
-  "zh": "女人",
-  "en": "an adult female person (as opposed to a man); a female person who plays a significant role (wife or mistress or girlfriend) in the life of a particular man",
-  "ex": "I loitered on the path to the bath-houses in the daytime, and when the sun had fallen behind the forest I crept along the jasmine hedges of the women's courtyard.",
+  "pos": "n.",
+  "ipa": "/ˈwɪmɪn/",
+  "zh": "女人们（woman 的复数）",
+  "en": "the plural of woman",
+  "ex": "The women of the village gathered at the well each morning."
+ },
+ "wreath": {
+  "pos": "n.",
+  "ipa": "/riːθ/",
+  "zh": "圈状物，缭绕的薄雾",
+  "en": "a curling ring or loop of smoke, mist or flowers",
+  "ex": "Wreaths of smoke curled up from the chimney.",
   "forms": [
-   "women's"
+   "wreaths"
   ]
  },
  "yell": {
-  "pos": "v.",
+  "pos": "n.",
   "ipa": "/jel/",
-  "zh": "叫喊, 大叫, (齐声)呐喊欢呼；喊叫着说",
-  "en": "utter or declare in a very loud voice",
-  "ex": "You don't have to yell--I can hear you just fine.",
+  "zh": "喊叫声",
+  "en": "a loud, sharp cry",
+  "ex": "A yell of pain came from the kitchen.",
   "forms": [
    "yells"
   ]
