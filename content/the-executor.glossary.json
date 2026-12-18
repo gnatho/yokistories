@@ -281,7 +281,10 @@
   "ipa": "/stəʊk/",
   "zh": "给（炉火）添燃料；拨旺",
   "en": "to add coal or fuel to keep a fire burning",
-  "ex": "He stoked the stove before the guests arrived."
+  "ex": "He stoked the stove before the guests arrived.",
+  "forms": [
+   "stoking"
+  ]
  },
  "condolence": {
   "pos": "n.",
