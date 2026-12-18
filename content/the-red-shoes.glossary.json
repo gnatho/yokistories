@@ -1,919 +1,544 @@
 {
- "admire": {
+ "chafe": {
   "pos": "v.",
-  "ipa": "/ədˈmaiə/",
-  "zh": "赞美, 钦佩, 爱慕；称赞, 惊奇",
-  "en": "feel admiration for; look at with admiration",
-  "ex": "The little Princess, all dressed in white, came to the window to let them admire her."
- },
- "aisle": {
-  "pos": "n.",
-  "ipa": "/ail/",
-  "zh": "走廊, 侧廊, 过道",
-  "en": "a long narrow passage (as in a cave or woods); passageway between seating areas as in an auditorium or passenger vehicle or between areas of shelves of goods as in stores",
-  "ex": "When she walked up the aisle to the chancel of the church, it seemed to her as if even those portr…"
- },
- "aloud": {
-  "pos": "adv.",
-  "ipa": "/əˈlaud/",
-  "zh": "出声地, 大声地",
-  "en": "using the voice; not silently",
-  "ex": "Cried aloud for help."
- },
- "altar": {
-  "pos": "n.",
-  "ipa": "/ˈɒːltə/",
-  "zh": "圣坛, 祭坛",
-  "en": "the table in Christian churches where communion is given; a raised structure on which gifts or sacrifices to a god are made",
-  "ex": "When Karen knelt at the altar rail, and even when the chalice came to her lips, she could think only of her red shoes."
- },
- "angel": {
-  "pos": "n.",
-  "ipa": "/ˈeindʒəl/",
-  "zh": "天使, 守护神, 善人",
-  "en": "spiritual being attendant upon God; invests in a theatrical production",
-  "ex": "And when she danced toward the open doors of the church, she saw it guarded by an angel with long white robes and wings that reached from his shoulders down to the ground."
- },
- "ankle": {
-  "pos": "n.",
-  "ipa": "/ˈæŋkl/",
-  "zh": "踝",
-  "en": "a gliding joint between the distal ends of the tibia and fibula and the proximal end of the talus",
-  "ex": "And in winter she had to wear thick wooden shoes that chafed her ankles until they were red, oh, as red as could be.",
   "forms": [
-   "ankles"
-  ]
+   "chafed"
+  ],
+  "ipa": "/tʃeɪf/",
+  "zh": "磨痛",
+  "en": "to rub and make sore",
+  "ex": "The rough strap chafed his shoulder during the long walk."
  },
- "ballroom": {
+ "scrap": {
   "pos": "n.",
-  "ipa": "/ˈbɒːlrum/",
-  "zh": "舞厅, 跳舞场",
-  "en": "large room used mainly for dancing",
-  "ex": "When she wanted to dance up the ballroom, her shoes danced down."
- },
- "baptism": {
-  "pos": "n.",
-  "ipa": "/ˈbæptizm/",
-  "zh": "浸礼, 洗礼",
-  "en": "a Christian sacrament signifying spiritual cleansing and rebirth",
-  "ex": "Most churches baptize infants but some insist on adult baptism."
- },
- "barefoot": {
-  "pos": "adj.",
-  "ipa": "/ˈbeəfut/",
-  "zh": "赤脚的",
-  "en": "without shoes",
-  "ex": "He chased her barefoot across the meadow."
- },
- "beard": {
-  "pos": "n./v.",
-  "ipa": "/biəd/",
-  "zh": "胡须；抓住胡须, 公开反对",
-  "en": "the hair growing on the lower part of a man's face; a tuft or growth of hairs or bristles on certain plants such as iris or grasses",
-  "ex": "At the church door they met an old soldier, who stood with a crutch and wore a long, curious beard."
- },
- "beautifully": {
-  "pos": "adv.",
-  "ipa": "/ˈbjuːtifuli/",
-  "zh": "美好地, 漂亮地",
-  "en": "in a beautiful manner",
-  "ex": "Her face was beautifully made up."
- },
- "beg": {
-  "pos": "v.",
-  "ipa": "/beg/",
-  "zh": "乞求, 乞讨, 请求",
-  "en": "call upon in supplication; entreat; ask to obtain free",
-  "ex": "Beg the point in the discussion.",
   "forms": [
-   "begged"
-  ]
- },
- "bite": {
-  "pos": "n./v.",
-  "ipa": "/bait/",
-  "zh": "咬, 一口；刺痛, 穿透",
-  "en": "a wound resulting from biting by an animal or a person; a light informal meal",
-  "ex": "All they had left was a bit of bread.",
-  "forms": [
-   "bit"
-  ]
- },
- "bitter": {
-  "pos": "adj./adv.",
-  "ipa": "/ˈbitə/",
-  "zh": "苦的, 痛苦的, 怀恨的；刺骨",
-  "en": "very difficult to accept or bear; English term for a dry sharp-tasting ale with strong flavor of hops (usually on draft)",
-  "ex": "Bitter about the divorce."
- },
- "bleed": {
-  "pos": "v.",
-  "ipa": "/bliːd/",
-  "zh": "流血, 悲痛, 渗出；使出血, 榨取",
-  "en": "draw blood; get or extort (money or other possessions) from someone",
-  "ex": "The mechanic bled the engine.",
-  "forms": [
-   "bled"
-  ]
- },
- "bow": {
-  "pos": "n./v.",
-  "ipa": "/bəu.bau/",
-  "zh": "弓, 眼睛框；用弓拉琴, 弯成弓形",
-  "en": "a knot with two loops and loose ends; used to tie shoelaces; a slightly curved piece of resilient wood with taut horsehair strands; used in playing certain stringed…",
-  "ex": "He pointed the bow of the boat toward the finish line.",
-  "forms": [
-   "bowed"
-  ]
- },
- "bury": {
-  "pos": "v.",
-  "ipa": "/ˈberi/",
-  "zh": "埋葬, 埋藏",
-  "en": "cover from sight; place in a grave or tomb",
-  "ex": "They buried the stolen goods.",
-  "forms": [
-   "buried"
-  ]
- },
- "carriage": {
-  "pos": "n.",
-  "ipa": "/ˈkæridʒ/",
-  "zh": "马车, 客车, 举止",
-  "en": "a vehicle with wheels drawn by one or more horses; characteristic way of bearing one's body",
-  "ex": "Just then a large old carriage came by, with a large old lady inside it."
- },
- "ceiling": {
-  "pos": "n.",
-  "ipa": "/ˈsiːliŋ/",
-  "zh": "天花板",
-  "en": "the overhead upper surface of a covered space; altitude of the lowest layer of clouds",
-  "ex": "He hated painting the ceiling."
- },
- "chalice": {
-  "pos": "n.",
-  "ipa": "/ˈtʃælis/",
-  "zh": "酒杯, 圣餐杯",
-  "en": "a bowl-shaped drinking vessel; especially the Eucharistic cup",
-  "ex": "When Karen knelt at the altar rail, and even when the chalice came to her lips, she could think only of her red shoes."
- },
- "choir": {
-  "pos": "n./v.",
-  "ipa": "/ˈkwaiə/",
-  "zh": "唱诗班, 唱诗班的席位；合唱",
-  "en": "a chorus that sings as part of a religious ceremony; a family of similar musical instrument playing together",
-  "ex": "The solemn organ rolled, the children sang sweetly, and the old choir leader sang too, but Karen thought of nothing except her red shoes."
- },
- "cloth": {
-  "pos": "n.",
-  "ipa": "/klɒːθ. klɒθ/",
-  "zh": "布料, 织品, 布",
-  "en": "artifact made by weaving or felting or knitting or crocheting natural or synthetic fibers",
-  "ex": "Woven cloth originated in Mesopotamia around 5000 BC."
- },
- "clothe": {
-  "pos": "v.",
-  "ipa": "/kləuð/",
-  "zh": "给...穿衣, 盖上, 赋予",
-  "en": "cover as if with clothing",
-  "ex": "He always bought his clothes at the same store.",
-  "forms": [
-   "clothes"
-  ]
+   "scraps"
+  ],
+  "ipa": "/skræp/",
+  "zh": "碎布头",
+  "en": "a small leftover piece of cloth or material",
+  "ex": "She saved every scrap of fabric to patch the quilt."
  },
  "clumsy": {
   "pos": "adj.",
   "ipa": "/ˈklʌmzi/",
-  "zh": "笨拙的, 不雅观的, 粗陋的",
-  "en": "lacking grace in movement or posture; not elegant or graceful in expression",
-  "ex": "They were a bit clumsy, but well meant, for she intended to give them to the little girl."
+  "zh": "笨拙的",
+  "en": "awkward in shape or poorly made",
+  "ex": "He built a clumsy shelf that wobbled under the books."
  },
- "coffin": {
-  "pos": "n./v.",
-  "ipa": "/ˈkɒfin/",
-  "zh": "棺材, 灵柩；把...装进棺材",
-  "en": "box in which a corpse is buried or cremated; place into a coffin",
-  "ex": "Of course, they were not right for mourning, but they were all she had, so she put them on and walked barelegged after the plain wicker coffin."
+ "well meant": {
+  "pos": "phr.",
+  "ipa": "/ˌwel ˈment/",
+  "zh": "出于好意的",
+  "en": "intended kindly, even if imperfect",
+  "ex": "Her advice was well meant, though it came out rather blunt."
  },
- "communion": {
+ "mourning": {
   "pos": "n.",
-  "ipa": "/kəˈmjuːnjən/",
-  "zh": "共享, 交流, 恳谈",
-  "en": "the act of participating in the celebration of the Eucharist; sharing thoughts and feelings",
-  "ex": "The governor took Communion with the rest of the congregation."
+  "ipa": "/ˈmɔːnɪŋ/",
+  "zh": "服丧",
+  "en": "the period or clothing of grief after a death",
+  "ex": "The family wore black in mourning for a whole year."
  },
- "confess": {
-  "pos": "v.",
-  "ipa": "/kənˈfes/",
-  "zh": "承认, 坦白, 忏悔",
-  "en": "confess to a punishable or reprehensible deed, usually under pressure; confess to God in the presence of a priest, as in the Catholic faith",
-  "ex": "She confessed that she had taken the money.",
-  "forms": [
-   "confessed"
-  ]
+ "barelegged": {
+  "pos": "adv.",
+  "ipa": "/ˌbeəˈleɡd/",
+  "zh": "光着腿地",
+  "en": "with bare legs, without stockings",
+  "ex": "The children ran barelegged through the warm summer grass."
  },
- "confirmation": {
+ "wicker": {
   "pos": "n.",
-  "ipa": "/kɒnfəˈmeiʃən/",
-  "zh": "证实, 证明, 批准",
-  "en": "additional proof that something that was believed (some fact or hypothesis or theory) is correct; information that confirms or verifies",
-  "ex": "Confirmation of the appointment."
+  "ipa": "/ˈwɪkə/",
+  "zh": "柳条",
+  "en": "thin woven twigs used for baskets and furniture",
+  "ex": "The picnic basket was made of pale wicker."
  },
- "congregation": {
-  "pos": "n.",
-  "ipa": "/kɒŋgriˈgeiʃən/",
-  "zh": "集合, 聚集",
-  "en": "a group of people who adhere to a common faith and habitually attend a given church; an assemblage of people or animals or things collected together",
-  "ex": "A great congregation of birds flew over."
- },
- "covenant": {
-  "pos": "n./v.",
-  "ipa": "/ˈkʌvənənt/",
-  "zh": "契约, 盟约；立契约, 缔结盟约",
-  "en": "a signed written agreement between two or more parties (nations) to perform some action; an agreement between God and his people in which God makes certain promises…",
-  "ex": "She could think of nothing else, even when the pastor laid his hands upon her head and spoke of her holy baptism, and her covenant with God, and her duty as a Christian."
- },
- "crutch": {
-  "pos": "n./v.",
-  "ipa": "/krʌtʃ/",
-  "zh": "拐杖, 支撑, 依靠",
-  "en": "a wooden or metal staff that fits under the armpit and reaches to the ground; used by disabled person while walking; anything that serves as an expedient",
-  "ex": "He uses drugs as a psychological crutch.",
+ "take pity": {
+  "pos": "phr.",
   "forms": [
-   "crutches"
-  ]
- },
- "cupboard": {
-  "pos": "n.",
-  "ipa": "/ˈkʌpbɒːd/",
-  "zh": "食橱, 碗柜, 餐具柜",
-  "en": "a small room (or recess) or cabinet used for storage space",
-  "ex": "When they got home the shoes were put away in a cupboard, but Karen would still go and look at them."
- },
- "curious": {
-  "pos": "adj.",
-  "ipa": "/ˈkjuəriəs/",
-  "zh": "好奇的, 求知的, 古怪的",
-  "en": "beyond or deviating from the usual or expected; eager to investigate and learn or learn more (sometimes about others' concerns)",
-  "ex": "A curious hybrid accent."
- },
- "curse": {
-  "pos": "n./v.",
-  "ipa": "/kəːs/",
-  "zh": "咒骂, 诅咒",
-  "en": "profane or obscene expression usually of surprise or anger; a severe affliction",
-  "ex": "A witch put a curse on his whole family.",
-  "forms": [
-   "cursed"
-  ]
- },
- "devote": {
-  "pos": "v.",
-  "ipa": "/diˈvəut/",
-  "zh": "投入于, 献身",
-  "en": "set aside or apart for a specific purpose or use",
-  "ex": "This land was devoted to mining.",
-  "forms": [
-   "devoted"
-  ]
- },
- "dreadful": {
-  "pos": "adj.",
-  "ipa": "/ˈdredful/",
-  "zh": "可怕的",
-  "en": "very unpleasant",
-  "ex": "It was most dreadful by night."
- },
- "dusty": {
-  "pos": "adj.",
-  "ipa": "/ˈdʌsti/",
-  "zh": "灰尘多的, 无聊的, 含糊的",
-  "en": "covered with a layer of dust",
-  "ex": "A dusty pile of books."
- },
- "executioner": {
-  "pos": "n.",
-  "ipa": "/eksiˈkjuːʃənə/",
-  "zh": "刽子手",
-  "en": "an official who inflicts capital punishment in pursuit of a warrant",
-  "ex": "She knew that this was where the executioner lived, and she tapped with her finger on his window pane."
- },
- "faithful": {
-  "pos": "adj./n.",
-  "ipa": "/ˈfeiθful/",
-  "zh": "忠实的, 详确的, 可靠的；信徒",
-  "en": "any loyal and steadfast following; steadfast in affection or allegiance",
-  "ex": "Years of faithful service."
- },
- "fennel": {
-  "pos": "n.",
-  "ipa": "/ˈfenəl/",
-  "zh": "茴香",
-  "en": "any of several aromatic herbs having edible seeds and leaves and stems; aromatic bulbous stem base eaten cooked or raw in salads",
-  "ex": "She tried to sit on a pauper's grave, where the bitter fennel grew, but there was no rest or peace for her there."
- },
- "flesh": {
-  "pos": "n./v.",
-  "ipa": "/ˈfleʃ/",
-  "zh": "肉, 肉体, 肉欲；以肉喂, 激起...的杀戳情绪, 使肥",
-  "en": "the soft tissue of the body of a vertebrate: mainly muscle tissue and fat; remove adhering flesh from (hides) when preparing leather manufacture",
-  "ex": "The spirit is willing but the flesh is weak."
- },
- "float": {
-  "pos": "n./v.",
-  "ipa": "/fləut/",
-  "zh": "漂流物, 浮舟, 漂浮；浮动, 飘动, 散播",
-  "en": "the time interval between the deposit of a check in a bank and its payment; the number of shares outstanding and available for trading by the public",
-  "ex": "The Republicans are floating the idea of a tax reform.",
-  "forms": [
-   "floating"
-  ]
- },
- "flock": {
-  "pos": "n./v.",
-  "ipa": "/flɒk/",
-  "zh": "兽群, 鸟群, 一群人；成群而行, 聚集",
-  "en": "a church congregation guided by a pastor; a group of birds",
-  "ex": "Tourists flocked to the shrine where the statue was said to have shed tears.",
-  "forms": [
-   "flocked"
-  ]
- },
- "frighten": {
-  "pos": "v.",
-  "ipa": "/ˈfraitn/",
-  "zh": "使惊吓；惊恐",
-  "en": "cause fear in; drive out by frightening",
-  "ex": "The frightened child cowered in the corner.",
-  "forms": [
-   "frightened"
-  ]
- },
- "gown": {
-  "pos": "n./v.",
-  "ipa": "/gaun/",
-  "zh": "睡衣, 法衣, 大学全体师生；使穿睡衣",
-  "en": "a woman's dress, usually with a close-fitting bodice and a long flared skirt, often worn on formal occasions; the members of a university as distinguished from the…",
-  "ex": "The relations between town and gown are always sensitive.",
-  "forms": [
-   "gowns"
-  ]
- },
- "grave": {
-  "pos": "n./adj.",
-  "ipa": "/greiv/",
-  "zh": "墓穴, 坟墓, 终结；庄重的, 严肃的, 重大的",
-  "en": "death of a person; a place for the burial of a corpse (especially beneath the ground and marked by a tombstone)",
-  "ex": "From cradle to grave."
- },
- "graveyard": {
-  "pos": "n.",
-  "ipa": "/ˈgreivjɑːd/",
-  "zh": "墓地",
-  "en": "a tract of land used for burials",
-  "ex": "She danced over an unfenced graveyard, but the dead did not join her dance."
- },
- "grind": {
-  "pos": "n./v.",
-  "ipa": "/graind/",
-  "zh": "磨, 碾, 苦差；磨擦, 磨碎, 磨光",
-  "en": "the grade of particle fineness to which a substance is ground; the act of grinding to a powder or dust",
-  "ex": "A coarse grind of coffee.",
-  "forms": [
-   "ground"
-  ]
- },
- "harm": {
-  "pos": "n./v.",
-  "ipa": "/hɑːm/",
-  "zh": "伤害, 害处；损害",
-  "en": "cause or do harm to",
-  "ex": "These pills won't harm your system."
- },
- "heaven": {
-  "pos": "n.",
-  "ipa": "/ˈhevn/",
-  "zh": "天堂, 上帝, 天空",
-  "en": "the abode of God and the angels",
-  "ex": "Her soul traveled along the shaft of sunlight to heaven, where no one questioned her about the red shoes."
+   "took pity"
+  ],
+  "ipa": "/teɪk ˈpɪti/",
+  "zh": "心生怜悯",
+  "en": "to feel sympathy and want to help someone",
+  "ex": "The old farmer took pity on the lost dog and fed it."
  },
  "hideous": {
   "pos": "adj.",
-  "ipa": "/ˈhidiəs/",
-  "zh": "丑恶的, 可憎的, 令人沮丧的",
-  "en": "grossly offensive to decency or morality; causing horror; so extremely ugly as to be terrifying",
-  "ex": "A hideous pattern of injustice."
+  "ipa": "/ˈhɪdiəs/",
+  "zh": "丑陋的",
+  "en": "extremely ugly or unpleasant to look at",
+  "ex": "The mask was hideous, with bulging eyes and crooked teeth."
  },
- "highway": {
-  "pos": "n.",
-  "ipa": "/ˈhaiwei/",
-  "zh": "公路, 大道, 捷径",
-  "en": "a major road for any form of motor transport",
-  "ex": "Her shoes swept her out through the gate, and across the fields, along highways and byways, forever and always dancing.",
-  "forms": [
-   "highways"
-  ]
- },
- "hobble": {
+ "flock": {
   "pos": "v.",
-  "ipa": "/ˈhɒbl/",
-  "zh": "蹒跚；使跛行, 阻碍",
-  "en": "hamper the action or progress of",
-  "ex": "The chairman was hobbled by the all-powerful dean.",
   "forms": [
-   "hobbled"
-  ]
+   "flocked"
+  ],
+  "ipa": "/flɒk/",
+  "zh": "蜂拥而至",
+  "en": "to gather in a large crowd",
+  "ex": "Tourists flocked to the harbor to watch the tall ships."
  },
- "holy": {
-  "pos": "adj./n.",
-  "ipa": "/ˈhəuli/",
-  "zh": "神圣的, 圣洁的, 至善的；神圣的东西",
-  "en": "belonging to or derived from or associated with a divine power",
-  "ex": "She could think of nothing else, even when the pastor laid his hands upon her head and spoke of her holy baptism, and her covenant with God, and her duty as a Christian."
- },
- "hymn": {
-  "pos": "n./v.",
-  "ipa": "/him/",
-  "zh": "赞美诗, 圣歌；唱赞美歌",
-  "en": "a song of praise (to God or to a saint or to a nation); sing a hymn",
-  "ex": "There was the sound of a hymn, and a coffin was carried out covered with flowers."
- },
- "hymnal": {
-  "pos": "n./adj.",
-  "ipa": "/ˈhimnəl/",
-  "zh": "赞美诗集；赞美诗的, 圣歌的",
-  "en": "a songbook containing a collection of hymns",
-  "ex": "She sat with her hymnal in her hands, and as she read it with a contrite heart she heard the organ roll.",
-  "forms": [
-   "hymnals"
-  ]
- },
- "improper": {
+ "splendid": {
   "pos": "adj.",
-  "ipa": "/imˈprɒpə/",
-  "zh": "不合适的, 错误的, 不成体统的",
-  "en": "not suitable or right or appropriate; not conforming to legality, moral law, or social convention",
-  "ex": "Improper attire for the golf course."
+  "ipa": "/ˈsplendɪd/",
+  "zh": "华丽的",
+  "en": "magnificent and impressive",
+  "ex": "The hall looked splendid with candles and fresh flowers."
  },
- "joy": {
-  "pos": "n./v.",
-  "ipa": "/dʒɒi/",
-  "zh": "欢喜, 乐事, 高兴；使快乐, 令人高兴",
-  "en": "the emotion of great happiness; something or someone that provides a source of happiness",
-  "ex": "She was so filled with the light of it, and with joy and with peace, that her heart broke."
- },
- "kiss": {
-  "pos": "n./v.",
-  "ipa": "/kis/",
-  "zh": "吻；接吻",
-  "en": "the act of caressing with the lips (or an instance thereof); a cookie made of egg whites and sugar",
-  "ex": "The newly married couple kissed.",
-  "forms": [
-   "kissed"
-  ]
- },
- "kneel": {
-  "pos": "v.",
-  "ipa": "/niːl/",
-  "zh": "跪下",
-  "en": "rest one's weight on one's knees; supporting yourself on your knees",
-  "ex": "In church you have to kneel during parts of the service.",
-  "forms": [
-   "knelt"
-  ]
- },
- "leather": {
-  "pos": "n./v.",
-  "ipa": "/ˈleðə/",
-  "zh": "皮革, 皮制品, 马镫的皮带；覆以皮革, 鞭苔, 抽打",
-  "en": "an animal skin made smooth and flexible by removing the hair and then tanning; whip with a leather strap",
-  "ex": "Among the shoes there was a pair of red leather ones which were just like those the Princess had worn."
- },
- "lonely": {
+ "thriving": {
   "pos": "adj.",
-  "ipa": "/ˈləunli/",
-  "zh": "孤单的, 孤寂的, 荒凉的",
-  "en": "marked by dejection from being alone; devoid of creatures",
-  "ex": "A lonely fisherman stood on a tuft of gravel."
+  "ipa": "/ˈθraɪvɪŋ/",
+  "zh": "生意兴隆的",
+  "en": "successful and prosperous",
+  "ex": "The thriving bakery always had a queue outside its door."
  },
- "mercy": {
+ "measure": {
   "pos": "n.",
-  "ipa": "/ˈməːsi/",
-  "zh": "仁慈, 宽恕, 慈悲",
-  "en": "something for which to be thankful; alleviation of distress; showing great kindness toward the distressed",
-  "ex": "It was a mercy we got out alive."
+  "ipa": "/ˈmeʒə/",
+  "zh": "尺寸",
+  "en": "a size or dimension taken for making clothes or shoes",
+  "ex": "The tailor took my measure before cutting the cloth."
  },
- "moon": {
-  "pos": "n./v.",
-  "ipa": "/muːn/",
-  "zh": "月亮, 月球, 月光；闲荡",
-  "en": "the natural satellite of the Earth; any object resembling a moon",
-  "ex": "Men first stepped on the moon in 1969."
- },
- "morocco": {
-  "pos": "n.",
-  "ipa": "/məˈrɒkəu/",
-  "zh": "摩洛哥, 摩洛哥皮革",
-  "en": "a kingdom (constitutional monarchy) in northwestern Africa with a largely Muslim population; achieved independence from France in 1956; a soft pebble-grained leather…",
-  "ex": "She didn't wear a train, and she didn't wear a gold crown, but she did wear a pair of splendid red morocco shoes."
- },
- "mourn": {
-  "pos": "v.",
-  "ipa": "/mɒːn/",
-  "zh": "哀悼, 忧伤, 服丧",
-  "en": "feel sadness; observe the customs of mourning after the death of a loved one",
-  "ex": "She is mourning her dead child.",
-  "forms": [
-   "mourning"
-  ]
- },
- "naughty": {
+ "attractive": {
   "pos": "adj.",
-  "ipa": "/ˈnɒːti/",
-  "zh": "顽皮的, 没规矩的, 不适当的",
-  "en": "badly behaved",
-  "ex": "She told Karen it was naughty to wear red shoes to church."
+  "ipa": "/əˈtræktɪv/",
+  "zh": "吸引人的",
+  "en": "pleasant to look at and appealing",
+  "ex": "The garden had an attractive stone path lined with lavender."
  },
- "organ": {
+ "patent leather": {
   "pos": "n.",
-  "ipa": "/ˈɒːgən/",
-  "zh": "风琴, 器官, 元件",
-  "en": "a fully differentiated structural and functional unit in an animal that is specialized for some particular function; a government agency or instrument devoted to the…",
-  "ex": "The organ of the communist party."
+  "ipa": "/ˌpeɪtnt ˈleðə/",
+  "zh": "漆皮",
+  "en": "glossy leather with a shiny, polished surface",
+  "ex": "Her patent leather shoes gleamed under the stage lights."
  },
- "pale": {
-  "pos": "n./adj.",
-  "ipa": "/peil/",
-  "zh": "栅栏, 界线, 范围；苍白的, 暗淡的, 无力的",
-  "en": "very light colored; highly diluted with white; lacking in intensity or brightness; dim or feeble",
-  "ex": "The pale (or wan) stars."
+ "indeed": {
+  "pos": "adv.",
+  "ipa": "/ɪnˈdiːd/",
+  "zh": "确实",
+  "en": "used to emphasize that something is really true",
+  "ex": "It was indeed a very cold morning."
  },
- "pane": {
-  "pos": "n./v.",
-  "ipa": "/pein/",
-  "zh": "窗玻璃, 方框, 方格；嵌窗玻璃于",
-  "en": "sheet glass cut in shapes for windows or doors",
-  "ex": "She knew that this was where the executioner lived, and she tapped with her finger on his window pane."
- },
- "pastor": {
+ "aisle": {
   "pos": "n.",
-  "ipa": "/ˈpæstə/",
-  "zh": "牧师",
-  "en": "only the rose-colored starlings; in some classifications considered a separate genus",
-  "ex": "She could think of nothing else, even when the pastor laid his hands upon her head and spoke of her holy baptism, and her covenant with God, and her duty as a Christian.",
-  "forms": [
-   "pastor's"
-  ]
+  "ipa": "/aɪl/",
+  "zh": "过道",
+  "en": "the passage between rows of seats in a church or hall",
+  "ex": "The bride walked slowly down the aisle."
  },
- "patent": {
-  "pos": "n./adj.",
-  "ipa": "/ˈpætnt. ˈpeitnt/",
-  "zh": "专利权, 许可证, 执照；专利的, 特许的, 显著的",
-  "en": "a document granting an inventor sole rights to an invention; an official document granting a right or privilege",
-  "ex": "Should I patent this invention?"
- },
- "penny": {
+ "chancel": {
   "pos": "n.",
-  "ipa": "/ˈpeni/",
-  "zh": "便士, 一分, 小钱",
-  "en": "a fractional monetary unit of Ireland and the United Kingdom; equal to one hundredth of a pound; a coin worth one-hundredth of the value of the basic unit",
-  "ex": "The old lady gave the soldier a penny, and went on into the church with Karen."
- },
- "pew": {
-  "pos": "n./v.",
-  "ipa": "/pjuː/",
-  "zh": "教堂长椅, 会众, 座位；为(教堂)安装座位, 把...围在一起",
-  "en": "long bench with backs; used in church by the congregation",
-  "ex": "She saw the congregation sit in flower-decked pews, and sing from their hymnals.",
-  "forms": [
-   "pews"
-  ]
- },
- "pity": {
-  "pos": "n./v.",
-  "ipa": "/ˈpiti/",
-  "zh": "遗憾, 同情, 怜悯；觉得可怜, 有同情心",
-  "en": "an unfortunate development",
-  "ex": "It's a pity he couldn't do it."
- },
- "plain": {
-  "pos": "n./adj.",
-  "ipa": "/plein/",
-  "zh": "平原, 草原, 朴实无华的东西；简单的, 明白的, 平常的",
-  "en": "extensive tract of level open land; not elaborate or elaborated; simple",
-  "ex": "Made his meaning plain."
+  "ipa": "/ˈtʃɑːnsəl/",
+  "zh": "圣坛区",
+  "en": "the part of a church around the altar",
+  "ex": "The choir sang from the chancel."
  },
  "portrait": {
   "pos": "n.",
-  "ipa": "/ˈpɒːtreit/",
-  "zh": "肖像, 人像, 半身像",
-  "en": "any likeness of a person, in any medium",
-  "ex": "The photographer made excellent portraits.",
   "forms": [
    "portraits"
-  ]
+  ],
+  "ipa": "/ˈpɔːtrət/",
+  "zh": "肖像",
+  "en": "a painting or picture of a person",
+  "ex": "A portrait of the founder hung above the fireplace."
  },
- "princess": {
-  "pos": "n.",
-  "ipa": "/ˈprinsis/",
-  "zh": "公主, 王妃, 女巨头",
-  "en": "a female member of a royal family other than the queen (especially the daughter of a sovereign)",
-  "ex": "It happened that the Queen came traveling through the country with her little daughter, who was a Princess."
- },
- "psalm": {
-  "pos": "n./v.",
-  "ipa": "/sɑːm/",
-  "zh": "圣诗, 圣歌, 诗篇；唱(圣歌)",
-  "en": "one of the 150 lyrical poems and prayers that comprise the Book of Psalms in the Old Testament; said to have been written by David; any sacred song used to praise the…",
-  "ex": "It was as if they kept floating around in the chalice, and she forgot to sing the psalm."
- },
- "quiver": {
-  "pos": "n./v.",
-  "ipa": "/ˈkwivə/",
-  "zh": "震动, 颤抖, 箭袋；振动",
-  "en": "case for holding arrows; shake with fast, tremulous movements",
-  "ex": "I strike off the heads of bad people, and I feel my ax beginning to quiver.\""
- },
- "repent": {
-  "pos": "v./adj.",
-  "ipa": "/riˈpent/",
-  "zh": "后悔, 懊悔, 忏悔；匍匐生根的",
-  "en": "turn away from sin or do penitence; feel remorse for; feel sorry for; be contrite about",
-  "ex": "\"Don't strike off my head, for then I could not repent of my sins,\" said Karen.",
-  "forms": [
-   "repented"
-  ]
- },
- "resist": {
-  "pos": "v./n.",
-  "ipa": "/riˈzist/",
-  "zh": "抵抗, 耐得住, 抵制；防染材料",
-  "en": "stand up or offer resistance to somebody or something; withstand the force of something",
-  "ex": "Karen couldn't resist taking a few dancing steps, and once she began her feet kept on dancing."
- },
- "robe": {
-  "pos": "n./v.",
-  "ipa": "/rəub/",
-  "zh": "宽松长袍, 礼服, 披肩；(给)穿长袍",
-  "en": "any loose flowing garment",
-  "ex": "And when she danced toward the open doors of the church, she saw it guarded by an angel with long white robes and wings that reached from his shoulders down to the ground.",
-  "forms": [
-   "robes"
-  ]
- },
- "scrap": {
-  "pos": "n./v.",
-  "ipa": "/skræp/",
-  "zh": "碎片, 残余物, 些微；扔弃, 敲碎, 拆毁",
-  "en": "a small piece of something that is left over after the rest has been used; make into scrap or refuse",
-  "ex": "Scrap your old computer.",
-  "forms": [
-   "scraps"
-  ]
- },
- "scratch": {
-  "pos": "n./v.",
-  "ipa": "/skrætʃ/",
-  "zh": "抓痕, 搔, 抓；挖出, 擦, 刮",
-  "en": "a competitor who has withdrawn from competition; a handicap of zero strokes",
-  "ex": "They scratched a meager living.",
-  "forms": [
-   "scratched"
-  ]
- },
- "sew": {
-  "pos": "v.",
-  "ipa": "/səu/",
-  "zh": "缝纫, 缝合, 缝",
-  "en": "fasten by sewing; do needlework; create (clothes) with cloth",
-  "ex": "Can the seamstress sew me a suit by next week?"
- },
- "shaft": {
-  "pos": "n./v.",
-  "ipa": "/ʃæft/",
-  "zh": "轴, 箭杆, 矛；装杆于, 利用",
-  "en": "a line that forms the length of an arrow pointer; a long rod or pole (especially the handle of an implement or the body of a weapon like a spear or arrow)",
-  "ex": "Her soul traveled along the shaft of sunlight to heaven, where no one questioned her about the red shoes."
- },
- "shine": {
-  "pos": "n./v.",
-  "ipa": "/ʃain/",
-  "zh": "光泽, 阳光；使发光",
-  "en": "emit light; be bright, as of the sun or a light; be distinguished or eminent",
-  "ex": "The sun shone bright that day.",
-  "forms": [
-   "shining",
-   "shone"
-  ]
- },
- "shiny": {
+ "bygone": {
   "pos": "adj.",
-  "ipa": "/ˈʃaini/",
-  "zh": "有光泽的, 发光的, 辉煌的",
-  "en": "reflecting light; having a shiny surface or coating",
-  "ex": "Saw the moon like a shiny dime on a deep blue velvet carpet.",
-  "forms": [
-   "shiniest"
-  ]
+  "ipa": "/ˈbaɪɡɒn/",
+  "zh": "往昔的",
+  "en": "belonging to an earlier time",
+  "ex": "The museum displays tools from bygone days."
  },
- "shoemaker": {
+ "starched": {
+  "pos": "adj.",
+  "ipa": "/stɑːtʃt/",
+  "zh": "浆硬的",
+  "en": "stiffened with starch, as cloth often was",
+  "ex": "He wore a starched white collar for the interview."
+ },
+ "ruff": {
   "pos": "n.",
-  "ipa": "/ˈʃuː.meikə/",
-  "zh": "鞋店营业员, 皮鞋匠",
-  "en": "a person who makes or repairs shoes",
-  "ex": "In the middle of the village lived Old Mother Shoemaker."
- },
- "sin": {
-  "pos": "n./v.",
-  "ipa": "/sin/",
-  "zh": "罪, 犯罪, 过失；犯",
-  "en": "estrangement from god; an act that is regarded by theologians as a transgression of God's will",
-  "ex": "They began to fight like sin.",
   "forms": [
-   "sins"
-  ]
- },
- "skeleton": {
-  "pos": "n./adj.",
-  "ipa": "/ˈskelətn/",
-  "zh": "骨骼, 骨瘦如柴的人, 梗概；骨骼的, 概略的, 基层的",
-  "en": "something reduced to its minimal form; a scandal that is kept secret",
-  "ex": "The bare skeleton of a novel."
- },
- "softly": {
-  "pos": "adv.",
-  "ipa": "/ˈsɒftli/",
-  "zh": "柔和地, 静静地, 温柔地",
-  "en": "with low volume; in a manner that is pleasing to the senses",
-  "ex": "The radio was playing softly."
- },
- "sole": {
-  "pos": "n./adj.",
-  "ipa": "/səul/",
-  "zh": "脚掌, 鞋底, 底部；唯一的, 仅有的, 单独的",
-  "en": "the underside of footwear or a golf club; lean flesh of any of several flatfish",
-  "ex": "Sole rights of publication."
+   "ruffs"
+  ],
+  "ipa": "/rʌf/",
+  "zh": "轮状皱领",
+  "en": "a stiff frilled collar worn in older times",
+  "ex": "The actor wore a wide ruff around his neck."
  },
  "solemn": {
   "pos": "adj.",
   "ipa": "/ˈsɒləm/",
-  "zh": "严肃的, 郑重的, 庄严的",
-  "en": "dignified and somber in manner or character and committed to keeping promises; characterized by a firm and humorless belief in the validity of your opinions",
-  "ex": "A film with a solemn social message."
+  "zh": "庄严的",
+  "en": "serious and grand in a church setting; also deeply earnest",
+  "ex": "The ceremony was solemn and silent."
  },
- "splendid": {
+ "improper": {
   "pos": "adj.",
-  "ipa": "/ˈspendid/",
-  "zh": "光亮的, 了不起的, 灿烂的",
-  "en": "having great beauty and splendor; very good; of the highest quality",
-  "ex": "The splendid coronation ceremony."
+  "ipa": "/ɪmˈprɒpə/",
+  "zh": "不适当的",
+  "en": "not suitable or socially acceptable",
+  "ex": "Loud music at a funeral would be considered improper."
  },
- "stern": {
-  "pos": "n./adj.",
-  "ipa": "/stəːn/",
-  "zh": "尾部, 船尾, 臀；严厉的, 严格的, 坚定的",
-  "en": "the rear part of a ship; United States concert violinist (born in Russia in 1920)",
-  "ex": "The stern demands of parenthood."
+ "communion": {
+  "pos": "n.",
+  "ipa": "/kəˈmjuːniən/",
+  "zh": "圣餐礼",
+  "en": "the Christian service of bread and wine; also fellowship",
+  "ex": "The family attended communion on Sunday morning."
+ },
+ "crutch": {
+  "pos": "n.",
+  "forms": [
+   "crutches"
+  ],
+  "ipa": "/krʌtʃ/",
+  "zh": "拐杖",
+  "en": "a support used for walking when a leg is injured",
+  "ex": "He leaned on a crutch after breaking his ankle."
+ },
+ "reddish": {
+  "pos": "adj.",
+  "ipa": "/ˈredɪʃ/",
+  "zh": "微红的",
+  "en": "somewhat red in colour",
+  "ex": "The autumn leaves had a reddish glow in the dusk."
+ },
+ "sole": {
+  "pos": "n.",
+  "ipa": "/səʊl/",
+  "zh": "鞋底",
+  "en": "the bottom part of a shoe that touches the ground",
+  "ex": "The sole of his boot was worn thin."
+ },
+ "kneel": {
+  "pos": "v.",
+  "forms": [
+   "knelt"
+  ],
+  "ipa": "/niːl/",
+  "zh": "跪下",
+  "en": "to go down on one or both knees",
+  "ex": "She knelt to tie her shoelace."
+ },
+ "altar rail": {
+  "pos": "n.",
+  "ipa": "/ˈɔːltə reɪl/",
+  "zh": "圣坛栏杆",
+  "en": "the low rail where worshippers kneel to receive communion",
+  "ex": "The worshippers knelt together at the carved wooden rail."
+ },
+ "chalice": {
+  "pos": "n.",
+  "ipa": "/ˈtʃælɪs/",
+  "zh": "圣餐杯",
+  "en": "a large cup used in church services",
+  "ex": "The priest raised the silver chalice."
+ },
+ "psalm": {
+  "pos": "n.",
+  "ipa": "/sɑːm/",
+  "zh": "赞美诗",
+  "en": "a sacred song or poem from the Bible",
+  "ex": "The congregation sang a psalm together."
+ },
+ "resist": {
+  "pos": "v.",
+  "ipa": "/rɪˈzɪst/",
+  "zh": "抗拒",
+  "en": "to keep oneself from doing something tempting",
+  "ex": "She could not resist another slice of cake."
+ },
+ "coachman": {
+  "pos": "n.",
+  "ipa": "/ˈkəʊtʃmən/",
+  "zh": "马车夫",
+  "en": "a man who drives a horse-drawn carriage",
+  "ex": "The coachman opened the carriage door for the guests."
+ },
+ "cupboard": {
+  "pos": "n.",
+  "ipa": "/ˈkʌbəd/",
+  "zh": "橱柜",
+  "en": "a piece of furniture with shelves and doors for storage",
+  "ex": "The cups are kept in the kitchen cupboard."
+ },
+ "recover": {
+  "pos": "v.",
+  "ipa": "/rɪˈkʌvə/",
+  "zh": "康复",
+  "en": "to get well again after illness",
+  "ex": "It took him weeks to recover from the fever."
+ },
+ "faithful": {
+  "pos": "adj.",
+  "ipa": "/ˈfeɪθfl/",
+  "zh": "忠实的",
+  "en": "loyal and steady in duty or care",
+  "ex": "She was a faithful friend through every hardship."
+ },
+ "ball": {
+  "pos": "n.",
+  "ipa": "/bɔːl/",
+  "zh": "舞会",
+  "en": "a formal social party with dancing",
+  "ex": "The guests wore silk gowns to the winter ball."
+ },
+ "ballroom": {
+  "pos": "n.",
+  "ipa": "/ˈbɔːlruːm/",
+  "zh": "舞厅",
+  "en": "a large hall where formal dances are held",
+  "ex": "The ballroom was lit with crystal chandeliers."
  },
  "stocking": {
   "pos": "n.",
-  "ipa": "/ˈstɒkiŋ/",
-  "zh": "长袜",
-  "en": "close-fitting hosiery to cover the foot and leg; come in matched pairs (usually used in the plural); the activity of supplying a stock of something",
-  "ex": "He supervised the stocking of the stream with trout.",
   "forms": [
    "stockings"
-  ]
+  ],
+  "ipa": "/ˈstɒkɪŋ/",
+  "zh": "长袜",
+  "en": "a close-fitting garment worn on the foot and leg",
+  "ex": "She wore thick woolen stockings in the cold."
  },
- "sunlight": {
-  "pos": "n.",
-  "ipa": "/ˈsʌnlait/",
-  "zh": "日光",
-  "en": "the rays of the sun",
-  "ex": "Clear sunlight streamed warm through the window, right down to the pew where Karen sat."
- },
- "sunny": {
+ "dreadful": {
   "pos": "adj.",
-  "ipa": "/ˈsʌni/",
-  "zh": "阳光充足的, 乐观的, 快乐的",
-  "en": "bright and pleasant; promoting a feeling of cheer",
-  "ex": "It was a fair, sunny day."
+  "ipa": "/ˈdredfl/",
+  "zh": "可怕的",
+  "en": "very frightening or distressing",
+  "ex": "A dreadful silence fell over the room."
  },
- "sweep": {
-  "pos": "n./v.",
-  "ipa": "/swiːp/",
-  "zh": "扫除, 打扫, 肃清；掸去, 猛拉, 扫荡",
-  "en": "a wide scope; a long oar used in an open boat",
-  "ex": "The sweep of the plains.",
-  "forms": [
-   "swept"
-  ]
- },
- "sweetly": {
-  "pos": "adv.",
-  "ipa": "/ˈswiːtli/",
-  "zh": "甜美地, 惬意地, 讨人喜欢地",
-  "en": "in an affectionate or loving manner (`sweet' is sometimes a poetic or informal variant of `sweetly')",
-  "ex": "Susan Hayward plays the wife sharply and sweetly."
- },
- "sword": {
+ "graveyard": {
   "pos": "n.",
-  "ipa": "/sɒːd/",
-  "zh": "刀, 剑, 战争",
-  "en": "a cutting or thrusting weapon that has a long metal blade and a hilt with a hand guard",
-  "ex": "His face was grave and stern, and in his hand he held a broad, shining sword."
+  "ipa": "/ˈɡreɪvjɑːd/",
+  "zh": "墓地",
+  "en": "a burial ground",
+  "ex": "Wild roses grew along the edge of the old graveyard."
  },
- "tap": {
-  "pos": "n./v.",
-  "ipa": "/ˈtæp/",
-  "zh": "轻打, 水龙头；轻敲, 敲打出, 选择",
-  "en": "a small metal plate that attaches to the toe or heel of a shoe (as in tap dancing); a tool for cutting female (internal) screw threads",
-  "ex": "Tap a source of money.",
-  "forms": [
-   "tapped"
-  ]
- },
- "terribly": {
-  "pos": "adv.",
-  "ipa": "/ˈterəbli/",
-  "zh": "可怕地, 甚为, 非常",
-  "en": "used as intensifiers; in a terrible manner",
-  "ex": "She was terribly frightened, and tried to take off her shoes."
- },
- "thorn": {
+ "fennel": {
   "pos": "n.",
-  "ipa": "/θɒːn/",
-  "zh": "刺, 棘, 荆棘",
-  "en": "a Germanic character of runic origin",
-  "ex": "He's a thorn in my flesh."
+  "ipa": "/ˈfenl/",
+  "zh": "茴香",
+  "en": "a tall fragrant plant with yellow flowers",
+  "ex": "The scent of wild fennel drifted across the hillside."
  },
- "thrive": {
-  "pos": "v.",
-  "ipa": "/θraiv/",
-  "zh": "繁荣, 兴旺, 茁壮成长",
-  "en": "make steady progress; be at the high point in one's career or reach a high point in historical significance or importance",
-  "ex": "The new student is thriving.",
-  "forms": [
-   "thriving"
-  ]
- },
- "till": {
-  "pos": "prep./conj.",
-  "ipa": "/til/",
-  "zh": "直到, 在...以前, 迄；直到...为止",
-  "en": "unstratified soil deposited by a glacier; consists of sand and clay and gravel and boulders mixed together; work land as by ploughing, harrowing, and manuring, in…",
-  "ex": "Dance you shall from door to door, and wherever there are children proud and vain you must knock at the door till they hear you, and are afraid of you."
- },
- "traveling": {
+ "stern": {
   "pos": "adj.",
-  "ipa": "/ˈtrævliŋ/",
-  "zh": "旅行的, 旅行用的, 移动的",
-  "en": "the act of going from one place to another; change location; move, travel, or proceed, also metaphorically",
-  "ex": "It happened that the Queen came traveling through the country with her little daughter, who was a Princess."
+  "ipa": "/stɜːn/",
+  "zh": "严厉的",
+  "en": "serious and strict, showing no softness",
+  "ex": "The judge gave him a stern look."
+ },
+ "skeleton": {
+  "pos": "n.",
+  "ipa": "/ˈskelɪtn/",
+  "zh": "骷髅",
+  "en": "the bony frame of a body",
+  "ex": "Only the skeleton of the old ship remained on the beach."
  },
  "vain": {
   "pos": "adj.",
-  "ipa": "/vein/",
-  "zh": "无价值的, 徒然的, 空虚的",
-  "en": "characteristic of false pride; having an exaggerated sense of self-importance; unproductive of success",
-  "ex": "Vain about her clothes."
+  "ipa": "/veɪn/",
+  "zh": "虚荣的",
+  "en": "too proud of one's looks or abilities",
+  "ex": "The vain prince spent hours admiring his reflection."
+ },
+ "mercy": {
+  "pos": "n.",
+  "ipa": "/ˈmɜːsi/",
+  "zh": "怜悯",
+  "en": "kindness shown to someone who deserves punishment",
+  "ex": "The prisoner begged for mercy."
+ },
+ "sweep": {
+  "pos": "v.",
+  "forms": [
+   "swept"
+  ],
+  "ipa": "/swiːp/",
+  "zh": "席卷",
+  "en": "to carry away quickly and with force",
+  "ex": "The flood swept the boat downstream."
+ },
+ "byway": {
+  "pos": "n.",
+  "forms": [
+   "byways"
+  ],
+  "ipa": "/ˈbaɪweɪ/",
+  "zh": "偏僻小路",
+  "en": "a minor, little-used road",
+  "ex": "They wandered along quiet byways through the village."
+ },
+ "curse": {
+  "pos": "v.",
+  "forms": [
+   "cursed"
+  ],
+  "ipa": "/kɜːs/",
+  "zh": "诅咒",
+  "en": "to call down evil or suffering upon someone",
+  "ex": "The angry man cursed his bad luck."
+ },
+ "briar": {
+  "pos": "n.",
+  "ipa": "/ˈbraɪə/",
+  "zh": "荆棘",
+  "en": "a prickly thorny shrub",
+  "ex": "The path was overgrown with briar."
  },
  "wasteland": {
   "pos": "n.",
-  "ipa": "/ˈweistlænd/",
-  "zh": "荒地, 未开垦地",
-  "en": "an uninhabited wilderness that is worthless for cultivation",
-  "ex": "She danced across the wastelands until she came to a lonely little house.",
   "forms": [
    "wastelands"
+  ],
+  "ipa": "/ˈweɪstlænd/",
+  "zh": "荒地",
+  "en": "barren, uncultivated land",
+  "ex": "Nothing grew in the rocky wasteland."
+ },
+ "executioner": {
+  "pos": "n.",
+  "ipa": "/ˌeksɪˈkjuːʃənə/",
+  "zh": "刽子手",
+  "en": "a person whose job is to carry out a death sentence",
+  "ex": "The executioner raised his axe before the silent crowd."
+ },
+ "tap": {
+  "pos": "v.",
+  "forms": [
+   "tapped"
+  ],
+  "ipa": "/tæp/",
+  "zh": "轻敲",
+  "en": "to knock lightly on something",
+  "ex": "She tapped on the glass to get his attention."
+ },
+ "shrivel": {
+  "pos": "v.",
+  "ipa": "/ˈʃrɪvl/",
+  "zh": "枯萎",
+  "en": "to dry up and become wrinkled and small",
+  "ex": "The leaves shrivel in the autumn frost.",
+  "forms": [
+   "shrivels"
   ]
  },
- "wet": {
-  "pos": "n./adj.",
-  "ipa": "/wet/",
-  "zh": "湿气, 潮湿, 水分；湿的, 潮的, 搞错的",
-  "en": "covered or soaked with a liquid such as water; containing moisture or volatile components",
-  "ex": "Drops of wet gleamed on the window."
+ "repent": {
+  "pos": "v.",
+  "ipa": "/rɪˈpent/",
+  "zh": "悔改",
+  "en": "to feel deep regret and turn from wrongdoing",
+  "ex": "He came to repent of his hasty words."
  },
- "wherever": {
-  "pos": "adv.",
-  "ipa": "/hweərˈevə/",
-  "zh": "无论哪里",
-  "en": "where in the world",
-  "ex": "Dance you shall from door to door, and wherever there are children proud and vain you must knock at the door till they hear you, and are afraid of you."
+ "confess": {
+  "pos": "v.",
+  "forms": [
+   "confessed"
+  ],
+  "ipa": "/kənˈfes/",
+  "zh": "忏悔",
+  "en": "to admit one's sins or faults openly",
+  "ex": "She confessed that she had taken the money."
  },
- "wicker": {
-  "pos": "n./adj.",
-  "ipa": "/ˈwikə/",
-  "zh": "柳条；柳条编的",
-  "en": "slender flexible branches or twigs (especially of willow or some canes); used for wickerwork; work made of interlaced slender branches (especially willow branches)",
-  "ex": "Of course, they were not right for mourning, but they were all she had, so she put them on and walked barelegged after the plain wicker coffin."
+ "hobble": {
+  "pos": "v.",
+  "forms": [
+   "hobbled"
+  ],
+  "ipa": "/ˈhɒbl/",
+  "zh": "跛行",
+  "en": "to walk with difficulty, limping",
+  "ex": "He hobbled across the room on his sprained ankle."
  },
- "wooden": {
+ "parsonage": {
+  "pos": "n.",
+  "ipa": "/ˈpɑːsənɪdʒ/",
+  "zh": "牧师住宅",
+  "en": "the house provided for a minister of a church",
+  "ex": "The old parsonage stood beside the village church."
+ },
+ "frill": {
+  "pos": "n.",
+  "forms": [
+   "frills"
+  ],
+  "ipa": "/frɪl/",
+  "zh": "荷叶边",
+  "en": "a decorative ruffle of fabric",
+  "ex": "Her dress was trimmed with white frills."
+ },
+ "furbelow": {
+  "pos": "n.",
+  "forms": [
+   "furbelows"
+  ],
+  "ipa": "/ˈfɜːbɪləʊ/",
+  "zh": "俗丽饰边",
+  "en": "showy decorative trim on clothing",
+  "ex": "The costume was covered in silk and furbelows."
+ },
+ "hymnal": {
+  "pos": "n.",
+  "forms": [
+   "hymnals"
+  ],
+  "ipa": "/ˈhɪmnəl/",
+  "zh": "赞美诗集",
+  "en": "a book of hymns for singing in church",
+  "ex": "She opened the hymnal to page forty."
+ },
+ "contrite": {
   "pos": "adj.",
-  "ipa": "/ˈwudn/",
-  "zh": "木制的, 呆笨的, 木然的",
-  "en": "made or consisting of (entirely or in part) or employing wood; lacking ease or grace",
-  "ex": "The actor's performance was wooden."
+  "ipa": "/kənˈtraɪt/",
+  "zh": "痛悔的",
+  "en": "feeling sincere sorrow for sin or wrong",
+  "ex": "He wrote a contrite letter apologizing for the damage."
+ },
+ "congregation": {
+  "pos": "n.",
+  "ipa": "/ˌkɒŋɡrɪˈɡeɪʃn/",
+  "zh": "会众",
+  "en": "the people gathered for worship in a church",
+  "ex": "The congregation rose to sing."
+ },
+ "pew": {
+  "pos": "n.",
+  "forms": [
+   "pews"
+  ],
+  "ipa": "/pjuː/",
+  "zh": "教堂长椅",
+  "en": "a long wooden bench in a church",
+  "ex": "They sat in the front pew."
+ },
+ "shaft": {
+  "pos": "n.",
+  "ipa": "/ʃɑːft/",
+  "zh": "一束（光）",
+  "en": "a narrow beam of light",
+  "ex": "A shaft of sunlight pierced the dusty barn."
+ },
+ "strike off": {
+  "pos": "phr.",
+  "forms": [
+   "struck off"
+  ],
+  "ipa": "/straɪk ɒf/",
+  "zh": "砍掉",
+  "en": "to cut something off with one blow",
+  "ex": "The woodcutter cut the dead branch off with one swing."
+ },
+ "pauper's grave": {
+  "pos": "n.",
+  "ipa": "/ˈpɔːpəz ɡreɪv/",
+  "zh": "穷人的坟墓",
+  "en": "a grave of a very poor person, often unmarked or publicly funded",
+  "ex": "Wild grass grew over the pauper's grave at the edge of the yard."
  }
 }
