@@ -1,946 +1,236 @@
 {
- "auction": {
-  "pos": "n./v.",
-  "ipa": "/ˈɒːkʃən/",
-  "zh": "拍卖",
-  "en": "a variety of bridge in which tricks made in excess of the contract are scored toward game; now generally superseded by contract bridge; the public sale of something to…",
-  "ex": "He managed the sweeps, conducted the auctions, collected money for prizes at the sports, got up quoit and golf matches, organized the concert and arranged the fancy dress ball.",
-  "forms": [
-   "auctions"
-  ]
+ "put up with": {
+  "pos": "phr.",
+  "ipa": "/pʊt ʌp wɪð/",
+  "zh": "忍受；将就",
+  "en": "accept something unpleasant without complaining",
+  "ex": "Nobody should put up with such rude treatment."
  },
- "avenue": {
+ "berth": {
   "pos": "n.",
-  "ipa": "/ˈævənjuː/",
-  "zh": "大街, 途径, 林荫路",
-  "en": "a line of approach; a wide street or thoroughfare",
-  "ex": "They explored every avenue they could think of."
+  "ipa": "/bɜːθ/",
+  "zh": "铺位",
+  "en": "a sleeping place in a ship or train",
+  "ex": "He booked a lower berth on the overnight ferry.",
+  "forms": [
+   "berths"
+  ]
  },
- "beirut": {
+ "dismay": {
   "pos": "n.",
-  "ipa": "/beiˈruːt/",
-  "zh": "贝鲁特",
-  "en": "capital and largest city of Lebanon; located in western Lebanon on the Mediterranean",
-  "ex": "The Union Jack is an impressive piece of drapery, but when it is flourished by a gentleman from Alexandria or Beirut, I cannot but feel that it loses somewhat in dignity."
- },
- "bet": {
-  "pos": "n./v.",
-  "ipa": "/bet/",
-  "zh": "打赌, 赌注",
-  "en": "the act of gambling; maintain with or as if with a bet",
-  "ex": "You can bet on that!"
- },
- "betray": {
-  "pos": "v.",
-  "ipa": "/biˈtrei/",
-  "zh": "出卖, 背叛, 辜负",
-  "en": "reveal unintentionally; deliver to an enemy by treachery",
-  "ex": "The spy betrayed his country.",
-  "forms": [
-   "betrayed"
-  ]
- },
- "bite": {
-  "pos": "n./v.",
-  "ipa": "/bait/",
-  "zh": "咬, 一口；刺痛, 穿透",
-  "en": "a wound resulting from biting by an animal or a person; a light informal meal",
-  "ex": "All they had left was a bit of bread.",
-  "forms": [
-   "bit"
-  ]
- },
- "bitterly": {
-  "pos": "adv.",
-  "ipa": "/ˈbitəli/",
-  "zh": "怨恨地, 悲痛地, 残酷地",
-  "en": "with bitterness, in a resentful manner; indicating something hard to accept",
-  "ex": "It was bitterly cold."
- },
- "blink": {
-  "pos": "v.",
-  "ipa": "/bliŋk/",
-  "zh": "眨眼, 闪亮；使闪亮",
-  "en": "briefly shut the eyes; a reflex that closes and opens the eyes rapidly",
-  "ex": "The TV announcer never seems to blink.",
-  "forms": [
-   "blinked"
-  ]
- },
- "brush": {
-  "pos": "n./v.",
-  "ipa": "/brʌʃ/",
-  "zh": "刷子, 毛笔, 争吵；刷",
-  "en": "a dense growth of bushes; an implement that has hairs or bristles firmly set into a handle",
-  "ex": "Kelada's brushes, ebony with his monogram in gold, would have been all the better for a scrub.",
-  "forms": [
-   "brushes"
-  ]
- },
- "cabin": {
-  "pos": "n./v.",
-  "ipa": "/ˈkæbin/",
-  "zh": "小屋, 客舱；关在小屋",
-  "en": "small room on a ship or boat where people sleep; a small house built of wood; usually in a wooded area",
-  "ex": "You could not hope for a cabin to yourself and I was thankful to be given one in which there were only two berths."
- },
- "certainty": {
-  "pos": "n.",
-  "ipa": "/ˈsəːtənti/",
-  "zh": "确定, 确实的事情",
-  "en": "the state of being certain; something that is certain",
-  "ex": "His victory is a certainty."
- },
- "chap": {
-  "pos": "n./v.",
-  "ipa": "/tʃæp/",
-  "zh": "小伙子, 颌, 龟裂；皲裂",
-  "en": "a boy or man; a crack in a lip caused usually by cold",
-  "ex": "That chap is your host."
- },
- "clasp": {
-  "pos": "n./v.",
-  "ipa": "/klɑːsp/",
-  "zh": "扣子, 钩, 紧握；扣紧",
-  "en": "a fastener (as a buckle or hook) that is used to hold two things together; the act of grasping",
-  "ex": "He released his clasp on my arm."
- },
- "clothe": {
-  "pos": "v.",
-  "ipa": "/kləuð/",
-  "zh": "给...穿衣, 盖上, 赋予",
-  "en": "cover as if with clothing",
-  "ex": "He always bought his clothes at the same store.",
-  "forms": [
-   "clothes"
-  ]
- },
- "cocktail": {
-  "pos": "n./adj.",
-  "ipa": "/ˈkɒkteil/",
-  "zh": "鸡尾酒, 开味品；鸡尾酒会的",
-  "en": "a short mixed drink; an appetizer served as a first course at a meal",
-  "ex": "\"A very good cocktail,\" I said."
- },
- "companion": {
-  "pos": "n./v.",
-  "ipa": "/kəmˈpænjən/",
-  "zh": "朋友, 陪伴, 指南",
-  "en": "a friend who is frequently in the company of another; a traveler who accompanies you",
-  "ex": "But when I was told the name of my companion my heart sank."
- },
- "compliment": {
-  "pos": "n./v.",
-  "ipa": "/ˈkɒmplimənt/",
-  "zh": "称赞, 恭维, 敬意；褒扬",
-  "en": "a remark (or act) expressing praise and admiration; say something to someone that expresses praise",
-  "ex": "He took it as a compliment."
- },
- "concert": {
-  "pos": "n./v.",
-  "ipa": "/ˈkɒnsət/",
-  "zh": "音乐会, 和声, 一致；协力, 协调",
-  "en": "a performance of music by players or singers not involving theatrical staging; contrive (a plan) by mutual agreement",
-  "ex": "He managed the sweeps, conducted the auctions, collected money for prizes at the sports, got up quoit and golf matches, organized the concert and arranged the fancy dress ball."
- },
- "consular": {
-  "pos": "adj.",
-  "ipa": "/ˈkɒnsjulə/",
-  "zh": "领事的",
-  "en": "having to do with a consul or his office or duties",
-  "ex": "Ramsay was in the American Consular Service, and was stationed at Kobe."
- },
- "damn": {
-  "pos": "n./int.",
-  "ipa": "/dæm/",
-  "zh": "一点, 诅咒, 丝毫；该死, 该死的",
-  "en": "something of little value; used as expletives",
-  "ex": "Oh, damn (or goddamn)!",
-  "forms": [
-   "damned"
-  ]
- },
- "dawn": {
-  "pos": "n./v.",
-  "ipa": "/dɒːn/",
-  "zh": "破晓, 黎明",
-  "en": "the first light of day; the earliest period",
-  "ex": "We got up before dawn.",
-  "forms": [
-   "dawning"
-  ]
- },
- "deck": {
-  "pos": "n./v.",
-  "ipa": "/dek/",
-  "zh": "甲板, (汽车后部的)行李仓；装饰, 打扮, 装甲板",
-  "en": "any of various platforms built into a vessel; street name for a packet of illegal drugs",
-  "ex": "Deck the halls with holly."
- },
- "desperate": {
-  "pos": "adj.",
-  "ipa": "/ˈdespərət/",
-  "zh": "不顾一切的, 危急的, 令人绝望的",
-  "en": "desperately determined; dangerously reckless or violent as from urgency or despair",
-  "ex": "A desperate cry for help."
- },
- "dignity": {
-  "pos": "n.",
-  "ipa": "/ˈdigniti/",
-  "zh": "尊严, 高贵",
-  "en": "the quality of being worthy of esteem or respect; formality in bearing and appearance",
-  "ex": "He behaved with great dignity."
- },
- "diminish": {
-  "pos": "v.",
-  "ipa": "/diˈminiʃ/",
-  "zh": "(使)减少, (使)变小",
-  "en": "lessen the authority, dignity, or reputation of",
-  "ex": "…panese were making, and the doctor remarked that they must inevitably diminish the value of real ones."
- },
- "disagree": {
-  "pos": "v.",
-  "ipa": "/disəˈgriː/",
-  "zh": "不一致, 不适宜",
-  "en": "be of different opinions; be different from one another",
-  "ex": "He knew everything better than anybody else, and it was an affront to his overweening vanity that you should disagree with him."
- },
- "dislike": {
-  "pos": "n./v.",
-  "ipa": "/disˈlaik/",
-  "zh": "嫌恶；讨厌, 不喜欢",
-  "en": "a feeling of aversion or antipathy; have or feel a dislike or distaste for",
-  "ex": "I really dislike this salesman."
- },
- "dollar": {
-  "pos": "n.",
-  "ipa": "/ˈdɒlə/",
-  "zh": "美元, 元(加、澳等国货币单位)",
-  "en": "the basic monetary unit in many countries; equal to 100 cents; a piece of paper money worth one dollar",
-  "ex": "He worships the almighty dollar.",
-  "forms": [
-   "dollars"
-  ]
- },
- "doubtless": {
-  "pos": "adj./adv.",
-  "ipa": "/ˈdautlis/",
-  "zh": "无疑的, 确定的；无疑地, 确定地",
-  "en": "without doubt; certainly",
-  "ex": "Kelada, doubtless to set me at my ease, used no such formality."
- },
- "downstairs": {
-  "pos": "n./adj.",
-  "ipa": "/ˈdaunˈsteəz/",
-  "zh": "楼下；楼下的",
-  "en": "on or of lower floors of a building; on a floor below",
-  "ex": "The tenants live downstairs."
- },
- "drift": {
-  "pos": "n./v.",
-  "ipa": "/drift/",
-  "zh": "漂流物, 漂流, 动向；(使)漂流",
-  "en": "a force that moves something along; the gradual departure from an intended course due to external influences (as a ship or plane)",
-  "ex": "Caught the general drift of the conversation.",
-  "forms": [
-   "drifted"
-  ]
- },
- "ease": {
-  "pos": "n./v.",
-  "ipa": "/iːz/",
-  "zh": "安乐, 安逸, 悠闲；使安乐, 使安心, 减轻",
-  "en": "freedom from difficulty or hardship or effort; a freedom from financial difficulty that promotes a comfortable state",
-  "ex": "A life of luxury and ease."
- },
- "eighteen": {
-  "pos": "num.",
-  "ipa": "/ˈeiˈtiːn/",
-  "zh": "十八, 十八个",
-  "en": "the cardinal number that is the sum of seventeen and one; being one more than seventeen",
-  "ex": "Ramsay bought that string at a department store the day before we left New York, for eighteen dollars.\""
- },
- "envelope": {
-  "pos": "n.",
-  "ipa": "/ˈenvələup/",
-  "zh": "信封, 封套, 封袋",
-  "en": "a flat (usually rectangular) container for a letter, thin package, etc.; any wrapper or covering",
-  "ex": "Test pilots try to push the envelope."
- },
- "faint": {
-  "pos": "n./adj.",
-  "ipa": "/feint/",
-  "zh": "昏厥, 昏倒；模糊的, 微弱的, 无力的",
-  "en": "a spontaneous loss of consciousness caused by insufficient blood to the brain; deficient in magnitude; barely perceptible; lacking clarity or brightness or loudness etc",
-  "ex": "A faint hissing sound."
- },
- "fancy": {
-  "pos": "n./adj.",
-  "ipa": "/ˈfænsi/",
-  "zh": "想象力, 幻想, 喜好；想象的, 精美的, 新奇的",
-  "en": "a kind of imagination that was held by Coleridge to be more casual and superficial than true imagination; not plain; decorative or ornamented",
-  "ex": "He managed the sweeps, conducted the auctions, collected money for prizes at the sports, got up quoit and golf matches, organized the concert and arranged the fancy dress ball."
- },
- "fellow": {
-  "pos": "n./adj.",
-  "ipa": "/ˈfeləu/",
-  "zh": "男人, 朋友, 同事；同伴的, 同事的, 同道的",
-  "en": "a member of a learned society; an informal form of address for a man",
-  "ex": "There's a fellow at the door."
- },
- "fetch": {
-  "pos": "n./v.",
-  "ipa": "/fetʃ/",
-  "zh": "取得, 拿, 诡计；接来, 取来, 售得",
-  "en": "the action of fetching; be sold for a certain price",
-  "ex": "The devil will fetch you!"
- },
- "flash": {
-  "pos": "n./v.",
-  "ipa": "/flæʃ/",
-  "zh": "闪光, 闪现, 一瞬间；反射",
-  "en": "a sudden intense burst of radiant energy; a momentary brightness",
-  "ex": "He had a flash of intuition.",
-  "forms": [
-   "flashed",
-   "flashing"
-  ]
- },
- "flicker": {
-  "pos": "n./v.",
-  "ipa": "/ˈflikə/",
-  "zh": "闪烁, 闪光, 颤动；闪动, 摇动, 扑动翅膀",
-  "en": "a momentary flash of light; North American woodpecker",
-  "ex": "He gave us all a look and a smile flickered in his eyes.",
-  "forms": [
-   "flickered"
-  ]
- },
- "fling": {
-  "pos": "n./v.",
-  "ipa": "/fliŋ/",
-  "zh": "投掷, 急冲, 嘲弄；投, 丢下, 抛弃",
-  "en": "the act of flinging; throw with force or recklessness",
-  "ex": "…about them at all, but he could not resist the opportunity to have a fling at the Levantine, and in five minutes we were in the middle of a heat…"
- },
- "flourish": {
-  "pos": "v.",
-  "ipa": "/ˈflʌriʃ/",
-  "zh": "繁荣, 茂盛, 活跃；挥舞, 夸耀",
-  "en": "a showy gesture; an ornamental embellishment in writing",
-  "ex": "She entered with a great flourish.",
-  "forms": [
-   "flourished"
-  ]
- },
- "flush": {
-  "pos": "n./adj.",
-  "ipa": "/flʌʃ/",
-  "zh": "流溢, 面红, 旺盛；丰足的, 齐平的, 满盈的",
-  "en": "a poker hand with all 5 cards in the same suit; a sudden rapid flow (as of water)",
-  "ex": "He heard the flush of a toilet.",
-  "forms": [
-   "flushed"
-  ]
- },
- "fool": {
-  "pos": "n./v.",
-  "ipa": "/fuːl/",
-  "zh": "愚人, 受骗者, 奶油拌水果；愚弄, 欺骗, 浪费",
-  "en": "a person who lacks good judgment; make a fool or dupe of",
-  "ex": "If I get a chance of easy money like that I should be all sorts of a fool not to take it.\""
- },
- "formality": {
-  "pos": "n.",
-  "ipa": "/fɒːˈmæliti/",
-  "zh": "礼节, 拘谨, 正式手续",
-  "en": "a requirement of etiquette or custom; a manner that strictly observes all forms and ceremonies",
-  "ex": "The formality of his voice made the others pay him close attention."
- },
- "fourteen": {
-  "pos": "num.",
-  "ipa": "/ˈfɒːˈtiːn/",
-  "zh": "十四, 十四个",
-  "en": "the cardinal number that is the sum of thirteen and one; being one more than thirteen",
-  "ex": "It was bad enough to share a cabin for fourteen days with anyone (I was going from San Francisco to Yokohama), but I…"
- },
- "gee": {
-  "pos": "n./int.",
-  "ipa": "/ˈdʒiː/",
-  "zh": "马, 家伙；向右, 前进, 哎呀(惊讶时所发声音)",
-  "en": "turn to the right side; give a command to a horse to turn to the right side",
-  "ex": "\"Gee, I said to myself, those are pearls all right.\""
- },
- "gesture": {
-  "pos": "n./v.",
-  "ipa": "/ˈdʒestʃə/",
-  "zh": "手势, 姿态；作手势, 作姿态",
-  "en": "motion of hands or body to emphasize or help to express a thought or feeling; the use of movements (especially of the hands) to communicate familiar or prearranged…",
-  "ex": "A gesture of defiance.",
-  "forms": [
-   "gestures"
-  ]
- },
- "hatred": {
-  "pos": "n.",
-  "ipa": "/ˈheitrid/",
-  "zh": "憎恨, 仇恨, 憎恶",
-  "en": "the emotion of intense dislike; a feeling of dislike so strong that it demands action",
-  "ex": "With rage and hatred in my heart I finished."
- },
- "headache": {
-  "pos": "n.",
-  "ipa": "/ˈhedeik/",
-  "zh": "头痛, 令人头痛之事",
-  "en": "pain in the head caused by dilation of cerebral arteries or muscle contractions or a reaction to drugs",
-  "ex": "Ramsay retired to her state-room with a headache."
- },
- "hesitate": {
-  "pos": "v.",
-  "ipa": "/ˈheziteit/",
-  "zh": "犹豫, 迟疑, 踌躇",
-  "en": "pause or hold back in uncertainty or unwillingness; interrupt temporarily an activity before continuing",
-  "ex": "Authorities hesitate to quote exact figures.",
-  "forms": [
-   "hesitated"
-  ]
- },
- "hook": {
-  "pos": "n./v.",
-  "ipa": "/huk/",
-  "zh": "钩, 钩状, 镰刀；挂...于钩上, 钩住, 引上钩",
-  "en": "a catch for locking a door; a sharp curve or crook; a shape resembling a hook",
-  "ex": "Kelada was short and of a sturdy build, clean-shaven and dark-skinned, with a fleshy, hooked nose and very large, lustrous and liquid eyes.",
-  "forms": [
-   "hooked"
-  ]
- },
- "humour": {
-  "pos": "n./v.",
-  "ipa": "/ˈhjuːmə/",
-  "zh": "幽默, 诙谐, 情绪；使满足, 迁就",
-  "en": "a characteristic (habitual or relatively temporary) state of feeling; a message whose ingenuity or verbal skill or incongruity has the power to evoke laughter",
-  "ex": "Ramsay was a very pretty little thing, with pleasant manners and a sense of humour."
- },
- "imitation": {
-  "pos": "n.",
-  "ipa": "/imiˈteiʃən/",
-  "zh": "模仿, 效法, 冒充",
-  "en": "the doctrine that representations of nature or human behavior should be accurate imitations; something copied or derived from an original",
-  "ex": "Decorated with imitation palm leaves."
- },
- "impressive": {
-  "pos": "adj.",
-  "ipa": "/imˈpresiv/",
-  "zh": "给人深刻印象的, 威严的",
-  "en": "making a strong or vivid impression; producing a strong effect",
-  "ex": "Gave an impressive performance as Othello."
- },
- "indifferent": {
-  "pos": "adj.",
-  "ipa": "/inˈdifərənt/",
-  "zh": "漠不关心的, 无重要性的, 中立的",
-  "en": "showing no care or concern in attitude or action; fairly poor to not very good",
-  "ex": "Indifferent to her plea."
- },
- "inevitably": {
-  "pos": "adv.",
-  "ipa": "/inˈevitəbli/",
-  "zh": "不可避免地",
-  "en": "in such a manner as could not be otherwise",
-  "ex": "…cunning Japanese were making, and the doctor remarked that they must inevitably diminish the value of real ones."
- },
- "inspection": {
-  "pos": "n.",
-  "ipa": "/inˈspekʃən/",
-  "zh": "检验, 检查, 视察",
-  "en": "a formal or official examination",
-  "ex": "We had to wait for the inspection before we could use the elevator."
- },
- "know-all": {
-  "pos": "n.",
-  "ipa": "/ˈnəj ɔːl/",
-  "zh": "自以为无所不知的人, 自称无所不知的人, 知识里手",
-  "en": "someone who thinks he knows everything and refuses to accept advice or information from others",
-  "ex": "Know-All, even to his face."
- },
- "kobe": {
-  "pos": "n.",
-  "ipa": "/ˈkəubi/",
-  "zh": "神户（日本本州岛西南岸港市）",
-  "en": "a port city in Japan on Osaka Bay in southern Honshu; was damaged by an earthquake in 1995",
-  "ex": "Ramsay was in the American Consular Service, and was stationed at Kobe."
- },
- "label": {
-  "pos": "n./v.",
-  "ipa": "/ˈleibl/",
-  "zh": "标签, 称号, 商标；贴标签于, 标注",
-  "en": "a brief description given for purposes of identification; trade name of a company that produces musical recordings",
-  "ex": "The label Modern is applied to many different kinds of architecture.",
-  "forms": [
-   "labels"
-  ]
- },
- "lazy": {
-  "pos": "adj./v.",
-  "ipa": "/ˈleizi/",
-  "zh": "懒惰的, 怠惰的, 缓慢的；懒散",
-  "en": "moving slowly and gently",
-  "ex": "Too lazy to wash the dishes."
- },
- "levantine": {
-  "pos": "adj./n.",
-  "ipa": "/ˈlevəntain/",
-  "zh": "地中海东部的, 地中海东部人的；地中海东部人",
-  "en": "a native or inhabitant of the Levant; of or relating to the Levant or its inhabitants",
-  "ex": "Kelada and resented bitterly the Levantine's cocksureness.",
-  "forms": [
-   "levantine's"
-  ]
- },
- "liner": {
-  "pos": "n.",
-  "ipa": "/ˈlainə/",
-  "zh": "班机, 划线者, 定期船",
-  "en": "a hit that flies straight out from the batter; a piece of cloth that is used as the inside surface of a garment",
-  "ex": "The batter hit a liner to the shortstop.",
-  "forms": [
-   "liners"
-  ]
- },
- "liquid": {
-  "pos": "n./adj.",
-  "ipa": "/ˈlikwid/",
-  "zh": "液体, 流体, 流音；液体的, 透明的, 明亮的",
-  "en": "a substance that is liquid at room temperature and pressure; the state in which a substance exhibits a characteristic readiness to flow with little or no tendency to…",
-  "ex": "Sorrow made the eyes of many grow liquid."
- },
- "liquor": {
-  "pos": "n./v.",
-  "ipa": "/ˈlikə/",
-  "zh": "酒, 液体, 汁；浸水",
-  "en": "an alcoholic beverage that is distilled rather than fermented; a liquid substance that is a solution (or emulsion or suspension) used or obtained in an industrial process",
-  "ex": "\"Well, there are plenty more where that came from, and if you've got any friends on board, you tell them you've got a pal who's got all the liquor in the world.\""
- },
- "loose": {
-  "pos": "n./adj.",
-  "ipa": "/luːs/",
-  "zh": "发射, 放任, 放纵；宽松的, 松的, 宽的",
-  "en": "not compact or dense in structure or arrangement; not in the possession or control of any player",
-  "ex": "Loose terrible plagues upon humanity."
- },
- "luck": {
-  "pos": "n./v.",
-  "ipa": "/lʌk/",
-  "zh": "运气, 幸运, 好运；靠好运成功",
-  "en": "an unknown and unpredictable phenomenon that causes an event to result one way rather than another; an unknown and unpredictable phenomenon that leads to a favorable…",
-  "ex": "The luck of the Irish."
- },
- "luggage": {
-  "pos": "n.",
-  "ipa": "/ˈlʌgidʒ/",
-  "zh": "行李, 皮箱",
-  "en": "cases used to carry belongings when traveling",
-  "ex": "Kelada's luggage already below."
- },
- "martini": {
-  "pos": "n.",
-  "ipa": "/mɑːˈtiːni/",
-  "zh": "马提尼（一种鸡尾酒, 等于Martini）",
-  "en": "a cocktail made of gin (or vodka) with dry vermouth",
-  "ex": "\"Whisky and soda or a dry Martini, you have only to say the word.\""
- },
- "mercy": {
-  "pos": "n.",
-  "ipa": "/ˈməːsi/",
-  "zh": "仁慈, 宽恕, 慈悲",
-  "en": "something for which to be thankful; alleviation of distress; showing great kindness toward the distressed",
-  "ex": "It was a mercy we got out alive."
- },
- "modest": {
-  "pos": "adj.",
-  "ipa": "/ˈmɒdist/",
-  "zh": "谦逊的, 羞怯的, 端庄的",
-  "en": "marked by simplicity; having a humble opinion of yourself; not large but sufficient in size or amount",
-  "ex": "A modest man of the people."
- },
- "nowadays": {
-  "pos": "n./adv.",
-  "ipa": "/ˈnauədeiz/",
-  "zh": "现在, 现时, 当今；时下, 现今",
-  "en": "in these times",
-  "ex": "It is solely by their language that the upper classes nowadays are distinguished."
- },
- "oriental": {
-  "pos": "n./adj.",
-  "ipa": "/ɒːriˈentl/",
-  "zh": "东方人, 亚洲人；东方诸国的, 亚洲的, 东方的",
-  "en": "a member of an Oriental race; the term is regarded as offensive by Asians (especially by Asian Americans); denoting or characteristic of countries of Asia",
-  "ex": "Kelada flashed an oriental smile at me."
- },
- "pal": {
-  "pos": "n./v.",
-  "ipa": "/pæl/",
-  "zh": "朋友, 伙伴, 同志；交友, 结伴",
-  "en": "become friends; act friendly towards",
-  "ex": "\"Well, there are plenty more where that came from, and if you've got any friends on board, you tell them you've got a pal who's got all the liquor in the world.\""
- },
- "passport": {
-  "pos": "n.",
-  "ipa": "/ˈpæspɒːt/",
-  "zh": "护照, 手段, 通行证",
-  "en": "a document issued by a country to a citizen allowing that person to travel abroad and re-enter the home country",
-  "ex": "His wealth was not a passport into the exclusive circles of society."
- },
- "patience": {
-  "pos": "n.",
-  "ipa": "/ˈpeiʃəns/",
-  "zh": "耐性, 忍耐",
-  "en": "good-natured tolerance of delay or incompetence",
-  "ex": "I called for a pack of cards and began to play patience."
+  "ipa": "/dɪsˈmeɪ/",
+  "zh": "沮丧；惊愕",
+  "en": "a feeling of unhappiness and disappointment when something is not as you hoped",
+  "ex": "To his dismay, the concert was cancelled at the last minute."
  },
  "patron": {
   "pos": "n.",
-  "ipa": "/ˈpeitrən/",
-  "zh": "赞助人, 顾客, 保护人",
-  "en": "a regular customer; the proprietor of an inn",
-  "ex": "He had unpacked his toilet things, and I observed that he was a patron of the excellent Monsieur Coty; for I saw on the washing-stand his scent, his hair-wash and his brilliantine."
+  "ipa": "/ˈpeɪtrən/",
+  "zh": "主顾；老顾客",
+  "en": "a regular customer of a shop or maker",
+  "ex": "The little bookshop has been a favourite patron stop for generations of readers."
  },
- "pearl": {
-  "pos": "n./v.",
-  "ipa": "/pəːl/",
-  "zh": "珍珠, 珠灰色, 杰出者；用珍珠镶, 使成珠状",
-  "en": "a smooth lustrous round structure inside the shell of a clam or oyster; much valued as a jewel; gather pearls, from oysters in the ocean",
-  "ex": "One evening at dinner the conversation by chance drifted to the subject of pearls.",
-  "forms": [
-   "pearls"
-  ]
+ "brilliantine": {
+  "pos": "n.",
+  "ipa": "/ˈbrɪljəntiːn/",
+  "zh": "润发油",
+  "en": "an oily substance used to make hair shiny and keep it in place",
+  "ex": "The barber smoothed brilliantine through his hair before the photograph."
  },
- "pleasant": {
-  "pos": "adj.",
-  "ipa": "/ˈpleznt/",
-  "zh": "愉快的, 可爱的, 活泼的",
-  "en": "affording pleasure; being in harmony with your taste or likings; having pleasing manners or behavior",
-  "ex": "We had a pleasant evening together."
+ "monogram": {
+  "pos": "n.",
+  "ipa": "/ˈmɒnəɡræm/",
+  "zh": "字母组合图案",
+  "en": "a design made from someone's initials",
+  "ex": "Her handkerchiefs were embroidered with a neat monogram."
  },
- "pocket-book": {
-  "zh": "小笔记簿",
-  "en": "pocket-sized paperback book",
-  "ex": "He took out his pocket-book and from it a hundred-dollar bill."
+ "patience": {
+  "pos": "n.",
+  "ipa": "/ˈpeɪʃns/",
+  "zh": "单人纸牌游戏",
+  "en": "a card game for one player",
+  "ex": "He spent the rainy afternoon playing patience by the window."
  },
- "rage": {
-  "pos": "n./v.",
-  "ipa": "/reidʒ/",
-  "zh": "愤怒, 情绪激动, 狂暴；大怒, 狂吹, 流行",
-  "en": "a state of extreme anger; something that is desired intensely",
-  "ex": "His face turned red with rage."
- },
- "remark": {
-  "pos": "n./v.",
-  "ipa": "/riˈmɑːk/",
-  "zh": "评论, 注意；谈论",
-  "en": "a statement that expresses a personal opinion or belief or adds information; explicit notice",
-  "ex": "It passed without remark.",
-  "forms": [
-   "remarked"
-  ]
- },
- "resent": {
-  "pos": "v.",
-  "ipa": "/riˈzent/",
-  "zh": "愤恨, 憎恶, 怨恨",
-  "en": "feel bitter or indignant about",
-  "ex": "Kelada and resented bitterly the Levantine's cocksureness.",
-  "forms": [
-   "resented"
-  ]
- },
- "resist": {
-  "pos": "v./n.",
-  "ipa": "/riˈzist/",
-  "zh": "抵抗, 耐得住, 抵制；防染材料",
-  "en": "stand up or offer resistance to somebody or something; withstand the force of something",
-  "ex": "…not believe Ramsay knew anything about them at all, but he could not resist the opportunity to have a fling at the Levantine, and in five minutes…"
- },
- "resume": {
-  "pos": "v.",
-  "ipa": "/riˈzjuːm/",
-  "zh": "重新开始, 取回, 恢复；再开始",
-  "en": "take up or begin anew; return to a previous location or condition",
-  "ex": "He was on his way back to resume his post, having been on a flying visit to New York to fetch his wife who had been spending a year at home."
- },
- "retire": {
-  "pos": "n./v.",
-  "ipa": "/riˈtaiə/",
-  "zh": "隐居；引退, 退役, 退休",
-  "en": "go into retirement; stop performing one's work or withdraw from one's position; withdraw from active participation",
-  "ex": "He retired at age 68.",
-  "forms": [
-   "retired"
-  ]
- },
- "scarcely": {
+ "tactlessly": {
   "pos": "adv.",
-  "ipa": "/ˈskɑːsli/",
-  "zh": "简直不, 一定不, 仅仅",
-  "en": "only a very short time before; almost not",
-  "ex": "They scarcely ever used the emergency generator."
+  "ipa": "/ˈtæktləsli/",
+  "zh": "不得体地；不圆滑地",
+  "en": "in a way that risks upsetting people",
+  "ex": "He tactlessly asked why she had left her previous job."
  },
- "scent": {
-  "pos": "n./v.",
-  "ipa": "/sent/",
-  "zh": "气味, 香味, 香水；闻出, 嗅, 发觉",
-  "en": "an odor left in passing by which a person or animal can be traced; catch the scent of; get wind of",
-  "ex": "He had unpacked his toilet things, and I observed that he was a patron of the excellent Monsieur Coty; for I saw on the washing-stand his scent, his hair-wash and his brilliantine."
+ "to the backbone": {
+  "pos": "phr.",
+  "ipa": "/tə ðə ˈbækbəʊn/",
+  "zh": "彻头彻尾；骨子里",
+  "en": "completely, in every part of one's character",
+  "ex": "She is a countrywoman to the backbone and misses the hills whenever she travels."
  },
- "scrape": {
-  "pos": "n./v.",
-  "ipa": "/skreip/",
-  "zh": "刮, 擦, 挖；刮掉, 擦掉, 刮出刺耳声",
-  "en": "a harsh noise made by scraping; a deep bow with the foot drawn backwards (indicating excessive humility)",
-  "ex": "The scrape of violin bows distracted her.",
-  "forms": [
-   "scraping"
-  ]
- },
- "scrub": {
-  "pos": "n./v.",
-  "ipa": "/skrʌb/",
-  "zh": "用力擦洗, 矮树, 矮人；擦掉, 摩擦",
-  "en": "dense vegetation consisting of stunted trees or bushes; the act of cleaning a surface by rubbing it with a brush and soap and water",
-  "ex": "We had to scrub our vacation plans."
- },
- "seize": {
-  "pos": "v.",
-  "ipa": "/siːz/",
-  "zh": "抓住, 逮捕, 俘获；突然抓住, 利用",
-  "en": "take hold of; grab; take or capture by force",
-  "ex": "The army seized the town.",
-  "forms": [
-   "seized"
-  ]
- },
- "shave": {
-  "pos": "n./v.",
-  "ipa": "/ʃeiv/",
-  "zh": "修面, 刮胡子, 幸免；剃, 修剪, 掠过",
-  "en": "the act of removing hair with a razor; remove body hair with a razor",
-  "ex": "Next morning I got up and began to shave."
- },
- "shine": {
-  "pos": "n./v.",
-  "ipa": "/ʃain/",
-  "zh": "光泽, 阳光；使发光",
-  "en": "emit light; be bright, as of the sun or a light; be distinguished or eminent",
-  "ex": "The sun shone bright that day.",
-  "forms": [
-   "shone"
-  ]
- },
- "sink": {
-  "pos": "n./v.",
-  "ipa": "/siŋk/",
-  "zh": "藏垢的场所, 沟渠, 污水槽；下沉, 沉没, 下陷",
-  "en": "plumbing fixture consisting of a water basin fixed to a wall or floor and having a drainpipe; a process that acts to absorb or remove energy or a substance from a system",
-  "ex": "He sank to his knees.",
-  "forms": [
-   "sank"
-  ]
- },
- "slam": {
-  "pos": "n./v.",
-  "ipa": "/slæm/",
-  "zh": "砰然声, 猛然, 猛烈的抨击；猛然关上, 砰地关上, 猛烈抨击",
-  "en": "winning all or all but one of the tricks in bridge; the noise made by the forceful impact of two objects",
-  "ex": "He slammed the door shut.",
-  "forms": [
-   "slammed"
-  ]
- },
- "sleek": {
-  "pos": "adj./v.",
-  "ipa": "/sliːk/",
-  "zh": "光滑的, 油嘴滑舌的, 线条明快的；使光滑, 掩盖",
-  "en": "well-groomed and neatly tailored; especially too well-groomed",
-  "ex": "Sleek figures in expensive clothes."
- },
- "smoke": {
-  "pos": "n./v.",
-  "ipa": "/sməuk/",
-  "zh": "烟, 雾气, 烟熏剂；吸烟, 冒烟, 弥漫",
-  "en": "a cloud of fine particles suspended in a gas; a hot vapor containing fine particles of carbon being produced by combustion",
-  "ex": "It was just smoke and mirrors.",
-  "forms": [
-   "smoking"
-  ]
- },
- "smooth": {
-  "pos": "adj./v.",
-  "ipa": "/smuːð/",
-  "zh": "平滑的, 平稳的, 流畅的；使光滑, 烫平, 使平和",
-  "en": "make smooth or smoother, as if by rubbing; free from obstructions",
-  "ex": "Water as smooth as a mirror."
- },
- "soda": {
-  "pos": "n.",
-  "ipa": "/ˈsəudə/",
-  "zh": "苏打, 碳酸水",
-  "en": "a sodium salt of carbonic acid; used in making soap powders and glass and paper; a sweet drink containing carbonated water and flavoring",
-  "ex": "\"Whisky and soda or a dry Martini, you have only to say the word.\""
- },
- "steward": {
-  "pos": "n.",
-  "ipa": "/ˈstjuːwəd/",
-  "zh": "管理人, 招待员, 管家",
-  "en": "someone who manages property or other affairs for someone else; the ship's officer who is in charge of provisions and dining arrangements",
-  "ex": "I chose the Martini, and calling the steward he ordered a tumbler of ice and a couple of glasses."
+ "airily": {
+  "pos": "adv.",
+  "ipa": "/ˈeərəli/",
+  "zh": "轻快地；漫不经心地",
+  "en": "in a light, casual way that shows little worry",
+  "ex": "He waved airily at the queue and walked straight to the counter."
  },
  "sturdy": {
   "pos": "adj.",
-  "ipa": "/ˈstəːdi/",
-  "zh": "强健的, 健全的",
-  "en": "substantially made or constructed",
-  "ex": "Kelada was short and of a sturdy build, clean-shaven and dark-skinned, with a fleshy, hooked nose and very large, lustrous and liquid eyes."
+  "ipa": "/ˈstɜːdi/",
+  "zh": "结实的；强健的",
+  "en": "strongly built and solid",
+  "ex": "The sturdy wooden table has survived three moves without a scratch."
  },
- "suitcase": {
+ "lustrous": {
+  "pos": "adj.",
+  "ipa": "/ˈlʌstrəs/",
+  "zh": "有光泽的；光亮的",
+  "en": "softly shining, as if polished",
+  "ex": "The cat's lustrous coat gleamed in the lamplight."
+ },
+ "sleek": {
+  "pos": "adj.",
+  "ipa": "/sliːk/",
+  "zh": "光滑柔顺的",
+  "en": "smooth, shiny and neat",
+  "ex": "Her sleek black hair was tied back with a red ribbon."
+ },
+ "exuberant": {
+  "pos": "adj.",
+  "ipa": "/ɪɡˈzjuːbərənt/",
+  "zh": "热情洋溢的；生气勃勃的",
+  "en": "full of lively energy and enthusiasm",
+  "ex": "The exuberant crowd cheered as the team ran onto the field."
+ },
+ "prohibition": {
   "pos": "n.",
-  "ipa": "/ˈsjuːtkeis/",
-  "zh": "手提箱",
-  "en": "a portable rectangular container for carrying clothes",
-  "ex": "I did not like the look of it; there were too many labels on the suitcases, and the wardrobe trunk was too big.",
-  "forms": [
-   "suitcases"
-  ]
+  "ipa": "/ˌprəʊhɪˈbɪʃn/",
+  "zh": "禁酒令",
+  "en": "an official ban on making and selling alcohol",
+  "ex": "The old saloon closed when prohibition came into effect."
  },
- "suspicion": {
+ "bone-dry": {
+  "pos": "adj.",
+  "ipa": "/ˌbəʊn ˈdraɪ/",
+  "zh": "一滴酒也没有的",
+  "en": "completely without alcohol",
+  "ex": "The guests were disappointed to find the bar bone-dry."
+ },
+ "put on airs": {
+  "pos": "phr.",
+  "ipa": "/pʊt ɒn eəz/",
+  "zh": "摆架子",
+  "en": "behave as if one is better than other people",
+  "ex": "He never put on airs despite his family's wealth."
+ },
+ "seemly": {
+  "pos": "adj.",
+  "ipa": "/ˈsiːmli/",
+  "zh": "得体的",
+  "en": "polite and suitable in a situation",
+  "ex": "It is not seemly to shout in a library."
+ },
+ "knave": {
   "pos": "n.",
-  "ipa": "/səˈspiʃən/",
-  "zh": "怀疑, 觉察, 嫌疑",
-  "en": "the state of being suspected; being of a suspicious nature",
-  "ex": "He tried to shield me from suspicion."
+  "ipa": "/neɪv/",
+  "zh": "（纸牌中的）杰克",
+  "en": "the jack in a pack of cards",
+  "ex": "He laid the knave of hearts on the table."
  },
- "sweep": {
-  "pos": "n./v.",
-  "ipa": "/swiːp/",
-  "zh": "扫除, 打扫, 肃清；掸去, 猛拉, 扫荡",
-  "en": "a wide scope; a long oar used in an open boat",
-  "ex": "The sweep of the plains.",
-  "forms": [
-   "sweeps"
-  ]
- },
- "terrify": {
+ "snub": {
   "pos": "v.",
-  "ipa": "/ˈterifai/",
-  "zh": "使恐惧, 恐吓",
-  "en": "fill with terror; frighten greatly",
-  "ex": "The terrified horse bolted.",
-  "forms": [
-   "terrified"
-  ]
+  "ipa": "/snʌb/",
+  "zh": "冷落；怠慢",
+  "en": "deliberately ignore someone to show you do not like them",
+  "ex": "She snubbed the reporter's question with a cold look."
  },
- "tight": {
-  "pos": "adj./adv.",
-  "ipa": "/tait/",
-  "zh": "紧的, 密封的, 吝啬的；紧紧地",
-  "en": "closely constrained or constricted or constricting; set so close together as to be invulnerable to penetration",
-  "ex": "A tight feeling in his chest."
- },
- "till": {
-  "pos": "prep./conj.",
-  "ipa": "/til/",
-  "zh": "直到, 在...以前, 迄；直到...为止",
-  "en": "unstratified soil deposited by a glacier; consists of sand and clay and gravel and boulders mixed together; work land as by ploughing, harrowing, and manuring, in…",
-  "ex": "He would not drop a subject, however unimportant, till he had brought you round to his way of thinking."
- },
- "toilet": {
-  "pos": "n./v.",
-  "ipa": "/ˈtɒilit/",
-  "zh": "厕所, 梳妆；打扮, 上厕所",
-  "en": "a room or building equipped with one or more toilets; a plumbing fixture for defecation and urination",
-  "ex": "Pensions are in the toilet."
- },
- "tremble": {
-  "pos": "n./v.",
-  "ipa": "/ˈtrembl/",
-  "zh": "战栗, 颤抖；忧虑, 摇晃",
-  "en": "a reflex motion caused by cold or fear or excitement; move or jerk quickly and involuntarily up and down or sideways",
-  "ex": "His hands were trembling when he signed the document.",
-  "forms": [
-   "trembling"
-  ]
- },
- "trick": {
-  "pos": "n./v.",
-  "ipa": "/trik/",
-  "zh": "诡计, 欺诈, 谋略；愚弄, 欺骗, 装饰",
-  "en": "a cunning or deceitful action or device; a period of work or duty",
-  "ex": "He played a trick on me.",
-  "forms": [
-   "tricks"
-  ]
- },
- "triumph": {
-  "pos": "n./v.",
-  "ipa": "/ˈtraiəmf/",
-  "zh": "凯旋, 胜利, 欢欣；得胜, 成功",
-  "en": "the exultation of victory",
-  "ex": "The agreement was a triumph for common sense."
- },
- "trunk": {
-  "pos": "n./v.",
-  "ipa": "/trʌŋk/",
-  "zh": "树干, 干线, 躯干；把...放入旅行箱内",
-  "en": "the main stem of a tree; usually covered with bark; the bole is usually the part that is commercially useful for lumber; luggage consisting of a large strong case used…",
-  "ex": "He put his golf bag in the trunk."
- },
- "undo": {
-  "pos": "v.",
-  "ipa": "/ʌnˈduː/",
-  "zh": "解开, 取消, 破坏；松开",
-  "en": "cancel, annul, or reverse an action or its effect; cause the ruin or downfall of",
-  "ex": "I wish I could undo my actions."
- },
- "unfortunate": {
-  "pos": "adj.",
-  "ipa": "/ʌnˈfɒːtʃənit/",
-  "zh": "不幸的, 不合适的, 不吉利的",
-  "en": "not favored by fortune; marked or accompanied by or resulting in ill fortune; unsuitable or regrettable",
-  "ex": "An unfortunate turn of events."
- },
- "vaguely": {
-  "pos": "adv.",
-  "ipa": "/ˈveigli/",
-  "zh": "含糊地, 暧昧地",
-  "en": "in a vague way",
-  "ex": "He looked vaguely familiar."
- },
- "vehement": {
-  "pos": "adj.",
-  "ipa": "/ˈviːimənt/",
-  "zh": "热烈的, 激烈的",
-  "en": "characterized by great force or energy",
-  "ex": "Vehement deluges of rain."
- },
- "voluble": {
-  "pos": "adj.",
-  "ipa": "/ˈvɒljubl/",
-  "zh": "流利的, 健谈的, 易旋转的",
-  "en": "marked by a ready flow of speech",
-  "ex": "She is an extremely voluble young woman who engages in soliloquies not conversations."
- },
- "wardrobe": {
+ "good mixer": {
   "pos": "n.",
-  "ipa": "/ˈwɒːdrəub/",
-  "zh": "衣橱, 衣室, 全部衣服",
-  "en": "a tall piece of furniture that provides storage space for clothes; has a door and rails or hooks for hanging clothes; collection of clothing belonging to one person",
-  "ex": "I did not like the look of it; there were too many labels on the suitcases, and the wardrobe trunk was too big."
+  "ipa": "/ˌɡʊd ˈmɪksə/",
+  "zh": "善于交际的人",
+  "en": "a person who gets along easily with others",
+  "ex": "Being a good mixer helped him settle into the new office quickly."
  },
- "whisky": {
+ "at his mercy": {
+  "pos": "phr.",
+  "ipa": "/ət ɪz ˈmɜːsi/",
+  "zh": "任凭……摆布",
+  "en": "completely in someone's power",
+  "ex": "With the keys in the stranger's hand, the travellers were at his mercy."
+ },
+ "loquacious": {
+  "pos": "adj.",
+  "ipa": "/ləˈkweɪʃəs/",
+  "zh": "健谈的；多话的",
+  "en": "talking a great deal",
+  "ex": "The loquacious barber told stories throughout the haircut."
+ },
+ "affront": {
   "pos": "n.",
-  "ipa": "/ˈhwiski/",
-  "zh": "威士忌酒, 轻便马车",
-  "en": "a liquor made from fermented mash of grain",
-  "ex": "\"Whisky and soda or a dry Martini, you have only to say the word.\""
+  "ipa": "/əˈfrʌnt/",
+  "zh": "冒犯；侮辱",
+  "en": "a remark or action that insults someone",
+  "ex": "Leaving before the speech was seen as an affront to the host."
+ },
+ "overweening": {
+  "pos": "adj.",
+  "ipa": "/ˌəʊvəˈwiːnɪŋ/",
+  "zh": "过分自负的",
+  "en": "showing too much pride and confidence",
+  "ex": "His overweening ambition made him unpopular with his teammates."
+ },
+ "cocksureness": {
+  "pos": "n.",
+  "ipa": "/ˌkɒkˈʃʊənəs/",
+  "zh": "自以为是；过分自信",
+  "en": "the state of being far too sure of oneself",
+  "ex": "Her cocksureness vanished when the experiment failed."
+ },
+ "acrimonious": {
+  "pos": "adj.",
+  "ipa": "/ˌækrɪˈməʊniəs/",
+  "zh": "尖刻的；激烈的",
+  "en": "full of bitter anger and sharp words",
+  "ex": "The meeting ended in an acrimonious dispute over the budget."
+ },
+ "interminable": {
+  "pos": "adj.",
+  "ipa": "/ɪnˈtɜːmɪnəbl/",
+  "zh": "没完没了的",
+  "en": "seeming endless and boring",
+  "ex": "The interminable wait at the airport exhausted everyone."
+ },
+ "demeanour": {
+  "pos": "n.",
+  "ipa": "/dɪˈmiːnə/",
+  "zh": "举止；风度",
+  "en": "the way a person behaves and looks",
+  "ex": "Her calm demeanour reassured the frightened child."
+ },
+ "deprecating": {
+  "pos": "adj.",
+  "ipa": "/ˈdeprəkeɪtɪŋ/",
+  "zh": "不以为然的；婉转劝阻的",
+  "en": "expressing mild disapproval or modesty",
+  "ex": "He gave a deprecating smile when praised for the rescue."
+ },
+ "swarthy": {
+  "pos": "adj.",
+  "ipa": "/ˈswɔːði/",
+  "zh": "肤色黝黑的",
+  "en": "dark-skinned",
+  "ex": "The swarthy fisherman squinted against the bright sun."
+ },
+ "chaff": {
+  "pos": "n.",
+  "ipa": "/tʃɑːf/",
+  "zh": "善意的戏弄；打趣",
+  "en": "good-natured teasing",
+  "ex": "The new apprentice took the chaff from his colleagues in good spirit."
+ },
+ "caught out": {
+  "pos": "phr.",
+  "ipa": "/kɔːt aʊt/",
+  "zh": "被抓个正着；露馅",
+  "en": "shown to be wrong or dishonest",
+  "ex": "The salesman was caught out when the figures did not add up."
  }
 }
