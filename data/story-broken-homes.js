@@ -162,1668 +162,772 @@
   "He nodded vaguely, not listening to her. He was trying to make the world a better place, he said. \"For kids like that, Mrs Malby. Victims of broken homes.\""
  ],
  "glossary": {
-  "allowance": {
-   "pos": "n./v.",
-   "ipa": "/əˈlauəns/",
-   "zh": "津贴, 零用钱, 限额；定量供应",
-   "en": "an amount allowed or granted (as during a given period); a sum granted as reimbursement for expenses",
-   "ex": "An allowance for profit.",
-   "forms": [
-    "allowances"
-   ],
-   "display": "allowance"
+  "all's well that ends well": {
+   "pos": "proverb",
+   "ipa": "/ɔːlz ˈwel ðət endz ˈwel/",
+   "zh": "结局好，一切都好；只要结果圆满，过程便可不计较",
+   "en": "used to say a difficult experience is acceptable if the final result is good",
+   "ex": "The trip had been chaotic, but all's well that ends well.",
+   "display": "all's well that ends well"
   },
-  "awful": {
-   "pos": "adj.",
-   "ipa": "/ˈɒːful/",
-   "zh": "可怕的, 庄严的, 虔敬的",
-   "en": "causing fear or dread or terror",
-   "ex": "Awful worshippers with bowed heads.",
-   "display": "awful"
-  },
-  "badge": {
+  "anathema": {
    "pos": "n.",
-   "ipa": "/bædʒ/",
-   "zh": "徽章, 标记",
-   "en": "an emblem (a small piece of plastic or cloth or metal) that signifies your status (rank or membership or affiliation etc.); any feature that is regarded as a sign of…",
-   "ex": "They checked everyone's badge before letting them in.",
-   "forms": [
-    "badges"
-   ],
-   "display": "badge"
+   "ipa": "/əˈnæθəmə/",
+   "zh": "极力厌恶之物；大忌",
+   "en": "something a person strongly dislikes or rejects",
+   "ex": "For my cousin, small talk is anathema.",
+   "display": "anathema"
   },
-  "basket": {
-   "pos": "n./v.",
-   "ipa": "/ˈbɑːskit/",
-   "zh": "篮, 篮子；装入篮",
-   "en": "a container that is usually woven and has handles; the quantity contained in a basket",
-   "ex": "People came out of the greengrocer's with leeks and cabbages in baskets, some carrying paper bags.",
-   "forms": [
-    "baskets"
-   ],
-   "display": "basket"
+  "as warm as toast": {
+   "pos": "phrase",
+   "ipa": "/əz ˈwɔːm əz təʊst/",
+   "zh": "暖烘烘的；舒适地温暖",
+   "en": "comfortably warm",
+   "ex": "After the hike, the tent felt as warm as toast.",
+   "display": "as warm as toast"
   },
-  "bath": {
-   "pos": "n.",
-   "ipa": "/bæθ.bɑːθ/",
-   "zh": "沐浴, 浴室",
-   "en": "a vessel containing liquid in which something is immersed (as to process it or to maintain it at a constant temperature or to lubricate it); you soak and wash your…",
-   "ex": "He has a good bath every morning.",
-   "display": "bath"
-  },
-  "bathroom": {
-   "pos": "n.",
-   "ipa": "/ˈbɑːθruːm/",
-   "zh": "浴室, 厕所",
-   "en": "a room (as in a residence) containing a bathtub or shower and usually a washbasin and toilet",
-   "ex": "Not wishing to return to the kitchen herself, she ran the hot tap in the bathroom on to the sponge-cloth she kept for cleaning the bath.",
-   "display": "bathroom"
-  },
-  "bay": {
-   "pos": "n./v.",
-   "ipa": "/bei/",
-   "zh": "海湾, 狗吠声, 月桂；吠, 使走投无路",
-   "en": "an indentation of a shoreline larger than a cove but smaller than a gulf; the sound of a hound on the scent",
-   "ex": "He opened the bomb bay.",
-   "display": "bay"
-  },
-  "behave": {
+  "assess": {
    "pos": "v.",
-   "ipa": "/biˈheiv/",
-   "zh": "举止端正, 行为规矩；检点(自己的)行为, 使表现好",
-   "en": "behave in a certain manner; behave well or properly",
-   "ex": "Don't behave like a fool.",
-   "display": "behave"
+   "ipa": "/əˈses/",
+   "zh": "评估；判断",
+   "en": "to consider something carefully and judge its quality or condition",
+   "ex": "The engineers assessed the bridge before reopening it.",
+   "display": "assess"
   },
-  "bicycle": {
-   "pos": "n.",
-   "ipa": "/ˈbaisikl/",
-   "zh": "自行车",
-   "en": "a wheeled vehicle that has two wheels and is moved by foot pedals; ride a bicycle",
-   "ex": "In Agnes Street people passed by on bicycles, girls from the polish factory returning home to lunch, men from the brickworks.",
-   "forms": [
-    "bicycles"
-   ],
-   "display": "bicycle"
-  },
-  "birch": {
-   "pos": "n.",
-   "ipa": "/bəːtʃ/",
-   "zh": "桦树, 桦木, 桦条",
-   "en": "hard close-grained wood of any of various birch trees; used especially in furniture and interior finishes and plywood; any betulaceous tree or shrub of the genus…",
-   "ex": "My father never spared the birch.",
-   "forms": [
-    "birched"
-   ],
-   "display": "birch"
-  },
-  "biscuit": {
-   "pos": "n.",
-   "ipa": "/ˈbiskit/",
-   "zh": "饼干",
-   "en": "small round bread leavened with baking-powder or soda",
-   "ex": "He sipped the instant coffee she'd made for him and nibbled the edge of a pink wafer biscuit.",
-   "display": "biscuit"
-  },
-  "black-and-white": {
+  "beaky-faced": {
    "pos": "adj.",
-   "ipa": "/ˈblækənˈhwait/",
-   "zh": "白纸黑字的, 黑白混合的",
-   "en": "lacking hue or shades of grey; part white and part black; not having or not capable of producing colors",
-   "ex": "Some had spilt from the tin on to the black-and-white vinyl of the floor and had been walked through.",
-   "display": "black-and-white"
+   "ipa": "/ˌbiːki ˈfeɪst/",
+   "zh": "尖嘴脸的；鼻子突出、面容像鸟喙的",
+   "en": "having a prominent, pointed nose or a face suggestive of a beak",
+   "ex": "The beaky-faced detective peered over his spectacles.",
+   "display": "beaky-faced"
   },
-  "blanket": {
-   "pos": "n./v.",
-   "ipa": "/ˈblæŋkit/",
-   "zh": "毛毯, 毯子；掩盖, 覆盖",
-   "en": "bedding that keeps a person warm in bed; anything that covers",
-   "ex": "There was a blanket of snow.",
-   "forms": [
-    "blankets"
-   ],
-   "display": "blanket"
+  "beadily": {
+   "pos": "adv.",
+   "ipa": "/ˈbiːdɪli/",
+   "zh": "目光圆睁而警觉地",
+   "en": "in a watchful, intent way, with small bright eyes",
+   "ex": "The cat watched beadily from the top of the cupboard.",
+   "display": "beadily"
   },
   "blare": {
-   "pos": "n./v.",
+   "pos": "v.",
    "ipa": "/bleə/",
-   "zh": "巨响, 吼叫声, 光泽；高声鸣叫, 大叫",
-   "en": "a loud harsh or strident noise",
-   "ex": "All the time the transistor continued to blare, a voice inexpertly singing, a tuneless twanging.",
+   "zh": "刺耳地大声播放；轰鸣",
+   "en": "to make or play a loud, harsh sound",
+   "ex": "A siren blared outside the station.",
    "display": "blare"
   },
   "bloke": {
    "pos": "n.",
-   "ipa": "/bləuk/",
-   "zh": "小子, 家伙",
-   "en": "a boy or man",
-   "ex": "\"Did a bloke from the Comp come in to see you, Mrs Wheeler?",
+   "ipa": "/bləʊk/",
+   "zh": "男人；家伙（英式非正式）",
+   "en": "an ordinary man; an informal British word",
+   "ex": "A bloke at the corner shop offered us directions.",
    "display": "bloke"
   },
-  "blond": {
-   "pos": "adj./n.",
-   "ipa": "/blɒnd/",
-   "zh": "金发的；白肤碧眼金发的人",
-   "en": "a person with fair skin and hair; a light grayish yellow to near white",
-   "ex": "\"Hi,\" a boy with long blond hair said to her on the Tuesday morning.",
-   "display": "blond"
-  },
-  "bloom": {
-   "pos": "n./v.",
-   "ipa": "/bluːm/",
-   "zh": "花, 开花, 青春；焕发青春, 茂盛",
-   "en": "the best time of youth; a rosy color (especially in the cheeks) taken as a sign of good health",
-   "ex": "You will stop all bloom if you let the flowers go to seed.",
-   "forms": [
-    "blooming"
-   ],
-   "display": "bloom"
-  },
-  "brush": {
-   "pos": "n./v.",
-   "ipa": "/brʌʃ/",
-   "zh": "刷子, 毛笔, 争吵；刷",
-   "en": "a dense growth of bushes; an implement that has hairs or bristles firmly set into a handle",
-   "ex": "Paint and brushes were expensive, she pointed out.",
-   "forms": [
-    "brushes"
-   ],
-   "display": "brush"
-  },
-  "budgerigar": {
-   "pos": "n.",
-   "ipa": "/ˈbʌdʒəri^ɑː/",
-   "zh": "虎皮鹦鹉",
-   "en": "small Australian parakeet usually light green with black and yellow markings in the wild but bred in many colors",
-   "ex": "He remarked on her two budgerigars and the geraniums on her window-sill.",
-   "forms": [
-    "budgerigars"
-   ],
-   "display": "budgerigar"
-  },
-  "budgies": {
-   "pos": "n.",
-   "ipa": "/ˈbʌdʒiz/",
-   "zh": "相思鹦鹉( budgie的复数形式 )",
-   "en": "small Australian parakeet usually light green with black and yellow markings in the wild but bred in many colors",
-   "ex": "I'm thinking of you here on your own above a greengrocer's shop with your two budgies.",
-   "display": "budgies"
-  },
-  "cage": {
-   "pos": "n./v.",
-   "ipa": "/keidʒ/",
-   "zh": "笼, 牢房, 战俘营；关进笼内",
-   "en": "an enclosure made or wire or metal bars in which birds or animals can be kept; something that restricts freedom as a cage restricts movement",
-   "ex": "She returned the budgerigars to their cage and sat in an armchair by the window that looked out over Agnes Street.",
-   "display": "cage"
-  },
-  "carpet": {
-   "pos": "n./v.",
-   "ipa": "/ˈkɑːpit/",
-   "zh": "地毯, 地毯状物；铺以地毯, 铺盖",
-   "en": "a natural object that resembles or suggests a carpet; form a carpet-like cover (over)",
-   "ex": "Carpet the floors of the house.",
-   "forms": [
-    "carpets"
-   ],
-   "display": "carpet"
-  },
-  "cease": {
-   "pos": "n./v.",
-   "ipa": "/siːs/",
-   "zh": "停止；终了",
-   "en": "end",
-   "ex": "It was in this kitchen that she had cried first of all when the two telegrams had come in 1942, believing when the second one arrived that she would never cease to cry.",
-   "forms": [
-    "ceased"
-   ],
-   "display": "cease"
-  },
-  "ceiling": {
-   "pos": "n.",
-   "ipa": "/ˈsiːliŋ/",
-   "zh": "天花板",
-   "en": "the overhead upper surface of a covered space; altitude of the lowest layer of clouds",
-   "ex": "He hated painting the ceiling.",
-   "display": "ceiling"
-  },
-  "cheek": {
-   "pos": "n.",
-   "ipa": "/tʃiːk/",
-   "zh": "颊, 厚颜, 脸蛋",
-   "en": "either side of the face below the eyes; speak impudently to",
-   "ex": "She dried away her tears, wiping at her eyes and cheeks with a handkerchief.",
-   "forms": [
-    "cheeks"
-   ],
-   "display": "cheek"
-  },
-  "cloth": {
-   "pos": "n.",
-   "ipa": "/klɒːθ. klɒθ/",
-   "zh": "布料, 织品, 布",
-   "en": "artifact made by weaving or felting or knitting or crocheting natural or synthetic fibers",
-   "ex": "Woven cloth originated in Mesopotamia around 5000 BC.",
-   "forms": [
-    "cloths"
-   ],
-   "display": "cloth"
-  },
-  "communal": {
+  "blooming": {
    "pos": "adj.",
-   "ipa": "/ˈkɒmjunəl/",
-   "zh": "公有的, 公社的",
-   "en": "for or by a group rather than individuals; relating to a small administrative district or community",
-   "ex": "Communal elections in several European countries.",
-   "display": "communal"
+   "ipa": "/ˈbluːmɪŋ/",
+   "zh": "该死的；讨厌的（英式口语中委婉的加强语气）",
+   "en": "a mild British intensifier expressing annoyance or emphasis",
+   "ex": "I left the blooming keys on my desk again.",
+   "display": "blooming"
   },
-  "compensation": {
+  "bob or two": {
+   "pos": "phrase",
+   "ipa": "/ˌbɒb ə ˈtuː/",
+   "zh": "一两个先令；一点儿钱（旧英币用法）",
+   "en": "a small amount of money; a bob was an old British shilling",
+   "ex": "He paid the porter an extra bob or two for the late delivery.",
+   "display": "bob or two"
+  },
+  "break down": {
+   "pos": "v. phr.",
+   "ipa": "/breɪk daʊn/",
+   "zh": "中断；失灵（此处指交流失败）",
+   "en": "to fail or stop working; of communication, to cease functioning effectively",
+   "ex": "Negotiations began to break down over repair costs.",
+   "forms": [
+    "broken down"
+   ],
+   "display": "break down"
+  },
+  "brighten up": {
+   "pos": "v. phr.",
+   "ipa": "/ˈbraɪtən ʌp/",
+   "zh": "使……显得更明快；使……活跃起来",
+   "en": "to make a place or situation more cheerful or attractive",
+   "ex": "Fresh flowers brightened up the waiting room.",
+   "forms": [
+    "brightened the place up"
+   ],
+   "display": "brighten up"
+  },
+  "broken home": {
    "pos": "n.",
-   "ipa": "/kɒmpenˈseiʃən/",
-   "zh": "补偿, 赔偿金, 工资",
-   "en": "something (such as money) given or received as payment or reparation (as for a service or loss or injury); a defense mechanism that conceals your undesirable…",
-   "ex": "That's where compensation comes in.\"",
+   "ipa": "/ˌbrəʊkən ˈhəʊm/",
+   "zh": "破碎家庭（尤指父母分居或家庭生活失去稳定的家庭）",
+   "en": "a family in which parental separation or serious conflict has disrupted home life",
+   "ex": "Several children lived in broken homes after the divorce.",
    "forms": [
-    "compensation's"
+    "broken homes"
    ],
-   "display": "compensation"
+   "display": "broken home"
   },
-  "compose": {
-   "pos": "v.",
-   "ipa": "/kəmˈpəuz/",
-   "zh": "组成, 写作, 作曲；创作, 排字",
-   "en": "form the substance of; write music",
-   "ex": "Beethoven composed nine symphonies.",
+  "cease to exist": {
+   "pos": "v. phr.",
+   "ipa": "/siːs tə ɪɡˈzɪst/",
+   "zh": "不复存在；停止存在",
+   "en": "to stop existing",
+   "ex": "Some local customs cease to exist within a generation.",
+   "display": "cease to exist"
+  },
+  "come round": {
+   "pos": "v. phr.",
+   "ipa": "/kʌm raʊnd/",
+   "zh": "过来拜访（英式用法）",
+   "en": "to visit someone's home for a short time",
+   "ex": "My aunt came round for tea after the market.",
    "forms": [
-    "composed"
+    "came round"
    ],
-   "display": "compose"
+   "display": "come round"
   },
-  "comprehensive": {
-   "pos": "adj.",
-   "ipa": "/kɒmpriˈhensiv/",
-   "zh": "广泛的, 有理解力的, 综合的",
-   "en": "including all or everything; broad in scope",
-   "ex": "A comprehensive survey of world affairs.",
-   "display": "comprehensive"
+  "come to terms with": {
+   "pos": "v. phr.",
+   "ipa": "/kʌm tə ˈtɜːmz wɪð/",
+   "zh": "逐渐接受并适应（困难或痛苦的现实）",
+   "en": "to gradually accept a difficult or painful situation",
+   "ex": "He gradually came to terms with the loss of his workshop.",
+   "display": "come to terms with"
   },
-  "concrete": {
-   "pos": "n./adj.",
-   "ipa": "/ˈkɒnkriːt/",
-   "zh": "凝结物, 混凝土；具体的, 实在的, 混凝土的",
-   "en": "a strong hard building material composed of sand and gravel and cement and water; capable of being perceived by the senses; not abstract or imaginary",
-   "ex": "Concrete objects such as trees.",
-   "display": "concrete"
+  "compulsion": {
+   "pos": "n.",
+   "ipa": "/kəmˈpʌlʃən/",
+   "zh": "难以抗拒的冲动",
+   "en": "a powerful urge that is difficult to control",
+   "ex": "She felt a compulsion to check the locked door twice.",
+   "display": "compulsion"
   },
-  "constantly": {
-   "pos": "adv.",
-   "ipa": "/ˈkɒnstəntli/",
-   "zh": "不变地, 不断地, 时常地",
-   "en": "without variation or change, in every case; without interruption",
-   "ex": "Constantly kind and gracious.",
-   "display": "constantly"
+  "concertina crease": {
+   "pos": "n.",
+   "ipa": "/ˌkɒnsəˈtiːnə kriːs/",
+   "zh": "手风琴式折痕；像风箱一样的褶皱",
+   "en": "a sharp fold resembling the pleats of a concertina",
+   "ex": "The map collapsed into concertina creases inside his pocket.",
+   "forms": [
+    "concertina creases"
+   ],
+   "display": "concertina crease"
   },
-  "correctly": {
-   "pos": "adv.",
-   "ipa": "/kəˈrektli/",
-   "zh": "对, 正确, 恰当",
-   "en": "in an accurate manner",
-   "ex": "The flower had been correctly depicted by his son.",
-   "display": "correctly"
+  "conscience": {
+   "pos": "n.",
+   "ipa": "/ˈkɒnʃəns/",
+   "zh": "良心；道德感",
+   "en": "a person's inner sense of what is right and wrong",
+   "ex": "Her conscience would not let her keep the wallet she had found.",
+   "display": "conscience"
   },
-  "crash": {
-   "pos": "n./v.",
-   "ipa": "/kræʃ/",
-   "zh": "哗啦声, 猛撞, 崩溃；撞碎, 破碎, (使)...坠毁",
-   "en": "a serious accident (usually involving one or more vehicles); a sudden large decline of business or the prices of stocks (especially one that causes additional failures)",
-   "ex": "His crash through the window.",
-   "display": "crash"
+  "co-operation": {
+   "pos": "n.",
+   "ipa": "/kəʊˌɒpəˈreɪʃən/",
+   "zh": "合作；配合",
+   "en": "the act of working together toward a shared purpose",
+   "ex": "The investigation depended on co-operation between departments.",
+   "display": "co-operation"
   },
   "cubbyhole": {
    "pos": "n.",
-   "ipa": "/ˈkʌbihəul/",
-   "zh": "舒适的地方, 文件架",
-   "en": "a small compartment",
-   "ex": "Mrs Malby returned with Mrs King and sat in the cubbyhole behind the shop, leaving Mr King to do his best.",
+   "ipa": "/ˈkʌbɪhəʊl/",
+   "zh": "小隔间；狭小角落",
+   "en": "a very small room or compartment",
+   "ex": "He squeezed into the cubbyhole beneath the stairs.",
    "display": "cubbyhole"
   },
-  "cutlery": {
-   "pos": "n.",
-   "ipa": "/ˈkʌtləri/",
-   "zh": "刀剑制造业, 刃具制造业, 刀剑",
-   "en": "tableware implements for cutting and eating food",
-   "ex": "A lot of it dripped back on top of him, on to the draining-board and on to cups and saucers and cutlery, and on to the floor.",
-   "display": "cutlery"
-  },
-  "dark-blue": {
-   "ipa": "/ˈdɑːkblˈuː/",
-   "zh": "深蓝色",
-   "en": "of a dark shade of blue",
-   "ex": "The boy with the red hair was applying the dark-blue gloss.",
-   "display": "dark-blue"
-  },
-  "decorate": {
+  "defy": {
    "pos": "v.",
-   "ipa": "/ˈdekəreit/",
-   "zh": "装饰",
-   "en": "make more attractive by adding ornament, colour, etc.; award a mark of honor, such as a medal, to",
-   "ex": "Decorate the room for the party.",
-   "forms": [
-    "decorating"
-   ],
-   "display": "decorate"
+   "ipa": "/dɪˈfaɪ/",
+   "zh": "敢于断言；料定别人做不到",
+   "en": "to challenge someone to do something, often implying it cannot be done",
+   "ex": "I defy you to tell which painting is the original.",
+   "display": "defy"
   },
-  "decoration": {
+  "deplore": {
+   "pos": "v.",
+   "ipa": "/dɪˈplɔː/",
+   "zh": "强烈谴责；深感遗憾",
+   "en": "to disapprove of something strongly or regret it deeply",
+   "ex": "Several residents deplored the demolition of the old cinema.",
+   "forms": [
+    "deplored"
+   ],
+   "display": "deplore"
+  },
+  "desert retreat": {
    "pos": "n.",
-   "ipa": "/dekəˈreiʃən/",
-   "zh": "装饰, 装饰品",
-   "en": "something used to beautify; an award for winning a championship or commemorating some other event",
-   "ex": "\"Oh, yes, it's just that my kitchen isn't really in need of decoration.\"",
-   "display": "decoration"
-  },
-  "delay": {
-   "pos": "n./v.",
-   "ipa": "/diˈlei/",
-   "zh": "耽搁, 迟滞；延迟",
-   "en": "time during which some action is awaited; the act of delaying; inactivity resulting in something being put off until a later time",
-   "ex": "Instant replay caused too long a delay.",
-   "display": "delay"
-  },
-  "delight": {
-   "pos": "n./v.",
-   "ipa": "/diˈlait/",
-   "zh": "高兴, 愉快；使高兴, 乐于",
-   "en": "a feeling of extreme pleasure or satisfaction; take delight in",
-   "ex": "The new car is a delight.",
-   "forms": [
-    "delighted",
-    "delighting"
-   ],
-   "display": "delight"
-  },
-  "destruction": {
-   "pos": "n.",
-   "ipa": "/diˈstrʌkʃən/",
-   "zh": "破坏, 毁灭",
-   "en": "the termination of something by causing so much damage to it that it cannot be repaired or no longer exists; an event (or the result of an event) that completely…",
-   "ex": "Thirty-four years after the destruction of your family you were happy in your elderliness because time had been merciful.",
-   "display": "destruction"
-  },
-  "devil": {
-   "pos": "n./v.",
-   "ipa": "/ˈdevəl/",
-   "zh": "魔鬼；折磨, 戏弄",
-   "en": "an evil supernatural being; a word used in exclamations of confusion",
-   "ex": "\"Young devils.\"",
-   "forms": [
-    "devils"
-   ],
-   "display": "devil"
+   "ipa": "/ˈdezət rɪˈtriːt/",
+   "zh": "沙漠中的撤退；从沙漠地区撤军",
+   "en": "a withdrawal of troops across a desert region",
+   "ex": "The novel follows a desert retreat across the frontier.",
+   "display": "desert retreat"
   },
   "diagnose": {
    "pos": "v.",
-   "ipa": "/ˈdaiəgnəuz/",
-   "zh": "诊断",
-   "en": "determine or distinguish the nature of a problem or an illness through a diagnostic analysis; subject to a medical analysis",
-   "ex": "With all her visitors she was careful, constantly on the look-out for signs in their eyes which might mean they were diagnosing her as senile.",
+   "ipa": "/ˈdaɪəɡnəʊz/",
+   "zh": "诊断；判断（问题的性质）",
+   "en": "to identify an illness or determine the cause of a problem",
+   "ex": "Doctors used scans to diagnose the rare condition.",
    "forms": [
     "diagnosing"
    ],
    "display": "diagnose"
   },
-  "dirty": {
-   "pos": "adj./v.",
-   "ipa": "/ˈdəːti/",
-   "zh": "肮脏的, 卑鄙的；弄脏",
-   "en": "make soiled, filthy, or dirty; soiled or likely to soil with dirt or grime",
-   "ex": "Piles of dirty dishes.",
-   "display": "dirty"
-  },
-  "doorbell": {
-   "pos": "n.",
-   "ipa": "/ˈdɒːbel/",
-   "zh": "门铃",
-   "en": "a push button at an outer door that gives a ringing or buzzing signal when pushed",
-   "ex": "Thinking she might be wrong about that, she went over their encounter in her mind, going back to the moment when her doorbell had sounded.",
-   "display": "doorbell"
-  },
-  "doorway": {
-   "pos": "n.",
-   "ipa": "/ˈdɒːwei/",
-   "zh": "门口, 途径",
-   "en": "the entrance (the space in a wall) through which you enter or leave a room or building; the space that a door can close",
-   "ex": "He stuck his head in the doorway.",
-   "display": "doorway"
-  },
-  "downstairs": {
-   "pos": "n./adj.",
-   "ipa": "/ˈdaunˈsteəz/",
-   "zh": "楼下；楼下的",
-   "en": "on or of lower floors of a building; on a floor below",
-   "ex": "The tenants live downstairs.",
-   "display": "downstairs"
-  },
-  "dread": {
-   "pos": "n./adj.",
-   "ipa": "/dred/",
-   "zh": "恐惧, 可怕的人(或事)；可怕的, 可怖的",
-   "en": "fearful expectation or anticipation; causing fear or dread or terror",
-   "ex": "The dread presence of the headmaster.",
+  "dole out": {
+   "pos": "v. phr.",
+   "ipa": "/dəʊl aʊt/",
+   "zh": "分发；（常指按份或不情愿地）给予",
+   "en": "to distribute or administer something, often in measured portions",
+   "ex": "The coach did not dole out praise until the work was complete.",
    "forms": [
-    "dreaded"
+    "doled out"
    ],
-   "display": "dread"
+   "display": "dole out"
   },
-  "dresser": {
+  "elderliness": {
    "pos": "n.",
-   "ipa": "/ˈdresə/",
-   "zh": "化妆台, (剧团)服装师, 碗柜",
-   "en": "a person who dresses in a particular way; a wardrobe assistant for an actor",
-   "ex": "She's an elegant dresser.",
-   "display": "dresser"
+   "ipa": "/ˈeldəlɪnəs/",
+   "zh": "老年；老态（较正式或少见）",
+   "en": "the state or quality of being old",
+   "ex": "Her essays describe elderliness without sentimentality.",
+   "display": "elderliness"
   },
-  "drift": {
-   "pos": "n./v.",
-   "ipa": "/drift/",
-   "zh": "漂流物, 漂流, 动向；(使)漂流",
-   "en": "a force that moves something along; the gradual departure from an intended course due to external influences (as a ship or plane)",
-   "ex": "Caught the general drift of the conversation.",
-   "display": "drift"
+  "emulsion paint": {
+   "pos": "n.",
+   "ipa": "/ɪˈmʌlʃən peɪnt/",
+   "zh": "乳胶漆；常用于室内墙面的水性漆",
+   "en": "water-based paint commonly used on interior walls",
+   "ex": "They chose emulsion paint for the nursery walls.",
+   "display": "emulsion paint"
   },
-  "dull": {
-   "pos": "adj./v.",
-   "ipa": "/dʌl/",
-   "zh": "钝的, 无趣的, 呆滞的；使迟钝, 使阴暗, 缓和",
-   "en": "make dull in appearance; become dull or lusterless in appearance; lose shine or brightness",
-   "ex": "All the paint that had been spilt on the floor had been wiped away, but the black-and-white vinyl had become dull and grubby in the process.",
-   "display": "dull"
-  },
-  "elbow": {
-   "pos": "n./v.",
-   "ipa": "/ˈelbəu/",
-   "zh": "手肘, 弯头, 扶手；用手肘推开, 推挤",
-   "en": "hinge joint between the forearm and upper arm and the corresponding joint in the forelimb of a quadruped; a sharp bend in a road or river",
-   "ex": "Mrs Malby stood up and Mrs King came promptly forward to place a hand under her elbow.",
-   "display": "elbow"
-  },
-  "electric": {
-   "pos": "adj.",
-   "ipa": "/iˈlektik/",
-   "zh": "电的, 导电的, 电动的",
-   "en": "using or providing or producing or transmitting or operated by electricity; exceptionally tense",
-   "ex": "Gave an electric reading of the play.",
-   "display": "electric"
-  },
-  "encounter": {
-   "pos": "n./v.",
-   "ipa": "/inˈkauntə/",
-   "zh": "相会, 相遇, 遭遇；遇见, 邂逅, 会战",
-   "en": "a casual meeting with a person or thing",
-   "ex": "There was a brief encounter in the hallway.",
-   "display": "encounter"
+  "endeavour": {
+   "pos": "v.",
+   "ipa": "/ɪnˈdevə/",
+   "zh": "努力；尽力（英式拼写）",
+   "en": "to try hard to achieve something",
+   "ex": "The rescue team endeavoured to reach the hikers before nightfall.",
+   "forms": [
+    "endeavoured"
+   ],
+   "display": "endeavour"
   },
   "entice": {
    "pos": "v.",
-   "ipa": "/inˈtais/",
-   "zh": "诱骗, 引诱, 怂恿",
-   "en": "provoke someone to do something through (often false or exaggerated) promises or persuasion",
-   "ex": "\"What can I entice you to?\"",
+   "ipa": "/ɪnˈtaɪs/",
+   "zh": "引诱；吸引",
+   "en": "to attract someone by offering something appealing",
+   "ex": "The bakery's warm smell enticed passers-by inside.",
    "display": "entice"
   },
-  "eric": {
-   "pos": "abbr.",
-   "ipa": "/ˈerik/",
-   "zh": "科教资源信息中心（Educational Resources Information Center）；电子遥控与独立控制（Electronic Remote…",
-   "en": "A recompense formerly given by a murderer to the relatives of; the murdered person.",
-   "ex": "In a dream anything could happen next: she might suddenly find herself forty years younger, Eric and Roy might be alive.",
-   "display": "eric"
-  },
-  "fancy": {
-   "pos": "n./adj.",
-   "ipa": "/ˈfænsi/",
-   "zh": "想象力, 幻想, 喜好；想象的, 精美的, 新奇的",
-   "en": "a kind of imagination that was held by Coleridge to be more casual and superficial than true imagination; not plain; decorative or ornamented",
-   "ex": "\"D'you fancy the colour, Mrs Wheeler?\"",
-   "display": "fancy"
-  },
   "flicker": {
-   "pos": "n./v.",
-   "ipa": "/ˈflikə/",
-   "zh": "闪烁, 闪光, 颤动；闪动, 摇动, 扑动翅膀",
-   "en": "a momentary flash of light; North American woodpecker",
-   "ex": "Heaven and hell were surely no more than flickers of such pleasant dreaming, or flickers of a nightmare from which there was no waking release.",
+   "pos": "n.",
+   "ipa": "/ˈflɪkə/",
+   "zh": "一闪；转瞬即逝的一丝（光、情绪等）",
+   "en": "a brief, wavering appearance or moment of a feeling",
+   "ex": "A flicker of relief crossed his face.",
    "forms": [
     "flickers"
    ],
    "display": "flicker"
   },
-  "forehead": {
-   "pos": "n.",
-   "ipa": "/ˈfɒːrid/",
-   "zh": "额, 前额, 前部",
-   "en": "the part of the face above the eyes; the large cranial bone forming the front part of the cranium: includes the upper part of the orbits",
-   "ex": "He was small and plump, with a plump face that had a greyness about it where he shaved; his hair was grey also, falling into a fringe on his forehead.",
-   "display": "forehead"
-  },
-  "fork": {
-   "pos": "n./v.",
-   "ipa": "/fɒːk/",
-   "zh": "叉子, 叉状物, 分岔；分支, 分歧",
-   "en": "cutlery used for serving and eating food; the region of the angle formed by the junction of two branches",
-   "ex": "They took the south fork.",
-   "display": "fork"
-  },
-  "freeze": {
+  "foster": {
    "pos": "v.",
-   "ipa": "/friːz/",
-   "zh": "冻结, 冷冻, 僵硬；使结冰, 使冻住, 使呆住",
-   "en": "the withdrawal of heat to change something from a liquid to a solid; weather cold enough to cause freezing",
-   "ex": "Freeze the leftover food.",
-   "forms": [
-    "freezing"
-   ],
-   "display": "freeze"
-  },
-  "frighten": {
-   "pos": "v.",
-   "ipa": "/ˈfraitn/",
-   "zh": "使惊吓；惊恐",
-   "en": "cause fear in; drive out by frightening",
-   "ex": "The stranger who hangs around the building frightens me.",
-   "forms": [
-    "frightens"
-   ],
-   "display": "frighten"
+   "ipa": "/ˈfɒstə/",
+   "zh": "培养；促进",
+   "en": "to encourage the development of a feeling, quality, or relationship",
+   "ex": "Working side by side can foster mutual trust.",
+   "display": "foster"
   },
   "fringe": {
-   "pos": "n./v.",
-   "ipa": "/frindʒ/",
-   "zh": "边缘, 端, 流苏；加穗于, 加饰边于",
-   "en": "one of the light or dark bands produced by the interference and diffraction of light; a social group holding marginal or extreme views",
-   "ex": "Members of the fringe believe we should be armed with guns at all times.",
+   "pos": "n.",
+   "ipa": "/frɪndʒ/",
+   "zh": "刘海（英式英语）",
+   "en": "hair cut to hang across the forehead; called bangs in American English",
+   "ex": "She pinned back her fringe before cooking.",
    "display": "fringe"
   },
-  "frown": {
-   "pos": "n./v.",
-   "ipa": "/fraun/",
-   "zh": "皱眉；皱眉头",
-   "en": "a facial expression of dislike or displeasure; look angry or sullen, wrinkle one's forehead, as if to signal disapproval",
-   "ex": "He shook his head and repeatedly frowned as he listened.",
+  "geezer": {
+   "pos": "n.",
+   "ipa": "/ˈɡiːzə/",
+   "zh": "男人；家伙（英式俚语）",
+   "en": "an informal British slang word for a man; the story spells it geyser",
+   "ex": "A geezer in a bright coat waved us across the road.",
    "forms": [
-    "frowned"
+    "geyser"
    ],
-   "display": "frown"
+   "display": "geezer"
   },
-  "fuzz": {
-   "pos": "n./v.",
-   "ipa": "/fʌz/",
-   "zh": "细毛, 绒毛, 警察；作绒毛状飞散, 变成绒毛状",
-   "en": "the first beard of an adolescent boy",
-   "ex": "He tried to clear his head of the whisky fuzz.",
-   "display": "fuzz"
-  },
-  "fuzzy": {
-   "pos": "adj.",
-   "ipa": "/ˈfʌzi/",
-   "zh": "有微毛的, 模糊的",
-   "en": "confused and not coherent; not clearly thought out",
-   "ex": "A vague and fuzzy idea of the world of finance.",
-   "display": "fuzzy"
-  },
-  "gaze": {
-   "pos": "n./v.",
-   "ipa": "/geiz/",
-   "zh": "注视, 凝视",
-   "en": "a long fixed look; look at with fixed eyes",
-   "ex": "He fixed his paternal gaze on me.",
+  "get on with": {
+   "pos": "v. phr.",
+   "ipa": "/ɡet ɒn wɪð/",
+   "zh": "继续做；着手进行",
+   "en": "to continue or make progress with an activity",
+   "ex": "After a short break, we got on with the repairs.",
    "forms": [
-    "gazed"
+    "getting on with"
    ],
-   "display": "gaze"
+   "display": "get on with"
   },
-  "gesture": {
-   "pos": "n./v.",
-   "ipa": "/ˈdʒestʃə/",
-   "zh": "手势, 姿态；作手势, 作姿态",
-   "en": "motion of hands or body to emphasize or help to express a thought or feeling; the use of movements (especially of the hands) to communicate familiar or prearranged…",
-   "ex": "A gesture of defiance.",
-   "forms": [
-    "gesturing"
-   ],
-   "display": "gesture"
+  "gingerly": {
+   "pos": "adv.",
+   "ipa": "/ˈdʒɪndʒəli/",
+   "zh": "小心翼翼地；谨慎地",
+   "en": "carefully and cautiously, especially to avoid damage or pain",
+   "ex": "He gingerly lifted the cracked vase from the shelf.",
+   "display": "gingerly"
   },
   "gloss": {
-   "pos": "n./v.",
-   "ipa": "/glɒs/",
-   "zh": "光彩, 假象, 注释；使光彩, 掩盖, 上光于",
-   "en": "an explanation or definition of an obscure word in a text; give a shine or gloss to, usually by rubbing",
-   "ex": "He tried to give his falsehood the gloss of moral sanction.",
+   "pos": "n.",
+   "ipa": "/ɡlɒs/",
+   "zh": "亮光漆；有光泽的漆面",
+   "en": "paint or a finish that dries to a shiny surface",
+   "ex": "The carpenter applied gloss to the door after sanding it.",
    "display": "gloss"
   },
   "greengrocer": {
    "pos": "n.",
-   "ipa": "/ˈgriːngrəusə/",
-   "zh": "蔬菜水果商, 菜贩",
-   "en": "a grocer who sells fresh fruits and vegetables",
-   "ex": "I'm thinking of you here on your own above a greengrocer's shop with your two budgies.",
+   "ipa": "/ˈɡriːnˌɡrəʊsə/",
+   "zh": "蔬果店店主；蔬果商",
+   "en": "a shopkeeper who sells fresh fruit and vegetables",
+   "ex": "The greengrocer arranged pears in the window.",
    "forms": [
     "greengrocer's"
    ],
    "display": "greengrocer"
   },
-  "grove": {
-   "pos": "n.",
-   "ipa": "/grəuv/",
-   "zh": "小树林",
-   "en": "a small growth of trees without underbrush; garden consisting of a small cultivated wood without undergrowth",
-   "ex": "Once a week Mrs Grove and Mrs Halbert came round with Meals on Wheels.",
-   "display": "grove"
-  },
-  "headline": {
-   "pos": "n./v.",
-   "ipa": "/ˈhedlain/",
-   "zh": "大标题, 新闻摘要；为...做标题, 写标题",
-   "en": "the heading or caption of a newspaper article; publicize widely or highly, as if with a headline",
-   "ex": "After thinking about it, she'd established that of course it hadn't been true; but even so she'd glanced at the headlines of newspapers when she went out shopping.",
-   "forms": [
-    "headlines"
-   ],
-   "display": "headline"
-  },
-  "heaven": {
-   "pos": "n.",
-   "ipa": "/ˈhevn/",
-   "zh": "天堂, 上帝, 天空",
-   "en": "the abode of God and the angels",
-   "ex": "Heaven and hell were surely no more than flickers of such pleasant dreaming, or flickers of a nightmare from which there was no waking release.",
-   "display": "heaven"
-  },
-  "heel": {
-   "pos": "n./v.",
-   "ipa": "/hiːl/",
-   "zh": "脚后跟, 踵, 后部；尾随, 装以鞋跟, 倾侧",
-   "en": "the bottom of a shoe or boot; the back part of a shoe or boot that touches the ground and provides elevation; the back part of the human foot",
-   "ex": "The girl's shoes were green, with huge heels and soles.",
-   "forms": [
-    "heels"
-   ],
-   "display": "heel"
-  },
-  "horror": {
-   "pos": "n.",
-   "ipa": "/ˈhɒrə/",
-   "zh": "惊骇, 恐怖, 惨状",
-   "en": "intense and profound fear; something that inspires dislike; something horrible",
-   "ex": "The painting that others found so beautiful was a horror to him.",
-   "display": "horror"
-  },
-  "hurry": {
-   "pos": "n./v.",
-   "ipa": "/ˈhʌri/",
-   "zh": "匆忙, 急忙, 急促；急派, 催促",
-   "en": "a condition of urgency making it necessary to hurry",
-   "ex": "In a hurry to lock the door.",
-   "forms": [
-    "hurried"
-   ],
-   "display": "hurry"
-  },
-  "indication": {
-   "pos": "n.",
-   "ipa": "/indiˈkeiʃən/",
-   "zh": "指示, 象征, 暗示",
-   "en": "something that serves to indicate or suggest; the act of indicating or pointing out by name",
-   "ex": "An indication of foul play.",
-   "display": "indication"
-  },
-  "instance": {
-   "pos": "n./v.",
-   "ipa": "/ˈinstəns/",
-   "zh": "建议, 情况, 例子；引以为例, 举例说明",
-   "en": "an occurrence of something; an item of information that is typical of a class or group",
-   "ex": "Another instance occurred yesterday.",
-   "display": "instance"
-  },
-  "instant": {
-   "pos": "n./adj.",
-   "ipa": "/ˈinstənt/",
-   "zh": "立即, 瞬间；紧急的, 立即的, 即时的",
-   "en": "in or of the present month",
-   "ex": "He sipped the instant coffee she'd made for him and nibbled the edge of a pink wafer biscuit.",
-   "display": "instant"
-  },
-  "invasion": {
-   "pos": "n.",
-   "ipa": "/inˈveiʒən/",
-   "zh": "侵犯, 侵入, 侵害",
-   "en": "the act of invading; the act of an army that invades for conquest or plunder; any entry into an area not previously occupied",
-   "ex": "An invasion of locusts.",
-   "display": "invasion"
-  },
-  "jeans": {
-   "pos": "n.",
-   "ipa": "/dʒiːnz/",
-   "zh": "工装裤, 牛仔裤",
-   "en": "close-fitting trousers of heavy denim for manual work or casual wear; a coarse durable twill-weave cotton fabric",
-   "ex": "They all wore blue jeans with patches on them.",
-   "display": "jeans"
-  },
-  "laughter": {
-   "pos": "n.",
-   "ipa": "/ˈlɑːftə/",
-   "zh": "笑, 笑声",
-   "en": "the activity of laughing; the manifestation of joy or mirth or scorn",
-   "ex": "He enjoyed the laughter of the crowd.",
-   "display": "laughter"
-  },
-  "leather": {
-   "pos": "n./v.",
-   "ipa": "/ˈleðə/",
-   "zh": "皮革, 皮制品, 马镫的皮带；覆以皮革, 鞭苔, 抽打",
-   "en": "an animal skin made smooth and flexible by removing the hair and then tanning; whip with a leather strap",
-   "ex": "On the floor the boy's boots were heavy and black, composed of leather that did not shine.",
-   "display": "leather"
-  },
-  "loud": {
-   "pos": "adj./adv.",
-   "ipa": "/laud/",
-   "zh": "大声的, 不断的, 喧吵的；高声地, 大声地",
-   "en": "characterized by or producing sound of great volume or intensity",
-   "ex": "Her voice was too loud.",
-   "forms": [
-    "louder"
-   ],
-   "display": "loud"
-  },
-  "mad": {
-   "pos": "adj./n.",
-   "ipa": "/mæd/",
-   "zh": "疯狂的, 发疯的, 生气的；狂怒",
-   "en": "roused to anger; affected with madness or insanity",
-   "ex": "A man who had gone mad.",
-   "display": "mad"
-  },
-  "marvellous": {
+  "grubby": {
    "pos": "adj.",
-   "ipa": "/ˈmɑːviləs/",
-   "zh": "奇异的, 神奇的, 奇迹般的",
-   "en": "extraordinarily good or great; used especially as intensifiers; being or having the character of a miracle",
-   "ex": "\"I really think you're marvellous,\" the man said.",
-   "display": "marvellous"
+   "ipa": "/ˈɡrʌbi/",
+   "zh": "脏兮兮的；沾满污垢的",
+   "en": "dirty, especially in an unpleasant or neglected way",
+   "ex": "His grubby hands left prints across the map.",
+   "display": "grubby"
+  },
+  "hanging in the air": {
+   "pos": "phrase",
+   "ipa": "/ˈhæŋɪŋ ɪn ði eə/",
+   "zh": "悬而未决；没有得到回应",
+   "en": "left unresolved or unanswered",
+   "ex": "An unanswered question was left hanging in the air after the meeting.",
+   "display": "hanging in the air"
+  },
+  "have to do with": {
+   "pos": "v. phr.",
+   "ipa": "/hæv tə ˈduː wɪð/",
+   "zh": "与……有关；涉及",
+   "en": "to be connected with or concern something",
+   "ex": "Those stains have to do with the leaking roof.",
+   "forms": [
+    "had to do with"
+   ],
+   "display": "have to do with"
+  },
+  "hooligan": {
+   "pos": "n.",
+   "ipa": "/ˈhuːlɪɡən/",
+   "zh": "流氓；闹事者",
+   "en": "a young person who behaves noisily or violently in public",
+   "ex": "A hooligan smashed the bus shelter after the match.",
+   "forms": [
+    "hooligans"
+   ],
+   "display": "hooligan"
+  },
+  "inexpertly": {
+   "pos": "adv.",
+   "ipa": "/ɪnˈekspɜːtli/",
+   "zh": "不熟练地；笨拙地",
+   "en": "without much skill or experience",
+   "ex": "The child inexpertly copied the pattern onto the wall.",
+   "display": "inexpertly"
+  },
+  "in the land of the living": {
+   "pos": "phrase",
+   "ipa": "/ɪn ðə ˌlænd əv ðə ˈlɪvɪŋ/",
+   "zh": "仍在人世；还活着（常带戏谑或夸张语气）",
+   "en": "alive and still part of the world of the living",
+   "ex": "After surgery, he was grateful to be back in the land of the living.",
+   "display": "in the land of the living"
+  },
+  "in the least": {
+   "pos": "adv. phr.",
+   "ipa": "/ɪn ðə ˈliːst/",
+   "zh": "丝毫；一点也（常用于否定句）",
+   "en": "at all, usually used in a negative statement",
+   "ex": "The design did not interest her in the least.",
+   "display": "in the least"
+  },
+  "jagged": {
+   "pos": "adj.",
+   "ipa": "/ˈdʒæɡɪd/",
+   "zh": "参差不齐的；有锯齿状边缘的",
+   "en": "having rough, sharp points or edges",
+   "ex": "Lightning left a jagged crack in the old oak.",
+   "display": "jagged"
+  },
+  "jolliness": {
+   "pos": "n.",
+   "ipa": "/ˈdʒɒlinəs/",
+   "zh": "欢闹；热闹欢快的气氛",
+   "en": "a cheerful, noisy kind of enjoyment",
+   "ex": "Her speech lacked the forced jolliness of a sales convention.",
+   "display": "jolliness"
+  },
+  "keep an eye on": {
+   "pos": "v. phr.",
+   "ipa": "/kiːp ən ˈaɪ ɒn/",
+   "zh": "留意；照看",
+   "en": "to watch or check someone or something",
+   "ex": "Keep an eye on the soup while I answer this call.",
+   "forms": [
+    "kept an eye on"
+   ],
+   "display": "keep an eye on"
+  },
+  "let nothing slip by": {
+   "pos": "phrase",
+   "ipa": "/let ˈnʌθɪŋ slɪp baɪ/",
+   "zh": "不放过任何细节；留意每一件事",
+   "en": "to notice or pay attention to everything",
+   "ex": "During the audit, the supervisor let nothing slip by.",
+   "display": "let nothing slip by"
+  },
+  "look in": {
+   "pos": "v. phr.",
+   "ipa": "/lʊk ɪn/",
+   "zh": "顺道拜访；短暂探望（英式用法）",
+   "en": "to visit someone briefly, often without a formal arrangement",
+   "ex": "I looked in on my neighbour after work.",
+   "forms": [
+    "looked in"
+   ],
+   "display": "look in"
+  },
+  "make allowances": {
+   "pos": "v. phr.",
+   "ipa": "/meɪk əˈlaʊənsɪz/",
+   "zh": "体谅；酌情宽容",
+   "en": "to be understanding of someone's limits or circumstances",
+   "ex": "We should make allowances for newcomers who need extra time.",
+   "display": "make allowances"
+  },
+  "make a fuss": {
+   "pos": "v. phr.",
+   "ipa": "/meɪk ə ˈfʌs/",
+   "zh": "大惊小怪；为小事抱怨或吵闹",
+   "en": "to complain or become upset in a way that draws attention",
+   "ex": "The customer made a fuss when the café closed early.",
+   "forms": [
+    "making a fuss"
+   ],
+   "display": "make a fuss"
+  },
+  "make up one's mind": {
+   "pos": "v. phr.",
+   "ipa": "/meɪk ʌp wʌnz ˈmaɪnd/",
+   "zh": "下定决心；作出决定",
+   "en": "to decide what one wants to do or believe",
+   "ex": "She could not make up her mind which route was safer.",
+   "forms": [
+    "made up her mind"
+   ],
+   "display": "make up one's mind"
+  },
+  "Meals on Wheels": {
+   "pos": "n.",
+   "ipa": "/miːlz ɒn ˈwiːlz/",
+   "zh": "“送餐上门”服务（为年长或行动不便者提供餐食）",
+   "en": "a community service that delivers meals to people unable to prepare them easily",
+   "ex": "Volunteers delivered lunch through Meals on Wheels.",
+   "display": "Meals on Wheels"
   },
   "merit": {
-   "pos": "n./v.",
-   "ipa": "/ˈmerit/",
-   "zh": "优点, 功绩, 价值；值得",
-   "en": "any admirable quality or attribute",
-   "ex": "The nudge suggested that all would be well because a sum of money would be paid, possibly even a larger sum than was merited.",
+   "pos": "v.",
+   "ipa": "/ˈmerɪt/",
+   "zh": "值得；应得",
+   "en": "to deserve or be worthy of something",
+   "ex": "Her careful report merited a second reading.",
    "forms": [
     "merited"
    ],
    "display": "merit"
   },
-  "mess": {
-   "pos": "n./v.",
-   "ipa": "/mes/",
-   "zh": "食堂, 伙食, 用膳；将...弄糟, 妨碍, 使紊乱",
-   "en": "a state of confusion and disorderliness; soft semiliquid food",
-   "ex": "The house was a mess.",
-   "forms": [
-    "messing"
-   ],
-   "display": "mess"
-  },
-  "meter": {
-   "pos": "n./v.",
-   "ipa": "/ˈmiːtə/",
-   "zh": "米, 公尺, 仪表；以仪表计量",
-   "en": "the basic unit of length adopted under the Systeme International d'Unites (approximately 1.094 yards); any of various measuring instruments for measuring a quantity",
-   "ex": "Meter the flow of water.",
-   "forms": [
-    "meters"
-   ],
-   "display": "meter"
-  },
-  "milky": {
-   "pos": "adj.",
-   "ipa": "/ˈmilki/",
-   "zh": "乳状的, 乳白色的, 柔和的",
-   "en": "resembling milk in color not clear",
-   "ex": "She drank the sweet milky tea which Mrs King had poured her.",
-   "display": "milky"
-  },
   "missus": {
    "pos": "n.",
-   "ipa": "/ˈmisiz/",
-   "zh": "太太（等于missis）",
-   "en": "informal term of address for someone's wife",
-   "ex": "\"Hey, sod it, missus,\" the boy protested angrily.",
+   "ipa": "/ˈmɪsɪz/",
+   "zh": "女士；大婶（英式口语中对女性的称呼）",
+   "en": "an informal British form of address for a woman",
+   "ex": "“Right away, missus,” the conductor said, then closed the bus doors.",
    "display": "missus"
   },
-  "mister": {
-   "pos": "n.",
-   "ipa": "/ˈmistə/",
-   "zh": "先生",
-   "en": "a form of address for a man",
-   "ex": "\"We was carrying out instructions, mister.\"",
-   "display": "mister"
-  },
-  "naked": {
+  "morose": {
    "pos": "adj.",
-   "ipa": "/ˈneikid/",
-   "zh": "裸体的, 无装饰的, 无保护的",
-   "en": "having no protecting or concealing cover; without the aid of an optical or acoustical device or instrument",
-   "ex": "Naked to mine enemies.",
-   "display": "naked"
+   "ipa": "/məˈrəʊs/",
+   "zh": "郁郁寡欢的；阴郁的",
+   "en": "unhappy and bad-tempered, often in a quiet way",
+   "ex": "He grew morose whenever his brother was mentioned.",
+   "display": "morose"
   },
-  "neat": {
-   "pos": "adj./n.",
-   "ipa": "/niːt/",
-   "zh": "整洁的, 巧妙的, 匀称的；牛",
-   "en": "clean or organized; showing care in execution",
-   "ex": "Took his whiskey neat.",
-   "display": "neat"
-  },
-  "niece": {
+  "mush": {
    "pos": "n.",
-   "ipa": "/niːs/",
-   "zh": "侄女, 甥女",
-   "en": "a daughter of your brother or sister",
-   "ex": "She had a niece in Ealing who looked in twice a year, and another niece in Islington, who was crippled with arthritis.",
-   "display": "niece"
+   "ipa": "/mʌʃ/",
+   "zh": "软烂的糊状物",
+   "en": "a soft, wet, shapeless mass",
+   "ex": "The rain turned the paper into grey mush.",
+   "display": "mush"
   },
-  "nightmare": {
-   "pos": "n.",
-   "ipa": "/ˈnaitmeə/",
-   "zh": "梦魇, 恶梦, 可怕的事物(或情景、人物)",
-   "en": "a situation resembling a terrifying dream; a terrifying or deeply upsetting dream",
-   "ex": "The tragedy in her life – the death of her sons – was no longer a nightmare, and the time that had passed since her husband's death had allowed her to come to terms with being on her own.",
-   "display": "nightmare"
-  },
-  "nowadays": {
-   "pos": "n./adv.",
-   "ipa": "/ˈnauədeiz/",
-   "zh": "现在, 现时, 当今；时下, 现今",
-   "en": "in these times",
-   "ex": "It is solely by their language that the upper classes nowadays are distinguished.",
-   "display": "nowadays"
-  },
-  "nudge": {
-   "pos": "n.",
-   "ipa": "/nʌdʒ/",
-   "zh": "用肘轻推, 推动, 讨厌家伙",
-   "en": "a slight push or shake; to push against gently",
-   "ex": "She nudged my elbow when she saw her friend enter the restaurant.",
-   "forms": [
-    "nudged"
-   ],
-   "display": "nudge"
-  },
-  "nuisance": {
-   "pos": "n.",
-   "ipa": "/ˈnjuːsns/",
-   "zh": "讨厌的东西, 讨厌的人, 损害",
-   "en": "a broad legal concept including anything that disturbs the reasonable use of your property or endangers life and health or is offensive",
-   "ex": "She watched him, not saying anything, not wishing to be regarded as a nuisance.",
-   "display": "nuisance"
-  },
-  "offend": {
-   "pos": "v.",
-   "ipa": "/əˈfend/",
-   "zh": "犯罪, 冒犯, 违反",
-   "en": "cause to feel resentment or indignation; act in disregard of laws, rules, contracts, or promises",
-   "ex": "Offend all laws of humanity.",
-   "forms": [
-    "offending"
-   ],
-   "display": "offend"
-  },
-  "orange": {
-   "pos": "n./adj.",
-   "ipa": "/ˈɒːrindʒ/",
-   "zh": "柑橘, 桔子, 橘色；橘色的",
-   "en": "round yellow to orange fruit of any of several citrus trees; orange color or pigment; any of a range of colors between red and yellow",
-   "ex": "The others wore T-shirts of different colours, the blond boy's orange, the fuzzy one's light blue, the red haired one's red.",
-   "forms": [
-    "oranges"
-   ],
-   "display": "orange"
-  },
-  "owe": {
-   "pos": "v.",
-   "ipa": "/əu/",
-   "zh": "亏欠, 负...债, 归功于；欠钱",
-   "en": "be obliged to pay or repay; be indebted to, in an abstract or intellectual sense",
-   "ex": "I still owe for the car.",
-   "forms": [
-    "owing"
-   ],
-   "display": "owe"
-  },
-  "packet": {
-   "pos": "n./v.",
-   "ipa": "/ˈpækit/",
-   "zh": "小包, 一批信件, 大量；打包, 装进小包",
-   "en": "a message or message fragment; a small package or bundle",
-   "ex": "There was the oddity of his not giving his name, and then the way he'd placed a cigarette in his mouth and had taken it out again, putting it back in the packet.",
-   "display": "packet"
-  },
-  "pale": {
-   "pos": "n./adj.",
-   "ipa": "/peil/",
-   "zh": "栅栏, 界线, 范围；苍白的, 暗淡的, 无力的",
-   "en": "very light colored; highly diluted with white; lacking in intensity or brightness; dim or feeble",
-   "ex": "The pale (or wan) stars.",
-   "display": "pale"
-  },
-  "patch": {
-   "pos": "n./v.",
-   "ipa": "/pætʃ/",
-   "zh": "片, 补缀, 碎片；掩饰, 拼凑, 平息",
-   "en": "a piece of cloth used as decoration or to mend or cover a hole; a short set of commands to correct a bug in a computer program",
-   "ex": "A patch of bad weather.",
-   "forms": [
-    "patches"
-   ],
-   "display": "patch"
-  },
-  "pause": {
-   "pos": "n./v.",
-   "ipa": "/pɒːz/",
-   "zh": "暂停, 中止, 停顿；踌躇",
-   "en": "a time interval during which there is a temporary cessation of something; temporary inactivity",
-   "ex": "We pause for station identification.",
-   "forms": [
-    "paused"
-   ],
-   "display": "pause"
-  },
-  "pavement": {
-   "pos": "n.",
-   "ipa": "/ˈpeivmənt/",
-   "zh": "路面, 人行道, 铺面路",
-   "en": "the paved surface of a thoroughfare",
-   "ex": "He appeared to assume that she wouldn't know the Tite Comprehensive, but she did: an ugly sprawl of glass and concrete buildings, children swinging along the pavements, shouting obscenities.",
-   "forms": [
-    "pavements"
-   ],
-   "display": "pavement"
-  },
-  "pen": {
-   "pos": "n./v.",
-   "ipa": "/pen/",
-   "zh": "钢笔, 笔, 笔调；写, 关入栏中, 囚禁",
-   "en": "a writing implement with a point from which ink flows; an enclosure for confining livestock",
-   "ex": "He was untidily dressed, a turtle-necked red jersey beneath a jacket that had a ballpoint pen and a pencil sticking out of the breast pocket.",
-   "display": "pen"
-  },
-  "persist": {
-   "pos": "v.",
-   "ipa": "/pəˈsist/",
-   "zh": "坚持, 固执, 持续",
-   "en": "stay behind",
-   "ex": "He persisted to call me every night.",
-   "forms": [
-    "persisted"
-   ],
-   "display": "persist"
-  },
-  "pet": {
-   "pos": "n./adj.",
-   "ipa": "/pet/",
-   "zh": "宠物, 受宠爱的人, 宠坏的孩子；宠爱的, 表示亲昵的, 养着观赏的",
-   "en": "a domesticated animal kept for companionship or amusement; a fit of petulance or sulkiness (especially at what is felt to be a slight)",
-   "ex": "\"They released her pets.",
-   "forms": [
-    "pets"
-   ],
-   "display": "pet"
-  },
-  "pink": {
-   "pos": "n./adj.",
-   "ipa": "/piŋk/",
-   "zh": "粉红色, 石竹花, 化身；粉红的, 石竹科的, 比较激进的",
-   "en": "a light shade of red; any of various flowers of plants of the genus Dianthus cultivated for their fragrant flowers",
-   "ex": "He sipped the instant coffee she'd made for him and nibbled the edge of a pink wafer biscuit.",
-   "display": "pink"
-  },
-  "pleasant": {
+  "mystic": {
    "pos": "adj.",
-   "ipa": "/ˈpleznt/",
-   "zh": "愉快的, 可爱的, 活泼的",
-   "en": "affording pleasure; being in harmony with your taste or likings; having pleasing manners or behavior",
-   "ex": "We had a pleasant evening together.",
-   "display": "pleasant"
+   "ipa": "/ˈmɪstɪk/",
+   "zh": "神秘的；带有神秘主义色彩的",
+   "en": "connected with spiritual beliefs or forces beyond ordinary understanding",
+   "ex": "He was drawn to the mystic traditions of the desert.",
+   "display": "mystic"
   },
-  "plump": {
-   "pos": "adj./v.",
-   "ipa": "/plʌmp/",
-   "zh": "圆胖的, 丰满的, 直接下落的；突然放下, 支持, 使丰满",
-   "en": "give support (to) or make a choice (of) one out of a group or number; the sound of a sudden heavy fall",
-   "ex": "We will plump out that poor starving child.",
-   "display": "plump"
+  "oddity": {
+   "pos": "n.",
+   "ipa": "/ˈɒdəti/",
+   "zh": "奇特之处；怪事",
+   "en": "a strange or unusual feature",
+   "ex": "The clock's oddity was that it ran backwards only at night.",
+   "display": "oddity"
   },
-  "poke": {
-   "pos": "n./v.",
-   "ipa": "/pəuk/",
-   "zh": "刺, 戳, 袋子；捅, 拨弄",
-   "en": "tall coarse perennial American herb having small white flowers followed by blackish-red berries on long drooping racemes; young fleshy stems are edible; berries and…",
-   "ex": "Poke the embers in the fireplace.",
-   "forms": [
-    "poked",
-    "poking"
-   ],
-   "display": "poke"
-  },
-  "pop": {
-   "pos": "n./adj.",
-   "ipa": "/pɒp/",
-   "zh": "砰然声, 枪击, 含气饮料；流行的, 热门的, 通俗的",
-   "en": "a sweet drink containing carbonated water and flavoring; a sharp explosive sound as from a gunshot or drawing a cork",
-   "ex": "…ng, that she'd somehow imagined all this stuff about yellow paint and pop music on a radio, and her birds flying around her bedroom while two c…",
-   "display": "pop"
-  },
-  "pregnant": {
+  "omnipotent": {
    "pos": "adj.",
-   "ipa": "/ˈpregnənt/",
-   "zh": "怀孕的, 充满的, 思想丰富的",
-   "en": "carrying developing offspring within the body or being about to produce new life",
-   "ex": "A silence pregnant with suspense.",
-   "display": "pregnant"
+   "ipa": "/ɒmˈnɪpətənt/",
+   "zh": "全能的；无所不能的",
+   "en": "having unlimited power, especially as a divine being",
+   "ex": "The myth describes an omnipotent ruler of the skies.",
+   "display": "omnipotent"
   },
-  "punishment": {
+  "out of the question": {
+   "pos": "phrase",
+   "ipa": "/aʊt əv ðə ˈkwestʃən/",
+   "zh": "不可能；不予考虑",
+   "en": "impossible or not to be considered",
+   "ex": "With the bridge closed, a drive across town was out of the question.",
+   "display": "out of the question"
+  },
+  "paper round": {
    "pos": "n.",
-   "ipa": "/ˈpʌniʃmənt/",
-   "zh": "处罚, 刑罚, 惩罚",
-   "en": "the act of punishing",
-   "ex": "No loving omnipotent God, in Mrs Malby's view, doled out punishments and reward: human conscience, the last survivor, did that.",
-   "forms": [
-    "punishments"
-   ],
-   "display": "punishment"
+   "ipa": "/ˈpeɪpə raʊnd/",
+   "zh": "送报路线；送报工作（英式）",
+   "en": "a regular route on which newspapers are delivered",
+   "ex": "She took a paper round to save for a bicycle.",
+   "display": "paper round"
   },
-  "purple": {
-   "pos": "n./adj.",
-   "ipa": "/ˈpəːpl/",
-   "zh": "紫色, 帝位；紫色的, 帝王的, 华而不实的",
-   "en": "a purple color or pigment; of imperial status",
-   "ex": "He was born to the purple.",
-   "display": "purple"
-  },
-  "react": {
+  "press": {
    "pos": "v.",
-   "ipa": "/riˈækt/",
-   "zh": "起反应, 起作用, 反攻",
-   "en": "show a response or a reaction to something; act against or in opposition to",
-   "ex": "The hydrogen and the oxygen react.",
-   "display": "react"
+   "ipa": "/pres/",
+   "zh": "逼问；不断施加压力",
+   "en": "to urge or question someone persistently",
+   "ex": "The reporter pressed the minister to answer the question.",
+   "forms": [
+    "pressing"
+   ],
+   "display": "press"
   },
-  "receiver": {
+  "put about": {
+   "pos": "v. phr.",
+   "ipa": "/pʊt əˈbaʊt/",
+   "zh": "使烦乱；使心神不宁（英式用法）",
+   "en": "to upset or trouble someone",
+   "ex": "Being moved at short notice put her about.",
+   "display": "put about"
+  },
+  "Roundhead": {
    "pos": "n.",
-   "ipa": "/riˈsiːvə/",
-   "zh": "接收器；接受者；收信机；收款员, 接待者",
-   "en": "set that receives radio or tv signals; the tennis player who receives the serve",
-   "ex": "There was some further discussion on the telephone, and then Mr King replaced the receiver.",
-   "display": "receiver"
+   "ipa": "/ˈraʊndhed/",
+   "zh": "圆颅党人（英国内战时期支持议会一方的人）",
+   "en": "a supporter of Parliament against King Charles I in the English Civil War",
+   "ex": "The museum displayed a Roundhead's helmet beside a Cavalier's.",
+   "display": "Roundhead"
   },
-  "remark": {
-   "pos": "n./v.",
-   "ipa": "/riˈmɑːk/",
-   "zh": "评论, 注意；谈论",
-   "en": "a statement that expresses a personal opinion or belief or adds information; explicit notice",
-   "ex": "It passed without remark.",
-   "forms": [
-    "remarked",
-    "remarking"
-   ],
-   "display": "remark"
-  },
-  "repeatedly": {
-   "pos": "adv.",
-   "ipa": "/riˈpiːtidli/",
-   "zh": "重复地, 再三地",
-   "en": "several time",
-   "ex": "It must be washed repeatedly.",
-   "display": "repeatedly"
-  },
-  "resist": {
-   "pos": "v./n.",
-   "ipa": "/riˈzist/",
-   "zh": "抵抗, 耐得住, 抵制；防染材料",
-   "en": "stand up or offer resistance to somebody or something; withstand the force of something",
-   "ex": "It was difficult to resist men like that, you had to go on repeating yourself and after a while you had to assess if you were sounding senile or not.",
-   "display": "resist"
-  },
-  "reverend": {
-   "pos": "n./adj.",
-   "ipa": "/ˈrevərənd/",
-   "zh": "教士, 大人(对教士的尊称)；应受尊敬的, 教士的",
-   "en": "a title of respect for a clergyman; worthy of adoration or reverence",
-   "ex": "A social worker, Miss Tingle, called; and the Reverend Bush called.",
-   "display": "reverend"
-  },
-  "reward": {
-   "pos": "n./v.",
-   "ipa": "/riˈwɒːd/",
-   "zh": "报酬, 酬谢, 赏金；奖赏, 给...应有报应",
-   "en": "payment made in return for a service rendered; an act performed to strengthen approved behavior",
-   "ex": "Virtue is its own reward.",
-   "display": "reward"
-  },
-  "rid": {
-   "pos": "v.",
-   "ipa": "/rid/",
-   "zh": "免除, 以...清除, 使获自由",
-   "en": "relieve from",
-   "ex": "Rid the house of pests.",
-   "display": "rid"
-  },
-  "ridiculous": {
+  "scant": {
    "pos": "adj.",
-   "ipa": "/riˈdikjuləs/",
-   "zh": "荒谬的, 可笑的",
-   "en": "inspiring scornful pity; incongruous; inviting ridicule",
-   "ex": "Her conceited assumption of universal interest in her rather dull children was ridiculous.",
-   "display": "ridiculous"
-  },
-  "rub": {
-   "pos": "n./v.",
-   "ipa": "/rʌb/",
-   "zh": "摩擦, 困难, 障碍；擦, 搓, 惹怒",
-   "en": "the act of rubbing or wiping; move over something with pressure",
-   "ex": "Rub oil into her skin.",
-   "forms": [
-    "rubbed",
-    "rubbing"
-   ],
-   "display": "rub"
-  },
-  "satisfy": {
-   "pos": "v.",
-   "ipa": "/ˈsætisfai/",
-   "zh": "使满意, 满足, 符合；令人满意, 替人赎罪",
-   "en": "meet the requirements or expectations of; make happy or satisfied",
-   "ex": "He nodded to himself, appearing to be satisfied.",
-   "forms": [
-    "satisfied"
-   ],
-   "display": "satisfy"
-  },
-  "saucer": {
-   "pos": "n.",
-   "ipa": "/ˈsɒːsə/",
-   "zh": "茶碟, 茶托",
-   "en": "a small shallow dish for holding a cup at the table",
-   "ex": "A lot of it dripped back on top of him, on to the draining-board and on to cups and saucers and cutlery, and on to the floor.",
-   "forms": [
-    "saucers"
-   ],
-   "display": "saucer"
-  },
-  "seize": {
-   "pos": "v.",
-   "ipa": "/siːz/",
-   "zh": "抓住, 逮捕, 俘获；突然抓住, 利用",
-   "en": "take hold of; grab; take or capture by force",
-   "ex": "The army seized the town.",
-   "forms": [
-    "seized"
-   ],
-   "display": "seize"
+   "ipa": "/skænt/",
+   "zh": "稀少的；不足的",
+   "en": "barely adequate in amount or quantity",
+   "ex": "Only scant evidence connected the letter to the suspect.",
+   "display": "scant"
   },
   "senile": {
    "pos": "adj.",
-   "ipa": "/ˈsiːnail/",
-   "zh": "高龄的, 衰老的, 老年期的",
-   "en": "mentally or physically infirm with age",
-   "ex": "All Mrs Malby dreaded now was becoming senile and being forced to enter the Sunset Home in Richmond, of which the Reverend Bush and Miss Tingle warmly spoke.",
+   "ipa": "/ˈsiːnaɪl/",
+   "zh": "因衰老而精神衰退的（旧式说法，可能带贬义）",
+   "en": "showing a decline in mental ability associated with old age",
+   "ex": "The doctor explained that forgetfulness alone did not mean the patient was senile.",
    "display": "senile"
-  },
-  "shine": {
-   "pos": "n./v.",
-   "ipa": "/ʃain/",
-   "zh": "光泽, 阳光；使发光",
-   "en": "emit light; be bright, as of the sun or a light; be distinguished or eminent",
-   "ex": "On the floor the boy's boots were heavy and black, composed of leather that did not shine.",
-   "display": "shine"
-  },
-  "silly": {
-   "pos": "adj.",
-   "ipa": "/ˈsili/",
-   "zh": "愚蠢的, 糊涂的",
-   "en": "a word used for misbehaving children",
-   "ex": "Knocked silly by the impact.",
-   "display": "silly"
-  },
-  "sink": {
-   "pos": "n./v.",
-   "ipa": "/siŋk/",
-   "zh": "藏垢的场所, 沟渠, 污水槽；下沉, 沉没, 下陷",
-   "en": "plumbing fixture consisting of a water basin fixed to a wall or floor and having a drainpipe; a process that acts to absorb or remove energy or a substance from a system",
-   "ex": "The ocean is a sink for carbon dioxide.",
-   "display": "sink"
-  },
-  "sip": {
-   "pos": "n./v.",
-   "ipa": "/sip/",
-   "zh": "啜饮, 小口喝, 抿；啜",
-   "en": "a small drink; drink in sips",
-   "ex": "He sipped the instant coffee she'd made for him and nibbled the edge of a pink wafer biscuit.",
-   "forms": [
-    "sipped"
-   ],
-   "display": "sip"
   },
   "sitting-room": {
    "pos": "n.",
-   "zh": "起居室",
-   "en": "a room in a private house or establishment where people can sit and talk and relax",
-   "ex": "Her sitting-room was as warm as toast, he said; it was freezing outside.",
+   "ipa": "/ˈsɪtɪŋ ruːm/",
+   "zh": "起居室；客厅（英式说法）",
+   "en": "a room in a home used for relaxing and receiving visitors",
+   "ex": "They gathered in the sitting-room after Sunday lunch.",
    "display": "sitting-room"
   },
-  "slap": {
-   "pos": "n./v.",
-   "ipa": "/slæp/",
-   "zh": "掴, 掌击, 侮辱；拍击, 惩罚",
-   "en": "a blow from a flat object (as an open hand); hit with something flat, like a paddle or the open hand",
-   "ex": "The boy smiled at her again, continuing to slap paint on to the ceiling.",
+  "smack of": {
+   "pos": "v. phr.",
+   "ipa": "/smæk əv/",
+   "zh": "带有……的意味；显出……的特征",
+   "en": "to seem to show an unpleasant quality or characteristic",
+   "ex": "The proposal smacked of favouritism to the committee.",
    "forms": [
-    "slapping"
+    "smacked of"
    ],
-   "display": "slap"
+   "display": "smack of"
   },
-  "smear": {
+  "soothe": {
    "pos": "v.",
-   "ipa": "/smiə/",
-   "zh": "涂, 擦上, 玷污；被弄脏",
-   "en": "stain by smearing or daubing with a dirty substance; make a smudge on; soil by smudging",
-   "ex": "Smear the wall with paint.",
+   "ipa": "/suːð/",
+   "zh": "抚慰；减轻（疼痛、忧虑等）",
+   "en": "to calm someone or relieve pain or discomfort",
+   "ex": "A cool cloth soothed the child's irritated skin.",
    "forms": [
-    "smeared",
-    "smears"
+    "soothed"
    ],
-   "display": "smear"
+   "display": "soothe"
   },
-  "smell": {
-   "pos": "n./v.",
-   "ipa": "/smel/",
-   "zh": "味道, 气味, 嗅觉；闻, 探出, 察觉",
-   "en": "the sensation that results when olfactory receptors in the nose are stimulated by particular chemicals in gaseous form; the faculty that enables us to distinguish scents",
-   "ex": "It had the smell of treason.",
-   "display": "smell"
+  "sod it": {
+   "pos": "phrase",
+   "ipa": "/ˈsɒd ɪt/",
+   "zh": "去它的；算了（英式粗俗口语，表示恼火或放弃）",
+   "en": "a mildly vulgar British expression of annoyance or resignation",
+   "ex": "Sod it, I left the tickets on the kitchen table.",
+   "display": "sod it"
   },
-  "smoke": {
-   "pos": "n./v.",
-   "ipa": "/sməuk/",
-   "zh": "烟, 雾气, 烟熏剂；吸烟, 冒烟, 弥漫",
-   "en": "a cloud of fine particles suspended in a gas; a hot vapor containing fine particles of carbon being produced by combustion",
-   "ex": "It was just smoke and mirrors.",
-   "display": "smoke"
+  "sod off": {
+   "pos": "v. phr.",
+   "ipa": "/sɒd ˈɒf/",
+   "zh": "滚开（英式粗俗口语）",
+   "en": "a rude British expression telling someone to go away",
+   "ex": "He told the persistent salesman to sod off.",
+   "display": "sod off"
   },
-  "snap": {
+  "strain to hear": {
+   "pos": "v. phr.",
+   "ipa": "/streɪn tə ˈhɪə/",
+   "zh": "费力去听",
+   "en": "to make an effort to hear a faint or unclear sound",
+   "ex": "She strained to hear the announcement over the crowd.",
+   "forms": [
+    "straining to hear"
+   ],
+   "display": "strain to hear"
+  },
+  "take a toll": {
+   "pos": "v. phr.",
+   "ipa": "/teɪk ə ˈtəʊl/",
+   "zh": "造成损害；产生严重影响",
+   "en": "to cause harm, exhaustion, or a negative effect over time",
+   "ex": "Repeated delays took a toll on the volunteers' morale.",
+   "forms": [
+    "taken a toll"
+   ],
+   "display": "take a toll"
+  },
+  "teeter": {
    "pos": "v.",
-   "ipa": "/snæp/",
-   "zh": "使突然中断, 猛咬, 争夺；咬, 扑, 抓",
-   "en": "a spell of cold weather; the noise produced by the rapid movement of a finger from the tip to the base of the thumb on the same hand",
-   "ex": "He can hear the snap of a twig.",
+   "ipa": "/ˈtiːtə/",
+   "zh": "踉跄；摇摇欲坠",
+   "en": "to move unsteadily, as if about to fall",
+   "ex": "The waiter teetered across the room with a tray of glasses.",
    "forms": [
-    "snapped"
+    "teetering"
    ],
-   "display": "snap"
+   "display": "teeter"
   },
-  "sod": {
-   "pos": "n./v.",
-   "ipa": "/sɒd/",
-   "zh": "草地, (铺草坪用的)草皮, 故乡；铺上草皮, 以生草土覆盖",
-   "en": "an informal British term for a youth or man; cover with sod",
-   "ex": "The poor sod couldn't even buy a drink.",
-   "display": "sod"
-  },
-  "softly": {
-   "pos": "adv.",
-   "ipa": "/ˈsɒftli/",
-   "zh": "柔和地, 静静地, 温柔地",
-   "en": "with low volume; in a manner that is pleasing to the senses",
-   "ex": "The radio was playing softly.",
-   "display": "softly"
-  },
-  "sole": {
-   "pos": "n./adj.",
-   "ipa": "/səul/",
-   "zh": "脚掌, 鞋底, 底部；唯一的, 仅有的, 单独的",
-   "en": "the underside of footwear or a golf club; lean flesh of any of several flatfish",
-   "ex": "Sole rights of publication.",
-   "forms": [
-    "soles"
-   ],
-   "display": "sole"
-  },
-  "spill": {
-   "pos": "n./v.",
-   "ipa": "/spil/",
-   "zh": "溢出, 溅出, 摔下；使溢出, 使散落, 洒",
-   "en": "liquid that is spilled; the act of allowing a fluid to escape",
-   "ex": "He had a nasty spill on the ice.",
-   "forms": [
-    "spilt"
-   ],
-   "display": "spill"
-  },
-  "stair-carpet": {
+  "transistor radio": {
    "pos": "n.",
-   "zh": "铺在楼梯上的地毯",
-   "en": "a strip of carpet for laying on stairs",
-   "ex": "There were yellowish smears on the stair-carpet, which upset Mrs Malby very much.",
-   "display": "stair-carpet"
+   "ipa": "/trænˈzɪstə ˈreɪdiəʊ/",
+   "zh": "晶体管收音机；便携式收音机",
+   "en": "a small portable radio powered by transistors",
+   "ex": "He carried a transistor radio on his early-morning walk.",
+   "display": "transistor radio"
   },
-  "stove": {
-   "pos": "n./v.",
-   "ipa": "/stəuv/",
-   "zh": "火炉, 窑；用火炉烤",
-   "en": "a kitchen appliance used for cooking food; any heating apparatus",
-   "ex": "Dinner was already on the stove.",
-   "display": "stove"
+  "turtle-necked": {
+   "pos": "adj.",
+   "ipa": "/ˈtɜːtl nekt/",
+   "zh": "穿高领衫的",
+   "en": "wearing a high-necked sweater that folds over",
+   "ex": "The turtle-necked singer wore a striped sweater.",
+   "display": "turtle-necked"
   },
-  "strain": {
-   "pos": "n./v.",
-   "ipa": "/strein/",
-   "zh": "紧张, 拉紧, 张力；使劳累, 过分使用, 扭伤",
-   "en": "deformation of a physical body under the action of applied forces; nervousness resulting from mental stress",
-   "ex": "A new strain of microorganisms.",
-   "forms": [
-    "straining"
-   ],
-   "display": "strain"
-  },
-  "strictly": {
-   "pos": "adv.",
-   "ipa": "/ˈstriktli/",
-   "zh": "严格地, 确实地",
-   "en": "restricted to something; in a stringent manner",
-   "ex": "We talked strictly business.",
-   "display": "strictly"
-  },
-  "survivor": {
-   "pos": "n.",
-   "ipa": "/səˈvaivə/",
-   "zh": "生还者, 幸存者",
-   "en": "one who lives through affliction; one who outlives another",
-   "ex": "No loving omnipotent God, in Mrs Malby's view, doled out punishments and reward: human conscience, the last survivor, did that.",
-   "display": "survivor"
-  },
-  "sweat": {
-   "pos": "n./v.",
-   "ipa": "/swet/",
-   "zh": "汗, 汗水, 水珠；出汗, 渗出, 冒出水气",
-   "en": "condensation of moisture on a cold surface; excrete perspiration through the pores in the skin",
-   "ex": "Exercise makes one sweat.",
-   "display": "sweat"
-  },
-  "swing": {
-   "pos": "n./v.",
-   "ipa": "/swiŋ/",
-   "zh": "摇摆, 振幅, 音律；悬挂, 旋转, 大摇大摆地走",
-   "en": "a state of steady vigorous action that is characteristic of an activity; mechanical device used as a plaything to support someone swinging back and forth",
-   "ex": "The party went with a swing.",
-   "forms": [
-    "swinging"
-   ],
-   "display": "swing"
-  },
-  "t-shirt": {
-   "pos": "n.",
-   "ipa": "/ˈtiːˌʃəːt/",
-   "zh": "圆领汗衫, T恤",
-   "en": "a close-fitting pullover shirt",
-   "ex": "The girl had a T-shirt with the words I Lay Down With Jesus on it.",
-   "forms": [
-    "t-shirts"
-   ],
-   "display": "t-shirt"
-  },
-  "tap": {
-   "pos": "n./v.",
-   "ipa": "/ˈtæp/",
-   "zh": "轻打, 水龙头；轻敲, 敲打出, 选择",
-   "en": "a small metal plate that attaches to the toe or heel of a shoe (as in tap dancing); a tool for cutting female (internal) screw threads",
-   "ex": "It speckled the windows, and the small dresser, and the electric stove and the taps and the sink.",
-   "forms": [
-    "taps"
-   ],
-   "display": "tap"
-  },
-  "throat": {
-   "pos": "n./v.",
-   "ipa": "/θrəut/",
-   "zh": "咽喉, 喉咙, 嗓音；用喉音说, 开沟于",
-   "en": "the passage to the stomach and lungs; in the front part of the neck below the chin and above the collarbone; an opening in the vamp of a shoe at the instep",
-   "ex": "The throat of the vase.",
-   "display": "throat"
-  },
-  "till": {
-   "pos": "prep./conj.",
-   "ipa": "/til/",
-   "zh": "直到, 在...以前, 迄；直到...为止",
-   "en": "unstratified soil deposited by a glacier; consists of sand and clay and gravel and boulders mixed together; work land as by ploughing, harrowing, and manuring, in…",
-   "ex": "I stood over them till they finished it.\"",
-   "display": "till"
-  },
-  "tin": {
-   "pos": "n./v.",
-   "ipa": "/tin/",
-   "zh": "锡, 马口铁, 罐头；在...镀锡于",
-   "en": "a silvery malleable metallic element that resists corrosion; used in many alloys and to coat other metals to prevent corrosion; obtained chiefly from cassiterite where…",
-   "ex": "Between them they carried tins of paint, brushes, cloths, a blue plastic bucket, and a transistor radio.",
-   "forms": [
-    "tins"
-   ],
-   "display": "tin"
-  },
-  "tingle": {
-   "pos": "v.",
-   "ipa": "/ˈtiŋgl/",
-   "zh": "激动, 感到刺痛, 抖动；使感刺痛",
-   "en": "cause a stinging or tingling sensation",
-   "ex": "A social worker, Miss Tingle, called; and the Reverend Bush called.",
-   "display": "tingle"
-  },
-  "tire": {
-   "pos": "n./v.",
-   "ipa": "/taiə/",
-   "zh": "轮胎, 头饰；使疲倦, 使厌烦, 打扮",
-   "en": "hoop that covers a wheel; lose interest or become bored with something or somebody",
-   "ex": "I'm so tired of your mother and her complaints about my food.",
-   "forms": [
-    "tired"
-   ],
-   "display": "tire"
-  },
-  "tomato": {
-   "pos": "n.",
-   "ipa": "/təˈmɑːtəu/",
-   "zh": "番茄, 西红柿",
-   "en": "mildly acid red or yellow pulpy fruit eaten as a vegetable; native to South America; widely cultivated in many varieties",
-   "ex": "Mrs Malby heard him asking a customer, and a woman's voice replied that she needed tomatoes, a cauliflower, potatoes and Bramleys.",
-   "forms": [
-    "tomatoes"
-   ],
-   "display": "tomato"
-  },
-  "tragedy": {
-   "pos": "n.",
-   "ipa": "/ˈtrædʒidi/",
-   "zh": "悲剧, 惨案, 悲剧作品",
-   "en": "drama in which the protagonist is overcome by some superior force or circumstance; excites terror or pity",
-   "ex": "The tragedy in her life – the death of her sons – was no longer a nightmare, and the time that had passed since her husband's death had allowed her to come to terms with being on her own.",
-   "display": "tragedy"
-  },
-  "transistor": {
-   "pos": "n.",
-   "ipa": "/trænˈzistə/",
-   "zh": "晶体管",
-   "en": "a semiconductor device capable of amplification",
-   "ex": "Between them they carried tins of paint, brushes, cloths, a blue plastic bucket, and a transistor radio.",
-   "display": "transistor"
-  },
-  "trick": {
-   "pos": "n./v.",
-   "ipa": "/trik/",
-   "zh": "诡计, 欺诈, 谋略；愚弄, 欺骗, 装饰",
-   "en": "a cunning or deceitful action or device; a period of work or duty",
-   "ex": "He played a trick on me.",
-   "forms": [
-    "tricks"
-   ],
-   "display": "trick"
-  },
-  "trousers": {
-   "pos": "pl.",
-   "ipa": "/ˈtrauzəz/",
-   "zh": "裤子, 长裤",
-   "en": "a garment extending from the waist to the knee or ankle, covering each leg separately; a garment (or part of a garment) designed for or relating to trousers",
-   "ex": "He had a sharp crease in his trousers.",
-   "display": "trousers"
-  },
-  "tuesday": {
-   "pos": "n.",
-   "ipa": "/ˈtjuːzdi/",
-   "zh": "星期二",
-   "en": "the third day of the week; the second working day",
-   "ex": "\"So what I thought,\" he said, \"was that we could send the kids on Tuesday.",
-   "display": "tuesday"
-  },
-  "twist": {
-   "pos": "n./v.",
-   "ipa": "/twist/",
-   "zh": "一扭, 扭曲, 曲折；拧, 扭, 捻",
-   "en": "a jerky pulling movement; social dancing in which couples vigorously twist their hips and arms in time to the music; was popular in the 1960s",
-   "ex": "The cord is all twisted.",
-   "forms": [
-    "twisted"
-   ],
-   "display": "twist"
-  },
-  "ugly": {
-   "pos": "adj./n.",
-   "ipa": "/ˈʌgli/",
-   "zh": "丑陋的, 邪恶的, 险恶的；丑陋的人(或物)",
-   "en": "displeasing to the senses",
-   "ex": "An ugly frame of mind.",
-   "display": "ugly"
+  "tuneless": {
+   "pos": "adj.",
+   "ipa": "/ˈtjuːnləs/",
+   "zh": "不成调的；走调的",
+   "en": "having no clear or pleasing melody",
+   "ex": "The singer gave a tuneless version of the old anthem.",
+   "display": "tuneless"
   },
   "unpretentious": {
    "pos": "adj.",
-   "ipa": "/ʌnpriˈtenʃəs/",
-   "zh": "不铺张的, 不炫耀的, 不装模作样的",
-   "en": "lacking pretension or affectation",
-   "ex": "An unpretentious country church.",
+   "ipa": "/ˌʌnprɪˈtenʃəs/",
+   "zh": "不矫饰的；朴素自然的",
+   "en": "simple and not trying to seem more impressive than it is",
+   "ex": "They chose an unpretentious restaurant by the harbour.",
    "display": "unpretentious"
   },
-  "untidily": {
-   "pos": "adv.",
-   "ipa": "/ʌnˈtaɪdɪlɪ/",
-   "zh": "不整洁地; 不修边幅地; 凌乱地; 无条理地",
-   "en": "in a messy, untidy manner",
-   "ex": "He was untidily dressed, a turtle-necked red jersey beneath a jacket that had a ballpoint pen and a pencil sticking out of the breast pocket.",
-   "display": "untidily"
-  },
-  "upset": {
-   "pos": "adj./v.",
-   "ipa": "/ʌpˈset/",
-   "zh": "弄翻的, 混乱的, 心烦的；弄翻, 颠覆, 推翻",
-   "en": "disturb the balance or stability of; the act of disturbing the mind or body",
-   "ex": "The biggest upset since David beat Goliath.",
-   "display": "upset"
-  },
-  "upstairs": {
-   "pos": "adj./adv.",
-   "ipa": "/ˈʌpˈsteəz/",
-   "zh": "楼上的；在楼上, 向楼上, 处于更高地位",
-   "en": "on or of upper floors of a building; on a floor above",
-   "ex": "She's a bit weak upstairs.",
-   "display": "upstairs"
-  },
-  "vinyl": {
-   "pos": "n.",
-   "ipa": "/ˈvainil/",
-   "zh": "乙烯基",
-   "en": "a univalent chemical radical derived from ethylene; shiny and tough and flexible plastic; used especially for floor coverings",
-   "ex": "Some had spilt from the tin on to the black-and-white vinyl of the floor and had been walked through.",
-   "display": "vinyl"
-  },
-  "vivid": {
+  "unruffled": {
    "pos": "adj.",
-   "ipa": "/ˈvivid/",
-   "zh": "生动的, 鲜明的, 鲜艳的",
-   "en": "having the clarity and freshness of immediate experience",
-   "ex": "A bird with vivid plumage.",
-   "display": "vivid"
+   "ipa": "/ʌnˈrʌfəld/",
+   "zh": "镇定的；不为所动的",
+   "en": "calm and not upset, even when provoked",
+   "ex": "The pilot remained unruffled despite the turbulence.",
+   "display": "unruffled"
   },
-  "warmly": {
-   "pos": "adv.",
-   "ipa": "/ˈwɒːmli/",
-   "zh": "亲切地, 温暖地, 热心地",
-   "en": "in a warm manner",
-   "ex": "We welcomed her warmly.",
-   "display": "warmly"
-  },
-  "warmth": {
+  "victim": {
    "pos": "n.",
-   "ipa": "/wɒːmθ/",
-   "zh": "温暖, 温情, 暖和",
-   "en": "the quality of having a moderate degree of heat",
-   "ex": "An agreeable warmth in the house.",
-   "display": "warmth"
+   "ipa": "/ˈvɪktɪm/",
+   "zh": "受害者",
+   "en": "a person harmed or disadvantaged by an event or condition",
+   "ex": "She was a victim of the fraud, not its accomplice.",
+   "forms": [
+    "victims"
+   ],
+   "display": "victim"
   },
-  "washing-up": {
+  "wash down": {
+   "pos": "v. phr.",
+   "ipa": "/wɒʃ daʊn/",
+   "zh": "洗刷；用水清洁表面",
+   "en": "to clean a surface by washing it, often with water",
+   "ex": "I washed down the patio furniture after the storm.",
+   "forms": [
+    "wash the walls down"
+   ],
+   "display": "wash down"
+  },
+  "washing-up brush": {
    "pos": "n.",
-   "zh": "洗餐具, 待洗餐具",
-   "en": "the washing of dishes etc after a meal",
-   "ex": "The Kings went away and the teacher rubbed at the yellow on the carpets with her washing-up brush.",
-   "display": "washing-up"
+   "ipa": "/ˌwɒʃɪŋ ʌp brʌʃ/",
+   "zh": "洗碗刷（英式说法）",
+   "en": "a brush used for washing dishes",
+   "ex": "A washing-up brush helps remove stubborn food from pans.",
+   "display": "washing-up brush"
   },
-  "weep": {
-   "pos": "n./v.",
-   "ipa": "/wiːp/",
-   "zh": "哭, 哭泣；流泪, 哀悼, 滴落",
-   "en": "shed tears because of sadness, rage, or pain",
-   "ex": "The girl in the wheelchair wept with frustration when she could not get up the stairs.",
+  "what's what": {
+   "pos": "phrase",
+   "ipa": "/wɒts ˈwɒt/",
+   "zh": "事情的真实情况；哪个是什么",
+   "en": "what the situation is or how things are arranged",
+   "ex": "It took me a while to work out what was what in the new filing system.",
    "forms": [
-    "wept"
+    "what was what"
    ],
-   "display": "weep"
-  },
-  "whisper": {
-   "pos": "n./v.",
-   "ipa": "/ˈhwispə/",
-   "zh": "耳语, 密谈, 谣传；沙沙地响",
-   "en": "speaking softly without vibration of the vocal cords; speak softly; in a low voice",
-   "ex": "A long whispered conversation.",
-   "forms": [
-    "whispered",
-    "whispering"
-   ],
-   "display": "whisper"
-  },
-  "wipe": {
-   "pos": "n./v.",
-   "ipa": "/waip/",
-   "zh": "擦拭, 用力打, 凸轮；擦, 揩, 消灭",
-   "en": "rub with a circular motion",
-   "ex": "\"And wipe up the paint where it's spilt on the floor.",
-   "forms": [
-    "wiped",
-    "wiping"
-   ],
-   "display": "wipe"
-  },
-  "woodwork": {
-   "pos": "n.",
-   "ipa": "/ˈwjdw\\\\\\\\ːk/",
-   "zh": "木制品, 木制家具, 木工手艺",
-   "en": "work made of wood; especially moldings or stairways or furniture",
-   "ex": "Half of the ceiling had it on it; the woodwork that had been white was now a glossy dark blue.",
-   "display": "woodwork"
+   "display": "what's what"
   }
  }
 };

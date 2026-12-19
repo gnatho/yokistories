@@ -144,1751 +144,904 @@
  "glossary": {
   "acrid": {
    "pos": "adj.",
-   "ipa": "/ˈækrid/",
-   "zh": "苦味的, 辛辣的, 讥讽的",
-   "en": "strong and sharp; harsh or corrosive in tone",
-   "ex": "The acrid smell of burning rubber.",
+   "ipa": "/ˈækrɪd/",
+   "zh": "刺鼻的；辛辣刺激的",
+   "en": "having a strong, bitter smell or taste that irritates",
+   "ex": "Acrid smoke drifted from the faulty heater.",
    "display": "acrid"
   },
-  "aerial": {
-   "pos": "adj./n.",
-   "ipa": "/ˈeəriəl/",
-   "zh": "空中的, 航空的, 空气的；天线",
-   "en": "existing or living or growing or operating in the air",
-   "ex": "Aerial roots of a philodendron.",
-   "display": "aerial"
-  },
-  "angle": {
-   "pos": "n./v.",
-   "ipa": "/ˈæŋgl/",
-   "zh": "角, 角度, 角落；钓鱼, 谋取, 博取",
-   "en": "the space between two lines or planes that intersect; the inclination of one line to another; measured in degrees or radians; a member of a Germanic people who…",
-   "ex": "He reached into the car and retrieved his peaked cap from the eager embrace of the vines, dusted it off and placed it on his head at what he hoped was a rakish angle.",
-   "display": "angle"
-  },
-  "apple": {
+  "animalculum": {
    "pos": "n.",
-   "ipa": "/ˈæpl/",
-   "zh": "苹果, 家伙",
-   "en": "fruit with red or yellow or green skin and sweet to tart crisp whitish flesh; native Eurasian tree widely cultivated in many varieties for its firm rounded edible fruits",
-   "ex": "She was cutting slices of the melon-sized apple.",
-   "display": "apple"
-  },
-  "bahamas": {
-   "pos": "n.",
-   "ipa": "/bəˈhɑːməz/",
-   "zh": "巴哈马群岛",
-   "en": "island country in the Atlantic to the east of Florida and Cuba; a popular winter resort",
-   "ex": "The short voyage to Galveston, the debarkation port, would pay him enough to ship as a deck passenger on an inter-island boat heading for the Bahamas.",
-   "display": "bahamas"
-  },
-  "beach-house": {
-   "pos": "n.",
-   "zh": "海滨别墅",
-   "en": "a house built on or near a beach",
-   "ex": "She tried to protest, but gave in, humouring Johnson as he led her gently from the beach-house to the wall of inflamed flowers.",
-   "display": "beach-house"
-  },
-  "bet": {
-   "pos": "n./v.",
-   "ipa": "/bet/",
-   "zh": "打赌, 赌注",
-   "en": "the act of gambling; maintain with or as if with a bet",
-   "ex": "You can bet on that!",
-   "display": "bet"
-  },
-  "binoculars": {
-   "pos": "n.",
-   "ipa": "/biˈnɒkjuləs/",
-   "zh": "双目镜, 双筒镜",
-   "en": "an optical instrument designed for simultaneous use by both eyes",
-   "ex": "An older civilian, a government scientist holding a pair of binoculars, peered at the riddled hull of the Prospero.",
-   "display": "binoculars"
-  },
-  "biological": {
-   "pos": "adj.",
-   "ipa": "/baiəuˈlɒdʒikəl/",
-   "zh": "生物学的",
-   "en": "pertaining to biology or to life and living things; of parents and children; related by blood",
-   "ex": "\"Look, Johnson, you're sitting in the middle of an amazing biological experiment.",
-   "display": "biological"
-  },
-  "biologist": {
-   "pos": "n.",
-   "ipa": "/baiˈɒlədʒist/",
-   "zh": "生物学家",
-   "en": "a scientist who studies living organisms",
-   "ex": "No one, in Johnson's short life, had ever been impressed by him, and the biologist's silent wonder gave him the first sense of achievement he had ever known.",
+   "ipa": "/ˌænɪˈmælkjʊləm/",
+   "zh": "微小动物；微生物（复数形式为 animalcula）",
+   "en": "a minute organism, especially one too small to see clearly without magnification",
+   "ex": "Microscopes revealed animalcula in the pond water.",
    "forms": [
-    "biologist's"
+    "animalcula"
    ],
-   "display": "biologist"
+   "display": "animalculum"
   },
-  "blossom": {
-   "pos": "n./v.",
-   "ipa": "/ˈblɒsəm/",
-   "zh": "花, 花开的状态, 兴旺期；开花, 兴旺, 发展",
-   "en": "develop or come to a promising stage",
-   "ex": "As she crossed the lagoon in her inflatable Christine stared at the aerial terraces of vines and blossoms that had sprung up since the previous weekend.",
-   "forms": [
-    "blossoms"
-   ],
-   "display": "blossom"
+  "archipelago": {
+   "pos": "n.",
+   "ipa": "/ˌɑːkɪˈpeləɡəʊ/",
+   "zh": "群岛；列岛",
+   "en": "a group or chain of islands",
+   "ex": "The scattered islands form an archipelago east of the mainland.",
+   "display": "archipelago"
   },
-  "botanical": {
-   "pos": "adj./n.",
-   "ipa": "/bəˈtænikəl/",
-   "zh": "植物学的；植物性药材",
-   "en": "a drug made from part of a plant (as the bark or root or leaves)",
-   "ex": "\"I'm carrying out a botanical project on this island.",
-   "display": "botanical"
+  "archly": {
+   "pos": "adv.",
+   "ipa": "/ˈɑːtʃli/",
+   "zh": "狡黠地；带着会意的神情",
+   "en": "in a knowing or playfully sly way",
+   "ex": "She smiled archly when he claimed he had never seen the letter.",
+   "display": "archly"
   },
-  "brilliant": {
+  "atoll": {
+   "pos": "n.",
+   "ipa": "/əˈtɒl/",
+   "zh": "环礁；环形珊瑚岛",
+   "en": "a ring-shaped coral island enclosing a lagoon",
+   "ex": "The plane circled the atoll before landing.",
+   "display": "atoll"
+  },
+  "baroque": {
    "pos": "adj.",
-   "ipa": "/ˈbriljənt/",
-   "zh": "光辉的, 灿烂的, 有才气的",
-   "en": "of surpassing excellence; characterized by grandeur",
-   "ex": "A brilliant solution to the problem.",
-   "display": "brilliant"
+   "ipa": "/bəˈrɒk/",
+   "zh": "繁复华丽的；巴洛克式的",
+   "en": "highly ornate or elaborate in style",
+   "ex": "The palace gate was covered with baroque carvings.",
+   "display": "baroque"
   },
-  "bunk": {
-   "pos": "n./v.",
-   "ipa": "/bʌŋk/",
-   "zh": "铺位, 废话, 逃走；逃跑, 睡在铺上",
-   "en": "a long trough for feeding cattle; a rough bed (as at a campsite)",
-   "ex": "Able to breathe again, Johnson rolled into Captain Galloway's bunk, made a space for himself among the empty bottles and slept his first dreamless sleep.",
-   "display": "bunk"
+  "bilious": {
+   "pos": "adj.",
+   "ipa": "/ˈbɪliəs/",
+   "zh": "胆汁色的；病态的黄绿色的",
+   "en": "yellowish-green in a sickly or unpleasant way",
+   "ex": "A bilious stain spread along the cracked plaster.",
+   "display": "bilious"
   },
-  "bury": {
+  "brine": {
+   "pos": "n.",
+   "ipa": "/braɪn/",
+   "zh": "盐水；浓盐水",
+   "en": "water containing a large amount of salt",
+   "ex": "The fish were packed in brine for the journey.",
+   "display": "brine"
+  },
+  "burnished": {
+   "pos": "adj.",
+   "ipa": "/ˈbɜːnɪʃt/",
+   "zh": "擦亮的；磨光的",
+   "en": "polished until smooth and shiny",
+   "ex": "The burnished brass caught the afternoon light.",
+   "display": "burnished"
+  },
+  "by-product": {
+   "pos": "n.",
+   "ipa": "/ˈbaɪˌprɒdʌkt/",
+   "zh": "副产品；附带产生的物质",
+   "en": "a secondary substance produced during a process",
+   "ex": "The factory sold a harmless by-product as garden material.",
+   "forms": [
+    "by-products"
+   ],
+   "display": "by-product"
+  },
+  "cadge": {
    "pos": "v.",
-   "ipa": "/ˈberi/",
-   "zh": "埋葬, 埋藏",
-   "en": "cover from sight; place in a grave or tomb",
-   "ex": "They buried the stolen goods.",
+   "ipa": "/kædʒ/",
+   "zh": "讨要；靠求人施舍或帮忙得到",
+   "en": "to get something by asking other people for it, often persistently",
+   "ex": "He tried to cadge a lift from a passing van.",
    "forms": [
-    "buried"
+    "cadging"
    ],
-   "display": "bury"
-  },
-  "butterfly": {
-   "pos": "n.",
-   "ipa": "/ˈbʌtəflai/",
-   "zh": "蝴蝶",
-   "en": "diurnal insect typically having a slender body with knobbed antennae and broad colorful wings; a swimming stroke in which the arms are thrown forward together out of…",
-   "ex": "He woke with a start, not from sleep but from an almost too-clear examination of the colour patterns of a giant butterfly that had settled on his hand.",
-   "display": "butterfly"
-  },
-  "cabin": {
-   "pos": "n./v.",
-   "ipa": "/ˈkæbin/",
-   "zh": "小屋, 客舱；关在小屋",
-   "en": "small room on a ship or boat where people sleep; a small house built of wood; usually in a wooded area",
-   "ex": "At least it masked the odours of the captain's cabin, a rancid bouquet of ancient sweat, cheap rum and diesel oil.",
-   "display": "cabin"
-  },
-  "calm": {
-   "pos": "n./adj.",
-   "ipa": "/kɑːm/",
-   "zh": "平稳, 风平浪静；平静的, 冷静的",
-   "en": "not agitated; without losing self-possession; free from storm or wind",
-   "ex": "He steered the Prospero across the calm surface and let the freighter settle into the shallows.",
-   "forms": [
-    "calming"
-   ],
-   "display": "calm"
-  },
-  "canned": {
-   "pos": "adj.",
-   "ipa": "/kænd/",
-   "zh": "罐装的, 录音的, 一稿数用的",
-   "en": "recorded for broadcast; sealed in a can or jar",
-   "ex": "Clearly she had been delayed by the weight of stores: a bell tent, plastic coolers, cartons of canned food, and a small office cabinet.",
-   "display": "canned"
+   "display": "cadge"
   },
   "canopy": {
-   "pos": "n./v.",
+   "pos": "n.",
    "ipa": "/ˈkænəpi/",
-   "zh": "天篷, 遮篷, 苍穹；用天蓬遮盖",
-   "en": "the transparent covering of an aircraft cockpit; the umbrellalike part of a parachute that fills with air",
-   "ex": "Almost all the over-crowded canopy had collapsed into the lagoon, leaving behind only a few of the original palms with their bird traps.",
+   "zh": "树冠层；覆盖在上方的枝叶层",
+   "en": "the upper layer of branches and leaves in a forest",
+   "ex": "Thick leaves formed a canopy over the footpath.",
    "display": "canopy"
   },
-  "canvas": {
-   "pos": "n.",
-   "ipa": "/ˈkænvəs/",
-   "zh": "帆布, 画布, 油画",
-   "en": "a heavy, closely woven fabric (used for clothing or chairs or sails or tents); an oil painting on canvas fabric",
-   "ex": "The crowded canvas of history.",
-   "display": "canvas"
-  },
-  "cap": {
-   "pos": "n./v.",
-   "ipa": "/kæp/",
-   "zh": "盖子, 帽子；戴帽子, 覆盖, 胜过",
-   "en": "a tight-fitting headdress; a top (as for a bottle)",
-   "ex": "He put on Galloway's peaked cap and examined himself in the greasy mirror.",
-   "forms": [
-    "caps"
-   ],
-   "display": "cap"
-  },
-  "cargo": {
-   "pos": "n.",
-   "ipa": "/ˈkɑːgəu/",
-   "zh": "货物",
-   "en": "goods carried by a large vehicle",
-   "ex": "Frightened of these chemicals, which every port in the Caribbean had rejected, Johnson had begun to jettison the cargo after running the freighter aground.",
-   "display": "cargo"
-  },
-  "caribbean": {
-   "pos": "n./adj.",
-   "ipa": "/kæriˈbiːən/",
-   "zh": "加勒比海；加勒比海的, 加勒比人的",
-   "en": "an arm of the Atlantic Ocean between North and South America; the origin of the Gulf stream; region including the Caribbean Islands",
-   "ex": "The palms rose like flagpoles into the vivid Caribbean air, pennants painted with a fresh green sap.",
-   "display": "caribbean"
-  },
-  "chamber": {
-   "pos": "n./v.",
-   "ipa": "/ˈtʃeimbə/",
-   "zh": "室, 房间, 枪膛；装(弹药), 把...关在室内",
-   "en": "a natural or artificial enclosed space; an enclosed volume in the body",
-   "ex": "The upper chamber is the senate.",
-   "forms": [
-    "chambers"
-   ],
-   "display": "chamber"
-  },
-  "cheek": {
-   "pos": "n.",
-   "ipa": "/tʃiːk/",
-   "zh": "颊, 厚颜, 脸蛋",
-   "en": "either side of the face below the eyes; speak impudently to",
-   "ex": "She touched his cheeks, searching for any sign of fever and puzzled by Johnson's distracted manner.",
-   "forms": [
-    "cheeks"
-   ],
-   "display": "cheek"
-  },
-  "chemical": {
-   "pos": "n./adj.",
-   "ipa": "/ˈkemikl/",
-   "zh": "化学药品；化学的, 化学上用的",
-   "en": "material produced by or used in a reaction involving changes in atoms or molecules; relating to or used in chemistry",
-   "ex": "Stepping into the open deck behind the wheel-house, he inhaled the acrid chemical air of the lagoon.",
-   "forms": [
-    "chemicals"
-   ],
-   "display": "chemical"
-  },
-  "clever": {
+  "carmine": {
    "pos": "adj.",
-   "ipa": "/ˈklevə/",
-   "zh": "聪明的, 精明的",
-   "en": "showing inventiveness and skill",
-   "ex": "Too clever to be sound.",
-   "display": "clever"
+   "ipa": "/ˈkɑːmaɪn/",
+   "zh": "胭脂红的；深红色的",
+   "en": "of a vivid, deep red colour",
+   "ex": "She used a carmine crayon to mark the map.",
+   "display": "carmine"
   },
-  "clock": {
-   "pos": "n./v.",
-   "ipa": "/klɒk/",
-   "zh": "时钟, 计时器, (袜子上的)绣花边花；绣花样, 记时, 记录",
-   "en": "a timepiece that shows the time of day; measure the time or duration of an event or action or the person who performs an action in a certain period of time",
-   "ex": "Their cellular clocks seem to have stopped – instead of reproducing, they force-feed their own tissues, like those giant fruit that contain no seeds.",
-   "forms": [
-    "clocks"
-   ],
-   "display": "clock"
-  },
-  "collapse": {
-   "pos": "n./v.",
-   "ipa": "/kəˈlæps/",
-   "zh": "崩溃, 倒塌, 虚脱；瓦解",
-   "en": "an abrupt failure of function or complete physical exhaustion; a natural event caused by something suddenly falling down or caving in",
-   "ex": "The roof is in danger of collapse.",
-   "forms": [
-    "collapsed"
-   ],
-   "display": "collapse"
-  },
-  "consumption": {
+  "cellular clock": {
    "pos": "n.",
-   "ipa": "/kənˈsʌmpʃən/",
-   "zh": "消费, 消费量, 痨病",
-   "en": "the process of taking food into the body through the mouth (as by eating); the utilization of economic goods to satisfy needs or in manufacturing",
-   "ex": "The consumption of energy has increased steadily.",
-   "display": "consumption"
-  },
-  "container": {
-   "pos": "n.",
-   "ipa": "/kənˈteinə/",
-   "zh": "容器, 集装箱",
-   "en": "any object that can be used to hold things (especially a large metal boxlike object of standardized dimensions that can be loaded from one form of transport to another)",
-   "ex": "Are the containers identified?\"",
+   "ipa": "/ˈseljələ klɒk/",
+   "zh": "细胞时钟；细胞内部的生物节律",
+   "en": "an internal timing mechanism within a cell",
+   "ex": "A cellular clock helps some insects anticipate seasonal change.",
    "forms": [
-    "containers"
+    "cellular clocks"
    ],
-   "display": "container"
+   "display": "cellular clock"
+  },
+  "coalesce": {
+   "pos": "v.",
+   "ipa": "/ˌkəʊəˈles/",
+   "zh": "合并；汇聚成一体",
+   "en": "to come together and form a single mass or whole",
+   "ex": "The droplets coalesced into one pool on the windowpane.",
+   "forms": [
+    "coalescing"
+   ],
+   "display": "coalesce"
+  },
+  "companionway": {
+   "pos": "n.",
+   "ipa": "/kəmˈpænjənweɪ/",
+   "zh": "（船上的）舱梯；甲板间的楼梯或通道",
+   "en": "a set of steps or a ladder between a ship's decks",
+   "ex": "He hurried down the companionway to the engine room.",
+   "display": "companionway"
+  },
+  "conspiratorial": {
+   "pos": "adj.",
+   "ipa": "/kənˌspɪrəˈtɔːriəl/",
+   "zh": "密谋似的；像在分享秘密的",
+   "en": "suggesting that people are sharing a secret plan",
+   "ex": "They exchanged a conspiratorial glance before hiding the invitation.",
+   "display": "conspiratorial"
   },
   "contaminate": {
    "pos": "v.",
-   "ipa": "/kənˈtæmineit/",
-   "zh": "弄污, 弄脏, 污染",
-   "en": "make radioactive by adding radioactive material",
-   "ex": "Don't drink the water--it's contaminated.",
+   "ipa": "/kənˈtæmɪneɪt/",
+   "zh": "污染；使沾染有害物质",
+   "en": "to make something impure or unsafe by adding a harmful substance",
+   "ex": "Runoff from the mine could contaminate the wells.",
    "forms": [
     "contaminated"
    ],
    "display": "contaminate"
   },
-  "crab": {
-   "pos": "n./v.",
-   "ipa": "/kræb/",
-   "zh": "螃蟹, 偏航, 脾气乖戾的人；捕蟹, 发牢骚",
-   "en": "decapod having eyes on short stalks and a broad flattened carapace with a small abdomen folded under the thorax and pincers; a quarrelsome grouch",
-   "ex": "Christine pointed to the vermilion-shelled crabs that scuttled through the vivid filaments of kelp, floating like threads of blue electric cable.",
-   "forms": [
-    "crabs"
-   ],
-   "display": "crab"
-  },
-  "craft": {
-   "pos": "n./v.",
-   "ipa": "/kræft/",
-   "zh": "技艺, 手艺, 诡计；精心制作",
-   "en": "a vehicle designed for navigation in or on water or air or through outer space; people who perform a particular kind of skilled work",
-   "ex": "He represented the craft of brewers.",
-   "display": "craft"
-  },
-  "creeper": {
-   "pos": "n.",
-   "ipa": "/ˈkriːpə/",
-   "zh": "爬行者",
-   "en": "any plant (as ivy or periwinkle) that grows by creeping; any of various small insectivorous birds of the northern hemisphere that climb up a tree trunk supporting…",
-   "ex": "He looked up from his chair at Christine's concerned eyes, and at the dense vines and flowering creepers that crowded the porch, pressing against his shoulders.",
-   "forms": [
-    "creepers"
-   ],
-   "display": "creeper"
-  },
-  "crewman": {
-   "pos": "n.",
-   "ipa": "/ˈkruːmən/",
-   "zh": "机组乘员",
-   "en": "a member of a flight crew; a member of a work crew",
-   "ex": "He had watched Galloway, the four Mexican crewmen and the weary Portuguese engineer row off into the dusk, promising hi…",
-   "forms": [
-    "crewmen"
-   ],
-   "display": "crewman"
-  },
-  "crimson": {
-   "pos": "n./adj.",
-   "ipa": "/ˈkrimzən/",
-   "zh": "深红色；深红色的",
-   "en": "a deep and vivid red color; characterized by violence or bloodshed",
-   "ex": "Fann'd by Conquest's crimson wing.",
-   "forms": [
-    "crimsons"
-   ],
-   "display": "crimson"
-  },
-  "crush": {
-   "pos": "n./v.",
-   "ipa": "/krʌʃ/",
-   "zh": "压碎, 粉碎, 群众；压破, 征服, 塞",
-   "en": "a dense crowd of people; the act of crushing",
-   "ex": "Crush an aluminum can.",
-   "forms": [
-    "crushed",
-    "crushing"
-   ],
-   "display": "crush"
-  },
-  "curse": {
-   "pos": "n./v.",
-   "ipa": "/kəːs/",
-   "zh": "咒骂, 诅咒",
-   "en": "profane or obscene expression usually of surprise or anger; a severe affliction",
-   "ex": "A witch put a curse on his whole family.",
-   "forms": [
-    "cursed",
-    "curses"
-   ],
-   "display": "curse"
-  },
-  "curve": {
-   "pos": "n./v.",
-   "ipa": "/kəːv/",
-   "zh": "曲线, 弯曲, 曲线球；弯, 使弯曲",
-   "en": "the trace of a point whose direction of motion changes; a line on a graph representing data",
-   "ex": "Her hips curve nicely.",
-   "forms": [
-    "curving"
-   ],
-   "display": "curve"
-  },
-  "custom": {
-   "pos": "n./adj.",
-   "ipa": "/ˈkʌstəm/",
-   "zh": "习惯, 风俗, 海关；定制的",
-   "en": "accepted or habitual practice; a specific practice of long standing",
-   "ex": "I have given this tailor my custom for many years.",
-   "forms": [
-    "customs"
-   ],
-   "display": "custom"
-  },
-  "cutter": {
-   "pos": "n.",
-   "ipa": "/ˈkʌtə/",
-   "zh": "裁剪者, 切割者, 切割器",
-   "en": "someone who carves the meat; someone whose work is cutting (as e.g. cutting cloth for garments)",
-   "ex": "Steadying the child within her, she wept for Johnson, only calming herself two hours later when the siren of a naval cutter crossed the inlet.",
-   "forms": [
-    "cutter's"
-   ],
-   "display": "cutter"
+  "cyanic": {
+   "pos": "adj.",
+   "ipa": "/saɪˈænɪk/",
+   "zh": "青蓝色的；氰蓝色的",
+   "en": "of a vivid blue colour like cyan",
+   "ex": "The painter mixed cyanic blue into the watercolour.",
+   "display": "cyanic"
   },
   "cycad": {
    "pos": "n.",
-   "ipa": "/ˈsaikæd/",
-   "zh": "铁树目裸子植物",
-   "en": "any tropical gymnosperm of the order Cycadales; having unbranched stems with a crown of fernlike leaves",
-   "ex": "In fact he had eaten the canned sardines, and released the one bird that had strayed into the trap below the parasol of a giant cycad.",
+   "ipa": "/ˈsaɪkæd/",
+   "zh": "苏铁；一种外形似棕榈的古老植物",
+   "en": "a tropical plant with a stout trunk and palm-like leaves",
+   "ex": "A cycad stood beside the entrance to the greenhouse.",
    "forms": [
     "cycads"
    ],
    "display": "cycad"
   },
-  "darkness": {
-   "pos": "n.",
-   "ipa": "/ˈdɑːknis/",
-   "zh": "黑暗, 暗, 深色",
-   "en": "an unilluminated area; having a dark or somber color",
-   "ex": "The powers of darkness.",
-   "display": "darkness"
-  },
-  "dawn": {
-   "pos": "n./v.",
-   "ipa": "/dɒːn/",
-   "zh": "破晓, 黎明",
-   "en": "the first light of day; the earliest period",
-   "ex": "We got up before dawn.",
-   "display": "dawn"
-  },
-  "deck": {
-   "pos": "n./v.",
-   "ipa": "/dek/",
-   "zh": "甲板, (汽车后部的)行李仓；装饰, 打扮, 装甲板",
-   "en": "any of various platforms built into a vessel; street name for a packet of illegal drugs",
-   "ex": "Deck the halls with holly.",
-   "forms": [
-    "decks"
-   ],
-   "display": "deck"
-  },
-  "delay": {
-   "pos": "n./v.",
-   "ipa": "/diˈlei/",
-   "zh": "耽搁, 迟滞；延迟",
-   "en": "time during which some action is awaited; the act of delaying; inactivity resulting in something being put off until a later time",
-   "ex": "Instant replay caused too long a delay.",
-   "forms": [
-    "delayed"
-   ],
-   "display": "delay"
-  },
-  "dense": {
+  "dappled": {
    "pos": "adj.",
-   "ipa": "/dens/",
-   "zh": "密集的, 浓厚的",
-   "en": "permitting little if any light to pass through because of denseness of matter; hard to pass through because of dense growth",
-   "ex": "So dense he never understands anything I say to him.",
-   "display": "dense"
+   "ipa": "/ˈdæpəld/",
+   "zh": "有斑点的；呈现明暗斑驳的",
+   "en": "marked with small patches of different colour or light",
+   "ex": "Dappled sunlight moved across the tiled floor.",
+   "display": "dappled"
   },
-  "diesel": {
+  "debarkation": {
    "pos": "n.",
-   "ipa": "/ˈdiːzəl/",
-   "zh": "内燃机, 柴油机, 柴油",
-   "en": "German engineer (born in France) who invented the diesel engine (1858-1913); an internal-combustion engine that burns heavy oil",
-   "ex": "At least it masked the odours of the captain's cabin, a rancid bouquet of ancient sweat, cheap rum and diesel oil.",
-   "forms": [
-    "diesels"
-   ],
-   "display": "diesel"
+   "ipa": "/ˌdiːbɑːˈkeɪʃən/",
+   "zh": "下船；下船地点",
+   "en": "the act or place of leaving a ship or aircraft",
+   "ex": "Customs officers waited at the debarkation port.",
+   "display": "debarkation"
   },
-  "disaster": {
+  "deranged": {
+   "pos": "adj.",
+   "ipa": "/dɪˈreɪndʒd/",
+   "zh": "失常的；混乱得近乎疯狂的",
+   "en": "wildly confused or disordered",
+   "ex": "The storm left the garden in a deranged jumble.",
+   "display": "deranged"
+  },
+  "derelict": {
+   "pos": "adj.",
+   "ipa": "/ˈderəlɪkt/",
+   "zh": "被遗弃的；破败失修的",
+   "en": "abandoned and in very poor condition",
+   "ex": "A derelict cottage stood at the edge of the marsh.",
+   "display": "derelict"
+  },
+  "effluent": {
    "pos": "n.",
-   "ipa": "/diˈzɑːstə/",
-   "zh": "灾祸, 不幸, 彻底失败",
-   "en": "an act that has disastrous consequences",
-   "ex": "His policies were a disaster.",
-   "display": "disaster"
+   "ipa": "/ˈefluənt/",
+   "zh": "废液；排出的工业污水",
+   "en": "liquid waste discharged from a factory or other process",
+   "ex": "The mill was fined for releasing effluent into the river.",
+   "display": "effluent"
   },
-  "dissolve": {
-   "pos": "v.",
-   "ipa": "/diˈzɒlv/",
-   "zh": "溶解, 解散",
-   "en": "become weaker; cause to go into a solution",
-   "ex": "The news dissolved her into tears.",
-   "forms": [
-    "dissolved"
-   ],
-   "display": "dissolve"
+  "en route": {
+   "pos": "adv. phr.",
+   "ipa": "/ɒn ˈruːt/",
+   "zh": "在途中；在前往……的路上",
+   "en": "on the way to a destination",
+   "ex": "We stopped for fuel en route to the coast.",
+   "display": "en route"
   },
-  "distract": {
-   "pos": "v.",
-   "ipa": "/disˈtrækt/",
-   "zh": "转移, 分心, 使发狂",
-   "en": "draw someone's attention away from something",
-   "ex": "The thief distracted the bystanders.",
-   "forms": [
-    "distracted"
-   ],
-   "display": "distract"
-  },
-  "doom": {
-   "pos": "n./v.",
-   "ipa": "/duːm/",
-   "zh": "厄运, 不幸, 法律；命中注定, 判决",
-   "en": "an unpleasant or disastrous destiny; make certain of the failure or destruction of",
-   "ex": "This decision will doom me to lose my position.",
-   "forms": [
-    "doomed"
-   ],
-   "display": "doom"
-  },
-  "drown": {
-   "pos": "v.",
-   "ipa": "/draun/",
-   "zh": "淹死；把...淹死, 淹没",
-   "en": "get rid of as if by submerging; die from being submerged in water, getting water into the lungs, and asphyxiating",
-   "ex": "I was drowned in work.",
-   "forms": [
-    "drowned"
-   ],
-   "display": "drown"
-  },
-  "drum": {
-   "pos": "n./v.",
-   "ipa": "/drʌm/",
-   "zh": "鼓, 鼓声；击鼓, 作鼓声",
-   "en": "a musical percussion instrument; usually consists of a hollow cylinder with a membrane stretched across each end; the sound of a drum",
-   "ex": "He could hear the drums before he heard the fifes.",
-   "forms": [
-    "drums"
-   ],
-   "display": "drum"
-  },
-  "dump": {
-   "pos": "n./v.",
-   "ipa": "/dʌmp/",
-   "zh": "垃圾场；倾倒, 倾销",
-   "en": "a piece of land where waste materials are dumped; a copy of the contents of a computer storage device; sometimes used in debugging programs",
-   "ex": "Greenpeace power-boats intercepted them outside Tampa, Florida, when Captain Galloway tried to dump part of his cargo.",
-   "display": "dump"
-  },
-  "dusk": {
-   "pos": "n./adj.",
-   "ipa": "/dʌsk/",
-   "zh": "薄暮, 傍晚, 黄昏；微暗的",
-   "en": "become dusk",
-   "ex": "Long before Galloway's curses faded into the dusk Johnson had leapt down the companionway ladder into the engine room.",
-   "display": "dusk"
-  },
-  "dye": {
-   "pos": "n./v.",
-   "ipa": "/dai/",
-   "zh": "颜料, 染料；染, 染色",
-   "en": "a usually soluble substance for staining or coloring e.g. fabrics or hair; color with dye",
-   "ex": "Please dye these shoes.",
-   "forms": [
-    "dyes"
-   ],
-   "display": "dye"
-  },
-  "eager": {
+  "engorged": {
    "pos": "adj.",
-   "ipa": "/ˈiːgə/",
-   "zh": "热心的, 渴望的, 热望的",
-   "en": "having or showing keen interest or intense desire or impatient expectancy",
-   "ex": "Eager to travel abroad.",
-   "display": "eager"
-  },
-  "electric": {
-   "pos": "adj.",
-   "ipa": "/iˈlektik/",
-   "zh": "电的, 导电的, 电动的",
-   "en": "using or providing or producing or transmitting or operated by electricity; exceptionally tense",
-   "ex": "Gave an electric reading of the play.",
-   "display": "electric"
-  },
-  "embrace": {
-   "pos": "n./v.",
-   "ipa": "/imˈbreis/",
-   "zh": "拥抱；互相拥抱, 包含, 收买",
-   "en": "the act of clasping another person in the arms (as in greeting or affection); the state of taking in or encircling",
-   "ex": "His willing embrace of new ideas.",
-   "display": "embrace"
-  },
-  "encircle": {
-   "pos": "v.",
-   "ipa": "/inˈsəːkl/",
-   "zh": "环绕, 围绕, 包围",
-   "en": "form a circle around",
-   "ex": "Shielding his eyes from the glare, he searched the 600 yards of empty beach that encircled the Prospero, disappointed that there was no sign of Dr Chambers' rubber inflatable.",
-   "forms": [
-    "encircled",
-    "encircling"
-   ],
-   "display": "encircle"
-  },
-  "endure": {
-   "pos": "v.",
-   "ipa": "/inˈdjuə/",
-   "zh": "忍受, 忍耐, 容忍；(正式)持久, 持续",
-   "en": "put up with something or somebody unpleasant; face and withstand with courage",
-   "ex": "The new secretary had to endure a lot of unprofessional remarks.",
-   "forms": [
-    "endured",
-    "enduring"
-   ],
-   "display": "endure"
-  },
-  "enlarge": {
-   "pos": "v.",
-   "ipa": "/inˈlɑːdʒ/",
-   "zh": "扩大, 增大；详述",
-   "en": "make larger; become larger or bigger",
-   "ex": "She enlarged the flower beds.",
-   "forms": [
-    "enlarged",
-    "enlarging"
-   ],
-   "display": "enlarge"
+   "ipa": "/ɪnˈɡɔːdʒd/",
+   "zh": "涨满的；因过度充盈而胀大的",
+   "en": "swollen or filled to excess",
+   "ex": "The engorged berries split after several days of rain.",
+   "display": "engorged"
   },
   "envelop": {
-   "pos": "v./n.",
-   "ipa": "/inˈveləp/",
-   "zh": "包封, 遮盖, 包围；信封",
-   "en": "enclose or enfold completely with or as if with a covering",
-   "ex": "Fog enveloped the house.",
+   "pos": "v.",
+   "ipa": "/ɪnˈveləp/",
+   "zh": "包围；笼罩",
+   "en": "to surround or cover something completely",
+   "ex": "Mist began to envelop the valley before dusk.",
    "forms": [
     "enveloped"
    ],
    "display": "envelop"
   },
-  "errand": {
-   "pos": "n.",
-   "ipa": "/ˈerənd/",
-   "zh": "任务, 差使, 使命",
-   "en": "a short trip that is taken in the performance of a necessary task or mission",
-   "ex": "All his life he had failed to impose himself on anything – running errands as a six-year-old for the Nassau airport shoe-blacks, cadging pennies…",
-   "forms": [
-    "errands"
-   ],
-   "display": "errand"
-  },
   "erratic": {
-   "pos": "n./adj.",
-   "ipa": "/iˈrætik/",
-   "zh": "古怪的人, 漂泊无定的人；不稳定的, 奇怪的",
-   "en": "liable to sudden unpredictable change; having no fixed course",
-   "ex": "Erratic winds are the bane of a sailor.",
+   "pos": "adj.",
+   "ipa": "/ɪˈrætɪk/",
+   "zh": "不稳定的；反复无常的",
+   "en": "not regular, steady, or predictable",
+   "ex": "His erratic schedule made planning difficult.",
    "display": "erratic"
   },
   "etch": {
    "pos": "v.",
    "ipa": "/etʃ/",
-   "zh": "蚀刻, 蚀镂；施行蚀刻法",
-   "en": "make an etching of; cause to stand out or be clearly defined or visible",
-   "ex": "A face etched with pain.",
+   "zh": "蚀刻；刻出或留下清晰痕迹",
+   "en": "to cut or mark a surface, often with acid; to leave a lasting impression",
+   "ex": "Salt air etched pale lines into the brass.",
    "forms": [
     "etched",
     "etching"
    ],
    "display": "etch"
   },
-  "fierce": {
-   "pos": "adj.",
-   "ipa": "/fiəs/",
-   "zh": "凶猛的, 猛烈的, 热烈的",
-   "en": "marked by extreme intensity of emotions or convictions; inclined to react violently; fervid",
-   "ex": "The fierce thunders roar me their music.",
-   "display": "fierce"
-  },
-  "flag": {
-   "pos": "n./v.",
-   "ipa": "/flæg/",
-   "zh": "标志, 旗标, 旗子；悬旗, 打旗号, 铺石板",
-   "en": "emblem usually consisting of a rectangular piece of cloth of distinctive design; a rectangular piece of fabric used as a signalling device",
-   "ex": "Behind the funnel the Liberian flag of convenience hung in tatters, its fabric rotted by the acid air.",
-   "display": "flag"
-  },
-  "float": {
-   "pos": "n./v.",
-   "ipa": "/fləut/",
-   "zh": "漂流物, 浮舟, 漂浮；浮动, 飘动, 散播",
-   "en": "the time interval between the deposit of a check in a bank and its payment; the number of shares outstanding and available for trading by the public",
-   "ex": "He floated the logs down the river.",
-   "forms": [
-    "floated",
-    "floating"
-   ],
-   "display": "float"
-  },
-  "foliage": {
+  "fever-realm": {
    "pos": "n.",
-   "ipa": "/ˈfəuliidʒ/",
-   "zh": "树叶, 植物",
-   "en": "the main organ of photosynthesis and transpiration in higher plants; leaf-like architectural ornament",
-   "ex": "Already the foliage was crushing the galvanised iron roof.",
-   "display": "foliage"
+   "ipa": "/ˈfiːvə relm/",
+   "zh": "狂热迷离的境界；如发烧幻境般的世界",
+   "en": "an imagined world with the intensity and strangeness of a fever dream",
+   "ex": "The painted room became a fever-realm of mirrors and music.",
+   "display": "fever-realm"
   },
-  "freighter": {
+  "flag of convenience": {
    "pos": "n.",
-   "ipa": "/ˈfreitə/",
-   "zh": "租船人, 承运人, 托运人",
-   "en": "a cargo ship",
-   "ex": "The moment that Galloway, with a last disgusted curse, had stepped into the freighter's single lifeboat he, Johnson, had become the captain of this doomed vessel.",
-   "forms": [
-    "freighter's"
-   ],
-   "display": "freighter"
+   "ipa": "/ˌflæɡ əv kənˈviːniəns/",
+   "zh": "方便旗；船舶为享受较宽松规定而登记的外国国旗",
+   "en": "a foreign flag under which a ship is registered to benefit from another country's rules",
+   "ex": "The cargo ship sailed under a flag of convenience to reduce its operating costs.",
+   "display": "flag of convenience"
+  },
+  "forecastle": {
+   "pos": "n.",
+   "ipa": "/ˈfəʊksəl/",
+   "zh": "艏楼；船首下层甲板的船员住处",
+   "en": "the forward part of a ship's lower deck, often used as crew quarters",
+   "ex": "The sailors stored spare nets in the forecastle.",
+   "display": "forecastle"
+  },
+  "forlornly": {
+   "pos": "adv.",
+   "ipa": "/fəˈlɔːnli/",
+   "zh": "孤苦无望地；凄凉地",
+   "en": "in a way that shows loneliness or hopelessness",
+   "ex": "The abandoned dog waited forlornly by the gate.",
+   "display": "forlornly"
   },
   "fume": {
    "pos": "n./v.",
    "ipa": "/fjuːm/",
-   "zh": "臭气, 烟, 激怒；熏",
-   "en": "be mad, angry, or furious; emit a cloud of fine particles",
-   "ex": "The chimney was fuming.",
+   "zh": "有刺激性的烟气；冒出烟气",
+   "en": "a strong, unpleasant or harmful gas or vapour; to give off such gas",
+   "ex": "A bitter fume rose from the broken battery.",
    "forms": [
     "fumes",
     "fuming"
    ],
    "display": "fume"
   },
-  "fungus": {
-   "pos": "n.",
-   "ipa": "/ˈfʌŋgəs/",
-   "zh": "真菌, 真菌类植物",
-   "en": "an organism of the kingdom Fungi lacking chlorophyll and feeding on organic matter; ranging from unicellular or multicellular organisms to spore-bearing syncytia",
-   "ex": "Strange grasping vines clambered over the scarlet caps of giant fungi, their white stems as thick as sailors' bones.",
-   "forms": [
-    "fungi"
-   ],
-   "display": "fungus"
-  },
-  "galvanise": {
-   "pos": "v.",
-   "ipa": "/ˈ^ælvənaiz/",
-   "zh": "通电流于, 给...镀锌, 电镀",
-   "en": "to stimulate to action; cover with zinc",
-   "ex": "Nearby lay the galvanised iron roof of a barrack hut, enough material to build a beach house on the safer, seaward side of the island.",
-   "forms": [
-    "galvanised"
-   ],
-   "display": "galvanise"
-  },
-  "garbage": {
-   "pos": "n.",
-   "ipa": "/ˈgɑːbidʒ/",
-   "zh": "垃圾, 废物",
-   "en": "food that is discarded (as from a kitchen); a receptacle where waste can be discarded",
-   "ex": "She tossed the moldy bread into the garbage.",
-   "display": "garbage"
+  "galvanised": {
+   "pos": "adj.",
+   "ipa": "/ˈɡælvənaɪzd/",
+   "zh": "镀锌的",
+   "en": "coated with zinc to prevent rust",
+   "ex": "The fence was made from galvanised steel.",
+   "display": "galvanised"
   },
   "gaudy": {
-   "pos": "adj./n.",
-   "ipa": "/ˈgɒːdi/",
-   "zh": "俗丽的, 华而不实的；盛大宴会",
-   "en": "a celebratory reunion feast or entertainment held a college",
-   "ex": "Graceful, feather-tipped wraiths like gaudy angels, their crimson plumage leaked its ravishing hues onto the air.",
+   "pos": "adj.",
+   "ipa": "/ˈɡɔːdi/",
+   "zh": "俗艳的；过分鲜艳夺目的",
+   "en": "too brightly coloured in a way that seems showy or tasteless",
+   "ex": "A gaudy sign flashed above the quiet street.",
    "display": "gaudy"
   },
-  "giant": {
-   "pos": "n./adj.",
-   "ipa": "/ˈdʒaiənt/",
-   "zh": "巨人, 大力士, 巨大怪物；庞大的, 巨大的",
-   "en": "any creature of exceptional size; an unusually large enterprise",
-   "ex": "Walton built a retail giant.",
-   "display": "giant"
-  },
-  "glow": {
-   "pos": "n./v.",
-   "ipa": "/gləu/",
-   "zh": "赤热, 光辉, 热情；发红光, 红光焕发, 发热",
-   "en": "a feeling of considerable warmth; a steady even light without flames",
-   "ex": "The glow of new love.",
-   "forms": [
-    "glowed",
-    "glowing"
-   ],
-   "display": "glow"
-  },
-  "grape": {
+  "glade": {
    "pos": "n.",
-   "ipa": "/greip/",
-   "zh": "葡萄, 葡萄树",
-   "en": "any of various juicy fruit of the genus Vitis with green or purple skins; grow in clusters; any of numerous woody vines of genus Vitis bearing clusters of edible berries",
-   "ex": "There were giant tomato-like berries and clusters of purple grapes each the size of a baseball.",
-   "forms": [
-    "grapes"
-   ],
-   "display": "grape"
+   "ipa": "/ɡleɪd/",
+   "zh": "林间空地",
+   "en": "an open space in a wood or forest",
+   "ex": "They ate lunch in a glade beyond the trail.",
+   "display": "glade"
   },
-  "greenpeace": {
+  "grand cru": {
    "pos": "n.",
-   "ipa": "/ˈgriːnpiːs/",
-   "zh": "绿色和平组织（保护动物不遭捕猎等）",
-   "en": "an international organization that works for environmental conservation and the preservation of endangered species",
-   "ex": "Greenpeace power-boats intercepted them outside Tampa, Florida, when Captain Galloway tried to dump part of his cargo.",
-   "display": "greenpeace"
+   "ipa": "/ɡrɒ̃ ˈkruː/",
+   "zh": "特级葡萄园酒；法定最高等级之一的葡萄酒",
+   "en": "a top-quality wine or vineyard classification used in parts of France",
+   "ex": "The restaurant served a Grand Cru from Burgundy.",
+   "display": "grand cru"
   },
-  "grind": {
-   "pos": "n./v.",
-   "ipa": "/graind/",
-   "zh": "磨, 碾, 苦差；磨擦, 磨碎, 磨光",
-   "en": "the grade of particle fineness to which a substance is ground; the act of grinding to a powder or dust",
-   "ex": "A coarse grind of coffee.",
-   "forms": [
-    "ground"
-   ],
-   "display": "grind"
+  "hard to come by": {
+   "pos": "phrase",
+   "ipa": "/hɑːd tə kʌm ˈbaɪ/",
+   "zh": "难以获得；不容易找到",
+   "en": "difficult to obtain or find",
+   "ex": "Locally grown figs can be hard to come by in winter.",
+   "display": "hard to come by"
   },
-  "gulf": {
-   "pos": "n./v.",
-   "ipa": "/gʌlf/",
-   "zh": "海湾, 深渊, 漩涡；吞没",
-   "en": "an arm of a sea or ocean partly enclosed by land; larger than a bay; an unbridgeable disparity (as from a failure of understanding)",
-   "ex": "He felt a gulf between himself and his former friends.",
-   "display": "gulf"
-  },
-  "harbour": {
-   "pos": "n./v.",
-   "ipa": "/ˈhɑːbə/",
-   "zh": "港, 避难所；庇护, 藏匿, (使)入港停泊",
-   "en": "a sheltered port where ships can take on or discharge cargo; a place of refuge and comfort and security",
-   "ex": "Five hundred miles away were the Bahamas, and an endless archipelago of secret harbours.",
-   "forms": [
-    "harbours"
-   ],
-   "display": "harbour"
-  },
-  "helm": {
-   "pos": "n./v.",
-   "ipa": "/helm/",
-   "zh": "舵, 驾驶盘, 枢机；给...掌舵, 指挥, 给...戴头盔",
-   "en": "steering mechanism for a vessel; a mechanical device by which a vessel is steered; a position of leadership",
-   "ex": "The President is at the helm of the Ship of State.",
-   "display": "helm"
-  },
-  "hue": {
+  "hulk": {
    "pos": "n.",
-   "ipa": "/hjuː/",
-   "zh": "样子, 色度, 色彩",
-   "en": "the quality of a color as determined by its dominant wavelength; take on color or become colored",
-   "ex": "Graceful, feather-tipped wraiths like gaudy angels, their crimson plumage leaked its ravishing hues onto the air.",
-   "forms": [
-    "hues"
-   ],
-   "display": "hue"
+   "ipa": "/hʌlk/",
+   "zh": "（尤指废弃的）船体；庞然大物",
+   "en": "the large body of a ship, especially one abandoned or wrecked",
+   "ex": "A rusted hulk lay abandoned beyond the harbour wall.",
+   "display": "hulk"
   },
-  "hull": {
-   "pos": "n./v.",
-   "ipa": "/hʌl/",
-   "zh": "壳, 皮, 船体；去壳",
-   "en": "dry outer covering of a fruit or seed or nut; persistent enlarged calyx at base of e.g. a strawberry or raspberry",
-   "ex": "Below decks the leaking chemicals had etched their way through the hull plates, and a phosphorescent steam enveloped the bridge.",
-   "display": "hull"
-  },
-  "hurry": {
-   "pos": "n./v.",
-   "ipa": "/ˈhʌri/",
-   "zh": "匆忙, 急忙, 急促；急派, 催促",
-   "en": "a condition of urgency making it necessary to hurry",
-   "ex": "In a hurry to lock the door.",
-   "display": "hurry"
-  },
-  "hut": {
-   "pos": "n./v.",
-   "ipa": "/hʌt/",
-   "zh": "小屋, 茅舍, 临时军营；(使)住在茅舍",
-   "en": "temporary military shelter",
-   "ex": "Nearby lay the galvanised iron roof of a barrack hut, enough material to build a beach house on the safer, seaward side of the island.",
-   "forms": [
-    "huts"
-   ],
-   "display": "hut"
-  },
-  "impress": {
-   "pos": "n./v.",
-   "ipa": "/imˈpres/",
-   "zh": "印象, 特征, 印记；使有印象, 印, 铭刻",
-   "en": "the act of coercing someone into government service; impress positively",
-   "ex": "This child impressed me as unusually mature.",
-   "forms": [
-    "impressed"
-   ],
-   "display": "impress"
-  },
-  "inflatable": {
-   "pos": "adj.",
-   "ipa": "/inˈfleitəbl/",
-   "zh": "膨胀的, 得意的, 通货膨胀的",
-   "en": "designed to be filled with air or gas",
-   "ex": "Shielding his eyes from the glare, he searched the 600 yards of empty beach that encircled the Prospero, disappointed that there was no sign of Dr Chambers' rubber inflatable.",
-   "display": "inflatable"
-  },
-  "inhale": {
+  "humour": {
    "pos": "v.",
-   "ipa": "/inˈheil/",
-   "zh": "吸入；吸气",
-   "en": "draw deep into the lungs in by breathing; draw in (air)",
-   "ex": "Inhale the fresh mountain air.",
+   "ipa": "/ˈhjuːmə/",
+   "zh": "迁就；顺着某人的想法或行为",
+   "en": "to indulge or accommodate someone, often to avoid upsetting them",
+   "ex": "Her friends humoured his elaborate story until he calmed down.",
    "forms": [
-    "inhaled",
-    "inhaling"
+    "humouring"
    ],
-   "display": "inhale"
+   "display": "humour"
   },
-  "inlet": {
-   "pos": "n.",
-   "ipa": "/ˈinlet/",
-   "zh": "进口, 插入物",
-   "en": "an arm off of a larger body of water (often between rocky headlands)",
-   "ex": "For the past three mornings, when he woke after an uneasy night, he had seen the craft beached by the inlet of the lagoon.",
-   "display": "inlet"
+  "impassive": {
+   "pos": "adj.",
+   "ipa": "/ɪmˈpæsɪv/",
+   "zh": "无动于衷的；不露感情的",
+   "en": "showing no emotion or reaction",
+   "ex": "The judge remained impassive as the witness spoke.",
+   "display": "impassive"
   },
-  "jar": {
-   "pos": "n./v.",
-   "ipa": "/dʒɑː/",
-   "zh": "广口瓶, 震动, 刺耳声；震惊, 冲突, 发刺耳声",
-   "en": "a vessel (usually cylindrical) with a wide mouth and without handles; the quantity contained in a jar",
-   "ex": "He drank a jar of beer.",
+  "in one piece": {
+   "pos": "phrase",
+   "ipa": "/ɪn wʌn ˈpiːs/",
+   "zh": "完好无损；平安无恙",
+   "en": "safe and not damaged or injured",
+   "ex": "Despite the rough landing, the sculpture arrived in one piece.",
+   "display": "in one piece"
+  },
+  "intercept": {
+   "pos": "v.",
+   "ipa": "/ˌɪntəˈsept/",
+   "zh": "拦截；在途中截住",
+   "en": "to stop or seize someone or something while it is travelling",
+   "ex": "The coast guard intercepted the vessel before it reached the bay.",
    "forms": [
-    "jarred",
-    "jars"
+    "intercepted"
    ],
-   "display": "jar"
+   "display": "intercept"
+  },
+  "inundate": {
+   "pos": "v.",
+   "ipa": "/ˈɪnʌndeɪt/",
+   "zh": "淹没；大量覆盖或充斥",
+   "en": "to flood or overwhelm a place or person",
+   "ex": "Spring growth inundated the neglected garden.",
+   "forms": [
+    "inundated"
+   ],
+   "display": "inundate"
   },
   "jettison": {
-   "pos": "n.",
-   "ipa": "/ˈdʒetisən/",
-   "zh": "投弃, 投弃货物",
-   "en": "throw away, of something encumbering; throw as from an airplane",
-   "ex": "Careful to find his feet, he waded through the bilious green foam that leaked from the steel drums he had jettisoned from the freighter's deck.",
+   "pos": "v.",
+   "ipa": "/ˈdʒetɪsən/",
+   "zh": "（为减轻负载）把……抛入海中；抛弃",
+   "en": "to throw cargo overboard to lighten a ship or aircraft; to discard",
+   "ex": "The pilot had to jettison a damaged fuel tank.",
    "forms": [
     "jettisoned"
    ],
    "display": "jettison"
   },
-  "jewel": {
-   "pos": "n./v.",
-   "ipa": "/ˈdʒuːəl/",
-   "zh": "珠宝, 贵重物, 镶珠宝的饰物；饰以珠宝, 镶以宝石",
-   "en": "a precious or semiprecious stone incorporated into a piece of jewelry; a person who is as brilliant and precious as a piece of jewelry",
-   "ex": "Together they glowed through the overheated light like jewels set in the face of the sun.",
-   "forms": [
-    "jewelled",
-    "jewels"
-   ],
-   "display": "jewel"
-  },
-  "juice": {
-   "pos": "n./v.",
-   "ipa": "/dʒuːs/",
-   "zh": "汁, 活力, 体液；挤出汁来, 加汁",
-   "en": "the liquid part that can be extracted from plant or animal tissue by squeezing or cooking; energetic vitality",
-   "ex": "When the wiring was finished they turned on the juice.",
-   "display": "juice"
-  },
-  "jungle": {
-   "pos": "n.",
-   "ipa": "/ˈdʒʌŋgl/",
-   "zh": "丛林, 杂乱的一堆, 弱肉强食的地方",
-   "en": "a location marked by an intense competition and struggle for survival; an impenetrable equatorial forest",
-   "ex": "He pointed from the bridge to the jungle wall.",
-   "display": "jungle"
-  },
-  "laboratory": {
-   "pos": "n.",
-   "ipa": "/ˈlæbrətəri/",
-   "zh": "实验室, 研究室, 化工厂",
-   "en": "a workplace for the conduct of scientific research; a region resembling a laboratory inasmuch as it offers opportunities for observation and practice and experimentation",
-   "ex": "Pakistan is a laboratory for studying the use of American troops to combat terrorism.",
-   "display": "laboratory"
-  },
-  "ladder": {
-   "pos": "n./v.",
-   "ipa": "/ˈlædə/",
-   "zh": "梯, 梯状物, 发迹的途径；袜子抽丝, 成名",
-   "en": "steps consisting of two parallel members connected by rungs; for climbing up or down; ascending stages by which somebody or something can progress",
-   "ex": "He climbed the career ladder.",
-   "display": "ladder"
-  },
-  "lagoon": {
-   "pos": "n.",
-   "ipa": "/ləˈ^uːn/",
-   "zh": "环礁湖, 近海岸的浅水区, 泻湖",
-   "en": "a body of water cut off from a larger body by a reef of sand or coral",
-   "ex": "Across the lagoon an eager new life was forming, drawing its spectrum of colours from a palette more vivid than the sun's.",
-   "display": "lagoon"
-  },
-  "leak": {
-   "pos": "n./v.",
-   "ipa": "/liːk/",
-   "zh": "漏洞, 漏处, 漏出；漏, 泄漏",
-   "en": "an accidental hole that allows something (fluid or light etc.) to enter or escape; soft watery rot in fruits and vegetables caused by fungi",
-   "ex": "He had to take a leak.",
-   "forms": [
-    "leaked",
-    "leaking"
-   ],
-   "display": "leak"
-  },
-  "leap": {
-   "pos": "n./v.",
-   "ipa": "/liːp/",
-   "zh": "跳跃, 剧增, 急变；突然经过",
-   "en": "a light, self-propelled movement upwards or forwards; an abrupt transition",
-   "ex": "The child leapt across the puddle.",
-   "forms": [
-    "leapt"
-   ],
-   "display": "leap"
-  },
   "liana": {
    "pos": "n.",
    "ipa": "/liˈɑːnə/",
-   "zh": "藤本植物",
-   "en": "a woody climbing usually tropical plant",
-   "ex": "While he slept the lianas had enveloped the car, climbing up the roof and windshield pillars.",
+   "zh": "藤本植物；热带森林中攀援树木的木质藤蔓",
+   "en": "a long woody vine that climbs tropical forest trees",
+   "ex": "A liana curled around the trunk of the kapok tree.",
    "forms": [
     "lianas"
    ],
    "display": "liana"
   },
-  "lieutenant": {
+  "life-cycle": {
    "pos": "n.",
-   "ipa": "/lefˈtenənt/",
-   "zh": "中尉, 助理人员, 副官",
-   "en": "a commissioned military officer; an officer in a police force",
-   "ex": "\"I'm glad you radioed in,\" the US Navy lieutenant told Christine.",
-   "display": "lieutenant"
+   "ipa": "/ˈlaɪf saɪkəl/",
+   "zh": "生命周期；生物从产生到繁殖、衰亡的过程",
+   "en": "the series of stages through which a living thing develops and reproduces",
+   "ex": "The insect completes its life-cycle in a single summer.",
+   "display": "life-cycle"
   },
-  "luck": {
-   "pos": "n./v.",
-   "ipa": "/lʌk/",
-   "zh": "运气, 幸运, 好运；靠好运成功",
-   "en": "an unknown and unpredictable phenomenon that causes an event to result one way rather than another; an unknown and unpredictable phenomenon that leads to a favorable…",
-   "ex": "The luck of the Irish.",
-   "display": "luck"
+  "life-engine": {
+   "pos": "n.",
+   "ipa": "/ˈlaɪf ˌendʒɪn/",
+   "zh": "生命引擎；驱动生命繁盛的力量（文中比喻）",
+   "en": "a force that generates or drives abundant life; a metaphorical coinage here",
+   "ex": "The reef acted as a life-engine for the surrounding sea.",
+   "display": "life-engine"
+  },
+  "list to starboard": {
+   "pos": "v. phr.",
+   "ipa": "/lɪst tə ˈstɑːbəd/",
+   "zh": "向右舷倾斜",
+   "en": "of a ship, to lean toward its right side when facing the bow",
+   "ex": "The old schooner started to list to starboard during a squall.",
+   "forms": [
+    "listed ten degrees to starboard"
+   ],
+   "display": "list to starboard"
   },
   "lurid": {
    "pos": "adj.",
-   "ipa": "/ˈluərid/",
-   "zh": "火烧似的, 苍白的, 华丽的",
-   "en": "horrible in fierceness or savagery; glaringly vivid and graphic; marked by sensationalism",
-   "ex": "Lurid details of the accident.",
+   "ipa": "/ˈlʊərɪd/",
+   "zh": "骇人的；刺眼而不自然的",
+   "en": "unpleasantly vivid, shocking, or unnatural in appearance",
+   "ex": "A lurid glow rose behind the abandoned factory.",
    "display": "lurid"
   },
+  "makeshift": {
+   "pos": "adj.",
+   "ipa": "/ˈmeɪkʃɪft/",
+   "zh": "临时凑合的；权宜的",
+   "en": "made or used as a temporary substitute, often without proper materials",
+   "ex": "They built a makeshift shelter from fallen branches.",
+   "display": "makeshift"
+  },
   "manifest": {
-   "pos": "n./adj.",
-   "ipa": "/ˈmænifest/",
-   "zh": "载货单, 运货单, 旅客名单；显然的, 明白的",
-   "en": "a customs document listing the contents put on a ship or plane; record in a ship's manifest",
-   "ex": "The buildings in Rome manifest a high level of architectural sophistication.",
+   "pos": "n.",
+   "ipa": "/ˈmænɪfest/",
+   "zh": "（船舶或飞机的）货物清单；舱单",
+   "en": "an official list of the cargo or passengers carried by a ship or aircraft",
+   "ex": "The manifest listed three crates of medical equipment.",
    "display": "manifest"
   },
-  "mexico": {
+  "mating pair": {
    "pos": "n.",
-   "ipa": "/ˈmeksikəu/",
-   "zh": "墨西哥",
-   "en": "a republic in southern North America; became independent from Spain in 1810",
-   "ex": "Firing flares across the bridge of the freighter, the US Coast Guard dispatched them into the Gulf of Mexico in time to meet the tail of Hurricane Clara.",
-   "display": "mexico"
+   "ipa": "/ˈmeɪtɪŋ peə/",
+   "zh": "一对交配繁殖的动物",
+   "en": "two animals paired for reproduction",
+   "ex": "A mating pair of swans returned to the pond each spring.",
+   "display": "mating pair"
   },
-  "miami": {
-   "pos": "n.",
-   "ipa": "/maiˈæmi/",
-   "zh": "迈阿密",
-   "en": "a member of the extinct Algonquian people formerly living in northern Indiana and southern Michigan; a city and resort in southeastern Florida on Biscayne Bay; the…",
-   "ex": "Needless to say, they had never berthed at Galveston, Miami or any other of the ports where they had tried to unload their cargo.",
-   "display": "miami"
-  },
-  "mystery": {
-   "pos": "n.",
-   "ipa": "/ˈmistəri/",
-   "zh": "秘密, 神秘, 奥秘",
-   "en": "something that baffles understanding and cannot be explained; a story about a crime (usually murder) presented as a novel or play or movie",
-   "ex": "How it got out is a mystery.",
-   "display": "mystery"
-  },
-  "nassau": {
-   "pos": "n.",
-   "ipa": "/ˈnæsɔː/",
-   "zh": "拿索（巴哈马群岛之首都）",
-   "en": "the capital of the Bahamas",
-   "ex": "It had been three years since he had seen his widowed mother in Nassau, living in a plywood bungalow by the airport with her invalid boyfriend.",
-   "display": "nassau"
-  },
-  "navy": {
-   "pos": "n.",
-   "ipa": "/ˈneivi/",
-   "zh": "海军, 海军人员, 海军军力",
-   "en": "an organization of military vessels belonging to a country and available for sea warfare",
-   "ex": "The lagoon inlet was unguarded by the US Navy or Greenpeace speedboats.",
-   "display": "navy"
-  },
-  "nearby": {
-   "pos": "adj./adv.",
-   "ipa": "/ˈniəbai/",
-   "zh": "附近的, 近旁的；在附近, 近旁地",
-   "en": "close at hand; not far away in relative terms",
-   "ex": "The planets orbiting nearby are Venus and Mars.",
-   "display": "nearby"
-  },
-  "nervous": {
+  "matter-of-fact": {
    "pos": "adj.",
-   "ipa": "/ˈnəːvəs/",
-   "zh": "神经紧张的, 不安的, 神经的",
-   "en": "easily agitated; of or relating to the nervous system",
-   "ex": "Those nervous moments before takeoff.",
-   "display": "nervous"
+   "ipa": "/ˌmætər əv ˈfækt/",
+   "zh": "平静客观的；不带感情色彩的",
+   "en": "plain and practical, without showing emotion",
+   "ex": "She gave the bad news in a matter-of-fact tone.",
+   "display": "matter-of-fact"
   },
-  "organic": {
+  "nondescript": {
    "pos": "adj.",
-   "ipa": "/ɒːˈgænik/",
-   "zh": "器官的, 有机的, 组织的",
-   "en": "relating or belonging to the class of chemical compounds having a carbon basis; being or relating to or derived from or having properties characteristic of living…",
-   "ex": "Organic remains found in rock.",
-   "display": "organic"
+   "ipa": "/ˌnɒndɪˈskrɪpt/",
+   "zh": "不起眼的；没有鲜明特征的",
+   "en": "having no distinctive or interesting features",
+   "ex": "A nondescript doorway led to the hidden archive.",
+   "display": "nondescript"
   },
-  "owe": {
-   "pos": "v.",
-   "ipa": "/əu/",
-   "zh": "亏欠, 负...债, 归功于；欠钱",
-   "en": "be obliged to pay or repay; be indebted to, in an abstract or intellectual sense",
-   "ex": "I still owe for the car.",
+  "organophosphate": {
+   "pos": "n.",
+   "ipa": "/ˌɔːɡənəʊˈfɒsfeɪt/",
+   "zh": "有机磷酸酯；一类含磷的有机化合物，常用于杀虫剂",
+   "en": "an organic ester of phosphoric acid; many are used as pesticides",
+   "ex": "The laboratory tested each organophosphate before approving its use.",
    "forms": [
-    "owed"
+    "organo-phosphates"
    ],
-   "display": "owe"
+   "display": "organophosphate"
   },
-  "pale": {
-   "pos": "n./adj.",
-   "ipa": "/peil/",
-   "zh": "栅栏, 界线, 范围；苍白的, 暗淡的, 无力的",
-   "en": "very light colored; highly diluted with white; lacking in intensity or brightness; dim or feeble",
-   "ex": "The pale (or wan) stars.",
-   "display": "pale"
+  "out of range": {
+   "pos": "phrase",
+   "ipa": "/aʊt əv ˈreɪndʒ/",
+   "zh": "在范围之外；够不着或无法接收",
+   "en": "beyond the limits that can be reached, seen, or received",
+   "ex": "The cabin was out of range of the mobile network.",
+   "display": "out of range"
   },
-  "palm": {
-   "pos": "n./v.",
-   "ipa": "/pɑːm/",
-   "zh": "手掌, 棕榈, 胜利；与...握手, 藏...于掌中",
-   "en": "the inner surface of the hand from the wrist to the base of the fingers; a linear unit based on the length or width of the human hand",
-   "ex": "The palms rose like flagpoles into the vivid Caribbean air, pennants painted with a fresh green sap.",
+  "palette": {
+   "pos": "n.",
+   "ipa": "/ˈpælət/",
+   "zh": "调色板；一组可供选择的颜色",
+   "en": "the set or range of colours used by an artist or in a design",
+   "ex": "The illustrator chose a muted palette for the book jacket.",
+   "display": "palette"
+  },
+  "parasol": {
+   "pos": "n.",
+   "ipa": "/ˈpærəsɒl/",
+   "zh": "遮阳伞；像伞的遮蔽物",
+   "en": "a light umbrella used for shade from the sun",
+   "ex": "They opened a parasol above the picnic table.",
+   "display": "parasol"
+  },
+  "phosphorescence": {
+   "pos": "n.",
+   "ipa": "/ˌfɒsfəˈresəns/",
+   "zh": "磷光；吸收能量后持续发出的微光",
+   "en": "a soft glow emitted after a substance has absorbed energy",
+   "ex": "Phosphorescence shimmered along the ship's wake.",
    "forms": [
-    "palms"
+    "phosphoresence"
    ],
-   "display": "palm"
-  },
-  "peak": {
-   "pos": "n./adj.",
-   "ipa": "/piːk/",
-   "zh": "山峰, 巅, 山顶；最高的, 最大值的",
-   "en": "the top or extreme point of something (usually a mountain or hill)",
-   "ex": "The peak of perfection.",
-   "forms": [
-    "peaked"
-   ],
-   "display": "peak"
-  },
-  "peer": {
-   "pos": "n./v.",
-   "ipa": "/piə/",
-   "zh": "同等的人, 匹敌, 贵族；凝视, 窥视, 费力地看",
-   "en": "a person who is of equal standing with another in a group; a nobleman (duke or marquis or earl or viscount or baron) who is a member of the British peerage",
-   "ex": "We peered into the back of the shop to see whether a salesman was around.",
-   "forms": [
-    "peered",
-    "peering"
-   ],
-   "display": "peer"
+   "display": "phosphorescence"
   },
   "phosphorescent": {
    "pos": "adj.",
-   "ipa": "/fɒsfəˈresnt/",
-   "zh": "发出磷光的, 闪磷火的, 磷光性的",
-   "en": "emitting light without appreciable heat as by slow oxidation of phosphorous",
-   "ex": "The phosphorescent glow of decaying wood.",
+   "ipa": "/ˌfɒsfəˈresənt/",
+   "zh": "发磷光的；吸收能量后持续发光的",
+   "en": "glowing softly after absorbing energy, rather than from heat",
+   "ex": "The beach glowed with phosphorescent algae.",
    "display": "phosphorescent"
-  },
-  "pillar": {
-   "pos": "n.",
-   "ipa": "/ˈpilə/",
-   "zh": "柱子, 栋梁, 台柱",
-   "en": "a fundamental principle or practice; a prominent supporter",
-   "ex": "He is a pillar of the community.",
-   "forms": [
-    "pillars"
-   ],
-   "display": "pillar"
   },
   "plumage": {
    "pos": "n.",
-   "ipa": "/ˈpluːmidʒ/",
-   "zh": "鸟类羽毛",
-   "en": "the light horny waterproof structure forming the external covering of birds",
-   "ex": "Graceful, feather-tipped wraiths like gaudy angels, their crimson plumage leaked its ravishing hues onto the air.",
+   "ipa": "/ˈpluːmɪdʒ/",
+   "zh": "（鸟的）羽毛；羽衣",
+   "en": "the feathers covering a bird, especially when considered as a whole",
+   "ex": "The bird's plumage changed colour during the breeding season.",
    "display": "plumage"
   },
-  "porch": {
-   "pos": "n.",
-   "ipa": "/pɒːtʃ/",
-   "zh": "门廊, 走廊",
-   "en": "a structure attached to the exterior of a building often forming a covered entrance",
-   "ex": "He looked up from his chair at Christine's concerned eyes, and at the dense vines and flowering creepers that crowded the porch, pressing against his shoulders.",
-   "display": "porch"
+  "ply for hire": {
+   "pos": "v. phr.",
+   "ipa": "/plaɪ fə ˈhaɪə/",
+   "zh": "（船只等）以出租或载客谋生",
+   "en": "to offer a boat or vehicle for paid work",
+   "ex": "A ferry was available to ply for hire along the coast.",
+   "display": "ply for hire"
   },
-  "pottle": {
-   "pos": "n.",
-   "ipa": "/ˈpɔtl/",
-   "zh": "半加仑, 半加仑的酒",
-   "en": "a pot that holds 2 quarts",
-   "ex": "She sat in Colonel Pottle's chair, photographing the table of fruit with her small camera.",
-   "forms": [
-    "pottle's"
-   ],
-   "display": "pottle"
+  "potent cocktail": {
+   "pos": "n. phr.",
+   "ipa": "/ˈpəʊtənt ˈkɒkteɪl/",
+   "zh": "强效混合物；威力很强的组合",
+   "en": "a powerful mixture of substances or influences",
+   "ex": "The chemist warned that mixing the cleaners could create a potent cocktail.",
+   "display": "potent cocktail"
   },
-  "purple": {
-   "pos": "n./adj.",
-   "ipa": "/ˈpəːpl/",
-   "zh": "紫色, 帝位；紫色的, 帝王的, 华而不实的",
-   "en": "a purple color or pigment; of imperial status",
-   "ex": "He was born to the purple.",
-   "display": "purple"
+  "rakish": {
+   "pos": "adj.",
+   "ipa": "/ˈreɪkɪʃ/",
+   "zh": "潇洒不羁的；歪斜而别致的",
+   "en": "having a stylish, slightly careless or slanted appearance",
+   "ex": "He wore his hat at a rakish angle.",
+   "display": "rakish"
   },
-  "purse": {
-   "pos": "n./v.",
-   "ipa": "/pəːs/",
-   "zh": "钱包, 小钱袋, 金钱；缩拢, 皱起",
-   "en": "a sum of money spoken of as the contents of a money purse; a small bag for carrying money",
-   "ex": "He and his wife shared a common purse.",
-   "forms": [
-    "pursed"
-   ],
-   "display": "purse"
-  },
-  "recipe": {
-   "pos": "n.",
-   "ipa": "/ˈresipi/",
-   "zh": "食谱, 处方, 秘诀",
-   "en": "directions for making something",
-   "ex": "A lot of people will want to learn the recipe, for all kinds of reasons …\"",
-   "display": "recipe"
-  },
-  "regret": {
-   "pos": "n./v.",
-   "ipa": "/riˈgret/",
-   "zh": "遗憾, 后悔, 悔恨；为...感到遗憾, 惋惜, 懊悔",
-   "en": "feel sad about the loss or absence of; decline formally or politely",
-   "ex": "I regret I can't come to the party.",
-   "forms": [
-    "regretted"
-   ],
-   "display": "regret"
-  },
-  "relax": {
+  "rally": {
    "pos": "v.",
-   "ipa": "/riˈlæks/",
-   "zh": "放松, 松懈, 松弛；使松弛, 缓和, 使松懈",
-   "en": "become less tense, rest, or take one's ease; make less taut",
-   "ex": "He relaxed in the hot tub.",
+   "ipa": "/ˈræli/",
+   "zh": "重新振作；恢复力量",
+   "en": "to recover strength or energy after weakening",
+   "ex": "The runners rallied after a short rest.",
    "forms": [
-    "relaxed"
+    "rallied"
    ],
-   "display": "relax"
+   "display": "rally"
   },
-  "repair": {
-   "pos": "n./v.",
-   "ipa": "/riˈpeə/",
-   "zh": "修理, 补救, 修复；修补, 恢复, 补偿",
-   "en": "the act of putting something in working order again; a formal way of referring to the condition of something",
-   "ex": "Repair my shoes please.",
-   "forms": [
-    "repairs"
-   ],
-   "display": "repair"
+  "rancid": {
+   "pos": "adj.",
+   "ipa": "/ˈrænsɪd/",
+   "zh": "（油脂或食物）酸败的；有腐臭味的",
+   "en": "having a bad smell or taste because oil or fat has spoiled",
+   "ex": "The rancid butter ruined the entire batch of biscuits.",
+   "display": "rancid"
   },
-  "resemble": {
-   "pos": "v.",
-   "ipa": "/riˈzembl/",
-   "zh": "相似, 类似",
-   "en": "appear like; be similar or bear a likeness to",
-   "ex": "Leaning to starboard in the lagoon, the Prospero resembled an exploded paint-box.",
-   "forms": [
-    "resembled"
-   ],
-   "display": "resemble"
-  },
-  "rico": {
-   "pos": "abbr.",
-   "zh": "反诈骗腐败组织集团犯罪法（Racketeer Influenced and Corrupt Organizations Act）",
-   "en": "law intended to eradicate organized crime by establishing strong sanctions and forfeiture provisions",
-   "ex": "It pleased Johnson that she was so openly impressed by this once barren island, a left-over of nature seven miles from the north-east coast of Puerto Rico.",
-   "display": "rico"
-  },
-  "rot": {
-   "pos": "n./v.",
-   "ipa": "/rɒt/",
-   "zh": "腐烂, 腐蚀, 败坏；烂, 堕落, 憔悴",
-   "en": "a state of decay usually accompanied by an offensive odor; the process of decay caused by bacterial or fungal action",
-   "ex": "Behind the funnel the Liberian flag of convenience hung in tatters, its fabric rotted by the acid air.",
-   "forms": [
-    "rotted",
-    "rotting"
-   ],
-   "display": "rot"
-  },
-  "rough": {
-   "pos": "n./adj.",
-   "ipa": "/rʌf/",
-   "zh": "粗糙的东西, 毛坯, 未加工品；粗糙的, 粗暴的, 蓬乱的",
-   "en": "the part of a golf course bordering the fairway where the grass is not cut short; having or caused by an irregular surface",
-   "ex": "Trees with rough bark.",
-   "display": "rough"
-  },
-  "roughly": {
-   "pos": "adv.",
-   "ipa": "/ˈrʌfli/",
-   "zh": "概略地, 粗糙地, 粗暴地",
-   "en": "with roughness or violence (`rough' is an informal variant for `roughly'); with rough motion as over a rough surface",
-   "ex": "He was pushed roughly aside.",
-   "display": "roughly"
-  },
-  "rubber": {
-   "pos": "n./v.",
-   "ipa": "/ˈrʌbə/",
-   "zh": "橡皮, 橡胶, 做摩擦动作的人；用橡胶制造, 涂橡胶于",
-   "en": "an elastic material obtained from the latex sap of trees (especially trees of the genera Hevea and Ficus) that can be vulcanized and finished into a variety of…",
-   "ex": "Shielding his eyes from the glare, he searched the 600 yards of empty beach that encircled the Prospero, disappointed that there was no sign of Dr Chambers' rubber inflatable.",
-   "display": "rubber"
-  },
-  "rum": {
-   "pos": "n./adj.",
-   "ipa": "/rʌm/",
-   "zh": "朗姆酒；古怪的, 奇特的",
-   "en": "liquor distilled from fermented molasses",
-   "ex": "At least it masked the odours of the captain's cabin, a rancid bouquet of ancient sweat, cheap rum and diesel oil.",
-   "display": "rum"
-  },
-  "sailor": {
+  "reagent": {
    "pos": "n.",
-   "ipa": "/ˈseilə/",
-   "zh": "水手, 船员, 海员",
-   "en": "any member of a ship's crew",
-   "ex": "Strange grasping vines clambered over the scarlet caps of giant fungi, their white stems as thick as sailors' bones.",
+   "ipa": "/riˈeɪdʒənt/",
+   "zh": "试剂；用于化学反应或检测的物质",
+   "en": "a substance used in a chemical reaction or test",
+   "ex": "The technician added a reagent to the sample.",
    "forms": [
-    "sailors"
+    "reagents"
    ],
-   "display": "sailor"
+   "display": "reagent"
   },
-  "sandwich": {
-   "pos": "n./v.",
-   "ipa": "/ˈsændwitʃ/",
-   "zh": "三明治, 夹心面包, 夹层板；插入, 夹入, 把...制成三明治",
-   "en": "two (or more) slices of bread with a filling between them; make into a sandwich",
-   "ex": "\"Captain, would you like a sandwich?",
+  "repopulate": {
+   "pos": "v.",
+   "ipa": "/ˌriːˈpɒpjʊleɪt/",
+   "zh": "重新使……有人居住；使……种群恢复",
+   "en": "to cause a place or area to have a population again",
+   "ex": "Conservationists hope to repopulate the wetlands with native birds.",
+   "display": "repopulate"
+  },
+  "run aground": {
+   "pos": "v. phr.",
+   "ipa": "/rʌn əˈɡraʊnd/",
+   "zh": "搁浅；使船搁浅",
+   "en": "for a ship to become stuck on the seabed or shore",
+   "ex": "The fishing boat ran aground at low tide.",
    "forms": [
-    "sandwiches"
+    "running the freighter aground"
    ],
-   "display": "sandwich"
+   "display": "run aground"
   },
-  "sap": {
-   "pos": "n./v.",
-   "ipa": "/sæp/",
-   "zh": "树液, 体液, 活力；使排出体液, 使伤元气, 使衰竭",
-   "en": "a watery solution of sugars, salts, and minerals that circulates through the vascular system of a plant; excavate the earth beneath",
-   "ex": "The palms rose like flagpoles into the vivid Caribbean air, pennants painted with a fresh green sap.",
-   "display": "sap"
-  },
-  "scarcely": {
-   "pos": "adv.",
-   "ipa": "/ˈskɑːsli/",
-   "zh": "简直不, 一定不, 仅仅",
-   "en": "only a very short time before; almost not",
-   "ex": "They scarcely ever used the emergency generator.",
-   "display": "scarcely"
-  },
-  "scarlet": {
-   "pos": "n./adj.",
-   "ipa": "/ˈskɑːlit/",
-   "zh": "猩红色, 绯红色, 红衣；绯红色的, 鲜红色的",
-   "en": "a variable color that is vivid red but sometimes with an orange tinge",
-   "ex": "Strange grasping vines clambered over the scarlet caps of giant fungi, their white stems as thick as sailors' bones.",
-   "display": "scarlet"
-  },
-  "seam": {
-   "pos": "n./v.",
-   "ipa": "/siːm/",
-   "zh": "缝合线, 衔接口, 接缝；缝合, 接合, 焊合",
-   "en": "joint consisting of a line formed by joining two pieces; a stratum of ore or coal thick enough to be mined with profit",
-   "ex": "But the elderly diesels had seized and the winch had jarred to a halt, leaving only a few of the drums on the nearby sand with their death's head warnings and eroded seams.",
+  "run riot": {
+   "pos": "v. phr.",
+   "ipa": "/rʌn ˈraɪət/",
+   "zh": "失去控制地蔓延；疯长",
+   "en": "to grow or spread without control",
+   "ex": "After the gardeners left, weeds ran riot along the path.",
    "forms": [
-    "seams"
+    "running riot"
    ],
-   "display": "seam"
+   "display": "run riot"
+  },
+  "scupper": {
+   "pos": "n.",
+   "ipa": "/ˈskʌpə/",
+   "zh": "（船甲板边缘的）排水口",
+   "en": "an opening that lets water drain from a ship's deck",
+   "ex": "Rainwater streamed through the scuppers during the squall.",
+   "forms": [
+    "scuppers"
+   ],
+   "display": "scupper"
   },
   "seamanship": {
    "pos": "n.",
-   "ipa": "/ˈsiːmənʃip/",
-   "zh": "航海技术",
-   "en": "skill in sailing",
-   "ex": "Captain Galloway's temper, like his erratic seamanship and consumption of rum and tequila, increased steadily as he realised that the Mexican shipping agent had abandoned them to the seas.",
+   "ipa": "/ˈsiːmənʃɪp/",
+   "zh": "航海术；操船本领",
+   "en": "the skill and knowledge involved in handling a ship",
+   "ex": "Years of seamanship taught her to read the changing sea.",
    "display": "seamanship"
   },
-  "shallow": {
-   "pos": "n./adj.",
-   "ipa": "/ˈʃæləu/",
-   "zh": "水浅的地方, 浅滩；浅的, 肤浅的",
-   "en": "lacking physical depth; having little spatial extension downward or inward from an outer surface or backward or outward from a center; not deep or strong; not…",
-   "ex": "Established a shallow beachhead.",
-   "forms": [
-    "shallows"
-   ],
-   "display": "shallow"
-  },
-  "shore": {
-   "pos": "n./v.",
-   "ipa": "/ʃɒː/",
-   "zh": "海岸, 海滨, 斜撑柱；把...送上岸, 支撑, 支持",
-   "en": "the land along the edge of a body of water; a beam or timber that is propped against a structure to provide support",
-   "ex": "Shore and buttress an old building.",
-   "display": "shore"
+  "self-possessed": {
+   "pos": "adj.",
+   "ipa": "/ˌself pəˈzest/",
+   "zh": "镇定自若的；沉着的",
+   "en": "calm and confident, especially in a difficult situation",
+   "ex": "The self-possessed speaker answered every question without hesitation.",
+   "display": "self-possessed"
   },
   "sinister": {
    "pos": "adj.",
-   "ipa": "/ˈsinistə/",
-   "zh": "不吉利的, 凶恶的, 左边的",
-   "en": "on or starting from the wearer's left",
-   "ex": "The scheme of some sinister intelligence bent on punishing him.",
+   "ipa": "/ˈsɪnɪstə/",
+   "zh": "不祥的；令人觉得有潜在危险的",
+   "en": "suggesting that something harmful or evil may happen",
+   "ex": "A sinister silence fell over the abandoned factory.",
    "display": "sinister"
   },
-  "smother": {
-   "pos": "v.",
-   "ipa": "/ˈsmʌðə/",
-   "zh": "使喘不过气, 使窒息, 闷熄；窒息, 被抑制",
-   "en": "envelop completely; deprive of oxygen and prevent from breathing",
-   "ex": "Smother the meat in gravy.",
-   "forms": [
-    "smothered"
-   ],
-   "display": "smother"
-  },
-  "specimen": {
+  "spotter plane": {
    "pos": "n.",
-   "ipa": "/ˈspesimən/",
-   "zh": "样品, 标本, 试料",
-   "en": "an example regarded as typical of its class; a bit of tissue or blood or urine that is taken for diagnostic purposes",
-   "ex": "They collected a urine specimen for urinalysis.",
-   "display": "specimen"
+   "ipa": "/ˈspɒtə pleɪn/",
+   "zh": "侦察机；用于空中观察或定位目标的飞机",
+   "en": "a small aircraft used to observe or locate something from above",
+   "ex": "A spotter plane circled the valley before the search team moved in.",
+   "display": "spotter plane"
   },
-  "spectrum": {
-   "pos": "n.",
-   "ipa": "/ˈspektrəm/",
-   "zh": "光谱, 范围, 系列",
-   "en": "an ordered array of the components of an emission or wave; a broad range of related objects or values or qualities or ideas or activities",
-   "ex": "Across the lagoon an eager new life was forming, drawing its spectrum of colours from a palette more vivid than the sun's.",
-   "display": "spectrum"
+  "square meal": {
+   "pos": "n. phr.",
+   "ipa": "/skweə ˈmiːl/",
+   "zh": "一顿丰盛而营养充足的饭",
+   "en": "a substantial, nourishing meal",
+   "ex": "After a long shift, he finally ate a square meal.",
+   "display": "square meal"
+  },
+  "staid": {
+   "pos": "adj.",
+   "ipa": "/steɪd/",
+   "zh": "古板的；沉闷守旧的",
+   "en": "serious and conventional, with little excitement or variety",
+   "ex": "The hotel lobby was so staid that even the paintings seemed formal.",
+   "display": "staid"
   },
   "starboard": {
-   "pos": "n./adv.",
-   "ipa": "/ˈstɑːbɒːd/",
-   "zh": "右舷, 右侧；向右舷",
-   "en": "the right side of a ship or aircraft to someone who is aboard and facing the bow or nose; turn to the right, of helms or rudders",
-   "ex": "Leaning to starboard in the lagoon, the Prospero resembled an exploded paint-box.",
+   "pos": "n.",
+   "ipa": "/ˈstɑːbəd/",
+   "zh": "右舷；船头朝前时的右侧",
+   "en": "the right-hand side of a ship when facing its bow",
+   "ex": "The lifeboat was secured along the starboard side.",
    "display": "starboard"
   },
-  "steady": {
-   "pos": "adj./v.",
-   "ipa": "/ˈstedi/",
-   "zh": "稳定的, 不动摇的, 沉着的；使稳定, 使坚定",
-   "en": "make steady; not subject to change or variation especially in behavior",
-   "ex": "Held the ladder steady.",
-   "forms": [
-    "steadying"
-   ],
-   "display": "steady"
-  },
-  "steer": {
+  "stencil": {
    "pos": "v.",
-   "ipa": "/stiə/",
-   "zh": "引导, 驾驶, 航行；掌舵, 行驶",
-   "en": "direct the course; determine the direction of travelling; direct (oneself) somewhere",
-   "ex": "The teacher steered the gifted students towards the more challenging courses.",
+   "ipa": "/ˈstensəl/",
+   "zh": "用模板印出；用镂空字板喷印",
+   "en": "to mark a surface by applying paint through a cut-out pattern",
+   "ex": "She stencilled the street number onto the gate.",
    "forms": [
-    "steered",
-    "steering"
+    "stencilled"
    ],
-   "display": "steer"
+   "display": "stencil"
   },
-  "stench": {
-   "pos": "n./v.",
-   "ipa": "/stentʃ/",
-   "zh": "恶臭, 臭气；(使)发恶臭",
-   "en": "a distinctive odor that is offensively unpleasant",
-   "ex": "He had thought seriously of abandoning Galloway's cabin and returning to his hammock in the forecastle, but despite the stench he felt that he owed it to himself to remain in the cabin.",
-   "display": "stench"
-  },
-  "stern": {
-   "pos": "n./adj.",
-   "ipa": "/stəːn/",
-   "zh": "尾部, 船尾, 臀；严厉的, 严格的, 坚定的",
-   "en": "the rear part of a ship; United States concert violinist (born in Russia in 1920)",
-   "ex": "The stern demands of parenthood.",
-   "display": "stern"
-  },
-  "stomach": {
-   "pos": "n./v.",
-   "ipa": "/ˈstʌmək/",
-   "zh": "胃, 食欲, 欲望；吃下, 忍受",
-   "en": "an enlarged and muscular saclike organ of the alimentary canal; the principal organ of digestion; an inclination or liking for things involving conflict or difficulty…",
-   "ex": "He cannot stomach raw fish.",
-   "display": "stomach"
-  },
-  "strand": {
-   "pos": "n./v.",
-   "ipa": "/strænd/",
-   "zh": "(绳索的)股, 绳, 串；搁浅",
-   "en": "a pattern forming a unity within a larger structural whole; line consisting of a complex of fibers or filaments that are twisted together to form a thread or a rope or…",
-   "ex": "Several stranded fish in a tide pool.",
+  "strike out for": {
+   "pos": "v. phr.",
+   "ipa": "/straɪk aʊt fə/",
+   "zh": "朝……奋力前进；（此处）奋力游向",
+   "en": "to set off toward a place with determined effort",
+   "ex": "At dawn, the crew struck out for safety.",
    "forms": [
-    "stranded"
+    "struck out for the shore"
    ],
-   "display": "strand"
+   "display": "strike out for"
   },
-  "successfully": {
-   "pos": "adv.",
-   "ipa": "/səkˈsesfjli/",
-   "zh": "成功, 结果良好, 有成就",
-   "en": "with success; in a successful manner",
-   "ex": "She performed the surgery successfully.",
-   "display": "successfully"
+  "stunted": {
+   "pos": "adj.",
+   "ipa": "/ˈstʌntɪd/",
+   "zh": "发育不良的；生长受阻的",
+   "en": "prevented from growing or developing fully",
+   "ex": "Stunted shrubs clung to the rocky ridge.",
+   "display": "stunted"
   },
-  "sweat": {
-   "pos": "n./v.",
-   "ipa": "/swet/",
-   "zh": "汗, 汗水, 水珠；出汗, 渗出, 冒出水气",
-   "en": "condensation of moisture on a cold surface; excrete perspiration through the pores in the skin",
-   "ex": "Exercise makes one sweat.",
+  "subcontract": {
+   "pos": "v.",
+   "ipa": "/ˌsʌbkənˈtrækt/",
+   "zh": "把部分工作转包给他人（文中戏拟承包商般占有伊甸园一角）",
+   "en": "to pay another person or firm to carry out part of one's work; here applied humorously to his apparent claim on a piece of Eden",
+   "ex": "The firm subcontracted the roof repairs to a local carpenter.",
    "forms": [
-    "sweating"
+    "subcontracted"
    ],
-   "display": "sweat"
+   "display": "subcontract"
   },
-  "tail": {
-   "pos": "n./adj.",
-   "ipa": "/teil/",
-   "zh": "尾部, 后部, 辫子；在后面的, 从后面而来的, 限定继承的",
-   "en": "the posterior part of the body of a vertebrate especially when elongated and extending beyond the trunk or main part of the body; any projection that resembles the…",
-   "ex": "The tail of the storm.",
-   "display": "tail"
+  "superimposed": {
+   "pos": "adj.",
+   "ipa": "/ˌsuːpərɪmˈpəʊzd/",
+   "zh": "叠加在……上的；覆盖其上的",
+   "en": "placed or laid over something else",
+   "ex": "The artist superimposed a second image over the photograph.",
+   "display": "superimposed"
   },
-  "temporary": {
-   "pos": "adj./n.",
-   "ipa": "/ˈtempərəri/",
-   "zh": "暂时的, 临时的；临时工, 临时雇员",
-   "en": "a worker (especially in an office) hired on a temporary basis; not permanent; not lasting",
-   "ex": "Employed on a temporary basis.",
-   "display": "temporary"
-  },
-  "tent": {
-   "pos": "n./v.",
-   "ipa": "/tent/",
-   "zh": "帐篷, 帷幕, 住处；住帐蓬, 宿营, 暂时居住",
-   "en": "a portable shelter (usually of canvas stretched over supporting poles and fastened to the ground with ropes and pegs); a web that resembles a tent or carpet",
-   "ex": "He pitched his tent near the creek.",
-   "display": "tent"
-  },
-  "tequila": {
+  "swatch": {
    "pos": "n.",
-   "ipa": "/təˈkiːlə/",
-   "zh": "蒸馏酒, 龙舌兰酒",
-   "en": "Mexican liquor made from fermented juices of an agave plant",
-   "ex": "Captain Galloway's temper, like his erratic seamanship and consumption of rum and tequila, increased steadily as he realised that the Mexican shipping agent had abandoned them to the seas.",
-   "display": "tequila"
-  },
-  "terrace": {
-   "pos": "n./adj.",
-   "ipa": "/ˈterəs/",
-   "zh": "阶地, 梯田, 房屋之平顶；叠层式的",
-   "en": "a level shelf of land interrupting a declivity (with steep slopes above and below); a row of houses built in a similar style and having common dividing walls (or the…",
-   "ex": "Through the acid-streaked windows of the bridge-house he stared at the terraces of flowers that hung from the forest wall.",
+   "ipa": "/swɒtʃ/",
+   "zh": "小样；一小块颜色或材料样本",
+   "en": "a small sample of material or colour",
+   "ex": "He compared each paint swatch against the curtains.",
    "forms": [
-    "terraces"
+    "swatches"
    ],
-   "display": "terrace"
+   "display": "swatch"
   },
-  "throat": {
-   "pos": "n./v.",
-   "ipa": "/θrəut/",
-   "zh": "咽喉, 喉咙, 嗓音；用喉音说, 开沟于",
-   "en": "the passage to the stomach and lungs; in the front part of the neck below the chin and above the collarbone; an opening in the vamp of a shoe at the instep",
-   "ex": "The throat of the vase.",
-   "display": "throat"
+  "tang": {
+   "pos": "n.",
+   "ipa": "/tæŋ/",
+   "zh": "鲜明而独特的味道；一丝刺激性气味",
+   "en": "a sharp, distinctive flavour or smell",
+   "ex": "The tea had a citrus tang that lingered on her tongue.",
+   "display": "tang"
   },
-  "tourist": {
-   "pos": "n./adj.",
-   "ipa": "/ˈtuərist/",
-   "zh": "观光客, 旅行者；旅游的",
-   "en": "someone who travels for pleasure",
-   "ex": "Those tourist beaches, you know.\"",
+  "tendril": {
+   "pos": "n.",
+   "ipa": "/ˈtendrəl/",
+   "zh": "卷须；植物纤细的卷曲攀援部分",
+   "en": "a slender curling part of a climbing plant",
+   "ex": "A tendril of smoke curled from the chimney.",
    "forms": [
-    "tourists"
+    "tendrils"
    ],
-   "display": "tourist"
+   "display": "tendril"
   },
-  "trap": {
-   "pos": "n./v.",
-   "ipa": "/træp/",
-   "zh": "圈套, 陷阱, 诡计；设圈套, 设陷阱",
-   "en": "a device in which something (usually an animal) can be caught and penned; drain consisting of a U-shaped section of drainpipe that holds liquid and so prevents a…",
-   "ex": "The exam was full of trap questions.",
-   "forms": [
-    "trapped",
-    "traps"
-   ],
-   "display": "trap"
+  "tide-line": {
+   "pos": "n.",
+   "ipa": "/ˈtaɪdlaɪn/",
+   "zh": "潮线；海水涨落留下的边界",
+   "en": "the mark or boundary left by the changing level of the sea",
+   "ex": "A tide-line of shells marked the edge of the beach.",
+   "display": "tide-line"
   },
-  "tropical": {
-   "pos": "adj.",
-   "ipa": "/ˈtrɒpikl/",
-   "zh": "热带的, 热情的",
-   "en": "relating to or situated in or characteristic of the tropics (the region on either side of the equator); of or relating to the tropics, or either tropic",
-   "ex": "Reflected in the metallic surface of the lagoon, the tropical foliage seemed to concentrate the Caribbean sunlight, painting on the…",
-   "display": "tropical"
-  },
-  "uneasy": {
-   "pos": "adj.",
-   "ipa": "/ʌnˈiːzi/",
-   "zh": "心神不安的, 不自在的, 不稳定的",
-   "en": "lacking a sense of security or affording no ease or reassurance; relating to bodily unease that causes discomfort",
-   "ex": "Gave an uneasy laugh.",
-   "display": "uneasy"
-  },
-  "unload": {
+  "torch": {
    "pos": "v.",
-   "ipa": "/ʌnˈləud/",
-   "zh": "卸货；从...卸下, 摆脱...之负担, 倾销",
-   "en": "take the load off (a container or vehicle)",
-   "ex": "Many people are killed by guns thought to be unloaded.",
-   "forms": [
-    "unloaded"
-   ],
-   "display": "unload"
+   "ipa": "/tɔːtʃ/",
+   "zh": "纵火焚烧（英式用法）",
+   "en": "to set fire to a building or place deliberately",
+   "ex": "The raiders threatened to torch the supply depot.",
+   "display": "torch"
   },
-  "unstable": {
-   "pos": "adj.",
-   "ipa": "/ʌnˈsteibl/",
-   "zh": "不稳定的",
-   "en": "lacking stability or fixity or firmness; highly or violently reactive",
-   "ex": "An unstable world economy.",
-   "display": "unstable"
+  "under the cover of darkness": {
+   "pos": "phrase",
+   "ipa": "/ˌʌndə ðə ˈkʌvər əv ˈdɑːknəs/",
+   "zh": "趁着夜色掩护；在黑暗中秘密行动",
+   "en": "while hidden by darkness",
+   "ex": "The rescue team crossed the field under the cover of darkness.",
+   "display": "under the cover of darkness"
   },
   "vapour": {
-   "pos": "n./v.",
-   "ipa": "/ˈveipə/",
-   "zh": "汽, 蒸气；蒸发, 吹牛",
-   "en": "a visible suspension in the air of particles of some substance; the process of becoming a vapor",
-   "ex": "The engine room was a knee-deep vat of acid brine, a poisonous vapour rising through the ventilators and coating every rail and deck-plate with a lurid slime.",
+   "pos": "n.",
+   "ipa": "/ˈveɪpə/",
+   "zh": "蒸气；悬浮在空气中的气态物质",
+   "en": "a substance in gaseous form, especially when visible in the air",
+   "ex": "A thin vapour drifted above the hot water.",
    "display": "vapour"
   },
-  "vegetation": {
+  "vat": {
    "pos": "n.",
-   "ipa": "/vedʒiˈteiʃən/",
-   "zh": "植物",
-   "en": "all the plant life in a particular region or period; the process of growth in plants",
-   "ex": "Their holiday was spent in sleep and vegetation.",
-   "display": "vegetation"
+   "ipa": "/væt/",
+   "zh": "大桶；用于盛放液体的大型容器",
+   "en": "a large container used for holding or mixing liquids",
+   "ex": "The brewery stored the mash in a wooden vat.",
+   "display": "vat"
   },
-  "vine": {
-   "pos": "n./v.",
-   "ipa": "/vain/",
-   "zh": "藤本植物, 葡萄, 藤；形成藤蔓",
-   "en": "a plant with a weak stem that derives support from climbing, twining, or creeping along a surface",
-   "ex": "Strange grasping vines clambered over the scarlet caps of giant fungi, their white stems as thick as sailors' bones.",
-   "forms": [
-    "vines"
-   ],
-   "display": "vine"
-  },
-  "visible": {
-   "pos": "adj./n.",
-   "ipa": "/ˈvizəbl/",
-   "zh": "看得见的, 明显的, 显然的；可见物",
-   "en": "capable of being seen; or open to easy view; obvious to the eye",
-   "ex": "A visible change of expression.",
-   "display": "visible"
-  },
-  "vivid": {
+  "vermilion": {
    "pos": "adj.",
-   "ipa": "/ˈvivid/",
-   "zh": "生动的, 鲜明的, 鲜艳的",
-   "en": "having the clarity and freshness of immediate experience",
-   "ex": "A bird with vivid plumage.",
-   "display": "vivid"
+   "ipa": "/vəˈmɪliən/",
+   "zh": "朱红色的；鲜艳的橘红色的",
+   "en": "of a vivid orange-red colour",
+   "ex": "The dancer wore a vermilion scarf against her dark coat.",
+   "forms": [
+    "vermilion-shelled"
+   ],
+   "display": "vermilion"
   },
-  "voyage": {
-   "pos": "n./v.",
-   "ipa": "/ˈvɒiidʒ/",
-   "zh": "航行, 航海, 航程；航行越过, 飞过",
-   "en": "a journey to some distant place; travel on water propelled by wind or by other means",
-   "ex": "He remembered the last desperate voyage of the Prospero, which he had joined in Vera Cruz, after being duped by Captain Galloway.",
-   "display": "voyage"
+  "weal": {
+   "pos": "n.",
+   "ipa": "/wiːl/",
+   "zh": "伤痕；皮肤上隆起的红色条痕",
+   "en": "a raised red mark left on the skin by a blow or irritation",
+   "ex": "A red weal appeared where the branch struck his arm.",
+   "display": "weal"
   },
   "winch": {
    "pos": "n./v.",
-   "ipa": "/wintʃ/",
-   "zh": "曲柄, 绞车；用绞盘拉",
-   "en": "lifting device consisting of a horizontal cylinder turned by a crank on which a cable or rope winds; pull or lift up with or as if with a winch",
-   "ex": "Winch up the slack line.",
+   "ipa": "/wɪntʃ/",
+   "zh": "绞盘；用绞盘拉起或移动",
+   "en": "a machine for winding rope or cable to lift or pull a heavy load; to use one",
+   "ex": "A winch hauled the broken mast onto the deck.",
    "forms": [
     "winched"
    ],
    "display": "winch"
   },
-  "windshield": {
-   "pos": "n.",
-   "ipa": "/ˈwindʃiːld/",
-   "zh": "挡风玻璃",
-   "en": "transparent screen (as of glass) to protect occupants of a vehicle",
-   "ex": "Wheel-less, its military markings obliterated by the rain of decades, it had settled into the sand, vines encircling its roof and windshield.",
-   "display": "windshield"
-  },
-  "wipe": {
-   "pos": "n./v.",
-   "ipa": "/waip/",
-   "zh": "擦拭, 用力打, 凸轮；擦, 揩, 消灭",
-   "en": "rub with a circular motion",
-   "ex": "When he reached the clear sand above the tide-line he wiped the emerald dye from his jeans and sneakers.",
+  "work up the courage": {
+   "pos": "v. phr.",
+   "ipa": "/wɜːk ʌp ðə ˈkʌrɪdʒ/",
+   "zh": "鼓起勇气；逐渐积攒勇气",
+   "en": "to gradually find enough courage to do something difficult",
+   "ex": "He had to work up the courage before speaking to the crowd.",
    "forms": [
-    "wiped",
-    "wiping"
+    "worked up the courage"
    ],
-   "display": "wipe"
+   "display": "work up the courage"
   },
-  "wrist": {
+  "wraith": {
    "pos": "n.",
-   "ipa": "/rist/",
-   "zh": "手腕, 腕关节",
-   "en": "a joint between the distal end of the radius and the proximal row of carpal bones",
-   "ex": "Vivid green tendrils looped themselves around his left hand, tying his wrist to the rim of the wheel.",
-   "display": "wrist"
+   "ipa": "/reɪθ/",
+   "zh": "幽灵；形销骨立或若隐若现的人影",
+   "en": "a ghost or a thin, faint figure that seems ghostlike",
+   "ex": "A wraith seemed to drift between the trees at dusk.",
+   "forms": [
+    "wraiths"
+   ],
+   "display": "wraith"
+  },
+  "wreathe": {
+   "pos": "v.",
+   "ipa": "/riːð/",
+   "zh": "环绕；缠绕；使呈花环状",
+   "en": "to surround or cover something by winding around it",
+   "ex": "Ivy wreathed the stone arch outside the manor.",
+   "forms": [
+    "wreathed"
+   ],
+   "display": "wreathe"
   }
  }
 };

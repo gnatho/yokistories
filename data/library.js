@@ -14,7 +14,7 @@ window.LIBRARY_INDEX = [
    "Empathy"
   ],
   "wordCount": 5325,
-  "glossaryCount": 244
+  "glossaryCount": 206
  },
  {
   "id": "the-three-day-blow",
@@ -31,7 +31,7 @@ window.LIBRARY_INDEX = [
    "Coming of age"
   ],
   "wordCount": 3131,
-  "glossaryCount": 192
+  "glossaryCount": 168
  },
  {
   "id": "the-book-of-jonah",
@@ -48,7 +48,7 @@ window.LIBRARY_INDEX = [
    "Repentance"
   ],
   "wordCount": 1320,
-  "glossaryCount": 135
+  "glossaryCount": 124
  },
  {
   "id": "the-deceitful-marriage",
@@ -61,7 +61,7 @@ window.LIBRARY_INDEX = [
   "accent": "#5a3b6e",
   "tags": [],
   "wordCount": 5520,
-  "glossaryCount": 183
+  "glossaryCount": 115
  },
  {
   "id": "the-children-of-hameln",
@@ -74,7 +74,7 @@ window.LIBRARY_INDEX = [
   "accent": "#2f5d62",
   "tags": [],
   "wordCount": 722,
-  "glossaryCount": 44
+  "glossaryCount": 57
  },
  {
   "id": "the-tell-tale-heart",
@@ -87,7 +87,7 @@ window.LIBRARY_INDEX = [
   "accent": "#7a2e3b",
   "tags": [],
   "wordCount": 2145,
-  "glossaryCount": 107
+  "glossaryCount": 115
  },
  {
   "id": "the-nose",
@@ -100,7 +100,7 @@ window.LIBRARY_INDEX = [
   "accent": "#3d5a2a",
   "tags": [],
   "wordCount": 9031,
-  "glossaryCount": 184
+  "glossaryCount": 198
  },
  {
   "id": "the-signal-man",
@@ -113,7 +113,7 @@ window.LIBRARY_INDEX = [
   "accent": "#6b4a1f",
   "tags": [],
   "wordCount": 5094,
-  "glossaryCount": 189
+  "glossaryCount": 120
  },
  {
   "id": "a-simple-heart",
@@ -126,7 +126,7 @@ window.LIBRARY_INDEX = [
   "accent": "#4a3b70",
   "tags": [],
   "wordCount": 12104,
-  "glossaryCount": 188
+  "glossaryCount": 318
  },
  {
   "id": "desirees-baby",
@@ -139,7 +139,7 @@ window.LIBRARY_INDEX = [
   "accent": "#8a5a1f",
   "tags": [],
   "wordCount": 2151,
-  "glossaryCount": 105
+  "glossaryCount": 89
  },
  {
   "id": "the-horla",
@@ -152,7 +152,7 @@ window.LIBRARY_INDEX = [
   "accent": "#2c4a6e",
   "tags": [],
   "wordCount": 9849,
-  "glossaryCount": 189
+  "glossaryCount": 188
  },
  {
   "id": "the-lagoon",
@@ -165,7 +165,7 @@ window.LIBRARY_INDEX = [
   "accent": "#6e2f4f",
   "tags": [],
   "wordCount": 5634,
-  "glossaryCount": 187
+  "glossaryCount": 240
  },
  {
   "id": "fleet-footed-hester",
@@ -178,7 +178,7 @@ window.LIBRARY_INDEX = [
   "accent": "#1f4b3f",
   "tags": [],
   "wordCount": 4881,
-  "glossaryCount": 186
+  "glossaryCount": 155
  },
  {
   "id": "a-scandal-in-bohemia",
@@ -191,7 +191,7 @@ window.LIBRARY_INDEX = [
   "accent": "#8a3f2a",
   "tags": [],
   "wordCount": 8536,
-  "glossaryCount": 184
+  "glossaryCount": 226
  },
  {
   "id": "a-lecture-tour",
@@ -204,7 +204,7 @@ window.LIBRARY_INDEX = [
   "accent": "#1f3a5f",
   "tags": [],
   "wordCount": 6297,
-  "glossaryCount": 190
+  "glossaryCount": 158
  },
  {
   "id": "cree-queery-and-mysy-drolly",
@@ -217,7 +217,7 @@ window.LIBRARY_INDEX = [
   "accent": "#5a3b6e",
   "tags": [],
   "wordCount": 2011,
-  "glossaryCount": 100
+  "glossaryCount": 112
  },
  {
   "id": "the-lady-with-the-dog",
@@ -230,7 +230,7 @@ window.LIBRARY_INDEX = [
   "accent": "#2f5d62",
   "tags": [],
   "wordCount": 6632,
-  "glossaryCount": 187
+  "glossaryCount": 165
  },
  {
   "id": "the-cop-and-the-anthem",
@@ -243,7 +243,7 @@ window.LIBRARY_INDEX = [
   "accent": "#7a2e3b",
   "tags": [],
   "wordCount": 2273,
-  "glossaryCount": 113
+  "glossaryCount": 180
  },
  {
   "id": "the-other-two",
@@ -256,7 +256,7 @@ window.LIBRARY_INDEX = [
   "accent": "#3d5a2a",
   "tags": [],
   "wordCount": 7381,
-  "glossaryCount": 188
+  "glossaryCount": 152
  },
  {
   "id": "oh-whistle-and-ill-come-to-you-my-lad",
@@ -269,7 +269,7 @@ window.LIBRARY_INDEX = [
   "accent": "#6b4a1f",
   "tags": [],
   "wordCount": 7974,
-  "glossaryCount": 190
+  "glossaryCount": 321
  },
  {
   "id": "mary-postgate",
@@ -282,7 +282,7 @@ window.LIBRARY_INDEX = [
   "accent": "#4a3b70",
   "tags": [],
   "wordCount": 5581,
-  "glossaryCount": 184
+  "glossaryCount": 165
  },
  {
   "id": "the-loaded-dog",
@@ -295,7 +295,7 @@ window.LIBRARY_INDEX = [
   "accent": "#8a5a1f",
   "tags": [],
   "wordCount": 2999,
-  "glossaryCount": 149
+  "glossaryCount": 98
  },
  {
   "id": "a-cold-autumn",
@@ -308,7 +308,7 @@ window.LIBRARY_INDEX = [
   "accent": "#2c4a6e",
   "tags": [],
   "wordCount": 1581,
-  "glossaryCount": 79
+  "glossaryCount": 96
  },
  {
   "id": "sredni-vashtar",
@@ -321,7 +321,7 @@ window.LIBRARY_INDEX = [
   "accent": "#6e2f4f",
   "tags": [],
   "wordCount": 1787,
-  "glossaryCount": 85
+  "glossaryCount": 149
  },
  {
   "id": "consequences",
@@ -334,7 +334,7 @@ window.LIBRARY_INDEX = [
   "accent": "#1f4b3f",
   "tags": [],
   "wordCount": 7922,
-  "glossaryCount": 188
+  "glossaryCount": 70
  },
  {
   "id": "the-three-horsemen",
@@ -347,7 +347,7 @@ window.LIBRARY_INDEX = [
   "accent": "#8a3f2a",
   "tags": [],
   "wordCount": 6380,
-  "glossaryCount": 186
+  "glossaryCount": 70
  },
  {
   "id": "mr-know-all",
@@ -360,7 +360,7 @@ window.LIBRARY_INDEX = [
   "accent": "#1f3a5f",
   "tags": [],
   "wordCount": 2459,
-  "glossaryCount": 120
+  "glossaryCount": 33
  },
  {
   "id": "a-little-ramble",
@@ -373,7 +373,7 @@ window.LIBRARY_INDEX = [
   "accent": "#5a3b6e",
   "tags": [],
   "wordCount": 266,
-  "glossaryCount": 22
+  "glossaryCount": 34
  },
  {
   "id": "lord-emsworth-and-the-girl-friend",
@@ -386,7 +386,7 @@ window.LIBRARY_INDEX = [
   "accent": "#2f5d62",
   "tags": [],
   "wordCount": 6673,
-  "glossaryCount": 182
+  "glossaryCount": 163
  },
  {
   "id": "forgotten-dreams",
@@ -399,7 +399,7 @@ window.LIBRARY_INDEX = [
   "accent": "#7a2e3b",
   "tags": [],
   "wordCount": 2196,
-  "glossaryCount": 110
+  "glossaryCount": 53
  },
  {
   "id": "solid-objects",
@@ -412,7 +412,7 @@ window.LIBRARY_INDEX = [
   "accent": "#3d5a2a",
   "tags": [],
   "wordCount": 2397,
-  "glossaryCount": 120
+  "glossaryCount": 38
  },
  {
   "id": "eveline",
@@ -425,7 +425,7 @@ window.LIBRARY_INDEX = [
   "accent": "#6b4a1f",
   "tags": [],
   "wordCount": 1826,
-  "glossaryCount": 89
+  "glossaryCount": 51
  },
  {
   "id": "a-hunger-artist",
@@ -438,7 +438,7 @@ window.LIBRARY_INDEX = [
   "accent": "#4a3b70",
   "tags": [],
   "wordCount": 4129,
-  "glossaryCount": 190
+  "glossaryCount": 96
  },
  {
   "id": "the-ring",
@@ -451,7 +451,7 @@ window.LIBRARY_INDEX = [
   "accent": "#8a5a1f",
   "tags": [],
   "wordCount": 2802,
-  "glossaryCount": 139
+  "glossaryCount": 47
  },
  {
   "id": "the-rocking-horse-winner",
@@ -464,7 +464,7 @@ window.LIBRARY_INDEX = [
   "accent": "#2c4a6e",
   "tags": [],
   "wordCount": 5409,
-  "glossaryCount": 188
+  "glossaryCount": 106
  },
  {
   "id": "a-married-mans-story",
@@ -477,7 +477,7 @@ window.LIBRARY_INDEX = [
   "accent": "#6e2f4f",
   "tags": [],
   "wordCount": 5660,
-  "glossaryCount": 188
+  "glossaryCount": 82
  },
  {
   "id": "the-fall-of-the-idol",
@@ -490,7 +490,7 @@ window.LIBRARY_INDEX = [
   "accent": "#1f4b3f",
   "tags": [],
   "wordCount": 3658,
-  "glossaryCount": 178
+  "glossaryCount": 71
  },
  {
   "id": "my-first-fee",
@@ -503,7 +503,7 @@ window.LIBRARY_INDEX = [
   "accent": "#8a3f2a",
   "tags": [],
   "wordCount": 3266,
-  "glossaryCount": 162
+  "glossaryCount": 115
  },
  {
   "id": "the-hare-and-the-tortoise",
@@ -516,7 +516,7 @@ window.LIBRARY_INDEX = [
   "accent": "#1f3a5f",
   "tags": [],
   "wordCount": 150,
-  "glossaryCount": 9
+  "glossaryCount": 12
  },
  {
   "id": "babylon-revisited",
@@ -529,7 +529,7 @@ window.LIBRARY_INDEX = [
   "accent": "#5a3b6e",
   "tags": [],
   "wordCount": 7406,
-  "glossaryCount": 185
+  "glossaryCount": 100
  },
  {
   "id": "pierre-menard-author-of-the-quixote",
@@ -542,7 +542,7 @@ window.LIBRARY_INDEX = [
   "accent": "#2f5d62",
   "tags": [],
   "wordCount": 3020,
-  "glossaryCount": 143
+  "glossaryCount": 67
  },
  {
   "id": "sunday-afternoon",
@@ -555,7 +555,7 @@ window.LIBRARY_INDEX = [
   "accent": "#7a2e3b",
   "tags": [],
   "wordCount": 2990,
-  "glossaryCount": 149
+  "glossaryCount": 50
  },
  {
   "id": "how-to-write-a-short-story",
@@ -568,7 +568,7 @@ window.LIBRARY_INDEX = [
   "accent": "#3d5a2a",
   "tags": [],
   "wordCount": 5732,
-  "glossaryCount": 185
+  "glossaryCount": 65
  },
  {
   "id": "a-family-man",
@@ -581,7 +581,7 @@ window.LIBRARY_INDEX = [
   "accent": "#6b4a1f",
   "tags": [],
   "wordCount": 3542,
-  "glossaryCount": 175
+  "glossaryCount": 88
  },
  {
   "id": "gimpel-the-fool",
@@ -594,7 +594,7 @@ window.LIBRARY_INDEX = [
   "accent": "#4a3b70",
   "tags": [],
   "wordCount": 5771,
-  "glossaryCount": 189
+  "glossaryCount": 64
  },
  {
   "id": "guests-of-the-nation",
@@ -607,7 +607,7 @@ window.LIBRARY_INDEX = [
   "accent": "#8a5a1f",
   "tags": [],
   "wordCount": 4600,
-  "glossaryCount": 190
+  "glossaryCount": 39
  },
  {
   "id": "the-red-shoes",
@@ -620,7 +620,7 @@ window.LIBRARY_INDEX = [
   "accent": "#2c4a6e",
   "tags": [],
   "wordCount": 2299,
-  "glossaryCount": 115
+  "glossaryCount": 68
  },
  {
   "id": "love",
@@ -633,7 +633,7 @@ window.LIBRARY_INDEX = [
   "accent": "#6e2f4f",
   "tags": [],
   "wordCount": 1292,
-  "glossaryCount": 63
+  "glossaryCount": 39
  },
  {
   "id": "petrified-man",
@@ -646,7 +646,7 @@ window.LIBRARY_INDEX = [
   "accent": "#1f4b3f",
   "tags": [],
   "wordCount": 5340,
-  "glossaryCount": 173
+  "glossaryCount": 86
  },
  {
   "id": "the-swimmer",
@@ -659,7 +659,7 @@ window.LIBRARY_INDEX = [
   "accent": "#8a3f2a",
   "tags": [],
   "wordCount": 4927,
-  "glossaryCount": 186
+  "glossaryCount": 72
  },
  {
   "id": "the-blush",
@@ -672,7 +672,7 @@ window.LIBRARY_INDEX = [
   "accent": "#1f3a5f",
   "tags": [],
   "wordCount": 2855,
-  "glossaryCount": 142
+  "glossaryCount": 58
  },
  {
   "id": "in-dreams-begin-responsibilities",
@@ -685,7 +685,7 @@ window.LIBRARY_INDEX = [
   "accent": "#5a3b6e",
   "tags": [],
   "wordCount": 3298,
-  "glossaryCount": 164
+  "glossaryCount": 70
  },
  {
   "id": "raspberry-jam",
@@ -698,7 +698,7 @@ window.LIBRARY_INDEX = [
   "accent": "#2f5d62",
   "tags": [],
   "wordCount": 5691,
-  "glossaryCount": 183
+  "glossaryCount": 61
  },
  {
   "id": "the-last-mohican",
@@ -711,7 +711,7 @@ window.LIBRARY_INDEX = [
   "accent": "#7a2e3b",
   "tags": [],
   "wordCount": 8164,
-  "glossaryCount": 186
+  "glossaryCount": 107
  },
  {
   "id": "parsons-pleasure",
@@ -724,7 +724,7 @@ window.LIBRARY_INDEX = [
   "accent": "#3d5a2a",
   "tags": [],
   "wordCount": 9217,
-  "glossaryCount": 189
+  "glossaryCount": 90
  },
  {
   "id": "the-red-haired-girl",
@@ -737,7 +737,7 @@ window.LIBRARY_INDEX = [
   "accent": "#6b4a1f",
   "tags": [],
   "wordCount": 3509,
-  "glossaryCount": 171
+  "glossaryCount": 58
  },
  {
   "id": "the-lottery",
@@ -750,7 +750,7 @@ window.LIBRARY_INDEX = [
   "accent": "#4a3b70",
   "tags": [],
   "wordCount": 3376,
-  "glossaryCount": 147
+  "glossaryCount": 48
  },
  {
   "id": "the-executor",
@@ -763,7 +763,7 @@ window.LIBRARY_INDEX = [
   "accent": "#8a5a1f",
   "tags": [],
   "wordCount": 3651,
-  "glossaryCount": 180
+  "glossaryCount": 54
  },
  {
   "id": "the-smallest-woman-in-the-world",
@@ -776,7 +776,7 @@ window.LIBRARY_INDEX = [
   "accent": "#2c4a6e",
   "tags": [],
   "wordCount": 2323,
-  "glossaryCount": 116
+  "glossaryCount": 71
  },
  {
   "id": "the-wedding-ring",
@@ -802,7 +802,7 @@ window.LIBRARY_INDEX = [
   "accent": "#1f4b3f",
   "tags": [],
   "wordCount": 6452,
-  "glossaryCount": 188
+  "glossaryCount": 53
  },
  {
   "id": "the-bride-comes-to-yellow-sky",
@@ -815,7 +815,7 @@ window.LIBRARY_INDEX = [
   "accent": "#8a3f2a",
   "tags": [],
   "wordCount": 4002,
-  "glossaryCount": 186
+  "glossaryCount": 50
  },
  {
   "id": "live-bait",
@@ -828,7 +828,7 @@ window.LIBRARY_INDEX = [
   "accent": "#1f3a5f",
   "tags": [],
   "wordCount": 12206,
-  "glossaryCount": 187
+  "glossaryCount": 68
  },
  {
   "id": "the-pagan-rabbi",
@@ -841,7 +841,7 @@ window.LIBRARY_INDEX = [
   "accent": "#5a3b6e",
   "tags": [],
   "wordCount": 11961,
-  "glossaryCount": 190
+  "glossaryCount": 85
  },
  {
   "id": "broken-homes",
@@ -854,7 +854,7 @@ window.LIBRARY_INDEX = [
   "accent": "#2f5d62",
   "tags": [],
   "wordCount": 6398,
-  "glossaryCount": 182
+  "glossaryCount": 85
  },
  {
   "id": "dream-cargoes",
@@ -867,7 +867,7 @@ window.LIBRARY_INDEX = [
   "accent": "#7a2e3b",
   "tags": [],
   "wordCount": 5856,
-  "glossaryCount": 185
+  "glossaryCount": 100
  },
  {
   "id": "the-children-stay",
@@ -880,7 +880,7 @@ window.LIBRARY_INDEX = [
   "accent": "#3d5a2a",
   "tags": [],
   "wordCount": 10894,
-  "glossaryCount": 186
+  "glossaryCount": 86
  },
  {
   "id": "under-the-rose",
@@ -893,7 +893,7 @@ window.LIBRARY_INDEX = [
   "accent": "#6b4a1f",
   "tags": [],
   "wordCount": 5325,
-  "glossaryCount": 185
+  "glossaryCount": 99
  },
  {
   "id": "the-wine-breath",
@@ -906,7 +906,7 @@ window.LIBRARY_INDEX = [
   "accent": "#4a3b70",
   "tags": [],
   "wordCount": 4140,
-  "glossaryCount": 190
+  "glossaryCount": 79
  },
  {
   "id": "toyfolk",
@@ -919,7 +919,7 @@ window.LIBRARY_INDEX = [
   "accent": "#8a5a1f",
   "tags": [],
   "wordCount": 3860,
-  "glossaryCount": 189
+  "glossaryCount": 95
  },
  {
   "id": "private-tuition-by-mr-bose",
@@ -932,7 +932,7 @@ window.LIBRARY_INDEX = [
   "accent": "#2c4a6e",
   "tags": [],
   "wordCount": 2887,
-  "glossaryCount": 144
+  "glossaryCount": 89
  },
  {
   "id": "entropy",
@@ -945,7 +945,7 @@ window.LIBRARY_INDEX = [
   "accent": "#6e2f4f",
   "tags": [],
   "wordCount": 5457,
-  "glossaryCount": 183
+  "glossaryCount": 104
  },
  {
   "id": "errand",
@@ -958,7 +958,7 @@ window.LIBRARY_INDEX = [
   "accent": "#1f4b3f",
   "tags": [],
   "wordCount": 4805,
-  "glossaryCount": 189
+  "glossaryCount": 154
  },
  {
   "id": "the-dying-room",
@@ -971,7 +971,7 @@ window.LIBRARY_INDEX = [
   "accent": "#8a3f2a",
   "tags": [],
   "wordCount": 4823,
-  "glossaryCount": 190
+  "glossaryCount": 158
  },
  {
   "id": "lizzies-tiger",
@@ -984,7 +984,7 @@ window.LIBRARY_INDEX = [
   "accent": "#1f3a5f",
   "tags": [],
   "wordCount": 5293,
-  "glossaryCount": 189
+  "glossaryCount": 186
  },
  {
   "id": "at-the-beach",
@@ -997,7 +997,7 @@ window.LIBRARY_INDEX = [
   "accent": "#5a3b6e",
   "tags": [],
   "wordCount": 10926,
-  "glossaryCount": 188
+  "glossaryCount": 78
  },
  {
   "id": "report-on-the-shadow-industry",
@@ -1010,7 +1010,7 @@ window.LIBRARY_INDEX = [
   "accent": "#2f5d62",
   "tags": [],
   "wordCount": 1042,
-  "glossaryCount": 52
+  "glossaryCount": 30
  },
  {
   "id": "the-teachers-story",
@@ -1023,7 +1023,7 @@ window.LIBRARY_INDEX = [
   "accent": "#7a2e3b",
   "tags": [],
   "wordCount": 7310,
-  "glossaryCount": 188
+  "glossaryCount": 87
  },
  {
   "id": "radio-gannet",
@@ -1036,7 +1036,7 @@ window.LIBRARY_INDEX = [
   "accent": "#3d5a2a",
   "tags": [],
   "wordCount": 2052,
-  "glossaryCount": 100
+  "glossaryCount": 67
  },
  {
   "id": "marriage-lines",
@@ -1049,7 +1049,7 @@ window.LIBRARY_INDEX = [
   "accent": "#6b4a1f",
   "tags": [],
   "wordCount": 2448,
-  "glossaryCount": 121
+  "glossaryCount": 53
  },
  {
   "id": "solid-geometry",
@@ -1062,7 +1062,7 @@ window.LIBRARY_INDEX = [
   "accent": "#4a3b70",
   "tags": [],
   "wordCount": 6650,
-  "glossaryCount": 183
+  "glossaryCount": 84
  },
  {
   "id": "emergency",
@@ -1075,7 +1075,7 @@ window.LIBRARY_INDEX = [
   "accent": "#8a5a1f",
   "tags": [],
   "wordCount": 3567,
-  "glossaryCount": 174
+  "glossaryCount": 108
  },
  {
   "id": "let-me-count-the-times",
@@ -1088,7 +1088,7 @@ window.LIBRARY_INDEX = [
   "accent": "#2c4a6e",
   "tags": [],
   "wordCount": 5626,
-  "glossaryCount": 188
+  "glossaryCount": 103
  },
  {
   "id": "cun",
@@ -1101,7 +1101,7 @@ window.LIBRARY_INDEX = [
   "accent": "#6e2f4f",
   "tags": [],
   "wordCount": 3832,
-  "glossaryCount": 189
+  "glossaryCount": 76
  },
  {
   "id": "unseen-translation",
@@ -1114,7 +1114,7 @@ window.LIBRARY_INDEX = [
   "accent": "#1f4b3f",
   "tags": [],
   "wordCount": 5109,
-  "glossaryCount": 188
+  "glossaryCount": 61
  },
  {
   "id": "daccord-baby",
@@ -1127,7 +1127,7 @@ window.LIBRARY_INDEX = [
   "accent": "#8a3f2a",
   "tags": [],
   "wordCount": 2953,
-  "glossaryCount": 144
+  "glossaryCount": 48
  },
  {
   "id": "the-tangling-point",
@@ -1140,7 +1140,7 @@ window.LIBRARY_INDEX = [
   "accent": "#1f3a5f",
   "tags": [],
   "wordCount": 6016,
-  "glossaryCount": 189
+  "glossaryCount": 93
  },
  {
   "id": "the-cold-outside",
@@ -1153,7 +1153,7 @@ window.LIBRARY_INDEX = [
   "accent": "#5a3b6e",
   "tags": [],
   "wordCount": 6867,
-  "glossaryCount": 188
+  "glossaryCount": 69
  },
  {
   "id": "summer-of-38",
@@ -1166,7 +1166,7 @@ window.LIBRARY_INDEX = [
   "accent": "#2f5d62",
   "tags": [],
   "wordCount": 6923,
-  "glossaryCount": 188
+  "glossaryCount": 53
  },
  {
   "id": "two-boys",
@@ -1179,7 +1179,7 @@ window.LIBRARY_INDEX = [
   "accent": "#7a2e3b",
   "tags": [],
   "wordCount": 5265,
-  "glossaryCount": 189
+  "glossaryCount": 71
  },
  {
   "id": "boner-mcpharlins-moll",
@@ -1192,7 +1192,7 @@ window.LIBRARY_INDEX = [
   "accent": "#3d5a2a",
   "tags": [],
   "wordCount": 12966,
-  "glossaryCount": 184
+  "glossaryCount": 114
  },
  {
   "id": "the-wavemaker-falters",
@@ -1205,7 +1205,7 @@ window.LIBRARY_INDEX = [
   "accent": "#6b4a1f",
   "tags": [],
   "wordCount": 3166,
-  "glossaryCount": 156
+  "glossaryCount": 77
  },
  {
   "id": "a-real-doll",
@@ -1218,7 +1218,7 @@ window.LIBRARY_INDEX = [
   "accent": "#4a3b70",
   "tags": [],
   "wordCount": 6852,
-  "glossaryCount": 189
+  "glossaryCount": 87
  },
  {
   "id": "the-toymaker-and-his-wife",
@@ -1231,7 +1231,7 @@ window.LIBRARY_INDEX = [
   "accent": "#8a5a1f",
   "tags": [],
   "wordCount": 728,
-  "glossaryCount": 43
+  "glossaryCount": 54
  },
  {
   "id": "marching-songs",
@@ -1244,7 +1244,7 @@ window.LIBRARY_INDEX = [
   "accent": "#2c4a6e",
   "tags": [],
   "wordCount": 6369,
-  "glossaryCount": 185
+  "glossaryCount": 109
  },
  {
   "id": "mixed-breeding",
@@ -1257,7 +1257,7 @@ window.LIBRARY_INDEX = [
   "accent": "#6e2f4f",
   "tags": [],
   "wordCount": 2993,
-  "glossaryCount": 147
+  "glossaryCount": 106
  },
  {
   "id": "beautys-sister",
@@ -1270,7 +1270,7 @@ window.LIBRARY_INDEX = [
   "accent": "#1f4b3f",
   "tags": [],
   "wordCount": 10550,
-  "glossaryCount": 189
+  "glossaryCount": 154
  },
  {
   "id": "nothing-visible",
@@ -1283,7 +1283,7 @@ window.LIBRARY_INDEX = [
   "accent": "#8a3f2a",
   "tags": [],
   "wordCount": 7789,
-  "glossaryCount": 189
+  "glossaryCount": 164
  },
  {
   "id": "the-deep",
@@ -1296,7 +1296,7 @@ window.LIBRARY_INDEX = [
   "accent": "#1f3a5f",
   "tags": [],
   "wordCount": 6030,
-  "glossaryCount": 189
+  "glossaryCount": 147
  },
  {
   "id": "the-thing-around-your-neck",
@@ -1309,7 +1309,7 @@ window.LIBRARY_INDEX = [
   "accent": "#5a3b6e",
   "tags": [],
   "wordCount": 4196,
-  "glossaryCount": 188
+  "glossaryCount": 102
  },
  {
   "id": "the-index",
@@ -1322,6 +1322,6 @@ window.LIBRARY_INDEX = [
   "accent": "#2f5d62",
   "tags": [],
   "wordCount": 310,
-  "glossaryCount": 45
+  "glossaryCount": 30
  }
 ];

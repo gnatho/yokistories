@@ -130,1755 +130,565 @@
   "No doubt the world is entirely an imaginary world, but it is only once removed from the true world. At the door of the hovel where I lie, there stands the plank on which the dead are taken away. The grave-digger Jew has his spade ready. The grave waits and the worms are hungry; the shrouds are prepared – I carry them in my beggar's sack. Another shnorrer is waiting to inherit my bed of straw. When the time comes I will go joyfully. Whatever may be there, it will be real, without complication, without ridicule, without deception. God be praised: there even Gimpel cannot be deceived."
  ],
  "glossary": {
-  "altogether": {
-   "pos": "adv.",
-   "ipa": "/ɒːltəˈgeðə/",
-   "zh": "完全地, 总而言之",
-   "en": "with everything included or counted",
-   "ex": "An altogether new approach.",
-   "display": "altogether"
-  },
-  "apprentice": {
-   "pos": "n./v.",
-   "ipa": "/əˈprentis/",
-   "zh": "学徒, 生手；使做学徒",
-   "en": "works for an expert to learn a trade; be or work as an apprentice",
-   "ex": "The apprentice was a goodhearted lad, and more than once he added something on his own.",
-   "display": "apprentice"
-  },
-  "ark": {
-   "pos": "n.",
-   "ipa": "/ɑːk/",
-   "zh": "方舟, 柜",
-   "en": "sacred chest where the ancient Hebrews kept the two tablets containing the Ten Commandments; a boat built by Noah to save his family and animals from the flood",
-   "ex": "In the rabbinical court there was an Ark of the Covenant, and they couldn't allow that, so they sent Elka away.",
-   "display": "ark"
-  },
-  "asleep": {
-   "pos": "adj./adv.",
-   "ipa": "/əˈsliːp/",
-   "zh": "睡着的, 长眠的, 麻木的；熟睡地",
-   "en": "in a state of sleep; lacking sensation",
-   "ex": "Fell asleep at the wheel.",
-   "display": "asleep"
-  },
-  "bake": {
-   "pos": "v.",
-   "ipa": "/beik/",
-   "zh": "烘焙, 烤；烤面包",
-   "en": "cook and make edible by putting in a hot oven; prepare with dry heat in an oven",
-   "ex": "The tourists were baking in the heat.",
-   "forms": [
-    "baked",
-    "baking"
-   ],
-   "display": "bake"
-  },
-  "baker": {
-   "pos": "n.",
-   "ipa": "/ˈbeikə/",
-   "zh": "面包师",
-   "en": "someone who bakes commercially; someone who bakes bread or cake",
-   "ex": "So they turned me over to a baker, and what a time they gave me there!",
-   "forms": [
-    "baker's"
-   ],
-   "display": "baker"
-  },
-  "bakery": {
-   "pos": "n.",
-   "ipa": "/ˈbeikəri/",
-   "zh": "面包店",
-   "en": "a workplace where baked goods (breads and cakes and pastries) are produced or sold",
-   "ex": "I had to sleep away from home all during the week, at the bakery.",
-   "display": "bakery"
-  },
-  "bark": {
-   "pos": "n./v.",
-   "ipa": "/bɑːk/",
-   "zh": "树皮, 吠声；吠, 叫骂",
-   "en": "tough protective covering of the woody stems and roots of trees and other woody plants; a noise resembling the bark of a dog",
-   "ex": "She barked into the dictaphone.",
-   "forms": [
-    "barked",
-    "barking"
-   ],
-   "display": "bark"
-  },
-  "bastard": {
-   "pos": "n./adj.",
-   "ipa": "/ˈbæstəd/",
-   "zh": "私生子, 劣货；私生的, 杂种的, 不合标准的",
-   "en": "the illegitimate offspring of unmarried parents; derogatory term for a variation that is not genuine; something irregular or inferior or of dubious origin",
-   "ex": "The architecture was a kind of bastard suggesting Gothic but not true Gothic.",
-   "forms": [
-    "bastards"
-   ],
-   "display": "bastard"
-  },
-  "bath": {
-   "pos": "n.",
-   "ipa": "/bæθ.bɑːθ/",
-   "zh": "沐浴, 浴室",
-   "en": "a vessel containing liquid in which something is immersed (as to process it or to maintain it at a constant temperature or to lubricate it); you soak and wash your…",
-   "ex": "He has a good bath every morning.",
-   "display": "bath"
-  },
-  "beam": {
-   "pos": "n./v.",
-   "ipa": "/biːm/",
-   "zh": "横梁, 杆, 光线；用梁支承, 微笑, 射出光线",
-   "en": "long thick piece of wood or metal or concrete, etc., used in construction; a group of nearly parallel lines of electromagnetic radiation",
-   "ex": "They sighted land on the port beam.",
-   "forms": [
-    "beams"
-   ],
-   "display": "beam"
-  },
-  "beast": {
-   "pos": "n.",
-   "ipa": "/biːst/",
-   "zh": "畜生, 动物, 野兽",
-   "en": "a cruelly rapacious person",
-   "ex": "And the little beast answered with a \"Maa\" as though to thank me for the good will.",
-   "display": "beast"
-  },
-  "belly": {
-   "pos": "n./v.",
-   "ipa": "/ˈbeli/",
-   "zh": "腹部, 食欲；使鼓起",
-   "en": "a protruding abdomen; a part that bulges deeply",
-   "ex": "In the belly of the ship.",
-   "display": "belly"
-  },
-  "bite": {
-   "pos": "n./v.",
-   "ipa": "/bait/",
-   "zh": "咬, 一口；刺痛, 穿透",
-   "en": "a wound resulting from biting by an animal or a person; a light informal meal",
-   "ex": "After fishing for an hour he still had not had a bite.",
-   "forms": [
-    "bites"
-   ],
-   "display": "bite"
-  },
-  "bitter": {
-   "pos": "adj./adv.",
-   "ipa": "/ˈbitə/",
-   "zh": "苦的, 痛苦的, 怀恨的；刺骨",
-   "en": "very difficult to accept or bear; English term for a dry sharp-tasting ale with strong flavor of hops (usually on draft)",
-   "ex": "Bitter about the divorce.",
-   "display": "bitter"
-  },
-  "bless": {
-   "pos": "v.",
-   "ipa": "/bles/",
-   "zh": "祝福, 祈佑, 使神圣化",
-   "en": "give a benediction to; confer prosperity or happiness on",
-   "ex": "He gave the project his blessing.",
-   "forms": [
-    "blessing"
-   ],
-   "display": "bless"
-  },
-  "boil": {
-   "pos": "n./v.",
-   "ipa": "/bɒil/",
-   "zh": "煮沸, 沸腾, 疖；激动",
-   "en": "a painful sore with a hard core filled with pus; come to the boiling point and change from a liquid to vapor",
-   "ex": "They brought the water to a boil.",
-   "forms": [
-    "boiling"
-   ],
-   "display": "boil"
-  },
-  "braid": {
-   "pos": "n./v.",
-   "ipa": "/breid/",
-   "zh": "辫子, 穗带；编成辫, 镶边",
-   "en": "a hairdo formed by braiding or twisting the hair; trimming used to decorate clothes or curtains",
-   "ex": "She had her hair put up in braids and pinned across her head.",
-   "forms": [
-    "braided",
-    "braids"
-   ],
-   "display": "braid"
-  },
-  "brass": {
-   "pos": "n./adj.",
-   "ipa": "/bræs.brɑːs/",
-   "zh": "黄铜, 黄铜制品；黄铜的, 铜管乐器的",
-   "en": "an alloy of copper and zinc; a wind instrument that consists of a brass tube (usually of variable length) that is blown by means of a cup-shaped or funnel-shaped…",
-   "ex": "\"Gimpel, there's a fair in Heaven; Gimpel, the rabbi gave birth to a calf in the seventh month; Gimpel, a cow flew over the roof and laid brass eggs.\"",
-   "display": "brass"
-  },
-  "bride": {
-   "pos": "n.",
-   "ipa": "/braid/",
-   "zh": "新娘",
-   "en": "a woman who has recently been married; a woman participant in her own marriage ceremony",
-   "ex": "I said, \"It's the bride and not the groom who gives a dowry.\"",
-   "forms": [
-    "bride's"
-   ],
-   "display": "bride"
-  },
-  "bucket": {
-   "pos": "n.",
-   "ipa": "/ˈbʌkit/",
-   "zh": "桶",
-   "en": "a roughly cylindrical vessel that is open at the top; the quantity contained in a bucket",
-   "ex": "There were a lot of gifts after the sermon: a noodle board, a kneading trough, a bucket, brooms, ladles, household articles galore.",
-   "display": "bucket"
-  },
-  "burden": {
-   "pos": "n./v.",
-   "ipa": "/ˈbəːdn/",
-   "zh": "负担, 重载, 担子；装货于, 烦扰, 使负担",
-   "en": "an onerous or difficult concern; the central idea that is expanded in a document or discourse",
-   "ex": "The burden of responsibility.",
-   "forms": [
-    "burdens"
-   ],
-   "display": "burden"
-  },
-  "burst": {
-   "pos": "n./v.",
-   "ipa": "/bəːst/",
-   "zh": "破裂, 突发, 爆发；爆裂, 充满",
-   "en": "a sudden flurry of activity (often for no obvious reason); come open suddenly and violently, as if from internal pressure",
-   "ex": "A burst of lightning.",
-   "display": "burst"
-  },
-  "bury": {
-   "pos": "v.",
-   "ipa": "/ˈberi/",
-   "zh": "埋葬, 埋藏",
-   "en": "cover from sight; place in a grave or tomb",
-   "ex": "They buried the stolen goods.",
-   "forms": [
-    "buried"
-   ],
-   "display": "bury"
-  },
-  "cake": {
-   "pos": "n./v.",
-   "ipa": "/keik/",
-   "zh": "蛋糕, 块, 饼；使结块, 加块状物于",
-   "en": "a block of solid substance (such as soap or wax); baked goods made from or based on a mixture of flour, sugar, eggs, and fat",
-   "ex": "I thieved because of her and swiped everything I could lay hands on: macaroons, raisins, almonds, cakes.",
-   "forms": [
-    "cakes"
-   ],
-   "display": "cake"
-  },
-  "calf": {
-   "pos": "n.",
-   "ipa": "/kɑːf/",
-   "zh": "小牛, 小牛皮, 腓肠",
-   "en": "young of domestic cattle; the muscular back part of the shank",
-   "ex": "\"Gimpel, there's a fair in Heaven; Gimpel, the rabbi gave birth to a calf in the seventh month; Gimpel, a cow flew over the roof and laid brass eggs.\"",
-   "display": "calf"
-  },
-  "calm": {
-   "pos": "n./adj.",
-   "ipa": "/kɑːm/",
-   "zh": "平稳, 风平浪静；平静的, 冷静的",
-   "en": "not agitated; without losing self-possession; free from storm or wind",
-   "ex": "In short, I somehow calmed her.",
-   "forms": [
-    "calmed"
-   ],
-   "display": "calm"
-  },
-  "cap": {
-   "pos": "n./v.",
-   "ipa": "/kæp/",
-   "zh": "盖子, 帽子；戴帽子, 覆盖, 胜过",
-   "en": "a tight-fitting headdress; a top (as for a bottle)",
-   "ex": "I bought him a little bone teething ring and a little gilded cap.",
-   "display": "cap"
-  },
-  "ceremony": {
-   "pos": "n.",
-   "ipa": "/ˈseriməni/",
-   "zh": "典礼, 仪式, 礼节",
-   "en": "a formal event performed on a special occasion; any activity that is performed in an especially solemn elaborate or formal way",
-   "ex": "He disposed of it without ceremony.",
-   "display": "ceremony"
-  },
-  "charm": {
-   "pos": "n./v.",
-   "ipa": "/tʃɑːm/",
-   "zh": "吸引力, 魔力, 符咒；迷住, 使陶醉, 行魔法",
-   "en": "something believed to bring good luck; one of the six flavors of quark",
-   "ex": "Inscribed around its base is a charm in Balinese.",
-   "display": "charm"
-  },
-  "childbed": {
-   "pos": "n.",
-   "ipa": "/ˈtʃaildbed/",
-   "zh": "产褥, 分娩",
-   "en": "concluding state of pregnancy; from the onset of contractions to the birth of a child",
-   "ex": "They said, \"Gimpel, you know the rabbi's wife has been brought to childbed?\"",
-   "display": "childbed"
-  },
-  "circumcision": {
-   "pos": "n.",
-   "ipa": "/ˌsəːkəmˈsiʒən/",
-   "zh": "包皮环割术, 环切术, 犹太教的割礼",
-   "en": "feast day celebrating the circumcision of Jesus; celebrated on January 1st; the act of circumcising performed on males eight days after birth as a Jewish and Muslim…",
-   "ex": "After all, I was the one responsible for the circumcision honors and rituals.",
-   "display": "circumcision"
-  },
-  "clay": {
-   "pos": "n.",
-   "ipa": "/klei/",
-   "zh": "泥土, 肉体, 黏土",
-   "en": "a very fine-grained soil that is plastic when moist but hard when fired; United States general who commanded United States forces in Europe from 1945 to 1949 and who…",
-   "ex": "Honor comes to bless the turf that wraps their clay.",
-   "display": "clay"
-  },
-  "comfort": {
-   "pos": "n./v.",
-   "ipa": "/ˈkʌmfət/",
-   "zh": "舒适, 安慰, 安慰者",
-   "en": "a state of being relaxed and feeling no pain; a feeling of freedom from worry or disappointment",
-   "ex": "His friendship was a comfort.",
-   "forms": [
-    "comforted"
-   ],
-   "display": "comfort"
-  },
-  "confuse": {
-   "pos": "v.",
-   "ipa": "/kənˈfjuːz/",
-   "zh": "使混乱, 使狼狈, 使困惑",
-   "en": "mistake one thing for another; be confusing or perplexing to; cause to be unable to think clearly",
-   "ex": "Her remarks confused the debate.",
-   "forms": [
-    "confused"
-   ],
-   "display": "confuse"
-  },
-  "congregation": {
-   "pos": "n.",
-   "ipa": "/kɒŋgriˈgeiʃən/",
-   "zh": "集合, 聚集",
-   "en": "a group of people who adhere to a common faith and habitually attend a given church; an assemblage of people or animals or things collected together",
-   "ex": "A great congregation of birds flew over.",
-   "display": "congregation"
-  },
-  "consent": {
-   "pos": "n./v.",
-   "ipa": "/kənˈsent/",
-   "zh": "同意, 许可；赞同",
-   "en": "permission to do something",
-   "ex": "He indicated his consent.",
-   "forms": [
-    "consented"
-   ],
-   "display": "consent"
-  },
-  "corn": {
-   "pos": "n./v.",
-   "ipa": "/kɒːn/",
-   "zh": "玉蜀黍, 谷类, 谷粒；使成颗粒, 腌",
-   "en": "tall annual cereal grass bearing kernels on large ears: widely cultivated in America in many varieties; the principal cereal in Mexico and Central and South America…",
-   "ex": "By an apprentice who was her neighbor I sent her daily a corn or a wheat loaf, or a piece of pastry, rolls or bagels, or, when I go…",
-   "display": "corn"
-  },
-  "cow": {
-   "pos": "n./v.",
-   "ipa": "/kau/",
-   "zh": "母牛, 母兽；威胁",
-   "en": "female of domestic cattle: \"`moo-cow' is a child's term\"; mature female of mammals of which the male is called `bull'",
-   "ex": "`moo-cow' is a child's term.",
-   "forms": [
-    "cows"
-   ],
-   "display": "cow"
-  },
-  "crack": {
-   "pos": "n./v.",
-   "ipa": "/kræk/",
-   "zh": "裂缝, 爆裂声；(使)爆裂, (使)裂开, (使)发出爆裂声",
-   "en": "a long narrow opening; a sudden sharp noise",
-   "ex": "He opened the window a crack.",
-   "forms": [
-    "cracks"
-   ],
-   "display": "crack"
-  },
-  "curse": {
-   "pos": "n./v.",
-   "ipa": "/kəːs/",
-   "zh": "咒骂, 诅咒",
-   "en": "profane or obscene expression usually of surprise or anger; a severe affliction",
-   "ex": "A witch put a curse on his whole family.",
-   "forms": [
-    "cursed"
-   ],
-   "display": "curse"
-  },
-  "dare": {
-   "pos": "n./v.",
-   "ipa": "/deə/",
-   "zh": "挑战, 挑动, 大胆；敢, 胆敢",
-   "en": "a challenge to do something dangerous or foolhardy; to be courageous enough to try or do something",
-   "ex": "I don't dare call him.",
-   "forms": [
-    "dared"
-   ],
-   "display": "dare"
-  },
-  "dawn": {
-   "pos": "n./v.",
-   "ipa": "/dɒːn/",
-   "zh": "破晓, 黎明",
-   "en": "the first light of day; the earliest period",
-   "ex": "We got up before dawn.",
-   "display": "dawn"
-  },
-  "deaf": {
-   "pos": "adj.",
-   "ipa": "/def/",
-   "zh": "聋的",
-   "en": "lacking or deprived of the sense of hearing wholly or in part; unwilling or refusing to pay heed",
-   "ex": "Deaf to her warnings.",
-   "display": "deaf"
-  },
-  "deceive": {
-   "pos": "v.",
-   "ipa": "/diˈsiːv/",
-   "zh": "欺骗, 行骗",
-   "en": "be false to; be dishonest with; cause someone to believe an untruth",
-   "ex": "The insurance company deceived me when they told me they were covering my house.",
-   "forms": [
-    "deceived",
-    "deceives"
-   ],
-   "display": "deceive"
-  },
-  "decent": {
-   "pos": "adj.",
-   "ipa": "/ˈdiːsənt/",
-   "zh": "有分寸的, 得体的, 大方的",
-   "en": "socially or conventionally correct; refined or virtuous; conforming to conventions of sexual behavior",
-   "ex": "From a decent family.",
-   "display": "decent"
-  },
-  "descend": {
-   "pos": "v.",
-   "ipa": "/diˈsend/",
-   "zh": "下降, 世代相传, 屈尊",
-   "en": "move downward and lower, but not necessarily all the way",
-   "ex": "She was descended from an old Italian noble family.",
-   "forms": [
-    "descended"
-   ],
-   "display": "descend"
-  },
-  "devil": {
-   "pos": "n./v.",
-   "ipa": "/ˈdevəl/",
-   "zh": "魔鬼；折磨, 戏弄",
-   "en": "an evil supernatural being; a word used in exclamations of confusion",
-   "ex": "Going from place to place, eating at strange tables, it often happens that I spin yarns – improbable things that could never have happened – about devils, magicians, windmills, and the like.",
-   "forms": [
-    "devils"
-   ],
-   "display": "devil"
-  },
-  "dig": {
-   "pos": "v.",
-   "ipa": "/dig/",
-   "zh": "挖, 翻土, 发掘；挖掘",
-   "en": "turn up, loosen, or remove earth; the site of an archeological exploration",
-   "ex": "They set up camp next to the dig.",
-   "forms": [
-    "digging"
-   ],
-   "display": "dig"
-  },
-  "divorce": {
-   "pos": "n./v.",
-   "ipa": "/diˈvɒːs/",
-   "zh": "离婚；与...离婚",
-   "en": "the legal dissolution of a marriage; get a divorce; formally terminate a marriage",
-   "ex": "The couple divorced after only 6 months.",
-   "forms": [
-    "divorced"
-   ],
-   "display": "divorce"
-  },
-  "donkey": {
-   "pos": "n.",
-   "ipa": "/ˈdɒŋki/",
-   "zh": "驴子, 笨蛋, 顽固者",
-   "en": "the symbol of the Democratic Party; introduced in cartoons by Thomas Nast in 1874",
-   "ex": "I had seven names in all: imbecile, donkey, flax-head, dope, glump, ninny, and fool.",
-   "display": "donkey"
-  },
-  "dough": {
-   "pos": "n.",
-   "ipa": "/dəu/",
-   "zh": "生面团",
-   "en": "a flour mixture stiff enough to knead or roll",
-   "ex": "I thought: No bread will ever be baked from this dough.",
-   "display": "dough"
-  },
-  "dowry": {
-   "pos": "n.",
-   "ipa": "/ˈdauəri/",
-   "zh": "嫁妆",
-   "en": "money or property brought by a woman to her husband at marriage",
-   "ex": "I want a dowry of fifty guilders, and let them take up a collection besides.",
-   "display": "dowry"
-  },
-  "dumb": {
-   "pos": "adj.",
-   "ipa": "/dʌm/",
-   "zh": "哑的, 不说话的, 无声音的",
-   "en": "lacking the power of human speech; unable to speak because of hereditary deafness",
-   "ex": "Dumb officials make some really dumb decisions.",
-   "display": "dumb"
-  },
-  "encounter": {
-   "pos": "n./v.",
-   "ipa": "/inˈkauntə/",
-   "zh": "相会, 相遇, 遭遇；遇见, 邂逅, 会战",
-   "en": "a casual meeting with a person or thing",
-   "ex": "There was a brief encounter in the hallway.",
-   "display": "encounter"
-  },
-  "eve": {
-   "pos": "n.",
-   "ipa": "/iːv/",
-   "zh": "前夕, 前夜",
-   "en": "Adam's wife in Judeo-Christian mythology: the first woman and mother of the human race; God created Eve from Adam's rib and placed Adam and Eve in the Garden of Eden;…",
-   "ex": "On the eve of the French Revolution.",
-   "display": "eve"
-  },
-  "evidently": {
-   "pos": "adv.",
-   "ipa": "/ˈevidəntli/",
-   "zh": "明显地, 根据现有证据来看",
-   "en": "unmistakably (`plain' is often used informally for `plainly')",
-   "ex": "She was in bed and evidently in great pain.",
-   "display": "evidently"
-  },
-  "evil": {
-   "pos": "n./adj.",
-   "ipa": "/ˈiːvl/",
-   "zh": "邪恶, 不幸, 罪恶；邪恶的, 不幸的, 有害的",
-   "en": "morally objectionable behavior; that which causes harm or destruction or misfortune; the good is oft interred with their bones\"- Shakespeare",
-   "ex": "Attempts to explain the origin of evil in the world.",
-   "display": "evil"
-  },
-  "excuse": {
-   "pos": "v./n.",
-   "ipa": "/ikˈskjuːz/",
-   "zh": "原谅, 申辩, 做为...的托辞；致歉, 理由, 饶恕",
-   "en": "a defense of some offensive behavior or some failure to keep a promise etc.; a note explaining an absence",
-   "ex": "Please excuse my dirty hands.",
-   "forms": [
-    "excuses"
-   ],
-   "display": "excuse"
-  },
-  "false": {
-   "pos": "adj./adv.",
-   "ipa": "/fɒːls/",
-   "zh": "错误的, 虚伪的, 假的；不准确地, 欺诈地",
-   "en": "not in accordance with the fact or reality or actuality; arising from error",
-   "ex": "False tales of bravery.",
-   "display": "false"
-  },
-  "favor": {
-   "pos": "n./v.",
-   "ipa": "/ˈfeivə/",
-   "zh": "好意, 喜爱；赐予, 支持, 喜欢",
-   "en": "an act of gracious kindness; an advantage to the benefit of someone or something",
-   "ex": "The outcome was in his favor.",
-   "forms": [
-    "favored"
-   ],
-   "display": "favor"
-  },
-  "fellow": {
-   "pos": "n./adj.",
-   "ipa": "/ˈfeləu/",
-   "zh": "男人, 朋友, 同事；同伴的, 同事的, 同道的",
-   "en": "a member of a learned society; an informal form of address for a man",
-   "ex": "There's a fellow at the door.",
-   "forms": [
-    "fellows"
-   ],
-   "display": "fellow"
-  },
-  "fever": {
-   "pos": "n.",
-   "ipa": "/ˈfiːvə/",
-   "zh": "发烧, 发热, 热病",
-   "en": "a rise in the temperature of the body; frequently a symptom of infection; intense nervous anticipation",
-   "ex": "In a fever of resentment.",
-   "display": "fever"
-  },
-  "fierce": {
-   "pos": "adj.",
-   "ipa": "/fiəs/",
-   "zh": "凶猛的, 猛烈的, 热烈的",
-   "en": "marked by extreme intensity of emotions or convictions; inclined to react violently; fervid",
-   "ex": "The fierce thunders roar me their music.",
-   "display": "fierce"
-  },
-  "flame": {
-   "pos": "n./v.",
-   "ipa": "/fleim/",
-   "zh": "火焰, 火舌, 热情；焚烧, 用火焰给...灭菌, 用火焰传送(信号)",
-   "en": "be in flames or aflame; criticize harshly, usually via an electronic medium",
-   "ex": "The sky seemed to flame in the Hawaiian sunset.",
-   "forms": [
-    "flames",
-    "flaming"
-   ],
-   "display": "flame"
-  },
-  "float": {
-   "pos": "n./v.",
-   "ipa": "/fləut/",
-   "zh": "漂流物, 浮舟, 漂浮；浮动, 飘动, 散播",
-   "en": "the time interval between the deposit of a check in a bank and its payment; the number of shares outstanding and available for trading by the public",
-   "ex": "The Republicans are floating the idea of a tax reform.",
-   "forms": [
-    "floating"
-   ],
-   "display": "float"
-  },
-  "flour": {
-   "pos": "n.",
-   "ipa": "/ˈflauə/",
-   "zh": "面粉, 粉沫, 碎粉",
-   "en": "fine powdery foodstuff obtained by grinding and sifting the meal of a cereal grain; cover with flour",
-   "ex": "Flour fish or meat before frying it.",
-   "display": "flour"
-  },
   "fool": {
-   "pos": "n./v.",
+   "pos": "n.",
    "ipa": "/fuːl/",
-   "zh": "愚人, 受骗者, 奶油拌水果；愚弄, 欺骗, 浪费",
-   "en": "a person who lacks good judgment; make a fool or dupe of",
-   "ex": "I don't think myself a fool.",
-   "forms": [
-    "fools"
-   ],
+   "zh": "傻瓜",
+   "en": "A person who is easily deceived or made fun of.",
+   "ex": "Everyone at the office treated him like a fool because he never questioned anything.",
    "display": "fool"
   },
-  "foolishness": {
+  "imbecile": {
    "pos": "n.",
-   "zh": "愚蠢；可笑",
-   "en": "the trait of acting stupidly or rashly; the quality of being rash and foolish",
-   "ex": "Adjusting to an insane society is total foolishness.",
-   "display": "foolishness"
+   "ipa": "/ˈɪmbəsiːl/",
+   "zh": "蠢货",
+   "en": "An insulting word for a stupid person.",
+   "ex": "The angry driver shouted at the cyclist as if he were an imbecile.",
+   "display": "imbecile"
   },
-  "forgive": {
-   "pos": "v.",
-   "ipa": "/fəˈgiv/",
-   "zh": "原谅, 宽恕, 免除",
-   "en": "stop blaming or grant forgiveness; absolve from payment",
-   "ex": "I forgive you your debt.",
-   "forms": [
-    "forgiven"
-   ],
-   "display": "forgive"
-  },
-  "formerly": {
-   "pos": "adv.",
-   "ipa": "/ˈfɒːməli/",
-   "zh": "从前, 以前",
-   "en": "at a previous time;",
-   "ex": "He had formerly annoyed me a lot, plucking my nose and digging me in the ribs, but when he started to be a visitor to my house he became kind and friendly.",
-   "display": "formerly"
-  },
-  "fortune": {
+  "ninny": {
    "pos": "n.",
-   "ipa": "/ˈfɒːtʃən/",
-   "zh": "财富, 运气, 兴隆",
-   "en": "a large amount of wealth or prosperity; your overall circumstances or condition in life (including everything that happens to you)",
-   "ex": "Whatever my fortune may be.",
-   "display": "fortune"
+   "ipa": "/ˈnɪni/",
+   "zh": "笨蛋",
+   "en": "A silly, foolish person.",
+   "ex": "Stop acting like a ninny and check the map before we leave.",
+   "display": "ninny"
   },
-  "freeze": {
-   "pos": "v.",
-   "ipa": "/friːz/",
-   "zh": "冻结, 冷冻, 僵硬；使结冰, 使冻住, 使呆住",
-   "en": "the withdrawal of heat to change something from a liquid to a solid; weather cold enough to cause freezing",
-   "ex": "Freeze the leftover food.",
-   "forms": [
-    "frozen"
-   ],
-   "display": "freeze"
-  },
-  "gang": {
-   "pos": "n./v.",
-   "ipa": "/gæŋ/",
-   "zh": "队, 群, 帮；成群结队, 结成一伙",
-   "en": "an association of criminals; an organized group of workmen",
-   "ex": "Police tried to break up the gang.",
-   "display": "gang"
-  },
-  "goat": {
+  "golem": {
    "pos": "n.",
-   "ipa": "/gəut/",
-   "zh": "山羊, 替罪羊, 色鬼",
-   "en": "any of numerous agile ruminants related to sheep but having a beard and straight horns",
-   "ex": "And instead of the raisins they give when a woman's lying in, they stuffed my hand full of goat turds.",
-   "forms": [
-    "goat's"
-   ],
-   "display": "goat"
+   "ipa": "/ˈɡəʊləm/",
+   "zh": "魔像",
+   "en": "In Jewish folklore, a clay figure brought to life by magic; here suggesting someone who believes anything.",
+   "ex": "The old legend says the golem could be controlled only by a special word.",
+   "display": "golem"
   },
-  "grandfather": {
+  "yeshiva": {
    "pos": "n.",
-   "ipa": "/ˈgrændfɑːðə/",
-   "zh": "祖父, 始祖",
-   "en": "the father of your father or mother",
-   "ex": "My grandfather who brought me up was already bent toward the grave.",
-   "display": "grandfather"
+   "ipa": "/jəˈʃiːvə/",
+   "zh": "犹太经学院",
+   "en": "A Jewish school devoted to religious study.",
+   "ex": "He spent three years studying at a yeshiva before becoming a teacher.",
+   "display": "yeshiva"
   },
-  "grandmother": {
+  "Messiah": {
    "pos": "n.",
-   "ipa": "/ˈgrændmʌðə/",
-   "zh": "祖母, 女祖先",
-   "en": "the mother of your father or mother",
-   "ex": "She said, she had had a grandmother who carried just as short a time and she resembled this grandmother of hers as one drop of water does another.",
-   "display": "grandmother"
+   "ipa": "/məˈsaɪə/",
+   "zh": "弥赛亚",
+   "en": "The promised savior in Jewish tradition.",
+   "ex": "For centuries people waited for the Messiah to bring peace.",
+   "display": "Messiah"
   },
-  "grave": {
-   "pos": "n./adj.",
-   "ipa": "/greiv/",
-   "zh": "墓穴, 坟墓, 终结；庄重的, 严肃的, 重大的",
-   "en": "death of a person; a place for the burial of a corpse (especially beneath the ground and marked by a tombstone)",
-   "ex": "From cradle to grave.",
-   "display": "grave"
-  },
-  "greatly": {
-   "pos": "adv.",
-   "ipa": "/ˈgreitli/",
-   "zh": "很, 非常",
-   "en": "to an extraordinary extent or degree",
-   "ex": "When people saw me in the street they were greatly surprised.",
-   "display": "greatly"
-  },
-  "grief": {
+  "ram's horn": {
    "pos": "n.",
-   "ipa": "/griːf/",
-   "zh": "伤心, 忧愁, 悲痛",
-   "en": "intense sorrow caused by loss of a loved one (especially by death); something that causes great unhappiness",
-   "ex": "Her death was a great grief to John.",
-   "display": "grief"
+   "ipa": "/ˈræmz hɔːn/",
+   "zh": "羊角号",
+   "en": "A horn from a ram blown as a ritual instrument.",
+   "ex": "The blast of the ram's horn marked the start of the holiday.",
+   "display": "ram's horn"
   },
-  "handsome": {
+  "hoarse": {
    "pos": "adj.",
-   "ipa": "/ˈhænsəm/",
-   "zh": "英俊的, 大方的, 慷慨的",
-   "en": "pleasing in appearance especially by reason of conformity to ideals of form and proportion; given or giving freely",
-   "ex": "Very pretty but not so extraordinarily handsome.",
-   "display": "handsome"
+   "ipa": "/hɔːs/",
+   "zh": "嘶哑的",
+   "en": "Rough and harsh in voice, often from shouting or illness.",
+   "ex": "After the long concert she spoke in a hoarse whisper.",
+   "display": "hoarse"
   },
-  "harm": {
-   "pos": "n./v.",
-   "ipa": "/hɑːm/",
-   "zh": "伤害, 害处；损害",
-   "en": "cause or do harm to",
-   "ex": "These pills won't harm your system.",
-   "display": "harm"
-  },
-  "healer": {
-   "pos": "n.",
-   "ipa": "/ˈhiːlə/",
-   "zh": "医治者, 治疗物",
-   "en": "a person skilled in a particular type of therapy",
-   "ex": "\"I swear,\" he said, \"you'd better go to an herb doctor or some healer.",
-   "display": "healer"
-  },
-  "heaven": {
-   "pos": "n.",
-   "ipa": "/ˈhevn/",
-   "zh": "天堂, 上帝, 天空",
-   "en": "the abode of God and the angels",
-   "ex": "\"Gimpel, there's a fair in Heaven; Gimpel, the rabbi gave birth to a calf in the seventh month; Gimpel, a cow flew over the roof and laid brass eggs.\"",
-   "display": "heaven"
-  },
-  "herb": {
-   "pos": "n.",
-   "ipa": "/həːb/",
-   "zh": "药草, 香草",
-   "en": "a plant lacking a permanent woody stem; many are flowering garden plants or potherbs; some having medicinal properties; some are pests; aromatic potherb used in…",
-   "ex": "\"I swear,\" he said, \"you'd better go to an herb doctor or some healer.",
-   "display": "herb"
-  },
-  "holy": {
-   "pos": "adj./n.",
-   "ipa": "/ˈhəuli/",
-   "zh": "神圣的, 圣洁的, 至善的；神圣的东西",
-   "en": "belonging to or derived from or associated with a divine power",
-   "ex": "I said nothing to anyone, although as far as my heart was concerned it was like one of the Holy Days.",
-   "display": "holy"
-  },
-  "horn": {
-   "pos": "n./adj.",
-   "ipa": "/hɒːn/",
-   "zh": "角, 角质, 喇叭；角制的",
-   "en": "a noisemaker (as at parties or games) that makes a loud noise when you blow through it; one of the bony outgrowths on the heads of certain ungulates",
-   "ex": "\"I heard no one blowing the ram's horn!\"",
-   "forms": [
-    "horns"
-   ],
-   "display": "horn"
-  },
-  "hug": {
-   "pos": "n./v.",
-   "ipa": "/hʌg/",
-   "zh": "紧抱, 拥抱；坚持, 使沾沾自喜",
-   "en": "a tight or amorous embrace; fit closely or tightly",
-   "ex": "Come here and give me a big hug.",
-   "forms": [
-    "hugging"
-   ],
-   "display": "hug"
-  },
-  "hungry": {
+  "chaste": {
    "pos": "adj.",
-   "ipa": "/ˈhʌŋgi/",
-   "zh": "饥饿的, 荒年的, 渴望的",
-   "en": "feeling hunger; feeling a need or desire to eat food",
-   "ex": "A world full of hungry people.",
-   "display": "hungry"
+   "ipa": "/tʃeɪst/",
+   "zh": "贞洁的",
+   "en": "Morally pure; not having had sexual relations.",
+   "ex": "The story describes her as a chaste young woman who never broke her vows.",
+   "display": "chaste"
   },
-  "hurry": {
-   "pos": "n./v.",
-   "ipa": "/ˈhʌri/",
-   "zh": "匆忙, 急忙, 急促；急派, 催促",
-   "en": "a condition of urgency making it necessary to hurry",
-   "ex": "In a hurry to lock the door.",
-   "forms": [
-    "hurried"
-   ],
-   "display": "hurry"
+  "coyness": {
+   "pos": "n.",
+   "ipa": "/ˈkɔɪnəs/",
+   "zh": "娇羞",
+   "en": "A shy, playful or modest manner, often pretending to be reserved.",
+   "ex": "Her coyness was only an act to hide how confident she really was.",
+   "display": "coyness"
   },
-  "hut": {
-   "pos": "n./v.",
-   "ipa": "/hʌt/",
-   "zh": "小屋, 茅舍, 临时军营；(使)住在茅舍",
-   "en": "temporary military shelter",
-   "ex": "The ceremony was held at the cemetery gates, near the little corpse-washing hut.",
-   "display": "hut"
-  },
-  "infant": {
-   "pos": "n./adj.",
-   "ipa": "/ˈinfənt/",
-   "zh": "婴儿, 儿童, 初学者；婴儿的, 幼稚的",
-   "en": "a very young child (birth to 1 year) who has not yet begun to walk or talk",
-   "ex": "You know how expenses go up when there's an infant in the house.",
-   "forms": [
-    "infant's"
-   ],
-   "display": "infant"
-  },
-  "inherit": {
+  "swipe": {
    "pos": "v.",
-   "ipa": "/inˈherit/",
-   "zh": "继承, 遗传；接受遗产",
-   "en": "obtain from someone after their death; receive from a predecessor",
-   "ex": "Another shnorrer is waiting to inherit my bed of straw.",
-   "display": "inherit"
-  },
-  "joy": {
-   "pos": "n./v.",
-   "ipa": "/dʒɒi/",
-   "zh": "欢喜, 乐事, 高兴；使快乐, 令人高兴",
-   "en": "the emotion of great happiness; something or someone that provides a source of happiness",
-   "ex": "Let me, I thought, also taste the joy of sleeping in bed in midweek.",
-   "display": "joy"
-  },
-  "kiss": {
-   "pos": "n./v.",
-   "ipa": "/kis/",
-   "zh": "吻；接吻",
-   "en": "the act of caressing with the lips (or an instance thereof); a cookie made of egg whites and sugar",
-   "ex": "The newly married couple kissed.",
+   "ipa": "/swaɪp/",
+   "zh": "顺手偷走",
+   "en": "To steal something quickly and casually.",
+   "ex": "Someone swiped my umbrella from the stand while I was paying.",
    "forms": [
-    "kissed",
-    "kisses"
+    "swiped"
    ],
-   "display": "kiss"
+   "display": "swipe"
+  },
+  "tripe": {
+   "pos": "n.",
+   "ipa": "/traɪp/",
+   "zh": "牛肚",
+   "en": "The stomach of a cow or sheep eaten as food.",
+   "ex": "The soup was made with tripe and plenty of pepper.",
+   "display": "tripe"
+  },
+  "calamity": {
+   "pos": "n.",
+   "ipa": "/kəˈlæməti/",
+   "zh": "灾祸",
+   "en": "A sudden event causing great damage or suffering.",
+   "ex": "The flood was the worst calamity the village had seen in years.",
+   "display": "calamity"
+  },
+  "commotion": {
+   "pos": "n.",
+   "ipa": "/kəˈməʊʃn/",
+   "zh": "骚动",
+   "en": "A noisy disturbance or fuss.",
+   "ex": "A sudden commotion in the hall made everyone turn around.",
+   "display": "commotion"
+  },
+  "beadle": {
+   "pos": "n.",
+   "ipa": "/ˈbiːdl/",
+   "zh": "堂役",
+   "en": "An officer of a synagogue or church who keeps order and carries out small duties.",
+   "ex": "The beadle unlocked the doors before the morning service.",
+   "display": "beadle"
+  },
+  "divination": {
+   "pos": "n.",
+   "ipa": "/ˌdɪvɪˈneɪʃn/",
+   "zh": "占卜",
+   "en": "The practice of predicting the future or discovering hidden knowledge by magic.",
+   "ex": "She laughed at his talk of dreams and divination.",
+   "forms": [
+    "divinations"
+   ],
+   "display": "divination"
+  },
+  "harlot": {
+   "pos": "n.",
+   "ipa": "/ˈhɑːlət/",
+   "zh": "娼妇",
+   "en": "An old-fashioned insulting word for a woman of loose morals.",
+   "ex": "The old novel describes her as a harlot who tricks wealthy men.",
+   "display": "harlot"
+  },
+  "brood": {
+   "pos": "n.",
+   "ipa": "/bruːd/",
+   "zh": "一窝孩子",
+   "en": "A group of children belonging to one family, used disapprovingly.",
+   "ex": "He arrived with his whole brood and filled the small room.",
+   "display": "brood"
+  },
+  "threshold": {
+   "pos": "n.",
+   "ipa": "/ˈθreʃhəʊld/",
+   "zh": "门槛",
+   "en": "The entrance or doorway of a building or room.",
+   "ex": "She paused on the threshold before stepping into the dark hall.",
+   "display": "threshold"
+  },
+  "abscess": {
+   "pos": "n.",
+   "ipa": "/ˈæbses/",
+   "zh": "脓肿",
+   "en": "A painful swollen area full of pus; here figuratively a hidden problem that must burst.",
+   "ex": "The doctor said the abscess would have to be drained.",
+   "display": "abscess"
+  },
+  "mannikin": {
+   "pos": "n.",
+   "ipa": "/ˈmænɪkɪn/",
+   "zh": "小人影",
+   "en": "A small human-shaped figure; a tiny imagined person.",
+   "ex": "In the dim light I mistook the coat for a mannikin.",
+   "display": "mannikin"
+  },
+  "erudition": {
+   "pos": "n.",
+   "ipa": "/ˌeruˈdɪʃn/",
+   "zh": "博学",
+   "en": "Great scholarly knowledge gained from reading and study.",
+   "ex": "His erudition impressed the professors, though it bored his friends.",
+   "display": "erudition"
+  },
+  "lout": {
+   "pos": "n.",
+   "ipa": "/laʊt/",
+   "zh": "粗鲁汉",
+   "en": "A rude, clumsy and noisy person.",
+   "ex": "Some lout in the back row kept shouting during the film.",
+   "forms": [
+    "louts"
+   ],
+   "display": "lout"
+  },
+  "loudmouth": {
+   "pos": "n.",
+   "ipa": "/ˈlaʊdmaʊθ/",
+   "zh": "大嗓门的人",
+   "en": "A person who talks too much, often boastfully or rudely.",
+   "ex": "That loudmouth at the bar would not stop telling stories.",
+   "forms": [
+    "loudmouths"
+   ],
+   "display": "loudmouth"
+  },
+  "strudel": {
+   "pos": "n.",
+   "ipa": "/ˈstruːdl/",
+   "zh": "果馅卷",
+   "en": "A pastry made of thin rolled dough filled with fruit or other sweet filling.",
+   "ex": "We shared a warm apple strudel after dinner.",
+   "display": "strudel"
+  },
+  "twit": {
+   "pos": "v.",
+   "ipa": "/twɪt/",
+   "zh": "嘲弄",
+   "en": "To tease someone lightly or mockingly.",
+   "ex": "The older children twitted him about his new haircut.",
+   "forms": [
+    "twitted"
+   ],
+   "display": "twit"
+  },
+  "glisten": {
+   "pos": "v.",
+   "ipa": "/ˈɡlɪsn/",
+   "zh": "闪烁",
+   "en": "To shine with a sparkling, wet or icy light.",
+   "ex": "The fresh snow outside glistened in the morning sun.",
+   "forms": [
+    "glistening"
+   ],
+   "display": "glisten"
+  },
+  "latch": {
+   "pos": "n.",
+   "ipa": "/lætʃ/",
+   "zh": "门闩",
+   "en": "A small bar or catch used to fasten a door or gate.",
+   "ex": "She fumbled with the gate's iron catch before stepping inside.",
+   "display": "latch"
+  },
+  "chatter": {
+   "pos": "v.",
+   "ipa": "/ˈtʃætə/",
+   "zh": "打颤",
+   "en": "(Of teeth) to knock together repeatedly because of cold or fear.",
+   "ex": "Her teeth chattered as she waited at the icy bus stop.",
+   "forms": [
+    "chattered"
+   ],
+   "display": "chatter"
+  },
+  "hesitant": {
+   "pos": "adj.",
+   "ipa": "/ˈhezɪtənt/",
+   "zh": "犹豫的",
+   "en": "Unsure and slow to act or speak.",
+   "ex": "He took a few hesitant steps toward the stage.",
+   "display": "hesitant"
+  },
+  "udder": {
+   "pos": "n.",
+   "ipa": "/ˈʌdə/",
+   "zh": "乳房",
+   "en": "The bag-like organ on a female cow or goat that produces milk.",
+   "ex": "The farmer gently checked the cow's udders.",
+   "forms": [
+    "udders"
+   ],
+   "display": "udder"
+  },
+  "uncouth": {
+   "pos": "adj.",
+   "ipa": "/ʌnˈkuːθ/",
+   "zh": "粗野的",
+   "en": "Rude, rough and lacking good manners or refinement.",
+   "ex": "His uncouth remarks embarrassed everyone at the table.",
+   "display": "uncouth"
+  },
+  "moon calf": {
+   "pos": "n.",
+   "ipa": "/ˈmuːn kɑːf/",
+   "zh": "傻瓜",
+   "en": "A foolish or silly person; an insulting term for someone with no sense.",
+   "ex": "They called him a moon calf for believing such an absurd rumour.",
+   "display": "moon calf"
+  },
+  "spook": {
+   "pos": "n.",
+   "ipa": "/spuːk/",
+   "zh": "鬼魂",
+   "en": "A ghost or supernatural spirit.",
+   "ex": "The children were convinced a spook lived in the attic.",
+   "display": "spook"
+  },
+  "dybbuk": {
+   "pos": "n.",
+   "ipa": "/ˈdɪbʊk/",
+   "zh": "附身恶灵",
+   "en": "In Jewish folklore, a wandering evil spirit that can possess a living person.",
+   "ex": "The old tale tells of a dybbuk that spoke through a village girl.",
+   "forms": [
+    "dybbuks"
+   ],
+   "display": "dybbuk"
+  },
+  "scandal": {
+   "pos": "n.",
+   "ipa": "/ˈskændl/",
+   "zh": "丑闻",
+   "en": "Shameful or shocking behaviour that causes public talk.",
+   "ex": "The customers whispered about the scandal for weeks.",
+   "display": "scandal"
+  },
+  "shatter": {
+   "pos": "v.",
+   "ipa": "/ˈʃætə/",
+   "zh": "使粉碎",
+   "en": "To break suddenly into many pieces.",
+   "ex": "The stone hit the window and shattered the glass.",
+   "forms": [
+    "shattered"
+   ],
+   "display": "shatter"
+  },
+  "beneficial": {
+   "pos": "adj.",
+   "ipa": "/ˌbenɪˈfɪʃl/",
+   "zh": "有益的",
+   "en": "Having a good or helpful effect.",
+   "ex": "Regular walking is beneficial for both body and mind.",
+   "display": "beneficial"
+  },
+  "leech": {
+   "pos": "n.",
+   "ipa": "/liːtʃ/",
+   "zh": "水蛭",
+   "en": "A worm that sucks blood, formerly used in medicine to draw blood from patients.",
+   "ex": "In the past, doctors put leeches on the skin to treat illness.",
+   "forms": [
+    "leeches"
+   ],
+   "display": "leech"
+  },
+  "cupping": {
+   "pos": "n.",
+   "ipa": "/ˈkʌpɪŋ/",
+   "zh": "拔罐",
+   "en": "A traditional treatment in which heated cups are placed on the skin.",
+   "ex": "She tried cupping to ease the pain in her back.",
+   "display": "cupping"
+  },
+  "bewilder": {
+   "pos": "v.",
+   "ipa": "/bɪˈwɪldə/",
+   "zh": "使困惑",
+   "en": "To confuse someone completely.",
+   "ex": "The complicated directions bewildered the visitors.",
+   "forms": [
+    "bewildered"
+   ],
+   "display": "bewilder"
+  },
+  "mourning": {
+   "pos": "n.",
+   "ipa": "/ˈmɔːnɪŋ/",
+   "zh": "哀悼",
+   "en": "The period of grief and ritual after someone's death.",
+   "ex": "Neighbours brought food to the house throughout the weeks of grief.",
+   "display": "mourning"
+  },
+  "kreplech": {
+   "pos": "n.",
+   "ipa": "/ˈkrɛpləx/",
+   "zh": "犹太饺子",
+   "en": "A Jewish dish of small dumplings filled with meat or cheese.",
+   "ex": "At the holiday table, everyone reached for the kreplech.",
+   "display": "kreplech"
+  },
+  "mire": {
+   "pos": "n.",
+   "ipa": "/ˈmaɪə/",
+   "zh": "泥沼",
+   "en": "Deep, thick mud or swampy ground; here an image of a vile, joyless world.",
+   "ex": "The cart sank into the mire at the edge of the field.",
+   "display": "mire"
+  },
+  "goatish": {
+   "pos": "adj.",
+   "ipa": "/ˈɡəʊtɪʃ/",
+   "zh": "山羊般的",
+   "en": "Resembling a goat, especially in smell or appearance.",
+   "ex": "The mask had pointed ears and a shaggy, beard-like chin.",
+   "display": "goatish"
   },
   "knead": {
    "pos": "v.",
    "ipa": "/niːd/",
-   "zh": "揉, 按摩, 捏",
-   "en": "make uniform",
-   "ex": "There were a lot of gifts after the sermon: a noodle board, a kneading trough, a bucket, brooms, ladles, household articles galore.",
+   "zh": "揉（面团）",
+   "en": "To press and shape dough with the hands.",
+   "ex": "She kneaded the dough for ten minutes until it was smooth.",
    "forms": [
-    "kneaded",
-    "kneading"
+    "kneaded"
    ],
    "display": "knead"
   },
-  "lad": {
-   "pos": "n.",
-   "ipa": "/læd/",
-   "zh": "青年, 家伙, 少年",
-   "en": "a boy or man; a male child (a familiar term of address to a boy)",
-   "ex": "One of the lads from the slaughterhouse came by and said to me, \"We've got our eye on you, you're a marked man.\"",
-   "forms": [
-    "lads"
-   ],
-   "display": "lad"
-  },
-  "laughter": {
-   "pos": "n.",
-   "ipa": "/ˈlɑːftə/",
-   "zh": "笑, 笑声",
-   "en": "the activity of laughing; the manifestation of joy or mirth or scorn",
-   "ex": "He enjoyed the laughter of the crowd.",
-   "display": "laughter"
-  },
-  "loaf": {
-   "pos": "n./v.",
-   "ipa": "/ləuf/",
-   "zh": "一条面包, 块, 游荡；游手好闲, 虚度光阴",
-   "en": "a quantity of food (other than bread) formed in a particular shape",
-   "ex": "In the evening I brought her a white loaf as well as a dark one, and also poppyseed rolls I baked myself.",
-   "forms": [
-    "loaves"
-   ],
-   "display": "loaf"
-  },
-  "loose": {
-   "pos": "n./adj.",
-   "ipa": "/luːs/",
-   "zh": "发射, 放任, 放纵；宽松的, 松的, 宽的",
-   "en": "not compact or dense in structure or arrangement; not in the possession or control of any player",
-   "ex": "Loose terrible plagues upon humanity.",
-   "display": "loose"
-  },
-  "luck": {
-   "pos": "n./v.",
-   "ipa": "/lʌk/",
-   "zh": "运气, 幸运, 好运；靠好运成功",
-   "en": "an unknown and unpredictable phenomenon that causes an event to result one way rather than another; an unknown and unpredictable phenomenon that leads to a favorable…",
-   "ex": "The luck of the Irish.",
-   "display": "luck"
-  },
-  "lump": {
-   "pos": "n./v.",
-   "ipa": "/lʌmp/",
-   "zh": "块, 瘤, 很多；使成块状, 混在一起",
-   "en": "put together indiscriminately",
-   "ex": "Lump together all the applicants.",
-   "forms": [
-    "lumps"
-   ],
-   "display": "lump"
-  },
-  "mad": {
-   "pos": "adj./n.",
-   "ipa": "/mæd/",
-   "zh": "疯狂的, 发疯的, 生气的；狂怒",
-   "en": "roused to anger; affected with madness or insanity",
-   "ex": "A man who had gone mad.",
-   "display": "mad"
-  },
-  "maker": {
-   "pos": "n.",
-   "ipa": "/ˈmeikə/",
-   "zh": "制造者, 上帝",
-   "en": "a person who makes things",
-   "ex": "I want to go clean to my Maker, and so I have to tell you that the children are not yours.\"",
-   "display": "maker"
-  },
-  "mere": {
-   "pos": "n./adj.",
-   "ipa": "/miə/",
-   "zh": "小湖, 池塘；仅仅的, 只不过的",
-   "en": "a small pond of standing water; being nothing more than specified",
-   "ex": "Shocked by the mere idea.",
-   "display": "mere"
-  },
-  "monthly": {
-   "pos": "n./adj.",
-   "ipa": "/ˈmʌnθli/",
-   "zh": "月刊；每月的, 每月一次的",
-   "en": "a periodical that is published every month (or 12 issues per year); of or occurring or payable every month",
-   "ex": "And she said, \"My monthly has come.\"",
-   "display": "monthly"
-  },
-  "moon": {
-   "pos": "n./v.",
-   "ipa": "/muːn/",
-   "zh": "月亮, 月球, 月光；闲荡",
-   "en": "the natural satellite of the Earth; any object resembling a moon",
-   "ex": "Men first stepped on the moon in 1969.",
-   "display": "moon"
-  },
-  "mutter": {
-   "pos": "n./v.",
-   "ipa": "/ˈmʌtə/",
-   "zh": "喃喃低语；喃喃自语, 作低沉声",
-   "en": "a low continuous indistinct sound; often accompanied by movement of the lips without the production of articulate speech",
-   "ex": "I muttered, \"It's me.\"",
-   "forms": [
-    "muttered"
-   ],
-   "display": "mutter"
-  },
-  "neglect": {
-   "pos": "n./v.",
-   "ipa": "/niˈglekt/",
-   "zh": "疏忽, 忽略, 漏做；忽视, 不顾",
-   "en": "the state of something that has been unused and neglected; leave undone or leave out",
-   "ex": "The house was in a terrible state of neglect.",
-   "display": "neglect"
-  },
-  "nonsense": {
-   "pos": "n.",
-   "ipa": "/ˈnɒnsəns/",
-   "zh": "无意义的事, 荒谬言行, 荒唐",
-   "en": "a message that seems to convey no meaning; having no intelligible meaning",
-   "ex": "What nonsense!\"",
-   "display": "nonsense"
-  },
-  "noodle": {
-   "pos": "n.",
-   "ipa": "/ˈnuːdl/",
-   "zh": "面条, 笨蛋",
-   "en": "a ribbonlike strip of pasta",
-   "ex": "Every woman or girl who came to bake a batch of noodles had to fool me at least once.",
-   "forms": [
-    "noodles"
-   ],
-   "display": "noodle"
-  },
-  "orphan": {
-   "pos": "n./adj.",
-   "ipa": "/ˈɒːfən/",
-   "zh": "孤儿；无双亲的, 孤儿的",
-   "en": "a child who has lost both parents; someone or something who lacks support or care or supervision",
-   "ex": "Don't be deceitful with me, for I'm an orphan.\"",
-   "display": "orphan"
-  },
-  "oven": {
-   "pos": "n.",
-   "ipa": "/ˈʌvən/",
-   "zh": "烤箱, 灶, 子宫",
-   "en": "kitchen appliance used for baking or roasting",
-   "ex": "I hope I may be forgiven for stealing from the Saturday pots the women left to warm in the baker's oven.",
-   "display": "oven"
-  },
-  "owe": {
-   "pos": "v.",
-   "ipa": "/əu/",
-   "zh": "亏欠, 负...债, 归功于；欠钱",
-   "en": "be obliged to pay or repay; be indebted to, in an abstract or intellectual sense",
-   "ex": "I still owe for the car.",
-   "display": "owe"
-  },
-  "pale": {
-   "pos": "n./adj.",
-   "ipa": "/peil/",
-   "zh": "栅栏, 界线, 范围；苍白的, 暗淡的, 无力的",
-   "en": "very light colored; highly diluted with white; lacking in intensity or brightness; dim or feeble",
-   "ex": "The pale (or wan) stars.",
-   "display": "pale"
-  },
-  "pan": {
-   "pos": "n./v.",
-   "ipa": "/pæn/",
-   "zh": "平锅, 浅盘, 盆地；上下左右移动, 摇镜头, 淘洗",
-   "en": "cooking utensil consisting of a wide metal vessel; god of fields and woods and shepherds and flocks; represented as a man with goat's legs and horns and ears;…",
-   "ex": "They were boiling pans of water.",
-   "forms": [
-    "pans"
-   ],
-   "display": "pan"
-  },
-  "peasant": {
-   "pos": "n.",
-   "ipa": "/ˈpeznt/",
-   "zh": "农夫, 乡下人",
-   "en": "a country person; one of a (chiefly European) class of agricultural laborers",
-   "ex": "She swore to it with such oaths that you would have believed a peasant at the fair if he had used them.",
-   "display": "peasant"
-  },
-  "pile": {
-   "pos": "n./v.",
-   "ipa": "/pail/",
-   "zh": "堆, 大堆, 大厦；堆起, 堆积, 积累",
-   "en": "a collection of objects laid on top of each other; a large sum of money (especially as pay or profit)",
-   "ex": "Then the apprentice went away, and I was left sitting in the little trench by the oven, on a pile of rags.",
-   "display": "pile"
-  },
-  "pin": {
-   "pos": "n./v.",
-   "ipa": "/pin/",
-   "zh": "大头针, 针, 别针；将...用针别住, 钉住, 压住",
-   "en": "a piece of jewelry that is pinned onto the wearer's garment; informal terms for the leg",
-   "ex": "Pin down the butterfly.",
-   "forms": [
-    "pinned"
-   ],
-   "display": "pin"
-  },
-  "pitch": {
-   "pos": "n./v.",
-   "ipa": "/pitʃ/",
-   "zh": "程度, 坡度, 顶点；投, 掷, 向前倾跌",
-   "en": "the property of sound that varies with variation in the frequency of vibration; the act of throwing a baseball by a pitcher to a batter",
-   "ex": "The roof had a steep pitch.",
-   "display": "pitch"
-  },
-  "plain": {
-   "pos": "n./adj.",
-   "ipa": "/plein/",
-   "zh": "平原, 草原, 朴实无华的东西；简单的, 明白的, 平常的",
-   "en": "extensive tract of level open land; not elaborate or elaborated; simple",
-   "ex": "Made his meaning plain.",
-   "display": "plain"
-  },
-  "praise": {
-   "pos": "n./v.",
-   "ipa": "/preiz/",
-   "zh": "赞美, 称赞, 崇拜；赞扬, 表扬",
-   "en": "an expression of approval and commendation; offering words of homage as an act of worship",
-   "ex": "They sang a hymn of praise to God.",
-   "forms": [
-    "praised"
-   ],
-   "display": "praise"
-  },
-  "pray": {
-   "pos": "v.",
-   "ipa": "/prei/",
-   "zh": "祈祷, 恳求, 请",
-   "en": "address a deity, a prophet, a saint or an object of worship; say a prayer",
-   "ex": "\"Pray, pray!\"",
-   "display": "pray"
-  },
-  "pregnant": {
-   "pos": "adj.",
-   "ipa": "/ˈpregnənt/",
-   "zh": "怀孕的, 充满的, 思想丰富的",
-   "en": "carrying developing offspring within the body or being about to produce new life",
-   "ex": "A silence pregnant with suspense.",
-   "display": "pregnant"
-  },
-  "premature": {
-   "pos": "adj./n.",
-   "ipa": "/preməˈtjuə/",
-   "zh": "早产的, 过早的, 不成熟的；早产儿, 过早发生的事物",
-   "en": "born after a gestation period of less than the normal time; uncommonly early or before the expected time",
-   "ex": "Illness led to his premature death.",
-   "display": "premature"
-  },
-  "psalm": {
-   "pos": "n./v.",
-   "ipa": "/sɑːm/",
-   "zh": "圣诗, 圣歌, 诗篇；唱(圣歌)",
-   "en": "one of the 150 lyrical poems and prayers that comprise the Book of Psalms in the Old Testament; said to have been written by David; any sacred song used to praise the…",
-   "ex": "He psalms the works of God.",
-   "forms": [
-    "psalms"
-   ],
-   "display": "psalm"
-  },
-  "pudding": {
-   "pos": "n.",
-   "ipa": "/ˈpudiŋ/",
-   "zh": "布丁",
-   "en": "any of various soft thick unsweetened baked dishes; the dessert course of a meal (`pud' is used informally)",
-   "ex": "I would take out scraps of meat, a chunk of pudding, a chicken leg or head, a piece of tripe, whatever I could nip quickly.",
-   "display": "pudding"
-  },
-  "pure": {
-   "pos": "adj.",
-   "ipa": "/pjuə/",
-   "zh": "纯的, 纯净的, 纯洁的",
-   "en": "free of extraneous elements of any kind; free from discordant qualities",
-   "ex": "Pure as the driven snow.",
-   "display": "pure"
-  },
-  "rabbi": {
-   "pos": "n.",
-   "ipa": "/ˈræbai/",
-   "zh": "拉比(犹太教圣职人员), 大师(对犹太学者的尊称)",
-   "en": "spiritual leader of a Jewish congregation; qualified to expound and apply Jewish law; a Hebrew title of respect for a Jewish scholar or teacher",
-   "ex": "They said, \"Gimpel, you know the rabbi's wife has been brought to childbed?\"",
-   "forms": [
-    "rabbi's",
-    "rabbis"
-   ],
-   "display": "rabbi"
-  },
-  "rabbinical": {
-   "pos": "adj.",
-   "ipa": "/ˈræbinikəl/",
-   "zh": "希伯莱语的",
-   "en": "of or relating to rabbis or their teachings",
-   "ex": "As I left the rabbinical court she said, \"Have you kissed the wall yet?\"",
-   "display": "rabbinical"
-  },
-  "rack": {
-   "pos": "n./v.",
-   "ipa": "/ræk/",
-   "zh": "架, 行李架, 饲草架；把...放在架上, 在架上制作, 折磨",
-   "en": "framework for holding objects; rib section of a forequarter of veal or pork or especially lamb or mutton",
-   "ex": "The newspapers were arranged on a rack.",
-   "display": "rack"
-  },
-  "raisin": {
-   "pos": "n.",
-   "ipa": "/ˈreizn/",
-   "zh": "葡萄干",
-   "en": "dried grape",
-   "ex": "And instead of the raisins they give when a woman's lying in, they stuffed my hand full of goat turds.",
-   "forms": [
-    "raisins"
-   ],
-   "display": "raisin"
-  },
-  "resemble": {
-   "pos": "v.",
-   "ipa": "/riˈzembl/",
-   "zh": "相似, 类似",
-   "en": "appear like; be similar or bear a likeness to",
-   "ex": "She said, she had had a grandmother who carried just as short a time and she resembled this grandmother of hers as one drop of water does another.",
-   "forms": [
-    "resembled"
-   ],
-   "display": "resemble"
-  },
-  "rib": {
-   "pos": "n./v.",
-   "ipa": "/rib/",
-   "zh": "肋骨, 肋状物, 笑话；装肋状物于, 戏弄",
-   "en": "support resembling the rib of an animal; any of the 12 pairs of curved arches of bone extending from the spine to or toward the sternum in humans (and similar bones in…",
-   "ex": "He had formerly annoyed me a lot, plucking my nose and digging me in the ribs, but when he started to be a visitor to my house he became kind and friendly.",
-   "forms": [
-    "ribs"
-   ],
-   "display": "rib"
-  },
-  "ritual": {
-   "pos": "n./adj.",
-   "ipa": "/ˈritʃuəl/",
-   "zh": "仪式, 典礼, 宗教仪式；仪式的, 依仪式进行的",
-   "en": "any customary observance or practice; the prescribed procedure for conducting religious ceremonies",
-   "ex": "A ritual dance of Haiti.",
-   "forms": [
-    "rituals"
-   ],
-   "display": "ritual"
-  },
-  "rough": {
-   "pos": "n./adj.",
-   "ipa": "/rʌf/",
-   "zh": "粗糙的东西, 毛坯, 未加工品；粗糙的, 粗暴的, 蓬乱的",
-   "en": "the part of a golf course bordering the fairway where the grass is not cut short; having or caused by an irregular surface",
-   "ex": "Trees with rough bark.",
-   "display": "rough"
-  },
-  "sack": {
-   "pos": "n./v.",
-   "ipa": "/sæk/",
-   "zh": "麻布袋, 洗劫；把...装入袋",
-   "en": "a bag made of paper or plastic for holding customer's purchases; the quantity contained in a sack",
-   "ex": "All right then, I went back to the bakery and stretched out on a sack of flour and till morning I never shut an eye.",
-   "forms": [
-    "sacks"
-   ],
-   "display": "sack"
-  },
-  "scandal": {
-   "pos": "n.",
-   "ipa": "/ˈskændəl/",
-   "zh": "丑闻, 中伤, 耻辱",
-   "en": "disgraceful gossip about the private lives of other people; a disgraceful event",
-   "ex": "I felt that something about me was deeply wrong, and I said, \"Don't make a scandal.",
-   "display": "scandal"
-  },
-  "scatter": {
-   "pos": "n./v.",
-   "ipa": "/ˈskætə/",
-   "zh": "消散, 分散, 散播；散布",
-   "en": "a haphazard distribution in all directions; the act of scattering",
-   "ex": "He scattered gun powder under the wagon.",
-   "forms": [
-    "scattered"
-   ],
-   "display": "scatter"
-  },
-  "seize": {
-   "pos": "v.",
-   "ipa": "/siːz/",
-   "zh": "抓住, 逮捕, 俘获；突然抓住, 利用",
-   "en": "take hold of; grab; take or capture by force",
-   "ex": "The army seized the town.",
-   "forms": [
-    "seized"
-   ],
-   "display": "seize"
-  },
-  "seventeen": {
-   "pos": "num.",
-   "ipa": "/sevnˈtiːn/",
-   "zh": "十七, 十七个",
-   "en": "the cardinal number that is the sum of sixteen and one; being one more than sixteen",
-   "ex": "\"He was born seventeen weeks after the wedding.\"",
-   "display": "seventeen"
-  },
-  "seventh": {
-   "pos": "num.",
-   "ipa": "/ˈsevnθ/",
-   "zh": "第七, 七分之一",
-   "en": "position seven in a countable series of things; the musical interval between one note and another seven notes away from it",
-   "ex": "\"Gimpel, there's a fair in Heaven; Gimpel, the rabbi gave birth to a calf in the seventh month; Gimpel, a cow flew over the roof and laid brass eggs.\"",
-   "display": "seventh"
-  },
-  "sexton": {
-   "pos": "n.",
-   "ipa": "/ˈsekstən/",
-   "zh": "教堂司事",
-   "en": "United States poet (1928-1974); an officer of the church who is in charge of sacred objects",
-   "ex": "And the sexton's wife answered for her, \"Both a widow and divorced.\"",
-   "forms": [
-    "sexton's"
-   ],
-   "display": "sexton"
-  },
-  "shame": {
-   "pos": "n./v.",
-   "ipa": "/ʃeim/",
-   "zh": "羞耻, 羞愧, 耻辱；使羞愧, 侮辱",
-   "en": "a painful emotion resulting from an awareness of inadequacy or guilt; a state of dishonor",
-   "ex": "One mistake brought shame to all his family.",
-   "display": "shame"
-  },
-  "shed": {
-   "pos": "n./v.",
-   "ipa": "/ʃed/",
-   "zh": "车棚, 小屋, 脱落之物；使流出, 放射, 脱落",
-   "en": "an outbuilding with a single story; used for shelter or storage; get rid of",
-   "ex": "God shed His grace on Thee.",
-   "display": "shed"
-  },
-  "shine": {
-   "pos": "n./v.",
-   "ipa": "/ʃain/",
-   "zh": "光泽, 阳光；使发光",
-   "en": "emit light; be bright, as of the sun or a light; be distinguished or eminent",
-   "ex": "The shining of shoes provided a meager living.",
-   "forms": [
-    "shining"
-   ],
-   "display": "shine"
-  },
-  "shovel": {
-   "pos": "n./v.",
-   "ipa": "/ˈʃʌvl/",
-   "zh": "铲, 铁铲",
-   "en": "a hand tool for lifting loose material; consists of a curved container or scoop and a handle; the quantity a shovel can hold",
-   "ex": "A student from the yeshiva came once to buy a roll, and he said, \"You, Gimpel, while you stand here scraping with your baker's shovel the Messiah has come.",
-   "display": "shovel"
-  },
   "shroud": {
-   "pos": "n./v.",
-   "ipa": "/ʃraud/",
-   "zh": "尸衣, 寿衣, 覆盖物；包以尸衣, 遮蔽, 隐藏",
-   "en": "a line that suspends the harness from the canopy of a parachute; cover as if with a shroud",
-   "ex": "I saw in a dream, at once, Elka in her shroud.",
-   "forms": [
-    "shrouds"
-   ],
+   "pos": "n.",
+   "ipa": "/ʃraʊd/",
+   "zh": "裹尸布",
+   "en": "A cloth wrapped around a dead body before burial.",
+   "ex": "In the dream his mother appeared in a plain white shroud.",
    "display": "shroud"
   },
-  "sink": {
-   "pos": "n./v.",
-   "ipa": "/siŋk/",
-   "zh": "藏垢的场所, 沟渠, 污水槽；下沉, 沉没, 下陷",
-   "en": "plumbing fixture consisting of a water basin fixed to a wall or floor and having a drainpipe; a process that acts to absorb or remove energy or a substance from a system",
-   "ex": "The ocean is a sink for carbon dioxide.",
-   "forms": [
-    "sunk"
-   ],
-   "display": "sink"
+  "doze": {
+   "pos": "n.",
+   "ipa": "/dəʊz/",
+   "zh": "小睡",
+   "en": "A short, light sleep.",
+   "ex": "He settled into a comfortable doze by the fire.",
+   "display": "doze"
   },
-  "slap": {
-   "pos": "n./v.",
-   "ipa": "/slæp/",
-   "zh": "掴, 掌击, 侮辱；拍击, 惩罚",
-   "en": "a blow from a flat object (as an open hand); hit with something flat, like a paddle or the open hand",
-   "ex": "A gunshot slapped him on the forehead.",
-   "forms": [
-    "slapped"
-   ],
-   "display": "slap"
-  },
-  "slice": {
-   "pos": "n./v.",
-   "ipa": "/slais/",
-   "zh": "薄的切片, 一部分, 菜刀；切成薄片, 切下",
-   "en": "a share of something; a golf shot that curves to the right for a right-handed golfer",
-   "ex": "A slice of the company's revenue.",
-   "display": "slice"
-  },
-  "snore": {
-   "pos": "n./v.",
-   "ipa": "/snɒː/",
-   "zh": "鼾声, 打鼾；打鼾度过",
-   "en": "the rattling noise produced when snoring; the act of snoring or producing a snoring sound",
-   "ex": "Coming in, it seemed to me that I heard not the snoring of one but, as it were, a double snore, one a thin enough snore and the other like the snoring of a slaughtered ox.",
-   "forms": [
-    "snoring"
-   ],
-   "display": "snore"
-  },
-  "spare": {
-   "pos": "n./adj.",
-   "ipa": "/speə/",
-   "zh": "剩余, 备用品, 备件；多余的, 备用的, 空闲的",
-   "en": "a score in tenpins; knocking down all ten after rolling two balls; refrain from harming",
-   "ex": "I'll spare you from having to apologize formally.",
-   "display": "spare"
-  },
-  "spin": {
-   "pos": "n./v.",
-   "ipa": "/spin/",
-   "zh": "旋转, 自旋, 疾驰；纺织, 纺, 使旋转",
-   "en": "a swift whirling motion (usually of a missile); the act of rotating rapidly",
-   "ex": "He gave the crank a spin.",
-   "display": "spin"
-  },
-  "spook": {
-   "pos": "n./v.",
-   "ipa": "/spuːk/",
-   "zh": "幽灵, 鬼；惊吓, 鬼怪般地出没",
-   "en": "frighten or scare, and often provoke into a violent action",
-   "ex": "All that's needed now is that people should accuse me of raising spooks and dybbuks.\"",
-   "forms": [
-    "spooks"
-   ],
-   "display": "spook"
-  },
-  "stitch": {
-   "pos": "n./v.",
-   "ipa": "/stitʃ/",
-   "zh": "一针, 疼痛, 针法；缝, 缝合, 装订",
-   "en": "a link or loop or knot made by an implement in knitting, crocheting, embroidery, or sewing; a sharp spasm of pain in the side resulting from running",
-   "ex": "Either she had heartburn, or a stitch in the side, or hiccups, or headaches.",
-   "display": "stitch"
-  },
-  "straw": {
-   "pos": "n./adj.",
-   "ipa": "/strɒː/",
-   "zh": "稻草, 麦管, 吸管；稻草的, 稻草色的, 琐碎的",
-   "en": "plant fiber used e.g. for making baskets and hats or as fodder; a thin paper or plastic tube used to suck liquids into the mouth",
-   "ex": "One of the congregation put a straw to my mouth and said, \"Hay for the cows.\"",
-   "display": "straw"
-  },
-  "stroke": {
-   "pos": "n./v.",
-   "ipa": "/strəuk/",
-   "zh": "笔划, 打, 中风；划尾桨, 抚, 摩",
-   "en": "the act of swinging or striking at a ball with a club or racket or bat or cue or hand; a sudden loss of consciousness resulting when the rupture or occlusion of a…",
-   "ex": "Nicklaus won by three strokes.",
-   "forms": [
-    "strokes"
-   ],
-   "display": "stroke"
-  },
-  "swallow": {
-   "pos": "n./v.",
-   "ipa": "/ˈswɒləu/",
-   "zh": "燕子, 吞咽, 喉；咽, 淹没, 吞没",
-   "en": "a small amount of liquid food; the act of swallowing",
-   "ex": "One swallow of the liquid was enough.",
-   "display": "swallow"
-  },
-  "swear": {
+  "astound": {
    "pos": "v.",
-   "ipa": "/sweə/",
-   "zh": "发誓, 咒骂, 使宣誓；诅咒",
-   "en": "promise solemnly; take an oath; make a deposition; declare under oath",
-   "ex": "Before God I swear I am innocent.",
+   "ipa": "/əˈstaʊnd/",
+   "zh": "使震惊",
+   "en": "To surprise or shock someone greatly.",
+   "ex": "The magician's final trick astounded the whole audience.",
    "forms": [
-    "swore"
+    "astounded"
    ],
-   "display": "swear"
+   "display": "astound"
   },
-  "synagogue": {
+  "mezuzah": {
    "pos": "n.",
-   "ipa": "/ˈsinəgɒg/",
-   "zh": "犹太人集会, 犹太教会堂, 犹太教",
-   "en": "the place of worship for a Jewish congregation",
-   "ex": "On the Sabbath I went to the synagogue and invoked a blessing on her.",
-   "display": "synagogue"
+   "ipa": "/məˈzuːzə/",
+   "zh": "门柱圣卷",
+   "en": "A small scroll of scripture fixed to the doorpost of a Jewish home.",
+   "ex": "He touched the mezuzah and then opened the front door.",
+   "display": "mezuzah"
   },
-  "tail": {
-   "pos": "n./adj.",
-   "ipa": "/teil/",
-   "zh": "尾部, 后部, 辫子；在后面的, 从后面而来的, 限定继承的",
-   "en": "the posterior part of the body of a vertebrate especially when elongated and extending beyond the trunk or main part of the body; any projection that resembles the…",
-   "ex": "The tail of the storm.",
-   "forms": [
-    "tails"
-   ],
-   "display": "tail"
-  },
-  "thief": {
+  "rogue": {
    "pos": "n.",
-   "ipa": "/θiːf/",
-   "zh": "小偷, 贼",
-   "en": "a criminal who takes property belonging to someone else with the intention of keeping it or selling it",
-   "ex": "It was no dog at all but Wolf-Leib the thief.",
-   "display": "thief"
+   "ipa": "/rəʊɡ/",
+   "zh": "小淘气",
+   "en": "A playful or mischievous person, often said with fondness.",
+   "ex": "The little rogue had hidden his sister's shoes again.",
+   "display": "rogue"
   },
-  "thump": {
-   "pos": "n./v.",
-   "ipa": "/θʌmp/",
-   "zh": "重打, 重击声；撞击, 痛打",
-   "en": "a heavy dull sound (as made by impact of heavy objects); a heavy blow with the hand",
-   "ex": "I felt no fear, but my heart went thump!",
-   "display": "thump"
-  },
-  "till": {
-   "pos": "prep./conj.",
-   "ipa": "/til/",
-   "zh": "直到, 在...以前, 迄；直到...为止",
-   "en": "unstratified soil deposited by a glacier; consists of sand and clay and gravel and boulders mixed together; work land as by ploughing, harrowing, and manuring, in…",
-   "ex": "All right then, I went back to the bakery and stretched out on a sack of flour and till morning I never shut an eye.",
-   "display": "till"
-  },
-  "tongue": {
-   "pos": "n./v.",
-   "ipa": "/tʌŋ/",
-   "zh": "舌, 语言能力, 讲话方式；舔, 斥责, 发...的音",
-   "en": "a mobile mass of muscular tissue covered with mucous membrane and located in the oral cavity; any long thin projection that is transient",
-   "ex": "She has a glib tongue.",
-   "forms": [
-    "tongues"
-   ],
-   "display": "tongue"
-  },
-  "toss": {
-   "pos": "n./v.",
-   "ipa": "/tɒs/",
-   "zh": "投掷, 抛, 摇摆；猛抬, 摇荡, 使不安",
-   "en": "an abrupt movement; agitate",
-   "ex": "And as she spoke she tossed her head to the side, her eyes turned glassy, and it was all up with Elka.",
-   "forms": [
-    "tossed"
-   ],
-   "display": "toss"
-  },
-  "townsfolk": {
-   "pos": "n.",
-   "zh": "镇民, 市民, 城里生长的人",
-   "en": "the people living in a municipality smaller than a city",
-   "ex": "The townsfolk hid their laughter with their knuckles.",
-   "display": "townsfolk"
-  },
-  "treasure": {
-   "pos": "n./v.",
-   "ipa": "/ˈtreʒə/",
-   "zh": "宝物, 财富；珍爱, 重视, 秘藏",
-   "en": "accumulated wealth in the form of money or jewels etc.; any possession that is highly valued by its owner",
-   "ex": "The pirates hid their treasure on a small island in the West Indies.",
-   "display": "treasure"
-  },
-  "tremble": {
-   "pos": "n./v.",
-   "ipa": "/ˈtrembl/",
-   "zh": "战栗, 颤抖；忧虑, 摇晃",
-   "en": "a reflex motion caused by cold or fear or excitement; move or jerk quickly and involuntarily up and down or sideways",
-   "ex": "It was utterly black, and I trembled.",
-   "forms": [
-    "trembled"
-   ],
-   "display": "tremble"
-  },
-  "trick": {
-   "pos": "n./v.",
-   "ipa": "/trik/",
-   "zh": "诡计, 欺诈, 谋略；愚弄, 欺骗, 装饰",
-   "en": "a cunning or deceitful action or device; a period of work or duty",
-   "ex": "He played a trick on me.",
-   "display": "trick"
-  },
-  "twist": {
-   "pos": "n./v.",
-   "ipa": "/twist/",
-   "zh": "一扭, 扭曲, 曲折；拧, 扭, 捻",
-   "en": "a jerky pulling movement; social dancing in which couples vigorously twist their hips and arms in time to the music; was popular in the 1960s",
-   "ex": "\"I'm an orphan myself,\" she answered, \"and whoever tries to twist you up, may the end of his nose take a twist.",
-   "display": "twist"
-  },
-  "ugly": {
-   "pos": "adj./n.",
-   "ipa": "/ˈʌgli/",
-   "zh": "丑陋的, 邪恶的, 险恶的；丑陋的人(或物)",
-   "en": "displeasing to the senses",
-   "ex": "An ugly frame of mind.",
-   "display": "ugly"
-  },
-  "vanish": {
-   "pos": "v.",
-   "ipa": "/ˈvæniʃ/",
-   "zh": "消失, 不见, 成为零",
-   "en": "become invisible or unnoticeable; cease to exist",
-   "ex": "An entire civilization vanished.",
-   "forms": [
-    "vanished"
-   ],
-   "display": "vanish"
-  },
-  "verdict": {
-   "pos": "n.",
-   "ipa": "/ˈvəːdikt/",
-   "zh": "裁决, 判决, 判断性意见",
-   "en": "the findings of a jury on issues of fact submitted to it for decision; can be used in formulating a judgment",
-   "ex": "The verdict he gave was that I mustn't even cross her threshold – never again, as long as I should live.",
-   "display": "verdict"
-  },
-  "virgin": {
-   "pos": "n./adj.",
-   "ipa": "/ˈvəːdʒin/",
-   "zh": "处女；处女的, 贞洁的, 纯洁的",
-   "en": "a person who has never had sex; being used or worked for the first time",
-   "ex": "A spinster or virgin lady.",
-   "display": "virgin"
-  },
-  "waked": {
-   "zh": "wake的过去式和过去分词",
-   "en": "be awake, be alert, be there; stop sleeping",
-   "ex": "The bread fell from my hands, and my wife waked and said, \"Who is that, ah?\"",
-   "display": "waked"
-  },
-  "wander": {
-   "pos": "v.",
-   "ipa": "/ˈwɒndə/",
-   "zh": "游荡, 漫步, 徘徊；在...漫游",
-   "en": "go via an indirect route or at no set pace",
-   "ex": "After dinner, we wandered into town.",
-   "forms": [
-    "wandered"
-   ],
-   "display": "wander"
-  },
-  "wealthy": {
+  "radiant": {
    "pos": "adj.",
-   "ipa": "/ˈwelθi/",
-   "zh": "富有的, 丰裕的, 充分的",
-   "en": "having an abundant supply of money or possessions of value",
-   "ex": "…up before the Ark, pounded on the reading table, and announced, \"The wealthy Reb Gimpel invites the congregation to a feast in honor of the birth…",
-   "display": "wealthy"
+   "ipa": "/ˈreɪdiənt/",
+   "zh": "容光焕发的",
+   "en": "Shining with light or glowing with happiness.",
+   "ex": "On her wedding day she looked radiant.",
+   "display": "radiant"
   },
-  "wed": {
+  "outlandish": {
+   "pos": "adj.",
+   "ipa": "/aʊtˈlændɪʃ/",
+   "zh": "古怪的",
+   "en": "Strange and unfamiliar, as if from another country.",
+   "ex": "He told outlandish tales about cities under the sea.",
+   "display": "outlandish"
+  },
+  "implore": {
    "pos": "v.",
-   "ipa": "/wed/",
-   "zh": "与...结婚, 使结合；结婚",
-   "en": "having been taken in marriage",
-   "ex": "We were wed the following week.",
-   "forms": [
-    "wedding"
-   ],
-   "display": "wed"
+   "ipa": "/ɪmˈplɔː/",
+   "zh": "恳求",
+   "en": "To beg someone earnestly.",
+   "ex": "She implored the doctor to tell her the truth.",
+   "display": "implore"
   },
-  "weep": {
-   "pos": "n./v.",
-   "ipa": "/wiːp/",
-   "zh": "哭, 哭泣；流泪, 哀悼, 滴落",
-   "en": "shed tears because of sadness, rage, or pain",
-   "ex": "And when I got so far in my thoughts I started to weep.",
-   "forms": [
-    "weeps"
-   ],
-   "display": "weep"
-  },
-  "wet": {
-   "pos": "n./adj.",
-   "ipa": "/wet/",
-   "zh": "湿气, 潮湿, 水分；湿的, 潮的, 搞错的",
-   "en": "covered or soaked with a liquid such as water; containing moisture or volatile components",
-   "ex": "Drops of wet gleamed on the window.",
-   "display": "wet"
-  },
-  "whistle": {
-   "pos": "n./v.",
-   "ipa": "/ˈhwisl/",
-   "zh": "口哨, 汽笛, 啸啸声；吹口哨, 鸣汽笛, 发嘘嘘声",
-   "en": "the sound made by something moving rapidly or by steam coming out of a small aperture; the act of signalling (e.g., summoning) by whistling or blowing a whistle",
-   "ex": "He lay there, snoring and whistling.",
-   "forms": [
-    "whistling"
-   ],
-   "display": "whistle"
-  },
-  "whoever": {
-   "pos": "pron.",
-   "ipa": "/huˈevə/",
-   "zh": "任何人, 无论谁",
-   "en": "Whatever person; any person who; be or she who; any one; who; as, he shall be punished, whoever he may be.",
-   "ex": "\"I'm an orphan myself,\" she answered, \"and whoever tries to twist you up, may the end of his nose take a twist.",
-   "display": "whoever"
-  },
-  "widow": {
-   "pos": "n./v.",
-   "ipa": "/ˈwidəu/",
-   "zh": "寡妇, 孀妇；使成寡妇",
-   "en": "a woman whose husband is dead especially one who has not remarried; cause to be without a spouse",
-   "ex": "While the marriage contract was being drawn up I heard the most pious high rabbi ask, \"Is the bride a widow or a divorced woman?\"",
-   "display": "widow"
-  },
-  "wisdom": {
+  "ridicule": {
    "pos": "n.",
-   "ipa": "/ˈwizdəm/",
-   "zh": "智慧, 明智行为, 学识",
-   "en": "accumulated knowledge or erudition or enlightenment; the trait of utilizing knowledge and experience with common sense and insight",
-   "ex": "In the first place, everything is possible, as it is written in The Wisdom of the Fathers, I've forgotten just how.",
-   "display": "wisdom"
+   "ipa": "/ˈrɪdɪkjuːl/",
+   "zh": "嘲弄",
+   "en": "Unkind laughter and mockery aimed at someone.",
+   "ex": "He faced ridicule from his classmates but never gave up.",
+   "display": "ridicule"
   },
-  "wool": {
+  "shnorrer": {
    "pos": "n.",
-   "ipa": "/wul/",
-   "zh": "羊毛, 毛织物, 毛线",
-   "en": "a fabric made from the hair of sheep; fiber sheared from animals (such as sheep) and twisted into yarn for weaving",
-   "ex": "To tell the truth, I knew very well that nothing of the sort had happened, but all the same, as folks were talking, I threw on my wool vest and went out.",
-   "display": "wool"
+   "ipa": "/ˈʃnɒrə/",
+   "zh": "乞丐",
+   "en": "A Jewish term for a beggar or a person who lives by asking others for money.",
+   "ex": "The old shnorrer waited by the synagogue door every Friday.",
+   "display": "shnorrer"
   },
-  "wound": {
-   "pos": "n./v.",
-   "ipa": "/wuːnd/",
-   "zh": "创伤, 伤口, 伤疤；伤害, 损害, 使受伤",
-   "en": "an injury to living tissue (especially an injury involving a cut or break in the skin); a casualty to military personnel resulting from combat",
-   "ex": "Deep in her breast lives the silent wound.",
-   "forms": [
-    "wounds"
-   ],
-   "display": "wound"
+  "spin yarns": {
+   "pos": "phr.",
+   "ipa": "/ˌspɪn ˈjɑːnz/",
+   "zh": "编故事",
+   "en": "To tell long, often fanciful stories.",
+   "ex": "My uncle would spin yarns about his youth for hours.",
+   "display": "spin yarns"
   },
-  "yell": {
-   "pos": "v.",
-   "ipa": "/jel/",
-   "zh": "叫喊, 大叫, (齐声)呐喊欢呼；喊叫着说",
-   "en": "utter or declare in a very loud voice",
-   "ex": "You don't have to yell--I can hear you just fine.",
+  "take advantage of": {
+   "pos": "phr.",
+   "ipa": "/teɪk ədˌvɑːntɪdʒ əv/",
+   "zh": "利用；占……便宜",
+   "en": "To treat someone unfairly for one's own benefit, or to make use of an opportunity.",
+   "ex": "He was too kind, and his neighbours often took advantage of him.",
+   "display": "take advantage of"
+  },
+  "out of his head": {
+   "pos": "phr.",
+   "ipa": "/ˌaʊt əv hɪz ˈhed/",
+   "zh": "神志不清",
+   "en": "Acting wildly or talking nonsense, as if mentally disturbed.",
+   "ex": "The fever made him rave wildly for two days.",
+   "display": "out of his head"
+  },
+  "make tracks": {
+   "pos": "phr.",
+   "ipa": "/ˌmeɪk ˈtræks/",
+   "zh": "赶紧离开",
+   "en": "To leave a place quickly.",
+   "ex": "When the rain began, we made tracks for the car.",
    "forms": [
-    "yelled"
+    "made tracks"
    ],
-   "display": "yell"
+   "display": "make tracks"
+  },
+  "hang in the balance": {
+   "pos": "phr.",
+   "ipa": "/ˌhæŋ ɪn ðə ˈbæləns/",
+   "zh": "悬而未决",
+   "en": "To be in an uncertain state where the outcome could go either way.",
+   "ex": "After the sudden storm, the harvest festival was uncertain until dawn.",
+   "forms": [
+    "hung in the balance"
+   ],
+   "display": "hang in the balance"
+  },
+  "call of nature": {
+   "pos": "phr.",
+   "ipa": "/ˌkɔːl əv ˈneɪtʃə/",
+   "zh": "内急",
+   "en": "The need to go to the toilet, used politely.",
+   "ex": "We stopped at a roadside cafe because the children needed a toilet break.",
+   "display": "call of nature"
+  },
+  "stuck to her guns": {
+   "pos": "phr.",
+   "ipa": "/ˌstʌk tə hə ˈɡʌnz/",
+   "zh": "坚持己见",
+   "en": "To refuse to change one's position despite pressure.",
+   "ex": "Despite the pressure, she refused to change her position.",
+   "display": "stuck to her guns"
+  },
+  "indignantly": {
+   "pos": "adv.",
+   "ipa": "/ɪnˈdɪɡnənt/",
+   "zh": "愤慨的",
+   "en": "Angry because of unfair or insulting treatment.",
+   "ex": "He was indignant when they blamed him for a mistake he had not made.",
+   "display": "indignantly"
   }
  }
 };

@@ -54,1279 +54,590 @@
   "Menard has (perhaps unwittingly) enriched the slow and rudimentary art of reading by means of a new technique – the technique of deliberate anachronism and fallacious attribution. That technique, requiring infinite patience and concentration, encourages us to read the Odyssey as though it came after the Æneid, to read Mme. Henri Bachelier's Le jardin du Centaure as though it were written by Mme. Henri Bachelier. This technique fills the calmest books with adventure. Attributing the Imitatio Christi to Louis Ferdinand Céline or James Joyce – is that not sufficient renovation of those faint spiritual admonitions?"
  ],
  "glossary": {
-  "admirable": {
+  "unpardonable": {
    "pos": "adj.",
-   "ipa": "/ˈædmərəbl/",
-   "zh": "可钦佩的, 极好的, 令人惊奇的",
-   "en": "deserving of the highest esteem or admiration; inspiring admiration or approval",
-   "ex": "Trains ran with admirable precision.",
-   "display": "admirable"
+   "ipa": "/ʌnˈpɑːdnəbl/",
+   "zh": "不可原谅的",
+   "en": "too bad to be forgiven",
+   "ex": "The delay was unpardonable given how long everyone had waited.",
+   "display": "unpardonable"
   },
-  "adventure": {
-   "pos": "n./v.",
-   "ipa": "/ədˈventʃə/",
-   "zh": "冒险, 冒险经历",
-   "en": "a wild and exciting undertaking (not necessarily lawful)",
-   "ex": "This technique fills the calmest books with adventure.",
-   "display": "adventure"
-  },
-  "adviser": {
-   "pos": "n.",
-   "ipa": "/ədˈvaizə/",
-   "zh": "顾问, 劝告者, 指导教师",
-   "en": "an expert who gives advice",
-   "ex": "An adviser helped students select their courses.",
-   "display": "adviser"
-  },
-  "alarm": {
-   "pos": "n./v.",
-   "ipa": "/əˈlɑːm/",
-   "zh": "惊恐, 警报, 警钟；使惊恐, 警告",
-   "en": "fear resulting from the awareness of danger; a device that signals the occurrence of some undesirable event",
-   "ex": "Menard's true friends have greeted that catalog with alarm, and even with a degree of sadness.",
-   "display": "alarm"
-  },
-  "ambition": {
-   "pos": "n.",
-   "ipa": "/æmˈbiʃən/",
-   "zh": "野心, 志向",
-   "en": "a cherished desire; a strong drive for success",
-   "ex": "His ambition is to own his own business.",
-   "display": "ambition"
-  },
-  "anachronism": {
-   "pos": "n.",
-   "ipa": "/əˈnækrənizəm/",
-   "zh": "时代错误, 不合潮流的人(物)",
-   "en": "something located at a time when it could not have existed or occurred; an artifact that belongs to another time",
-   "ex": "Menard has (perhaps unwittingly) enriched the slow and rudimentary art of reading by means of a new technique – the technique of deliberate anachronism and fallacious attribution.",
-   "display": "anachronism"
-  },
-  "anticipate": {
+  "perpetrate": {
    "pos": "v.",
-   "ipa": "/ænˈtisipeit/",
-   "zh": "预期, 占先, 加速",
-   "en": "act in advance of; deal with ahead of time; realize beforehand",
-   "ex": "He resolved to anticipate the vanity that awaits all the labors of mankind; he undertook a task of infinite complexity, a task futile from the outset.",
-   "display": "anticipate"
+   "ipa": "/ˈpɜːpətreɪt/",
+   "zh": "犯下；做出",
+   "en": "to commit or carry out something wrong or foolish",
+   "ex": "Whoever perpetrated this clumsy forgery will soon be caught.",
+   "forms": [
+    "perpetrated"
+   ],
+   "display": "perpetrate"
   },
-  "artificial": {
+  "deceitful": {
    "pos": "adj.",
-   "ipa": "/ɑːtiˈfiʃəl/",
-   "zh": "人造的, 假的, 非原地产的",
-   "en": "contrived by art rather than nature; artificially formal",
-   "ex": "That artificial humility that her husband hated.",
-   "display": "artificial"
+   "ipa": "/dɪˈsiːtfl/",
+   "zh": "欺骗性的；不实的",
+   "en": "intended to mislead people or give a false impression",
+   "ex": "The deceitful report hid the true cost of the repairs.",
+   "display": "deceitful"
   },
-  "attribute": {
-   "pos": "n./v.",
-   "ipa": "/əˈtribjuːt/",
-   "zh": "属性, 标志, 定语；把...归于, 认为...属于",
-   "en": "an abstraction belonging to or characteristic of an entity",
-   "ex": "This catalog of attributes, written in the seventeenth century, and written by the \"ingenious layman\" Miguel de Cervantes, is mere rhetorical praise of history.",
-   "forms": [
-    "attributes",
-    "attributing"
-   ],
-   "display": "attribute"
+  "inconsiderate": {
+   "pos": "adj.",
+   "ipa": "/ˌɪnkənˈsɪdərət/",
+   "zh": "轻率的；不顾他人的",
+   "en": "careless about other people's feelings or needs",
+   "ex": "It was inconsiderate of him to play loud music so late.",
+   "display": "inconsiderate"
   },
-  "auto": {
-   "pos": "n.",
-   "ipa": "/ˈɒːtəu/",
-   "zh": "汽车；pref. 表示\"自己\"、\"本身\", 表示\"自己的\", 表示\"自动的\"",
-   "en": "a motor vehicle with four wheels; usually propelled by an internal combustion engine",
-   "ex": "In his work, there are no gypsy goings-on or conquistadors or mystics or Philip IIs or autos da fé.",
-   "forms": [
-    "autos"
-   ],
-   "display": "auto"
-  },
-  "await": {
+  "inflict": {
    "pos": "v.",
-   "ipa": "/əˈweit/",
-   "zh": "等候；等待着",
-   "en": "look forward to the probable occurrence of",
-   "ex": "He resolved to anticipate the vanity that awaits all the labors of mankind; he undertook a task of infinite complexity, a task futile from the outset.",
-   "forms": [
-    "awaits"
-   ],
-   "display": "await"
+   "ipa": "/ɪnˈflɪkt/",
+   "zh": "强加于；使遭受",
+   "en": "to force something unpleasant onto someone",
+   "ex": "The committee inflicted a long, tedious meeting on the staff.",
+   "display": "inflict"
   },
-  "baroness": {
+  "deplorable": {
+   "pos": "adj.",
+   "ipa": "/dɪˈplɔːrəbl/",
+   "zh": "糟糕透顶的；可悲的",
+   "en": "very bad or shocking, deserving strong disapproval",
+   "ex": "The state of the abandoned library was truly deplorable.",
+   "display": "deplorable"
+  },
+  "marmoreal": {
+   "pos": "adj.",
+   "ipa": "/mɑːˈmɔːriəl/",
+   "zh": "大理石般的；石墓的",
+   "en": "resembling marble, as in cold or monumental stone",
+   "ex": "A marmoreal statue stood in the centre of the silent hall.",
+   "display": "marmoreal"
+  },
+  "tarnish": {
+   "pos": "v.",
+   "ipa": "/ˈtɑːnɪʃ/",
+   "zh": "玷污；损害",
+   "en": "to damage a good reputation or memory",
+   "ex": "One foolish remark could tarnish a career built over decades.",
+   "display": "tarnish"
+  },
+  "rectification": {
    "pos": "n.",
-   "ipa": "/ˈbærənis/",
-   "zh": "男爵夫人, 女性男爵",
-   "en": "a noblewoman who holds the rank of baron or who is the wife or widow of a baron",
-   "ex": "The baroness de Bacourt (at whose unforgettable vendredis I had the honor to meet the mourned-for poet) has been so kind as to approve the lines that follow.",
-   "display": "baroness"
+   "ipa": "/ˌrektɪfɪˈkeɪʃn/",
+   "zh": "纠正；更正",
+   "en": "the act of putting right a mistake or error",
+   "ex": "The newspaper printed a small rectification on its second page.",
+   "display": "rectification"
+  },
+  "imperative": {
+   "pos": "adj.",
+   "ipa": "/ɪmˈperətɪv/",
+   "zh": "迫切必要的；势在必行的",
+   "en": "so important or urgent that it must be done",
+   "ex": "It is imperative that all passengers fasten their seat belts.",
+   "display": "imperative"
+  },
+  "scant": {
+   "pos": "adj.",
+   "ipa": "/skænt/",
+   "zh": "微薄的；不足的",
+   "en": "very little; hardly enough",
+   "ex": "With scant evidence, the jury could not reach a verdict.",
+   "display": "scant"
+  },
+  "testimonial": {
+   "pos": "n.",
+   "ipa": "/ˌtestɪˈməʊniəl/",
+   "zh": "证明；推荐书",
+   "en": "a formal statement supporting someone's character or ability",
+   "ex": "She received a glowing testimonial from her former employer.",
+   "forms": [
+    "testimonials"
+   ],
+   "display": "testimonial"
+  },
+  "vilify": {
+   "pos": "v.",
+   "ipa": "/ˈvɪlɪfaɪ/",
+   "zh": "诋毁；污蔑",
+   "en": "to speak very harshly and unfairly about someone",
+   "ex": "Rival newspapers vilified the mayor for a minor decision.",
+   "forms": [
+    "vilified"
+   ],
+   "display": "vilify"
+  },
+  "slander": {
+   "pos": "v.",
+   "ipa": "/ˈslɑːndə/",
+   "zh": "诽谤；中伤",
+   "en": "to spread false and damaging statements about someone",
+   "ex": "He sued the magazine for slandering his good name.",
+   "forms": [
+    "slandered"
+   ],
+   "display": "slander"
+  },
+  "disinterested": {
+   "pos": "adj.",
+   "ipa": "/dɪsˈɪntrəstɪd/",
+   "zh": "无私的；不图私利的",
+   "en": "free from personal interest or bias; impartial",
+   "ex": "A judge must remain disinterested in the outcome of the case.",
+   "display": "disinterested"
+  },
+  "periphrastic": {
+   "pos": "adj.",
+   "ipa": "/ˌperɪˈfræstɪk/",
+   "zh": "迂回表达的；冗赘的",
+   "en": "using many words where fewer would do",
+   "ex": "His periphrastic style turned a simple greeting into a long speech.",
+   "display": "periphrastic"
+  },
+  "locution": {
+   "pos": "n.",
+   "ipa": "/ləˈkjuːʃn/",
+   "zh": "措辞；表达方式",
+   "en": "a particular word or phrase used in speech or writing",
+   "ex": "That old locution no longer appears in modern dictionaries.",
+   "forms": [
+    "locutions"
+   ],
+   "display": "locution"
+  },
+  "affinity": {
+   "pos": "n.",
+   "ipa": "/əˈfɪnəti/",
+   "zh": "相似之处；密切关系",
+   "en": "a natural closeness or similarity between things",
+   "ex": "Critics noticed a clear affinity between the two painters' early works.",
+   "forms": [
+    "affinities"
+   ],
+   "display": "affinity"
+  },
+  "leaning": {
+   "pos": "n.",
+   "ipa": "/ˈliːnɪŋ/",
+   "zh": "倾向；偏好",
+   "en": "a tendency to prefer or support something",
+   "ex": "The magazine's political leanings were obvious to every reader.",
+   "forms": [
+    "leanings"
+   ],
+   "display": "leaning"
+  },
+  "devotee": {
+   "pos": "n.",
+   "ipa": "/ˌdevəˈtiː/",
+   "zh": "狂热爱好者；信徒",
+   "en": "a person with strong devotion to a person, activity or idea",
+   "ex": "As a devotee of old films, he never missed a late-night screening.",
+   "display": "devotee"
   },
   "begat": {
    "pos": "v.",
-   "ipa": "/biˈ^æt/",
-   "zh": "<废> beget的过去式",
-   "en": "make children",
-   "ex": "…en made by a Symboliste from Nîmes, a devotee essentally of Poe – who begat Baudelaire, who begat Mallarmé, who begat Valéry, who begat M.",
+   "ipa": "/bɪˈɡæt/",
+   "zh": "生；孕育出（比喻影响后继者）",
+   "en": "gave rise to; fathered (used figuratively of influence)",
+   "ex": "One small invention begat a whole industry of imitators.",
+   "note": "archaic past tense of 'beget'",
    "display": "begat"
   },
-  "bias": {
-   "pos": "n./adj.",
-   "ipa": "/ˈbaiəs/",
-   "zh": "偏见, 斜纹；偏斜的",
-   "en": "a partiality that prevents objective consideration of an issue or situation; slanting diagonally across the grain of a fabric",
-   "ex": "…'Annunzio) published each year by that lady to rectify the inevitable biases of the popular press and to present \"to the world and all of Italy\" a…",
-   "forms": [
-    "biases"
-   ],
-   "display": "bias"
-  },
-  "bite": {
-   "pos": "n./v.",
-   "ipa": "/bait/",
-   "zh": "咬, 一口；刺痛, 穿透",
-   "en": "a wound resulting from biting by an animal or a person; a light informal meal",
-   "ex": "All they had left was a bit of bread.",
-   "forms": [
-    "bit"
-   ],
-   "display": "bite"
-  },
-  "briefly": {
-   "pos": "adv.",
-   "ipa": "/ˈbrifli/",
-   "zh": "简短地, 扼要地, 简明地",
-   "en": "for a short time",
-   "ex": "She visited him briefly.",
-   "display": "briefly"
-  },
-  "catalog": {
-   "pos": "n./v.",
-   "ipa": "/ˈkætəlɒg/",
-   "zh": "目录, 大学概况手册；编目录",
-   "en": "a book or pamphlet containing an enumeration of things; a complete list of things; usually arranged systematically",
-   "ex": "He found it in the Sears catalog.",
-   "display": "catalog"
-  },
-  "cervantes": {
+  "ejaculation": {
    "pos": "n.",
-   "ipa": "/səˈvæntiz/",
-   "zh": "塞万提斯",
-   "en": "Spanish writer best remembered for `Don Quixote' which satirizes chivalry and influenced the development of the novel form (1547-1616)",
-   "ex": "His admirable ambition was to produce a number of pages which coincided – word for word and line for line – with those of Miguel de Cervantes.",
-   "display": "cervantes"
-  },
-  "chronological": {
-   "pos": "adj.",
-   "ipa": "/ˌ krɔnəˈlɔdʒikəl/",
-   "zh": "年代学的, 按时间顺序的, 按照年月顺序的",
-   "en": "relating to or arranged according to temporal order",
-   "ex": "Henri Bachelier's hospitable, or greedy, album des souvenirs) of the visible lifework of Pierre Menard, in proper chronological order.",
-   "display": "chronological"
-  },
-  "comedy": {
-   "pos": "n.",
-   "ipa": "/ˈkɒmidi/",
-   "zh": "喜剧, 有趣的事情",
-   "en": "light and humorous drama with a happy ending",
-   "ex": "I have also glanced at the interludes, the comedies, the Galatea, the Exemplary Novels, the no doubt laborious Travails of Persiles and Sigismunda, and the poetic Voyage to Parnassus… .",
-   "forms": [
-    "comedies"
-   ],
-   "display": "comedy"
-  },
-  "complexity": {
-   "pos": "n.",
-   "ipa": "/kəmˈpleksiti/",
-   "zh": "复杂, 复杂性, 复杂的事物",
-   "en": "the quality of being intricate and compounded",
-   "ex": "He enjoyed the complexity of modern computers.",
-   "display": "complexity"
-  },
-  "compose": {
-   "pos": "v.",
-   "ipa": "/kəmˈpəuz/",
-   "zh": "组成, 写作, 作曲；创作, 排字",
-   "en": "form the substance of; write music",
-   "ex": "She had to compose herself before she could reply to this terrible insult.",
-   "forms": [
-    "composing"
-   ],
-   "display": "compose"
-  },
-  "composition": {
-   "pos": "n.",
-   "ipa": "/kɒmpəˈziʃən/",
-   "zh": "作文, 创作, 组成",
-   "en": "the spatial property resulting from the arrangement of parts in relation to each other and to the whole; a mixture of ingredients",
-   "ex": "The composition is written in four movements.",
-   "display": "composition"
-  },
-  "conceive": {
-   "pos": "v.",
-   "ipa": "/kənˈsiːv/",
-   "zh": "构思, 认为；怀孕",
-   "en": "become pregnant; undergo conception",
-   "ex": "This library was well conceived.",
-   "forms": [
-    "conceived"
-   ],
-   "display": "conceive"
-  },
-  "condemn": {
-   "pos": "v.",
-   "ipa": "/kənˈdem/",
-   "zh": "判刑, 责备, 谴责",
-   "en": "express strong disapproval of; declare or judge unfit for use or habitation",
-   "ex": "We condemn the racism in South Africa.",
-   "forms": [
-    "condemns"
-   ],
-   "display": "condemn"
-  },
-  "confess": {
-   "pos": "v.",
-   "ipa": "/kənˈfes/",
-   "zh": "承认, 坦白, 忏悔",
-   "en": "confess to a punishable or reprehensible deed, usually under pressure; confess to God in the presence of a priest, as in the Catholic faith",
-   "ex": "Shall I confess that I often imagine that he did complete it, and that I read the Quixote – the entire Quixote – as if Menard had conceived it?",
-   "display": "confess"
-  },
-  "constraint": {
-   "pos": "n.",
-   "ipa": "/kənˈstreint/",
-   "zh": "强制, 约束",
-   "en": "the state of being physically constrained; the act of constraining; the threat or use of force to control the thoughts or behavior of others",
-   "ex": "In addition to these first two artificial constraints there is another, inherent to the project.",
-   "forms": [
-    "constraints"
-   ],
-   "display": "constraint"
-  },
-  "conviction": {
-   "pos": "n.",
-   "ipa": "/kənˈvikʃən/",
-   "zh": "定罪, 信服, 坚信",
-   "en": "an unshakable belief in something without need for proof or evidence; a final judgment of guilty in a criminal case and the punishment that is imposed",
-   "ex": "The conviction came as no surprise.",
-   "display": "conviction"
-  },
-  "counselor": {
-   "pos": "n.",
-   "ipa": "/ˈkaunsələ/",
-   "zh": "顾问, 参事, 法律顾问",
-   "en": "someone who gives advice about problems; someone who has supervisory duties at a summer camp",
-   "ex": "… truth, whose mother is history, rival of time, depository of deeds, witness of the past, exemplar and adviser to the present, and the future's counselor.",
-   "display": "counselor"
-  },
-  "counter": {
-   "pos": "n./adj.",
-   "ipa": "/ˈkauntə/",
-   "zh": "计算器, 计算者, 柜台；反方向的, 相反的",
-   "en": "table consisting of a horizontal surface over which business is transacted; game equipment (as a piece of wood, plastic, or ivory) used for keeping a count or…",
-   "ex": "He countered with some very persuasive arguments.",
-   "forms": [
-    "countered"
-   ],
-   "display": "counter"
-  },
-  "countess": {
-   "pos": "n.",
-   "ipa": "/ˈkauntis/",
-   "zh": "伯爵夫人, 女伯爵",
-   "en": "female equivalent of a count or earl",
-   "ex": "Likewise, the countess de Bagnoregio, one of the rarest and most cultured spirits of the pri…",
-   "display": "countess"
-  },
-  "curious": {
-   "pos": "adj.",
-   "ipa": "/ˈkjuəriəs/",
-   "zh": "好奇的, 求知的, 古怪的",
-   "en": "beyond or deviating from the usual or expected; eager to investigate and learn or learn more (sometimes about others' concerns)",
-   "ex": "A curious hybrid accent.",
-   "display": "curious"
-  },
-  "dare": {
-   "pos": "n./v.",
-   "ipa": "/deə/",
-   "zh": "挑战, 挑动, 大胆；敢, 胆敢",
-   "en": "a challenge to do something dangerous or foolhardy; to be courageous enough to try or do something",
-   "ex": "I don't dare call him.",
-   "display": "dare"
-  },
-  "dedicate": {
-   "pos": "v.",
-   "ipa": "/ˈdedikeit/",
-   "zh": "献出, 贡献",
-   "en": "open to public use, as of a highway, park, or building; inscribe or address by way of compliment",
-   "ex": "She dedicated her book to her parents.",
-   "forms": [
-    "dedicated"
-   ],
-   "display": "dedicate"
-  },
-  "deed": {
-   "pos": "n./v.",
-   "ipa": "/diːd/",
-   "zh": "行为, 实行, 契约；立契转让",
-   "en": "a legal document signed and sealed and delivered to effect a transfer of property and to show the legal right to possess it",
-   "ex": "… truth, whose mother is history, rival of time, depository of deeds, witness of the past, exemplar and adviser to the present, and the future's counselor.",
-   "forms": [
-    "deeds"
-   ],
-   "display": "deed"
-  },
-  "delight": {
-   "pos": "n./v.",
-   "ipa": "/diˈlait/",
-   "zh": "高兴, 愉快；使高兴, 乐于",
-   "en": "a feeling of extreme pleasure or satisfaction; take delight in",
-   "ex": "The new car is a delight.",
-   "display": "delight"
-  },
-  "depository": {
-   "pos": "n.",
-   "ipa": "/diˈpɒzitəri/",
-   "zh": "仓库, 贮藏所, 受托者",
-   "en": "a facility where things can be deposited for storage or safekeeping",
-   "ex": "… truth, whose mother is history, rival of time, depository of deeds, witness of the past, exemplar and adviser to the present, and the future's counselor.",
-   "display": "depository"
-  },
-  "devote": {
-   "pos": "v.",
-   "ipa": "/diˈvəut/",
-   "zh": "投入于, 献身",
-   "en": "set aside or apart for a specific purpose or use",
-   "ex": "This land was devoted to mining.",
-   "forms": [
-    "devoted"
-   ],
-   "display": "devote"
-  },
-  "diatribe": {
-   "pos": "n.",
-   "ipa": "/ˈdaiətraib/",
-   "zh": "抨击, 谴责",
-   "en": "thunderous verbal attack",
-   "ex": "(We should recall that diatribe against Paul Valéry in the ephemeral Surrealist journal edited by Jacques Reboul.)",
-   "display": "diatribe"
-  },
-  "discourse": {
-   "pos": "n./v.",
-   "ipa": "/ˈdiskɒːs/",
-   "zh": "谈话, 演讲；讲述",
-   "en": "extended verbal expression in speech or writing; to consider or examine in speech or writing",
-   "ex": "As an example, let us look at Part I, Chapter XXXVIII, \"which treats of the curious discourse that Don Quixote made on the subject of arms and letters.\"",
-   "display": "discourse"
-  },
-  "disdain": {
-   "pos": "n./v.",
-   "ipa": "/disˈdein/",
-   "zh": "蔑视；鄙弃",
-   "en": "lack of respect accompanied by a feeling of intense dislike; a communication that indicates lack of respect by patronizing the recipient",
-   "ex": "That disdain posits a new meaning for the \"historical novel.\"",
-   "display": "disdain"
-  },
-  "doctrine": {
-   "pos": "n.",
-   "ipa": "/ˈdɒktrin/",
-   "zh": "教条, 学说",
-   "en": "a belief (or system of beliefs) accepted as authoritative by some group or school",
-   "ex": "A philosophical doctrine is, at first, a plausible description of the universe; the years go by, and it is a mere chapter – if not a paragraph or proper noun – in the history of philosophy.",
-   "display": "doctrine"
-  },
-  "don": {
-   "pos": "n./v.",
-   "ipa": "/dɒn/",
-   "zh": "西班牙贵族(或绅士), 先生, 阁下；穿上",
-   "en": "a Spanish gentleman or nobleman; the head of an organized crime family",
-   "ex": "This work, perhaps the most significant writing of our time, consists of the ninth and thirty-eighth chapters of Part I of Don Quixote and a fragment of Chapter XXII.",
-   "display": "don"
-  },
-  "draft": {
-   "pos": "n./v.",
-   "ipa": "/dræft. drɑːft/",
-   "zh": "气流, 草稿, 汇票；起草, 征兵",
-   "en": "a document ordering the payment of money; drawn by one person or bank on another; a current of air (usually coming into a chimney or room or vehicle)",
-   "ex": "They served beer on draft.",
-   "forms": [
-    "drafts"
-   ],
-   "display": "draft"
-  },
-  "edit": {
-   "pos": "v.",
-   "ipa": "/ˈedit/",
-   "zh": "编辑, 编校, 修订",
-   "en": "prepare for publication or presentation by correcting, revising, or adapting; supervise the publication of",
-   "ex": "She edited the juiciest scenes.",
-   "forms": [
-    "edited"
-   ],
-   "display": "edit"
-  },
-  "edition": {
-   "pos": "n.",
-   "ipa": "/iˈdiʃən/",
-   "zh": "版本, 版, 翻版",
-   "en": "the form in which a text (especially a printed book) is published; all of the identical copies of something offered to the public at the same time",
-   "ex": "The first edition appeared in 1920.",
-   "forms": [
-    "editions"
-   ],
-   "display": "edition"
-  },
-  "elementary": {
-   "pos": "adj.",
-   "ipa": "/eliˈmentəri/",
-   "zh": "初步的, 基本的",
-   "en": "easy and not involved or complicated; of or pertaining to or characteristic of elementary school or elementary education",
-   "ex": "Elementary, my dear Watson.",
-   "display": "elementary"
-  },
-  "endless": {
-   "pos": "adj.",
-   "ipa": "/ˈendlis/",
-   "zh": "不停的, 无穷尽的, 无尽的",
-   "en": "tiresomely long; seemingly without end; infinitely great in number",
-   "ex": "His drafts were endless; he stubbornly corrected, and he ripped up thousands of handwritten pages.",
-   "display": "endless"
-  },
-  "enrich": {
-   "pos": "v.",
-   "ipa": "/inˈritʃ/",
-   "zh": "使富足, 使肥沃",
-   "en": "make better or improve in quality; make wealthy or richer",
-   "ex": "The experience enriched her understanding.",
-   "forms": [
-    "enriched",
-    "enriching"
-   ],
-   "display": "enrich"
-  },
-  "entitle": {
-   "pos": "v.",
-   "ipa": "/inˈtaitl/",
-   "zh": "给...权利, 取名为, 给予名称",
-   "en": "give the right to; give a title to",
-   "ex": "We are all entitled to equal protection under the law.",
-   "forms": [
-    "entitled"
-   ],
-   "display": "entitle"
-  },
-  "enumerate": {
-   "pos": "v.",
-   "ipa": "/iˈnjuːməreit/",
-   "zh": "列举, 计算, 枚举",
-   "en": "specify individually",
-   "ex": "She enumerated the many obstacles she had encountered.",
-   "forms": [
-    "enumerated"
-   ],
-   "display": "enumerate"
-  },
-  "equivalent": {
-   "pos": "n./adj.",
-   "ipa": "/iˈkwivələnt/",
-   "zh": "同等物, 等价物, 相等物；相等的, 相当的, 同意义的",
-   "en": "a person or thing equal to another in value or measure or force or effect or significance etc; the atomic weight of an element that has the same combining capacity as…",
-   "ex": "A wish that was equivalent to a command.",
-   "display": "equivalent"
-  },
-  "essence": {
-   "pos": "n.",
-   "ipa": "/ˈesns/",
-   "zh": "实质, 本质, 香精",
-   "en": "any substance possessing to a high degree the predominant properties of a plant or drug or other natural product from which it is extracted",
-   "ex": "\"The task I have undertaken is not in essence difficult,\" I read at another place in that letter.",
-   "display": "essence"
-  },
-  "exact": {
-   "pos": "adj./v.",
-   "ipa": "/igˈzækt/",
-   "zh": "精确的, 准确的, 精密的；强求, 急需",
-   "en": "marked by strict and particular and complete accordance with fact",
-   "ex": "Hit the exact center of the target.",
-   "display": "exact"
-  },
-  "execution": {
-   "pos": "n.",
-   "ipa": "/eksiˈkjuːʃən/",
-   "zh": "实行, 完成, 执行",
-   "en": "putting a condemned person to death; the process of carrying out an instruction by a computer",
-   "ex": "…more interesting, he thought, though of contradictory and superficial execution, to attempt what Daudet had so famously suggested: conjoin in a singl…",
-   "display": "execution"
-  },
-  "exemplar": {
-   "pos": "n.",
-   "ipa": "/igˈzemplə/",
-   "zh": "模范, 榜样, 原型",
-   "en": "something to be imitated",
-   "ex": "An exemplar of success.",
-   "display": "exemplar"
-  },
-  "exhibit": {
-   "pos": "n./v.",
-   "ipa": "/igˈzibit/",
-   "zh": "显示, 显现, 展览品；展现, 陈列, 展览",
-   "en": "an object or statement produced before a court of law and referred to while giving evidence; show an attribute, property, knowledge, or skill",
-   "ex": "l) a foreword to the catalog of an exhibit of lithographs by Carolus Hourcade (Nîmes, 1914);",
-   "display": "exhibit"
-  },
-  "faint": {
-   "pos": "n./adj.",
-   "ipa": "/feint/",
-   "zh": "昏厥, 昏倒；模糊的, 微弱的, 无力的",
-   "en": "a spontaneous loss of consciousness caused by insufficient blood to the brain; deficient in magnitude; barely perceptible; lacking clarity or brightness or loudness etc",
-   "ex": "A faint hissing sound.",
-   "display": "faint"
-  },
-  "fantasy": {
-   "pos": "n.",
-   "ipa": "/ˈfæntəsi/",
-   "zh": "幻想, 想象的产物",
-   "en": "imagination unrestricted by reality; fiction with a large amount of imagination in it",
-   "ex": "She made a lot of money writing romantic fantasies.",
-   "forms": [
-    "fantasies"
-   ],
-   "display": "fantasy"
-  },
-  "favor": {
-   "pos": "n./v.",
-   "ipa": "/ˈfeivə/",
-   "zh": "好意, 喜爱；赐予, 支持, 喜欢",
-   "en": "an act of gracious kindness; an advantage to the benefit of someone or something",
-   "ex": "The outcome was in his favor.",
-   "display": "favor"
-  },
-  "foreword": {
-   "pos": "n.",
-   "ipa": "/ˈfɒːwəːd/",
-   "zh": "前言, 序",
-   "en": "a short introductory essay preceding the text of a book",
-   "ex": "l) a foreword to the catalog of an exhibit of lithographs by Carolus Hourcade (Nîmes, 1914);",
-   "display": "foreword"
-  },
-  "fragment": {
-   "pos": "n.",
-   "ipa": "/ˈfrægmənt/",
-   "zh": "碎片, 破片, 片段",
-   "en": "a piece broken off or cut off of something else; an incomplete piece",
-   "ex": "This work, perhaps the most significant writing of our time, consists of the ninth and thirty-eighth chapters of Part I of Don Quixote and a fragment of Chapter XXII.",
-   "display": "fragment"
-  },
-  "friendship": {
-   "pos": "n.",
-   "ipa": "/ˈfrendʃip/",
-   "zh": "友谊, 友爱, 友善",
-   "en": "the state of being friends (or friendly)",
-   "ex": "…d's true opinion of Valéry; Valéry understood this, and the two men's friendship was never imperiled);",
-   "display": "friendship"
-  },
-  "govern": {
-   "pos": "v.",
-   "ipa": "/ˈgʌvən/",
-   "zh": "统治, 支配, 管理",
-   "en": "direct or strongly influence the behavior of; exercise authority over; as of nations",
-   "ex": "Most transitive verbs govern the accusative case in German.",
-   "forms": [
-    "governed"
-   ],
-   "display": "govern"
-  },
-  "greet": {
-   "pos": "v.",
-   "ipa": "/griːt/",
-   "zh": "问候, 致敬, 欢迎",
-   "en": "express greetings upon meeting someone; send greetings to",
-   "ex": "The President was greeted with catcalls.",
-   "forms": [
-    "greeted"
-   ],
-   "display": "greet"
-  },
-  "grieve": {
-   "pos": "v.",
-   "ipa": "/griːv/",
-   "zh": "使悲伤；悲痛, 伤心",
-   "en": "feel grief; cause to feel sorrow",
-   "ex": "His behavior grieves his mother.",
-   "forms": [
-    "grieves",
-    "grieving"
-   ],
-   "display": "grieve"
-  },
-  "handwritten": {
-   "pos": "adj.",
-   "ipa": "/ˈhænd.ritən/",
-   "zh": "手写的",
-   "en": "written by hand",
-   "ex": "s) a handwritten list of lines of poetry that owe their excellence to punctuation.",
-   "display": "handwritten"
-  },
-  "identical": {
-   "pos": "adj.",
-   "ipa": "/aiˈdentikəl/",
-   "zh": "同一的, 恒等的, 完全相同的",
-   "en": "exactly alike; incapable of being perceived as different; being the exact same one; not any other:",
-   "ex": "Rows of identical houses.",
-   "display": "identical"
-  },
-  "identification": {
-   "pos": "n.",
-   "ipa": "/ai.dentifiˈkeiʃən/",
-   "zh": "识别, 身份证明, 认同",
-   "en": "evidence of identity; something that identifies a person or thing; the condition of having the identity (of a person or object) established",
-   "ex": "Identification of the gun was an important clue.",
-   "display": "identification"
-  },
-  "imagination": {
-   "pos": "n.",
-   "ipa": "/i.mædʒiˈneiʃən/",
-   "zh": "想像, 听觉, 想像力",
-   "en": "the formation of a mental image of something that is not perceived as real and is not present to the senses; the ability to form mental images of things or events",
-   "ex": "He could still hear her in his imagination.",
-   "display": "imagination"
-  },
-  "immortal": {
-   "pos": "n./adj.",
-   "ipa": "/iˈmɒːtəl/",
-   "zh": "不朽人物, 神仙；永远的, 不死的, 长久的",
-   "en": "a person (such as an author) of enduring fame; not subject to death",
-   "ex": "\"If I could just be immortal, I could do it.\"",
-   "display": "immortal"
+   "ipa": "/ɪˌdʒækjuˈleɪʃn/",
+   "zh": "突然的呼喊；脱口而出的话",
+   "en": "a short sudden exclamation or utterance",
+   "ex": "His startled ejaculation echoed through the quiet corridor.",
+   "display": "ejaculation"
   },
   "inevitable": {
    "pos": "adj.",
-   "ipa": "/inˈevitəbl/",
-   "zh": "不可避免的, 必然的",
-   "en": "incapable of being avoided or prevented; invariably occurring or appearing",
-   "ex": "Don't argue with the inevitable.",
+   "ipa": "/ɪnˈevɪtəbl/",
+   "zh": "必然的；不可避免的",
+   "en": "certain to happen and impossible to avoid",
+   "ex": "With the river so high, flooding seemed inevitable.",
    "display": "inevitable"
   },
-  "infinite": {
-   "pos": "n./adj.",
-   "ipa": "/ˈinfinit/",
-   "zh": "无限, 神；无穷的, 无限的, 极大的",
-   "en": "having no limits or boundaries in time or space or extent or magnitude; of verbs; having neither person nor number nor mood (as a participle or gerund or infinitive)",
-   "ex": "The infinite ingenuity of man.",
-   "display": "infinite"
-  },
-  "ingenious": {
+  "contingent": {
    "pos": "adj.",
-   "ipa": "/inˈdʒiːnjəs/",
-   "zh": "灵敏的, 精巧的, 聪明的",
-   "en": "showing inventiveness and skill",
-   "ex": "An ingenious solution to the problem.",
-   "display": "ingenious"
+   "ipa": "/kənˈtɪndʒənt/",
+   "zh": "偶然的；非必然的",
+   "en": "happening by chance rather than by necessity",
+   "ex": "His success owed much to a contingent meeting on a train.",
+   "display": "contingent"
   },
-  "innovation": {
-   "pos": "n.",
-   "ipa": "/inəuˈveiʃən/",
-   "zh": "改革, 创新",
-   "en": "a creation (a new device or process) resulting from study and experimentation; the creation of something in the mind",
-   "ex": "e) a technical article on the possibility of enriching the game of chess by eliminating one of the rook's pawns (Menard proposes, recommends, debates, and finally rejects this innovation);",
-   "display": "innovation"
-  },
-  "intellectual": {
-   "pos": "n./adj.",
-   "ipa": "/intəˈlektʃuəl/",
-   "zh": "有知识者, 知识分子, 凭理智做事者；智力的, 用脑力的, 聪明的",
-   "en": "a person who uses the mind creatively; of or associated with or requiring the use of the mind",
-   "ex": "Sort of the intellectual type.",
-   "display": "intellectual"
-  },
-  "irrefutable": {
-   "pos": "adj.",
-   "ipa": "/iˈrefjutəbl/",
-   "zh": "不能反驳的, 不能驳倒的",
-   "en": "impossible to deny or disprove",
-   "ex": "…nd forces me to sacrifice them to the \"original\" text and to come, by irrefutable arguments, to those eradications… .",
-   "display": "irrefutable"
-  },
-  "isolation": {
-   "pos": "n.",
-   "ipa": "/aisəˈleiʃən/",
-   "zh": "隔绝, 孤立, 隔离",
-   "en": "a state of separation between persons or groups; a feeling of being disliked and alone",
-   "ex": "He opposed a policy of American isolation.",
-   "display": "isolation"
-  },
-  "journal": {
-   "pos": "n.",
-   "ipa": "/ˈdʒəːnəl/",
-   "zh": "日记, 杂志, 日报",
-   "en": "a periodical dedicated to a particular subject; a record book as a physical object",
-   "ex": "(We should recall that diatribe against Paul Valéry in the ephemeral Surrealist journal edited by Jacques Reboul.)",
-   "display": "journal"
-  },
-  "legitimate": {
-   "pos": "adj./v.",
-   "ipa": "/liˈdʒitimət/",
-   "zh": "合法的, 正当的, 婚生的；认为正当, 立为嫡嗣, 使合法",
-   "en": "show or affirm to be just and legitimate; make (an illegitimate child) legitimate; declare the legitimacy of (someone)",
-   "ex": "I have reflected that it is legitimate to see the \"final\" Quixote as a kind of palimpsest, in which the trac…",
-   "display": "legitimate"
-  },
-  "limitation": {
-   "pos": "n.",
-   "ipa": "/limiˈteiʃən/",
-   "zh": "限制, 缺陷, 限额",
-   "en": "the quality of being limited or restricted; a time period after which suits cannot be brought",
-   "ex": "It is a good plan but it has serious limitations.",
-   "forms": [
-    "limitations"
-   ],
-   "display": "limitation"
-  },
-  "logic": {
-   "pos": "n.",
-   "ipa": "/ˈlɒdʒik/",
-   "zh": "逻辑, 逻辑学, 推理的方法",
-   "en": "the branch of philosophy that analyzes inference; reasoned and reasonable judgment",
-   "ex": "Economic logic requires it.",
-   "display": "logic"
-  },
-  "luxe": {
-   "pos": "n.",
-   "ipa": "/luks. lʌks/",
-   "zh": "（法）奢侈",
-   "en": "elegant and sumptuous",
-   "ex": "The Quixote, Menard remarked, was first and foremost a pleasant book; it is now an occasion for patriotic toasts, grammatical arrogance, obscene de luxe editions.",
-   "display": "luxe"
-  },
-  "mechanical": {
-   "pos": "adj.",
-   "ipa": "/miˈkænikəl/",
-   "zh": "机械的, 机械性的, 力学的",
-   "en": "using (or as if using) mechanisms or tools or devices; relating to or concerned with machinery or tools",
-   "ex": "His smile was very mechanical.",
-   "display": "mechanical"
-  },
-  "mere": {
-   "pos": "n./adj.",
-   "ipa": "/miə/",
-   "zh": "小湖, 池塘；仅仅的, 只不过的",
-   "en": "a small pond of standing water; being nothing more than specified",
-   "ex": "Shocked by the mere idea.",
-   "display": "mere"
-  },
-  "midnight": {
-   "pos": "n./adj.",
-   "ipa": "/ˈmidnait/",
-   "zh": "午夜, 子夜, 半夜；午夜的, 半夜的",
-   "en": "12 o'clock at night; the middle of the night",
-   "ex": "Young children should not be allowed to stay up until midnight.",
-   "display": "midnight"
-  },
-  "monograph": {
-   "pos": "n./v.",
-   "ipa": "/ˈmɒnəgrɑːf/",
-   "zh": "专题论文, 专著, 专刊；写专题论文",
-   "en": "a detailed and documented treatise on a particular subject",
-   "ex": "c) a monograph on \"certain connections or affinities\" between the philosophies of Descartes, Leibniz, and John Wilkins (Nîmes, 1903);",
-   "display": "monograph"
-  },
-  "naturalness": {
-   "pos": "n.",
-   "ipa": "/ˈnætʃərəlnis/",
-   "zh": "自然, 当然",
-   "en": "the quality of being natural or based on natural principles; the likeness of a representation to the thing represented",
-   "ex": "He accepted the naturalness of death.",
-   "display": "naturalness"
-  },
-  "nonetheless": {
-   "pos": "conj./adv.",
-   "ipa": "/ˌnʌnðəˈles/",
-   "zh": "然而, 尽管, 不过；仍然, 尽管如此",
-   "en": "despite anything to the contrary (usually following a concession)",
-   "ex": "I hope, nonetheless, that I shall not be prohibited from mentioning two high testimonials.",
-   "display": "nonetheless"
-  },
-  "novelist": {
-   "pos": "n.",
-   "ipa": "/ˈnɒvəlist/",
-   "zh": "小说家",
-   "en": "one who writes novels",
-   "ex": "The visible œuvre left by this novelist can be easily and briefly enumerated; unpardonable, therefore, are the omissions and additions perpetrated by Mme.",
-   "display": "novelist"
-  },
-  "numb": {
-   "pos": "adj./v.",
-   "ipa": "/nʌm/",
-   "zh": "麻木的, 失去知觉的；使麻木, 使昏迷, 使失去知觉",
-   "en": "make numb or insensitive; so frightened as to be unable to move; stunned or paralyzed with terror; petrified",
-   "ex": "Too numb with fear to move.",
-   "forms": [
-    "number"
-   ],
-   "display": "numb"
-  },
-  "oblige": {
+  "premeditate": {
    "pos": "v.",
-   "ipa": "/əˈblaidʒ/",
-   "zh": "强制, 施恩惠于, 使感激；施恩惠, 帮忙",
-   "en": "bind by an obligation; cause to be indebted; provide a service or favor for someone",
-   "ex": "We had to oblige him.",
-   "forms": [
-    "obliged",
-    "obliging"
-   ],
-   "display": "oblige"
+   "ipa": "/priːˈmedɪteɪt/",
+   "zh": "预先谋划；蓄意",
+   "en": "to plan something in advance before doing it",
+   "ex": "She had premeditated every step of the presentation.",
+   "display": "premeditate"
   },
-  "obstacle": {
+  "tautology": {
    "pos": "n.",
-   "ipa": "/ˈɒbstəkl/",
-   "zh": "障碍, 妨害物, 阻碍",
-   "en": "something immaterial that stands in the way and must be circumvented or surmounted; an obstruction that stands in the way (and must be removed or surmounted or…",
-   "ex": "Lack of imagination is an obstacle to one's advancement.",
-   "forms": [
-    "obstacles"
-   ],
-   "display": "obstacle"
+   "ipa": "/tɔːˈtɒlədʒi/",
+   "zh": "同义反复；赘述",
+   "en": "saying the same thing twice in different words",
+   "ex": "Calling the truth 'what is true' is a harmless tautology.",
+   "display": "tautology"
   },
-  "occasional": {
-   "pos": "adj.",
-   "ipa": "/əˈkeiʒənl/",
-   "zh": "偶然的, 临时的",
-   "en": "occurring from time to time",
-   "ex": "Took an occasional glass of wine.",
-   "display": "occasional"
-  },
-  "outline": {
-   "pos": "n./v.",
-   "ipa": "/ˈautlain/",
-   "zh": "大纲, 轮廓, 概要；描画轮廓, 描述要点",
-   "en": "the line that appears to bound an object; a sketchy summary of the main points of an argument or theory",
-   "ex": "Sketch the outline of the book.",
-   "forms": [
-    "outlines"
-   ],
-   "display": "outline"
-  },
-  "outset": {
+  "interlude": {
    "pos": "n.",
-   "ipa": "/ˈautset/",
-   "zh": "着手, 开头, 最初",
-   "en": "the time at which something is supposed to begin",
-   "ex": "Quite so, but the undertaking was impossible from the outset, and of all the impossible ways of bringing it about, this was the least interesting.",
-   "display": "outset"
-  },
-  "overlook": {
-   "pos": "v./n.",
-   "ipa": "/əuvəˈluk/",
-   "zh": "俯瞰, 远眺, 没注意到；眺望, 俯瞰到的景色",
-   "en": "a high place affording a good view; look past, fail to notice",
-   "ex": "The apartment overlooks the Hudson.",
+   "ipa": "/ˈɪntəluːd/",
+   "zh": "插曲；幕间短剧",
+   "en": "a short light piece, especially played between parts of a play",
+   "ex": "A brief musical interlude separated the two acts.",
    "forms": [
-    "overlooks"
+    "interludes"
    ],
-   "display": "overlook"
+   "display": "interlude"
   },
-  "owe": {
-   "pos": "v.",
-   "ipa": "/əu/",
-   "zh": "亏欠, 负...债, 归功于；欠钱",
-   "en": "be obliged to pay or repay; be indebted to, in an abstract or intellectual sense",
-   "ex": "I still owe for the car.",
-   "display": "owe"
-  },
-  "paragraph": {
-   "pos": "n./v.",
-   "ipa": "/ˈpærəgrɑːf/",
-   "zh": "段落, 短评；将...分段, 分段落",
-   "en": "one of several distinct subdivisions of a text intended to separate ideas; the beginning is usually marked by a new indented line; divide into paragraphs, as of text",
-   "ex": "A philosophical doctrine is, at first, a plausible description of the universe; the years go by, and it is a mere chapter – if not a paragraph or proper noun – in the history of philosophy.",
-   "display": "paragraph"
-  },
-  "pen": {
-   "pos": "n./v.",
-   "ipa": "/pen/",
-   "zh": "钢笔, 笔, 笔调；写, 关入栏中, 囚禁",
-   "en": "a writing implement with a point from which ink flows; an enclosure for confining livestock",
-   "ex": "I have said that the visible product of Menard's pen is easily enumerated.",
-   "display": "pen"
-  },
-  "pleasant": {
+  "laborious": {
    "pos": "adj.",
-   "ipa": "/ˈpleznt/",
-   "zh": "愉快的, 可爱的, 活泼的",
-   "en": "affording pleasure; being in harmony with your taste or likings; having pleasing manners or behavior",
-   "ex": "We had a pleasant evening together.",
-   "display": "pleasant"
+   "ipa": "/ləˈbɔːriəs/",
+   "zh": "费力的；艰苦的",
+   "en": "requiring much time, effort and patience",
+   "ex": "Copying the entire ledger by hand was a laborious task.",
+   "display": "laborious"
   },
-  "poet": {
+  "foreshadowing": {
    "pos": "n.",
-   "ipa": "/ˈpəuit/",
-   "zh": "诗人",
-   "en": "a writer of poems (the term is usually reserved for writers of good poetry)",
-   "ex": "The baroness de Bacourt (at whose unforgettable vendredis I had the honor to meet the mourned-for poet) has been so kind as to approve the lines that follow.",
-   "display": "poet"
-  },
-  "poetic": {
-   "pos": "adj.",
-   "ipa": "/pəuˈetik/",
-   "zh": "诗的, 诗意的, 诗人的",
-   "en": "of or relating to poetry; characterized by romantic imagery",
-   "ex": "Turner's vision of the rainbow...was poetic.",
-   "display": "poetic"
-  },
-  "poetry": {
-   "pos": "n.",
-   "ipa": "/ˈpəuitri/",
-   "zh": "诗, 韵文, 诗歌艺术",
-   "en": "literature in metrical form; any communication resembling poetry in beauty or the evocation of feeling",
-   "ex": "s) a handwritten list of lines of poetry that owe their excellence to punctuation.",
-   "display": "poetry"
-  },
-  "pointless": {
-   "pos": "adj.",
-   "ipa": "/ˈpɒintlis/",
-   "zh": "不尖的, 钝的, 不得要领的",
-   "en": "not having a point especially a sharp point",
-   "ex": "My pencils are all pointless.",
-   "display": "pointless"
-  },
-  "praise": {
-   "pos": "n./v.",
-   "ipa": "/preiz/",
-   "zh": "赞美, 称赞, 崇拜；赞扬, 表扬",
-   "en": "an expression of approval and commendation; offering words of homage as an act of worship",
-   "ex": "They sang a hymn of praise to God.",
-   "display": "praise"
-  },
-  "precise": {
-   "pos": "adj.",
-   "ipa": "/priˈsais/",
-   "zh": "精确的, 严谨的, 明确的",
-   "en": "sharply exact or accurate or delimited",
-   "ex": "Specified a precise amount.",
-   "display": "precise"
-  },
-  "prohibit": {
-   "pos": "v.",
-   "ipa": "/prəˈhibit/",
-   "zh": "禁止, 阻止",
-   "en": "command against",
-   "ex": "I hope, nonetheless, that I shall not be prohibited from mentioning two high testimonials.",
-   "forms": [
-    "prohibited"
-   ],
-   "display": "prohibit"
-  },
-  "proof": {
-   "pos": "n./adj.",
-   "ipa": "/pruːf/",
-   "zh": "证据, 证明, 试验；不能透入的, 证明用的, 防...的",
-   "en": "any factual evidence that helps to establish the truth of something; a formal series of statements showing that if one thing is true something else necessarily follows…",
-   "ex": "If you have any proof for what you say, now is the time to produce it.",
-   "display": "proof"
-  },
-  "psychological": {
-   "pos": "adj.",
-   "ipa": "/saikəˈlɒdʒikəl/",
-   "zh": "心理学的, 精神上的, 心灵的",
-   "en": "mental or emotional as opposed to physical in nature; of or relating to or determined by psychology",
-   "ex": "…governed by two polar rules: the first allows me to try out formal or psychological variants; the second forces me to sacrifice them to the \"original\" te…",
-   "display": "psychological"
-  },
-  "psychology": {
-   "pos": "n.",
-   "ipa": "/saiˈkɒlədʒi/",
-   "zh": "心理学, 心理状态",
-   "en": "the science of mental life",
-   "ex": "…ees in them an admirable (typical) subordination of the author to the psychology of the hero; others (lacking all perspicacity) see them as a transcri…",
-   "display": "psychology"
-  },
-  "reconstruct": {
-   "pos": "v.",
-   "ipa": "/riːkənsˈtrʌkt/",
-   "zh": "重建, 改造",
-   "en": "reassemble mentally; cause somebody to adapt or reform socially or politically",
-   "ex": "Reconstruct the events of 20 years ago.",
-   "display": "reconstruct"
-  },
-  "remark": {
-   "pos": "n./v.",
-   "ipa": "/riˈmɑːk/",
-   "zh": "评论, 注意；谈论",
-   "en": "a statement that expresses a personal opinion or belief or adds information; explicit notice",
-   "ex": "It passed without remark.",
-   "forms": [
-    "remarked"
-   ],
-   "display": "remark"
-  },
-  "remarkable": {
-   "pos": "adj.",
-   "ipa": "/riˈmɑːkəbl/",
-   "zh": "不平常的, 值得注意的, 显著的",
-   "en": "unusual or striking",
-   "ex": "Those nihilistic observations were not new; what was remarkable was the decision that Pierre Menard derived from them.",
-   "display": "remarkable"
-  },
-  "reserve": {
-   "pos": "n./v.",
-   "ipa": "/riˈzəːv/",
-   "zh": "储备品, 贮量, 后备军；保留, 保存, 预订",
-   "en": "something kept back or saved for future use or a special purpose; potential capacity to respond in order to maintain vital functions",
-   "ex": "…ced \"to truth and to death\" (as she herself has phrased it) the noble reserve that is the mark of her distinction, and in an open letter, published…",
-   "display": "reserve"
-  },
-  "resign": {
-   "pos": "v.",
-   "ipa": "/riˈzain/",
-   "zh": "辞职, 放弃, 使顺从；屈从",
-   "en": "accept as inevitable",
-   "ex": "Resign a claim to the throne.",
-   "forms": [
-    "resigned"
-   ],
-   "display": "resign"
-  },
-  "reverse": {
-   "pos": "n./adj.",
-   "ipa": "/riˈvəːs/",
-   "zh": "相反, 背面, 倒退；反面的, 相反的, 反向的",
-   "en": "a relation of direct opposition; the gears by which the motion of a machine can be reversed",
-   "ex": "We thought Sue was older than Bill but just the reverse was true.",
-   "forms": [
-    "reversing"
-   ],
-   "display": "reverse"
-  },
-  "revue": {
-   "pos": "n.",
-   "ipa": "/riˈvjuː/",
-   "zh": "时事剧, 活报剧",
-   "en": "a variety show with topical sketches and songs and dancing and comedians",
-   "ex": "i) a study of the essential metrical rules of French prose, illustrated with examples taken from Saint-Simon (Revue des langues romanes, Montpellier, October 1909);",
-   "display": "revue"
-  },
-  "rip": {
-   "pos": "n./v.",
-   "ipa": "/rip/",
-   "zh": "裂痕, 破绽, 拉裂；被拉开, 裂开, 猛冲",
-   "en": "an opening made forcibly as by pulling apart; a stretch of turbulent water in a river or the sea caused by one current flowing into or across another current",
-   "ex": "There was a rip in his pants.",
-   "forms": [
-    "ripped"
-   ],
-   "display": "rip"
-  },
-  "rival": {
-   "pos": "n./adj.",
-   "ipa": "/ˈraivl/",
-   "zh": "对手, 竞争者；竞争的",
-   "en": "the contestant you hope to defeat; be the rival of, be in competition with",
-   "ex": "Nothing can rival cotton for durability.",
-   "display": "rival"
-  },
-  "romance": {
-   "pos": "n./v.",
-   "ipa": "/rəuˈmæns/",
-   "zh": "冒险故事, 浪漫史, 传奇文学；写传奇, 作空想, 虚构",
-   "en": "the group of languages derived from Latin; a novel dealing with idealized events remote from everyday life",
-   "ex": "…humble provincial reality of his country against the fantasies of the romance, while Menard chooses as his \"reality\" the land of Carmen during the…",
-   "display": "romance"
-  },
-  "sacrifice": {
-   "pos": "n./v.",
-   "ipa": "/ˈsækrifais/",
-   "zh": "牺牲, 供奉, 祭品；祭祀, 贱卖",
-   "en": "personnel that are sacrificed (e.g., surrendered or lost in order to gain an objective); a loss entailed by giving up or selling something at less than its value",
-   "ex": "He had to sell his car at a considerable sacrifice.",
-   "forms": [
-    "sacrificed"
-   ],
-   "display": "sacrifice"
-  },
-  "seventeenth": {
-   "pos": "num.",
-   "ipa": "/sevnˈtiːnθ/",
-   "zh": "第十七, 十七分之一",
-   "en": "position 17 in a countable series of things; coming next after the sixteenth in position",
-   "ex": "To be a popular novelist of the seventeenth century in the twentieth seemed to Menard to be a diminution.",
-   "display": "seventeenth"
-  },
-  "shine": {
-   "pos": "n./v.",
-   "ipa": "/ʃain/",
-   "zh": "光泽, 阳光；使发光",
-   "en": "emit light; be bright, as of the sun or a light; be distinguished or eminent",
-   "ex": "…– faint but not undecipherable – of our friend's \"previous\" text must shine through.",
-   "display": "shine"
-  },
-  "sole": {
-   "pos": "n./adj.",
-   "ipa": "/səul/",
-   "zh": "脚掌, 鞋底, 底部；唯一的, 仅有的, 单独的",
-   "en": "the underside of footwear or a golf club; lean flesh of any of several flatfish",
-   "ex": "Sole rights of publication.",
-   "display": "sole"
-  },
-  "sonnet": {
-   "pos": "n.",
-   "ipa": "/ˈsɒnit/",
-   "zh": "十四行诗",
-   "en": "a verse form consisting of 14 lines with a fixed rhyme scheme; praise in a sonnet",
-   "ex": "a) a symbolist sonnet that appeared twice (with variants) in the review La Conque (in the numbers for March and October, 1899);",
-   "forms": [
-    "sonnets"
-   ],
-   "display": "sonnet"
+   "ipa": "/fɔːˈʃædəʊɪŋ/",
+   "zh": "预兆；铺垫",
+   "en": "an early hint or suggestion of something that will come later",
+   "ex": "The dark clouds gave a clear foreshadowing of the coming storm.",
+   "display": "foreshadowing"
   },
   "spurn": {
-   "pos": "n./v.",
-   "ipa": "/spəːn/",
-   "zh": "踢开, 拒斥；冷落, 践踏, 唾弃",
-   "en": "reject with contempt",
-   "ex": "She spurned his advances.",
+   "pos": "v.",
+   "ipa": "/spɜːn/",
+   "zh": "摒弃；轻蔑地拒绝",
+   "en": "to reject something with contempt",
+   "ex": "She spurned every offer of help and worked alone.",
    "forms": [
     "spurned"
    ],
    "display": "spurn"
   },
+  "oblige": {
+   "pos": "v.",
+   "ipa": "/əˈblaɪdʒ/",
+   "zh": "帮…的忙；使感激",
+   "en": "to do someone a favour or accommodate them",
+   "ex": "The librarian was happy to oblige and found the rare book.",
+   "forms": [
+    "obliging"
+   ],
+   "display": "oblige"
+  },
+  "irrefutable": {
+   "pos": "adj.",
+   "ipa": "/ˌɪrɪˈfjuːtəbl/",
+   "zh": "无可辩驳的",
+   "en": "impossible to argue against or prove wrong",
+   "ex": "Her alibi was backed by irrefutable video evidence.",
+   "display": "irrefutable"
+  },
+  "eradication": {
+   "pos": "n.",
+   "ipa": "/ɪˌrædɪˈkeɪʃn/",
+   "zh": "根除；抹去",
+   "en": "the complete removal or destruction of something",
+   "ex": "The eradication of the disease took many years of effort.",
+   "forms": [
+    "eradications"
+   ],
+   "display": "eradication"
+  },
   "subtle": {
    "pos": "adj.",
    "ipa": "/ˈsʌtl/",
-   "zh": "敏锐的, 精细的, 狡猾的",
-   "en": "able to make fine distinctions",
-   "ex": "His whole attitude had undergone a subtle change.",
+   "zh": "精微的；微妙的",
+   "en": "delicate and finely judged; not obvious",
+   "ex": "The essay draws a subtle distinction between two kinds of courage.",
    "display": "subtle"
   },
-  "sweep": {
-   "pos": "n./v.",
-   "ipa": "/swiːp/",
-   "zh": "扫除, 打扫, 肃清；掸去, 猛拉, 扫荡",
-   "en": "a wide scope; a long oar used in an open boat",
-   "ex": "The sweep of the plains.",
-   "forms": [
-    "swept"
-   ],
-   "display": "sweep"
-  },
-  "thereby": {
-   "pos": "adv.",
-   "ipa": "/ˈðeəbai/",
-   "zh": "因此",
-   "en": "by that means or because of that",
-   "ex": "He knocked over the red wine, thereby ruining the table cloth.",
-   "display": "thereby"
-  },
-  "thirteen": {
-   "pos": "num.",
-   "ipa": "/ˈθəːˈtiːn/",
-   "zh": "十三, 十三个",
-   "en": "the cardinal number that is the sum of twelve and one; being one more than twelve",
-   "ex": "At the age of twelve or thirteen I read it – perhaps read it cover to cover, I cannot recall.",
-   "display": "thirteen"
-  },
-  "thoroughly": {
-   "pos": "adv.",
-   "ipa": "/ˈθʌrəli/",
-   "zh": "彻底地, 绝对地, 透彻地",
-   "en": "in an exhaustive manner; completely and absolutely (`good' is sometimes used informally for `thoroughly')",
-   "ex": "We searched the files thoroughly.",
-   "display": "thoroughly"
-  },
-  "tongue": {
-   "pos": "n./v.",
-   "ipa": "/tʌŋ/",
-   "zh": "舌, 语言能力, 讲话方式；舔, 斥责, 发...的音",
-   "en": "a mobile mass of muscular tissue covered with mucous membrane and located in the oral cavity; any long thin projection that is transient",
-   "ex": "She has a glib tongue.",
-   "display": "tongue"
-  },
-  "trace": {
-   "pos": "n./v.",
-   "ipa": "/treis/",
-   "zh": "痕迹, 踪迹, 微量；追踪, 回溯, 描绘",
-   "en": "a just detectable amount; an indication that something has been present",
-   "ex": "He speaks French with a trace of an accent.",
-   "forms": [
-    "traces"
-   ],
-   "display": "trace"
-  },
-  "transcription": {
-   "pos": "n.",
-   "ipa": "/trænˈskripʃən/",
-   "zh": "抄写, 抄本",
-   "en": "something written, especially copied from one medium to another, as a typewritten version of dictation; the organic process whereby the DNA sequence in a gene is…",
-   "ex": "Nor, surely, need one have to say that his goal was never a mechanical transcription of the original; he had no intention of copying it.",
-   "display": "transcription"
-  },
-  "translation": {
-   "pos": "n.",
-   "ipa": "/trænsˈleiʃən/",
-   "zh": "翻译, 译文, 转化",
-   "en": "a written communication in a second language having the same meaning as the written communication in a first language; a uniform movement without rotation",
-   "ex": "A photograph is a translation of a scene onto a two-dimensional surface.",
-   "display": "translation"
-  },
-  "turk": {
-   "pos": "n.",
-   "ipa": "/təːk/",
-   "zh": "土耳其人, 土耳其马",
-   "en": "a native or inhabitant of Turkey",
-   "ex": "Where a malignant and a turban'd Turk …",
-   "display": "turk"
-  },
-  "twentieth": {
-   "pos": "num.",
-   "ipa": "/ˈtwentiiθ/",
-   "zh": "第二十, 二十分之一",
-   "en": "position 20 in a countable series of things; coming next after the nineteenth in position",
-   "ex": "To be a popular novelist of the seventeenth century in the twentieth seemed to Menard to be a diminution.",
-   "display": "twentieth"
-  },
-  "universal": {
-   "pos": "adj./n.",
-   "ipa": "/juːniˈvəːsl/",
-   "zh": "全世界的, 普遍的, 宇宙的；一般概念",
-   "en": "a grammatical rule (or other linguistic feature) that is found in all languages; a proposition that asserts something of all members of a class",
-   "ex": "The play opened to universal acclaim.",
-   "display": "universal"
-  },
-  "vague": {
-   "pos": "adj.",
-   "ipa": "/veig/",
-   "zh": "含糊的, 不清楚的, 茫然的",
-   "en": "not clearly understood or expressed; not precisely limited, determined, or distinguished",
-   "ex": "Vague feelings of sadness.",
-   "display": "vague"
-  },
-  "variant": {
-   "pos": "n./adj.",
-   "ipa": "/ˈveəriənt/",
-   "zh": "变体, 异体；不同的, 有差别的",
-   "en": "differing from a norm or standard; exhibiting variation and change",
-   "ex": "Letters variant in size.",
-   "forms": [
-    "variants"
-   ],
-   "display": "variant"
-  },
-  "visible": {
-   "pos": "adj./n.",
-   "ipa": "/ˈvizəbl/",
-   "zh": "看得见的, 明显的, 显然的；可见物",
-   "en": "capable of being seen; or open to easy view; obvious to the eye",
-   "ex": "A visible change of expression.",
-   "display": "visible"
-  },
-  "weigh": {
+  "juxtapose": {
    "pos": "v.",
-   "ipa": "/wei/",
-   "zh": "称...重量, 衡量, 把...压弯；称分量, 有意义, 重压",
-   "en": "have a certain weight; determine the weight of",
-   "ex": "Weigh heavily on the mind.",
+   "ipa": "/ˌdʒʌkstəˈpəʊz/",
+   "zh": "并置；并列对照",
+   "en": "to place different things side by side for contrast",
+   "ex": "The gallery juxtaposes ancient pots with modern sculptures.",
    "forms": [
-    "weighed"
+    "juxtaposes"
    ],
-   "display": "weigh"
+   "display": "juxtapose"
+  },
+  "burlesque": {
+   "pos": "adj.",
+   "ipa": "/bɜːˈlesk/",
+   "zh": "滑稽模仿的；讽刺夸张的",
+   "en": "comically exaggerated in style, mocking something serious",
+   "ex": "The play offered a burlesque version of the famous tragedy.",
+   "display": "burlesque"
+  },
+  "disdain": {
+   "pos": "n.",
+   "ipa": "/dɪsˈdeɪn/",
+   "zh": "轻蔑；不屑",
+   "en": "the feeling that someone or something is beneath one's respect",
+   "ex": "He looked at the cheap imitation with undisguised disdain.",
+   "display": "disdain"
+  },
+  "sophistry": {
+   "pos": "n.",
+   "ipa": "/ˈsɒfɪstri/",
+   "zh": "诡辩；似是而非的论点",
+   "en": "clever but misleading reasoning",
+   "ex": "The lawyer's sophistry convinced nobody on the jury.",
+   "forms": [
+    "sophistries"
+   ],
+   "display": "sophistry"
+  },
+  "depository": {
+   "pos": "n.",
+   "ipa": "/dɪˈpɒzɪtri/",
+   "zh": "贮存处；宝库",
+   "en": "a place where something is kept or stored safely",
+   "ex": "The archive serves as a depository for centuries of letters.",
+   "display": "depository"
+  },
+  "exemplar": {
+   "pos": "n.",
+   "ipa": "/ɪɡˈzemplɑː/",
+   "zh": "典范；榜样",
+   "en": "a perfect example or model of something",
+   "ex": "Her quiet courage became an exemplar for the whole village.",
+   "display": "exemplar"
+  },
+  "staggering": {
+   "pos": "adj.",
+   "ipa": "/ˈstæɡərɪŋ/",
+   "zh": "令人震惊的；难以置信的",
+   "en": "so surprising or impressive that it is hard to take in",
+   "ex": "The cost of the restoration was staggering.",
+   "display": "staggering"
+  },
+  "fount": {
+   "pos": "n.",
+   "ipa": "/faʊnt/",
+   "zh": "源泉；来源",
+   "en": "a source from which something springs or flows",
+   "ex": "The old well is said to be the fount of a local legend.",
+   "display": "fount"
+  },
+  "brazenly": {
+   "pos": "adv.",
+   "ipa": "/ˈbreɪznli/",
+   "zh": "厚颜地；肆无忌惮地",
+   "en": "in an open, shameless way that shows no embarrassment",
+   "ex": "He brazenly denied taking the money even as the tape played.",
+   "display": "brazenly"
+  },
+  "pragmatic": {
+   "pos": "adj.",
+   "ipa": "/præɡˈmætɪk/",
+   "zh": "务实的；讲求实际的",
+   "en": "dealing with things in a practical way rather than by theory",
+   "ex": "We need a pragmatic solution, not another long debate.",
+   "display": "pragmatic"
+  },
+  "archaic": {
+   "pos": "adj.",
+   "ipa": "/ɑːˈkeɪɪk/",
+   "zh": "古旧的；陈旧过时的",
+   "en": "very old-fashioned or belonging to an earlier period",
+   "ex": "The contract was full of archaic legal terms nobody used any more.",
+   "display": "archaic"
+  },
+  "affected": {
+   "pos": "adj.",
+   "ipa": "/əˈfektɪd/",
+   "zh": "做作的；不自然的",
+   "en": "unnatural and insincere in manner or style",
+   "ex": "Her affected accent disappeared when she talked to family.",
+   "display": "affected"
+  },
+  "precursor": {
+   "pos": "n.",
+   "ipa": "/priːˈkɜːsə/",
+   "zh": "先驱；前身",
+   "en": "a person or thing that comes before and leads to another",
+   "ex": "The steam engine was a precursor of the modern locomotive.",
+   "display": "precursor"
+  },
+  "plausible": {
+   "pos": "adj.",
+   "ipa": "/ˈplɔːzəbl/",
+   "zh": "看似合理的；貌似可信的",
+   "en": "seeming reasonable or probable",
+   "ex": "He offered a plausible excuse for missing the train.",
+   "display": "plausible"
+  },
+  "fall by the wayside": {
+   "pos": "phr.",
+   "ipa": "/ˌfɔːl baɪ ðə ˈweɪsaɪd/",
+   "zh": "中途被搁置；被淘汰",
+   "en": "to be abandoned or forgotten along the way",
+   "ex": "Many of our early plans fell by the wayside as the project grew.",
+   "forms": [
+    "falling by the wayside"
+   ],
+   "display": "fall by the wayside"
+  },
+  "arrogance": {
+   "pos": "n.",
+   "ipa": "/ˈærəɡəns/",
+   "zh": "傲慢；自大",
+   "en": "an unpleasant sense of being better than others",
+   "ex": "His arrogance made him unpopular among his colleagues.",
+   "display": "arrogance"
+  },
+  "nihilistic": {
+   "pos": "adj.",
+   "ipa": "/ˌnaɪɪˈlɪstɪk/",
+   "zh": "虚无主义的；否定一切的",
+   "en": "rejecting all values, meaning or purpose in life",
+   "ex": "The novel's nihilistic tone left many readers unsettled.",
+   "display": "nihilistic"
+  },
+  "futile": {
+   "pos": "adj.",
+   "ipa": "/ˈfjuːtaɪl/",
+   "zh": "徒劳的；无益的",
+   "en": "pointless and unable to produce any useful result",
+   "ex": "They made a futile effort to push the car out of the mud.",
+   "display": "futile"
+  },
+  "scruple": {
+   "pos": "n.",
+   "ipa": "/ˈskruːpl/",
+   "zh": "顾忌；顾虑",
+   "en": "a moral doubt that stops one from doing something",
+   "ex": "She had no scruples about reporting her friend's careless error.",
+   "forms": [
+    "scruples"
+   ],
+   "display": "scruple"
+  },
+  "palimpsest": {
+   "pos": "n.",
+   "ipa": "/ˈpælɪmpsest/",
+   "zh": "重写本（旧字迹上重写的稿本）",
+   "en": "a manuscript written over an older, partly erased text",
+   "ex": "The wall was a palimpsest of faded posters and newer notices.",
+   "display": "palimpsest"
+  },
+  "undecipherable": {
+   "pos": "adj.",
+   "ipa": "/ˌʌndɪˈsaɪfərəbl/",
+   "zh": "无法辨认的；难以解读的",
+   "en": "impossible to read or make sense of",
+   "ex": "His hurried signature was almost undecipherable.",
+   "display": "undecipherable"
+  },
+  "exhume": {
+   "pos": "v.",
+   "ipa": "/eksˈhjuːm/",
+   "zh": "掘出；发掘出",
+   "en": "to dig up something buried, literally or figuratively",
+   "ex": "Historians exhumed a forgotten diary from the museum's basement.",
+   "display": "exhume"
+  },
+  "respiration": {
+   "pos": "n.",
+   "ipa": "/ˌrespəˈreɪʃn/",
+   "zh": "呼吸",
+   "en": "the natural process of breathing",
+   "ex": "Deep, steady respiration helped her calm down before speaking.",
+   "display": "respiration"
+  },
+  "anomalous": {
+   "pos": "adj.",
+   "ipa": "/əˈnɒmələs/",
+   "zh": "反常的；异常的",
+   "en": "different from what is normal or expected",
+   "ex": "The unusually warm winter was an anomalous event for the region.",
+   "display": "anomalous"
+  },
+  "incredulous": {
+   "pos": "adj.",
+   "ipa": "/ɪnˈkredjələs/",
+   "zh": "怀疑的；难以置信的",
+   "en": "unwilling or unable to believe something",
+   "ex": "She gave an incredulous laugh when she heard the rumour.",
+   "display": "incredulous"
+  },
+  "languor": {
+   "pos": "n.",
+   "ipa": "/ˈlæŋɡə/",
+   "zh": "慵懒；倦怠",
+   "en": "a pleasant or weary lack of energy or effort",
+   "ex": "The heat of the afternoon filled the village with a lazy languor.",
+   "display": "languor"
+  },
+  "rudimentary": {
+   "pos": "adj.",
+   "ipa": "/ˌruːdɪˈmentri/",
+   "zh": "初步的；原始的",
+   "en": "basic and not yet fully developed",
+   "ex": "He had only a rudimentary grasp of the local language.",
+   "display": "rudimentary"
+  },
+  "unwittingly": {
+   "pos": "adv.",
+   "ipa": "/ʌnˈwɪtɪŋli/",
+   "zh": "不知不觉地；无意中",
+   "en": "without realizing what one is doing",
+   "ex": "She unwittingly left her umbrella on the bus.",
+   "display": "unwittingly"
+  },
+  "anachronism": {
+   "pos": "n.",
+   "ipa": "/əˈnækrənɪzəm/",
+   "zh": "时代错置；不合时宜的人或物",
+   "en": "something placed in the wrong historical period",
+   "ex": "A wristwatch in a Roman film is an obvious anachronism.",
+   "display": "anachronism"
+  },
+  "fallacious": {
+   "pos": "adj.",
+   "ipa": "/fəˈleɪʃəs/",
+   "zh": "谬误的；站不住脚的",
+   "en": "based on a mistaken belief or faulty reasoning",
+   "ex": "The argument sounded convincing but rested on fallacious logic.",
+   "display": "fallacious"
+  },
+  "attribution": {
+   "pos": "n.",
+   "ipa": "/ˌætrɪˈbjuːʃn/",
+   "zh": "归属；归因",
+   "en": "the act of crediting a work or quality to a particular source",
+   "ex": "The attribution of the anonymous painting to Vermeer remains disputed.",
+   "display": "attribution"
+  },
+  "admonition": {
+   "pos": "n.",
+   "ipa": "/ˌædməˈnɪʃn/",
+   "zh": "告诫；劝诫",
+   "en": "a firm but gentle warning or piece of advice",
+   "ex": "He ignored his father's admonitions and bought the old boat.",
+   "forms": [
+    "admonitions"
+   ],
+   "display": "admonition"
+  },
+  "renovation": {
+   "pos": "n.",
+   "ipa": "/ˌrenəˈveɪʃn/",
+   "zh": "翻新；更新",
+   "en": "the act of making something old fresh and effective again",
+   "ex": "The library's renovation gave the reading room new life.",
+   "display": "renovation"
   }
  }
 };
