@@ -1,345 +1,434 @@
 {
- "bore": {
-  "pos": "n./v.",
-  "ipa": "/bɒː/",
-  "zh": "令人讨厌的人, 激浪, 枪膛；使烦扰, 钻孔",
-  "en": "a person who evokes boredom; diameter of a tube or gun barrel",
-  "ex": "The bored gaze of the successful film star.",
-  "forms": [
-   "bored"
-  ]
- },
- "clever": {
-  "pos": "adj.",
-  "ipa": "/ˈklevə/",
-  "zh": "聪明的, 精明的",
-  "en": "showing inventiveness and skill",
-  "ex": "Too clever to be sound."
- },
- "clock": {
-  "pos": "n./v.",
-  "ipa": "/klɒk/",
-  "zh": "时钟, 计时器, (袜子上的)绣花边花；绣花样, 记时, 记录",
-  "en": "a timepiece that shows the time of day; measure the time or duration of an event or action or the person who performs an action in a certain period of time",
-  "ex": "And so, as she slept, he cut out her tongue and replaced it with a mechanical one, sleek as a silverfish, crisp as a clock."
- },
- "clockwork": {
-  "pos": "n.",
-  "ipa": "/ˈklɒkwəːk/",
-  "zh": "钟表装置, 发条装置",
-  "en": "any mechanism of geared wheels that is driven by a coiled spring; resembles the works of a mechanical clock",
-  "ex": "It was said that he'd made a mechanical bird that sang as sweetly as a lark, and great battalions of clockwork Hussars with sabres at the ready."
- },
- "craftsman": {
-  "pos": "n.",
-  "ipa": "/ˈkræftsmən/",
-  "zh": "工匠, 技工, 手艺人",
-  "en": "a professional whose work is consistently of high quality; a creator of great skill in the manual arts",
-  "ex": "As an actor he was a consummate craftsman."
- },
- "crisp": {
-  "pos": "adj./v.",
-  "ipa": "/krisp/",
-  "zh": "脆的, 新鲜的, 活泼的；(使)烘脆, (使)拳曲, (使)起皱",
-  "en": "clearly defined; tender and brittle",
-  "ex": "Crisp clear nights and frosty mornings."
- },
- "darling": {
-  "pos": "n./adj.",
-  "ipa": "/ˈdɑːliŋ/",
-  "zh": "亲爱的, 可爱的人, 可爱的物；可爱的",
-  "en": "a special loved one; an Australian river; tributary of the Murray River",
-  "ex": "\"Why, you don't need a heart at all, do you, my darling?\""
- },
- "doll": {
-  "pos": "n.",
-  "ipa": "/dɒl/",
-  "zh": "洋娃娃, 无头脑的美丽女人",
-  "en": "a small replica of a person; used as a toy",
-  "ex": "His dolls looked as if they might draw breath; his engines blew real steam from their stacks, and were fed with tiny coals by mechanical stokers wielding tiny mechanical shovels.",
-  "forms": [
-   "dolls"
-  ]
- },
- "dull": {
-  "pos": "adj./v.",
-  "ipa": "/dʌl/",
-  "zh": "钝的, 无趣的, 呆滞的；使迟钝, 使阴暗, 缓和",
-  "en": "make dull in appearance; become dull or lusterless in appearance; lose shine or brightness",
-  "ex": "After that, the toymaker's wife was always perfectly precise in her speech, and never said anything stupid, or dull, or bored him with her chatter."
- },
- "embed": {
-  "pos": "v.",
-  "ipa": "/imˈbed/",
-  "zh": "使插入, 使嵌入, 使深留脑中",
-  "en": "attach to, as a journalist to a military unit when reporting on a war",
-  "ex": "The young reporter was embedded with the Third Division.",
-  "forms": [
-   "embedded"
-  ]
- },
- "flaw": {
-  "pos": "n.",
-  "ipa": "/flɒː/",
-  "zh": "缺点, 裂纹, 瑕疵",
-  "en": "defect or weakness in a person's character; an imperfection in a plan or theory or legal document that causes it to fail or that reduces its effectiveness",
-  "ex": "A flaw caused the crystal to shatter.",
-  "forms": [
-   "flawed"
-  ]
- },
- "gleam": {
-  "pos": "n./v.",
-  "ipa": "/gliːm/",
-  "zh": "光束, 微光, 反光；闪烁, 隐约地闪现",
-  "en": "an appearance of reflected light; a flash of light (especially reflected light)",
-  "ex": "The gleaming brass on the altar.",
-  "forms": [
-   "gleaming"
-  ]
- },
- "grain": {
-  "pos": "n./v.",
-  "ipa": "/grein/",
-  "zh": "谷粒, 颗粒, 谷类；(使)成谷粒",
-  "en": "a relatively small granular particle of a substance; foodstuff prepared from the starchy grains of cereal grasses",
-  "ex": "…oster beds and tiny children playing with baby dolls no bigger than a grain of rice."
- },
- "heap": {
-  "pos": "n./v.",
-  "ipa": "/hiːp/",
-  "zh": "堆, 许多, 累积；堆积, 装满",
-  "en": "bestow in large quantities; fill to overflow",
-  "ex": "Heap the platter with potatoes."
- },
- "judgement": {
-  "pos": "n.",
-  "ipa": "/ˈdʒʌdʒmənt/",
-  "zh": "审判, 判决, 判断",
-  "en": "the legal document stating the reasons for a judicial decision; an opinion formed by judging something",
-  "ex": "She was no beauty; her judgement was weak; her housekeeping was slovenly."
- },
- "kiss": {
-  "pos": "n./v.",
-  "ipa": "/kis/",
-  "zh": "吻；接吻",
-  "en": "the act of caressing with the lips (or an instance thereof); a cookie made of egg whites and sugar",
-  "ex": "The newly married couple kissed.",
-  "forms": [
-   "kissed"
-  ]
- },
- "leisure": {
-  "pos": "n./adj.",
-  "ipa": "/ˈliːʒə/",
-  "zh": "空闲, 闲暇, 悠闲；空闲的, 有闲的",
-  "en": "time available for ease and relaxation; freedom to choose a pastime or enjoyable activity",
-  "ex": "He lacked the leisure for golf."
- },
- "mechanical": {
-  "pos": "adj.",
-  "ipa": "/miˈkænikəl/",
-  "zh": "机械的, 机械性的, 力学的",
-  "en": "using (or as if using) mechanisms or tools or devices; relating to or concerned with machinery or tools",
-  "ex": "His smile was very mechanical."
- },
- "miniature": {
-  "pos": "n./adj.",
-  "ipa": "/ˈminiətʃə/",
-  "zh": "缩图, 小画像；小规模的, 纤小的",
-  "en": "painting or drawing included in a book (especially in illuminated medieval manuscripts); a copy that reproduces a person or thing in greatly reduced size",
-  "ex": "His dolls' houses were marvels in miniature; with tiny gilt mirrors on bedroom walls reflecting tiny four-poster…"
- },
- "neglect": {
-  "pos": "n./v.",
-  "ipa": "/niˈglekt/",
-  "zh": "疏忽, 忽略, 漏做；忽视, 不顾",
-  "en": "the state of something that has been unused and neglected; leave undone or leave out",
-  "ex": "The house was in a terrible state of neglect.",
-  "forms": [
-   "neglected"
-  ]
- },
- "overlook": {
-  "pos": "v./n.",
-  "ipa": "/əuvəˈluk/",
-  "zh": "俯瞰, 远眺, 没注意到；眺望, 俯瞰到的景色",
-  "en": "a high place affording a good view; look past, fail to notice",
-  "ex": "He found everything in place – except for one thing he had overlooked.",
-  "forms": [
-   "overlooked"
-  ]
- },
- "owe": {
-  "pos": "v.",
-  "ipa": "/əu/",
-  "zh": "亏欠, 负...债, 归功于；欠钱",
-  "en": "be obliged to pay or repay; be indebted to, in an abstract or intellectual sense",
-  "ex": "I still owe for the car."
- },
- "pale": {
-  "pos": "n./adj.",
-  "ipa": "/peil/",
-  "zh": "栅栏, 界线, 范围；苍白的, 暗淡的, 无力的",
-  "en": "very light colored; highly diluted with white; lacking in intensity or brightness; dim or feeble",
-  "ex": "The pale (or wan) stars."
- },
- "precise": {
-  "pos": "adj.",
-  "ipa": "/priˈsais/",
-  "zh": "精确的, 严谨的, 明确的",
-  "en": "sharply exact or accurate or delimited",
-  "ex": "Specified a precise amount."
- },
- "precision": {
-  "pos": "n./adj.",
-  "ipa": "/priˈsiʒən/",
-  "zh": "精密, 精确, 精确度；精密的, 精确的",
-  "en": "the quality of being reproducible in amount or performance",
-  "ex": "Note the meticulous precision of his measurements."
- },
- "rice": {
-  "pos": "n./v.",
-  "ipa": "/rais/",
-  "zh": "米, 米饭, 稻；将...压成米粒状",
-  "en": "grains used as food either unpolished or more often polished; annual or perennial rhizomatous marsh grasses; seed used for food; straw used for paper",
-  "ex": "…s and tiny children playing with baby dolls no bigger than a grain of rice."
- },
- "rubbish": {
-  "pos": "n.",
-  "ipa": "/ˈrʌbiʃ/",
-  "zh": "废物, 垃圾, 胡说",
-  "en": "worthless material that is to be disposed of; attack strongly",
-  "ex": "And so he took the broken heart and threw it onto the rubbish heap."
- },
- "shed": {
-  "pos": "n./v.",
-  "ipa": "/ʃed/",
-  "zh": "车棚, 小屋, 脱落之物；使流出, 放射, 脱落",
-  "en": "an outbuilding with a single story; used for shelter or storage; get rid of",
-  "ex": "God shed His grace on Thee."
- },
- "shine": {
-  "pos": "n./v.",
-  "ipa": "/ʃain/",
-  "zh": "光泽, 阳光；使发光",
-  "en": "emit light; be bright, as of the sun or a light; be distinguished or eminent",
-  "ex": "The shining of shoes provided a meager living.",
-  "forms": [
-   "shining"
-  ]
- },
- "shiny": {
-  "pos": "adj.",
-  "ipa": "/ˈʃaini/",
-  "zh": "有光泽的, 发光的, 辉煌的",
-  "en": "reflecting light; having a shiny surface or coating",
-  "ex": "Saw the moon like a shiny dime on a deep blue velvet carpet."
- },
- "silverfish": {
-  "pos": "n.",
-  "ipa": "/ˈsilvəfiʃ/",
-  "zh": "银色的鱼, 蠹虫",
-  "en": "silver-grey wingless insect found in houses feeding on book bindings and starched clothing; a silvery variety of Carassius auratus",
-  "ex": "And so, as she slept, he cut out her tongue and replaced it with a mechanical one, sleek as a silverfish, crisp as a clock."
- },
- "spin": {
-  "pos": "n./v.",
-  "ipa": "/spin/",
-  "zh": "旋转, 自旋, 疾驰；纺织, 纺, 使旋转",
-  "en": "a swift whirling motion (usually of a missile); the act of rotating rapidly",
-  "ex": "He gave the crank a spin.",
-  "forms": [
-   "spun"
-  ]
- },
- "stack": {
-  "pos": "n./v.",
-  "ipa": "/stæk/",
-  "zh": "堆叠, 堆, 大量；堆积, 堆满, 暗中对...做手脚",
-  "en": "an orderly pile; load or cover with stacks",
-  "ex": "Stack a truck with boxes.",
-  "forms": [
-   "stacks"
-  ]
- },
- "steam": {
-  "pos": "n./adj.",
-  "ipa": "/stiːm/",
-  "zh": "蒸汽, 精力；蒸汽的",
-  "en": "water at boiling temperature diffused in the atmosphere; emit steam",
-  "ex": "Steam-clean the upholstered sofa."
- },
- "stiff": {
-  "pos": "adj./n.",
-  "ipa": "/stif/",
-  "zh": "坚硬的, 严厉的, 呆板的；死尸, 醉鬼, 钞票",
-  "en": "an ordinary man; not moving or operating freely",
-  "ex": "The letter was stiff and formal."
- },
- "stitch": {
-  "pos": "n./v.",
-  "ipa": "/stitʃ/",
-  "zh": "一针, 疼痛, 针法；缝, 缝合, 装订",
-  "en": "a link or loop or knot made by an implement in knitting, crocheting, embroidery, or sewing; a sharp spasm of pain in the side resulting from running",
-  "ex": "…e made her a new head of hair, spun from skeins of gleaming gold, and stitched it into place on her scalp, as he had done so often when he was makin…",
-  "forms": [
-   "stitched"
-  ]
- },
- "strand": {
-  "pos": "n./v.",
-  "ipa": "/strænd/",
-  "zh": "(绳索的)股, 绳, 串；搁浅",
-  "en": "a pattern forming a unity within a larger structural whole; line consisting of a complex of fibers or filaments that are twisted together to form a thread or a rope or…",
-  "ex": "He tried to pick up the strands of his former life.",
-  "forms": [
-   "strands"
-  ]
- },
- "stupid": {
-  "pos": "adj.",
-  "ipa": "/ˈstjuːpid/",
-  "zh": "愚蠢的, 麻木的",
-  "en": "lacking or marked by lack of intellectual acuity; a person who is not very bright",
-  "ex": "Was stupid from fatigue."
- },
- "tongue": {
-  "pos": "n./v.",
-  "ipa": "/tʌŋ/",
-  "zh": "舌, 语言能力, 讲话方式；舔, 斥责, 发...的音",
-  "en": "a mobile mass of muscular tissue covered with mucous membrane and located in the oral cavity; any long thin projection that is transient",
-  "ex": "She has a glib tongue."
- },
- "tune": {
-  "pos": "n./v.",
-  "ipa": "/tjuːn/",
-  "zh": "歌曲, 主旋律, 心情；为...调音, 调整, 调谐",
-  "en": "a succession of notes forming a distinctive sequence; the property of producing accurately a note of a given pitch",
-  "ex": "He cannot sing in tune."
- },
- "uneasy": {
-  "pos": "adj.",
-  "ipa": "/ʌnˈiːzi/",
-  "zh": "心神不安的, 不自在的, 不稳定的",
-  "en": "lacking a sense of security or affording no ease or reassurance; relating to bodily unease that causes discomfort",
-  "ex": "Gave an uneasy laugh."
- },
- "unnecessary": {
-  "pos": "adj.",
-  "ipa": "/ʌnˈnesəsəri/",
-  "zh": "不必要的",
-  "en": "not necessary",
-  "ex": "But then he started to notice that his wife often spoke rashly or out of turn, or said things that he found unnecessary, or even downright stupid."
- },
- "weep": {
-  "pos": "n./v.",
-  "ipa": "/wiːp/",
-  "zh": "哭, 哭泣；流泪, 哀悼, 滴落",
-  "en": "shed tears because of sadness, rage, or pain",
-  "ex": "The girl in the wheelchair wept with frustration when she could not get up the stairs.",
-  "forms": [
-   "wept"
-  ]
- }
+  "at the ready": {
+    "pos": "adj. phr.",
+    "ipa": "/ət ðə ˈredi/",
+    "zh": "准备就绪；随时可用",
+    "en": "Prepared for immediate use.",
+    "ex": "The firefighters kept their equipment at the ready."
+  },
+  "automaton": {
+    "pos": "n.",
+    "ipa": "/ɔːˈtɒmətən/",
+    "zh": "自动机械人偶；机器人",
+    "en": "A mechanical figure that moves by itself, like a robot.",
+    "ex": "The museum's automaton bows and lifts its hat when a coin is inserted.",
+    "forms": [
+      "automaton's"
+    ]
+  },
+  "battalion": {
+    "pos": "n.",
+    "ipa": "/bəˈtæliən/",
+    "zh": "营；（此处）大批队伍",
+    "en": "A large unit of soldiers; used here for a great array of clockwork figures.",
+    "ex": "A battalion of volunteers arrived to clean the beach after the storm.",
+    "forms": [
+      "battalions"
+    ]
+  },
+  "blown-glass": {
+    "pos": "adj.",
+    "ipa": "/ˌbləʊn ˈɡlɑːs/",
+    "zh": "吹制玻璃的",
+    "en": "Shaped by blowing air into molten glass.",
+    "ex": "The blown-glass ornaments caught the light from the window."
+  },
+  "bore": {
+    "pos": "v.",
+    "ipa": "/bɔː/",
+    "zh": "使厌烦；使感到无聊",
+    "en": "To make someone feel tired and uninterested.",
+    "ex": "Long speeches bore the students, no matter how important the topic.",
+    "forms": [
+      "bored"
+    ]
+  },
+  "by trade": {
+    "pos": "adv. phr.",
+    "ipa": "/baɪ ˈtreɪd/",
+    "zh": "以……为业；职业是",
+    "en": "As one's profession or skilled occupation.",
+    "ex": "She is a carpenter by trade but paints in her spare time."
+  },
+  "chatter": {
+    "pos": "n.",
+    "ipa": "/ˈtʃætə/",
+    "zh": "喋喋不休；闲聊",
+    "en": "Continuous talk about unimportant things.",
+    "ex": "The constant chatter in the café made it hard to read."
+  },
+  "circuitry": {
+    "pos": "n.",
+    "ipa": "/ˈsɜːkɪtri/",
+    "zh": "电路系统",
+    "en": "The system of electronic circuits inside a device.",
+    "ex": "Water damage had corroded the circuitry inside the phone."
+  },
+  "clockwork": {
+    "pos": "n.",
+    "ipa": "/ˈklɒkwɜːk/",
+    "zh": "发条装置；钟表机械",
+    "en": "A mechanism of gears and springs, like the inside of a clock.",
+    "ex": "The old clockwork train still ran smoothly after a hundred years."
+  },
+  "contentment": {
+    "pos": "n.",
+    "ipa": "/kənˈtentmənt/",
+    "zh": "满足；心满意足",
+    "en": "A quiet feeling of happiness and satisfaction.",
+    "ex": "A warm fire and a good book filled her with contentment."
+  },
+  "credit": {
+    "pos": "n.",
+    "ipa": "/ˈkredɪt/",
+    "zh": "为……增光的人；值得骄傲的事物",
+    "en": "A source of honour or pride; someone who brings respect to another.",
+    "ex": "The young pianist was a credit to her teacher."
+  },
+  "crisp": {
+    "pos": "adj.",
+    "ipa": "/krɪsp/",
+    "zh": "干脆利落的；简洁精准的",
+    "en": "Brief, sharp, and precise, without softness or hesitation.",
+    "ex": "Her crisp reply ended the argument at once."
+  },
+  "downright": {
+    "pos": "adv.",
+    "ipa": "/ˈdaʊnraɪt/",
+    "zh": "十足地；完全地",
+    "en": "Completely; used to emphasize something, especially something bad.",
+    "ex": "The instructions were downright confusing."
+  },
+  "draw breath": {
+    "pos": "v. phr.",
+    "ipa": "/ˌdrɔː ˈbreθ/",
+    "zh": "呼吸；（比喻）活着",
+    "en": "To breathe; used of a figure that seems almost alive.",
+    "ex": "She paused at the summit to draw breath before continuing."
+  },
+  "embed": {
+    "pos": "v.",
+    "ipa": "/ɪmˈbed/",
+    "zh": "嵌入；深深埋入",
+    "en": "To fix something firmly and deeply inside a surrounding mass.",
+    "ex": "The arrow was embedded in the wooden post.",
+    "forms": [
+      "embedded"
+    ]
+  },
+  "flawed": {
+    "pos": "adj.",
+    "ipa": "/flɔːd/",
+    "zh": "有缺陷的；不完美的",
+    "en": "Having a fault or weakness; imperfect.",
+    "ex": "The plan was clever but flawed in one important detail."
+  },
+  "gilt": {
+    "pos": "adj.",
+    "ipa": "/ɡɪlt/",
+    "zh": "镀金的；金色涂层的",
+    "en": "Covered with a thin layer of gold or a gold-coloured material.",
+    "ex": "The frame was gilt, but the painting inside was ordinary."
+  },
+  "gleaming": {
+    "pos": "adj.",
+    "ipa": "/ˈɡliːmɪŋ/",
+    "zh": "闪闪发光的；光洁明亮的",
+    "en": "Shining softly because it is clean, polished, or new.",
+    "ex": "The gleaming countertops made the old kitchen look new."
+  },
+  "handiwork": {
+    "pos": "n.",
+    "ipa": "/ˈhændiwɜːk/",
+    "zh": "手工制品；某人的作品",
+    "en": "Work done by hand; the result of someone's own work.",
+    "ex": "The uneven stitches were clearly the handiwork of a beginner."
+  },
+  "hussar": {
+    "pos": "n.",
+    "ipa": "/hʊˈzɑː/",
+    "zh": "轻骑兵（尤指穿华丽制服的）",
+    "en": "A light cavalry soldier, especially one in a colourful uniform.",
+    "ex": "The museum's portrait shows a hussar in a scarlet jacket and fur cap.",
+    "forms": [
+      "Hussars"
+    ]
+  },
+  "inner workings": {
+    "pos": "n. phr.",
+    "ipa": "/ˌɪnə ˈwɜːkɪŋz/",
+    "zh": "内部结构；运作机制",
+    "en": "The internal parts of a machine or system, or the way it operates.",
+    "ex": "The documentary explained the inner workings of a modern hospital."
+  },
+  "insignificant": {
+    "pos": "adj.",
+    "ipa": "/ˌɪnsɪɡˈnɪfɪkənt/",
+    "zh": "微不足道的；不重要的",
+    "en": "Too small or unimportant to matter.",
+    "ex": "A single insignificant error can ruin a long calculation."
+  },
+  "intricacy": {
+    "pos": "n.",
+    "ipa": "/ˈɪntrɪkəsi/",
+    "zh": "错综复杂的细节；复杂性",
+    "en": "A small, complex detail of a structure or process.",
+    "ex": "The lawyer explained the intricacies of the new tax law.",
+    "forms": [
+      "intricacies"
+    ]
+  },
+  "marvel": {
+    "pos": "n.",
+    "ipa": "/ˈmɑːvəl/",
+    "zh": "奇迹；令人惊叹的事物",
+    "en": "Something that causes great surprise and admiration.",
+    "ex": "The bridge was a marvel of modern engineering.",
+    "forms": [
+      "marvels"
+    ]
+  },
+  "miniature": {
+    "pos": "n.",
+    "ipa": "/ˈmɪnɪtʃə/",
+    "zh": "微缩版本；小规模",
+    "en": "A very small version or scale of something.",
+    "ex": "The model village is a miniature of the real town."
+  },
+  "neglect": {
+    "pos": "v.",
+    "ipa": "/nɪˈɡlekt/",
+    "zh": "疏忽；忘记做",
+    "en": "To fail to do something, especially through carelessness.",
+    "ex": "The staff neglected to check the fire alarm.",
+    "forms": [
+      "neglected"
+    ]
+  },
+  "Nine Worlds": {
+    "pos": "n. phr.",
+    "ipa": "/ˌnaɪn ˈwɜːldz/",
+    "zh": "九界（北欧神话中的九个世界）",
+    "en": "In Norse mythology, the nine worlds connected by the world tree Yggdrasil.",
+    "ex": "The exhibition map arranges the Nine Worlds around a drawing of the world tree."
+  },
+  "out of turn": {
+    "pos": "adv. phr.",
+    "ipa": "/ˌaʊt əv ˈtɜːn/",
+    "zh": "不合时宜地；不该说的时候",
+    "en": "At a time or in a way that is not allowed or appropriate.",
+    "ex": "He apologized for speaking out of turn during the board meeting."
+  },
+  "overlook": {
+    "pos": "v.",
+    "ipa": "/ˌəʊvəˈlʊk/",
+    "zh": "忽略；没注意到",
+    "en": "To fail to notice something.",
+    "ex": "The editor overlooked a spelling mistake on the first page.",
+    "forms": [
+      "overlooked"
+    ]
+  },
+  "owe": {
+    "pos": "v.",
+    "ipa": "/əʊ/",
+    "zh": "应给自己；理应得到",
+    "en": "To be entitled to something; to deserve something from others.",
+    "ex": "After years of service, she felt she owed herself a proper holiday."
+  },
+  "porcelain": {
+    "pos": "n.",
+    "ipa": "/ˈpɔːsəlɪn/",
+    "zh": "瓷；瓷器",
+    "en": "A hard, white, shiny ceramic material.",
+    "ex": "The shelf held a row of delicate porcelain figures."
+  },
+  "precision": {
+    "pos": "n.",
+    "ipa": "/prɪˈsɪʒən/",
+    "zh": "精密；精确",
+    "en": "The quality of being exact and accurate.",
+    "ex": "The surgeon's precision allowed the tiny nerves to be repaired."
+  },
+  "rashly": {
+    "pos": "adv.",
+    "ipa": "/ˈræʃli/",
+    "zh": "轻率地；鲁莽地",
+    "en": "Quickly and without careful thought.",
+    "ex": "She rashly agreed to lend him her car."
+  },
+  "repent at leisure": {
+    "pos": "v. phr.",
+    "ipa": "/rɪˈpent ət ˈleʒə/",
+    "zh": "有充足时间慢慢后悔",
+    "en": "To spend a long time regretting a decision made too quickly; from the proverb 'marry in haste, repent at leisure'.",
+    "ex": "He bought the old farm in a rush and repented at leisure."
+  },
+  "reproach": {
+    "pos": "n.",
+    "ipa": "/rɪˈprəʊtʃ/",
+    "zh": "责备；责备的目光",
+    "en": "Disapproval or disappointment shown in someone's look or words.",
+    "ex": "He expected reproach from his coach, but received only encouragement."
+  },
+  "rubbish heap": {
+    "pos": "n. phr.",
+    "ipa": "/ˈrʌbɪʃ hiːp/",
+    "zh": "垃圾堆",
+    "en": "A pile of waste or discarded things.",
+    "ex": "The old bicycle was left beside the rubbish heap."
+  },
+  "sabre": {
+    "pos": "n.",
+    "ipa": "/ˈseɪbə/",
+    "zh": "军刀；马刀",
+    "en": "A heavy sword with a curved blade, used by cavalry.",
+    "ex": "The officer hung his sabre on the wall after the parade.",
+    "forms": [
+      "sabres"
+    ]
+  },
+  "scalp": {
+    "pos": "n.",
+    "ipa": "/skælp/",
+    "zh": "头皮",
+    "en": "The skin covering the top and back of the head.",
+    "ex": "The sunburn on his scalp made combing his hair painful."
+  },
+  "shed tears": {
+    "pos": "v. phr.",
+    "ipa": "/ˌʃed ˈtɪəz/",
+    "zh": "流泪；哭泣",
+    "en": "To cry; to let tears fall.",
+    "ex": "He shed tears of relief when the missing dog was found."
+  },
+  "silverfish": {
+    "pos": "n.",
+    "ipa": "/ˈsɪlvəfɪʃ/",
+    "zh": "蠹虫；银灰色无翅小昆虫",
+    "en": "A small silver-grey insect with a long, tapered body that lives in dark places in houses.",
+    "ex": "A silverfish darted out from behind the old books."
+  },
+  "skein": {
+    "pos": "n.",
+    "ipa": "/skeɪn/",
+    "zh": "一绞（纱线）",
+    "en": "A length of thread or yarn wound in a loose coil.",
+    "ex": "She wound the skein of blue wool into a ball before knitting.",
+    "forms": [
+      "skeins"
+    ]
+  },
+  "sleek": {
+    "pos": "adj.",
+    "ipa": "/sliːk/",
+    "zh": "光滑发亮的；油光水滑的",
+    "en": "Smooth, glossy, and well-groomed.",
+    "ex": "The seal's sleek coat shone as it climbed onto the rock."
+  },
+  "slovenly": {
+    "pos": "adj.",
+    "ipa": "/ˈslʌvənli/",
+    "zh": "邋遢的；马虎的",
+    "en": "Careless and untidy in appearance, habits, or work.",
+    "ex": "His slovenly desk was covered with crumpled papers and cold coffee cups."
+  },
+  "spin": {
+    "pos": "v.",
+    "ipa": "/spɪn/",
+    "zh": "纺；把……纺成线",
+    "en": "To make thread by twisting fibres together.",
+    "ex": "The villagers spun the sheep's wool into strong winter yarn.",
+    "forms": [
+      "spun"
+    ]
+  },
+  "stack": {
+    "pos": "n.",
+    "ipa": "/stæk/",
+    "zh": "（蒸汽机车或轮船的）烟囱",
+    "en": "The tall chimney or funnel of a steam engine, ship, or factory.",
+    "ex": "Black smoke poured from the ship's stack as it left the harbour.",
+    "forms": [
+      "stacks"
+    ]
+  },
+  "stitch": {
+    "pos": "v.",
+    "ipa": "/stɪtʃ/",
+    "zh": "缝；缝合",
+    "en": "To sew something into place with a needle and thread.",
+    "ex": "She stitched a patch onto the torn sleeve.",
+    "forms": [
+      "stitched"
+    ]
+  },
+  "stoker": {
+    "pos": "n.",
+    "ipa": "/ˈstəʊkə/",
+    "zh": "司炉工；烧火工人",
+    "en": "A person who feeds fuel into a furnace, especially on a steamship or steam engine.",
+    "ex": "The stoker shovelled coal into the furnace all night.",
+    "forms": [
+      "stokers"
+    ]
+  },
+  "strand": {
+    "pos": "n.",
+    "ipa": "/strænd/",
+    "zh": "一缕（头发）；一股（线）",
+    "en": "A single thin piece of hair, thread, or fibre.",
+    "ex": "A loose strand of thread hung from the hem of her dress.",
+    "forms": [
+      "strands"
+    ]
+  },
+  "to be sure": {
+    "pos": "adv. phr.",
+    "ipa": "/tə bi ˈʃɔː/",
+    "zh": "诚然；固然",
+    "en": "Admittedly; used to concede a point before adding a qualification.",
+    "ex": "The plan is risky, to be sure, but it may be our only option."
+  },
+  "tune": {
+    "pos": "v.",
+    "ipa": "/tjuːn/",
+    "zh": "调试；校准",
+    "en": "To adjust something so that it works or sounds correctly.",
+    "ex": "The mechanic tuned the engine until it ran smoothly."
+  },
+  "uneasy": {
+    "pos": "adj.",
+    "ipa": "/ʌnˈiːzi/",
+    "zh": "不安的；不自在的",
+    "en": "Slightly worried or uncomfortable.",
+    "ex": "He felt uneasy walking home through the empty streets."
+  },
+  "weep": {
+    "pos": "v.",
+    "ipa": "/wiːp/",
+    "zh": "哭泣；流泪",
+    "en": "To cry, especially quietly or for a long time.",
+    "ex": "She began to weep when the letter arrived.",
+    "forms": [
+      "wept"
+    ]
+  },
+  "wield": {
+    "pos": "v.",
+    "ipa": "/wiːld/",
+    "zh": "挥舞；使用（工具或武器）",
+    "en": "To hold and use a tool or weapon, especially with skill.",
+    "ex": "The chef wielded the heavy cleaver with surprising ease.",
+    "forms": [
+      "wielding"
+    ]
+  },
+  "worn-out": {
+    "pos": "adj.",
+    "ipa": "/ˌwɔːn ˈaʊt/",
+    "zh": "用旧的；磨损的",
+    "en": "Damaged or useless from long use.",
+    "ex": "He replaced the worn-out tyres before the winter."
+  }
 }
